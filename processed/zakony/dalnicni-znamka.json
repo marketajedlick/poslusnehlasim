@@ -1,0 +1,579 @@
+{
+  "slug": "dalnicni-znamka",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 246,
+  "eyebrow": "Sněmovní tisk 246 · vládní návrh",
+  "nazev": "Dálniční známka už sama zdražovat nebude",
+  "nazev_kratky": "Zmrazení dálniční známky",
+  "perex": "Zákon ruší automatické zdražování dálničních známek podle inflace a nových kilometrů dálnic. Roční známka zůstává za 2 570 Kč a jednodenní bude platit 24 hodin od nákupu. Opozice se ptala, kdo zaplatí peníze, které na silnice chybějí.",
+  "meta": "Zmrazení ceny dálniční známky (tisk 246) krok po kroku: hlasování ve všech čteních, Senát, prezident, znění zákona a citace vlády i opozice.",
+  "seo_title": "Zmrazení dálniční známky: cesta zákona a hlasování",
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "s28:novela-z-o-pozemnich-komunikacich-eu",
+    "s30:novela-z-o-pozemnich-komunikacich-eu",
+    "s31:novela-z-o-pozemnich-komunikacich"
+  ],
+  "stav": "Zákon prošel celou cestou. Sněmovna ho schválila 23. 9. 2026, Senát se jím nezabýval, prezident ho podepsal 4. 11. a vyšel ve Sbírce zákonů jako č. 221/2026 Sb.",
+  "predkladatel": "vláda, ministr dopravy Ivan Bednárik (za SPD)",
+  "zpravodaj": "Marek Novák (ANO)",
+  "garancni_vybor": "hospodářský výbor",
+  "nazev_oficialni": "Vládní návrh zákona, kterým se mění zákon č. 13/1997 Sb., o pozemních komunikacích, ve znění pozdějších předpisů",
+  "typ_predpisu": "vládní návrh zákona",
+  "meni_predpisy": [
+    "Zákon č. 13/1997 Sb., o pozemních komunikacích"
+  ],
+  "klicova_slova": [
+    "dálniční známka",
+    "zmrazení ceny dálniční známky",
+    "valorizace dálniční známky",
+    "cena dálniční známky 2027",
+    "24hodinová dálniční známka",
+    "časový poplatek",
+    "mýtné",
+    "zákon o pozemních komunikacích",
+    "sněmovní tisk 246",
+    "Ivan Bednárik"
+  ],
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Schválené znění",
+    "text": "Zákon je krátký, v původní podobě měl podle Jana Bauera (ODS) tři novelizační body. Sněmovna k němu přidala jednu změnu, 24hodinovou jednodenní známku.",
+    "body": [
+      "Končí automatické každoroční zvyšování ceny dálniční známky. Dosud se cena sama zvedala podle inflace (nejvýš o 10 procent) a podle toho, o kolik kilometrů dálnic přibylo.",
+      "Ceny známek budou napsané přímo v zákoně, a to v dnešní výši. Roční známka zůstává za 2 570 Kč.",
+      "Odpadá každoroční zveřejňování nových sazeb ve Sbírce zákonů a mezinárodních smluv.",
+      "Kdyby chtěla některá vláda známku zdražit, musí se sazby změnit v zákoně. Samo se to už nestane.",
+      "Jednodenní známka bude platit 24 hodin od nákupu, ne jen do půlnoci dne, kdy si ji koupíte."
+    ],
+    "zmeny": "Vládní návrh se ve Sněmovně změnil jen v jednom bodě: hospodářský výbor přidal 24hodinovou jednodenní známku. Nápad převzal ze senátního návrhu (sněmovní tisk 171), se kterým přišla senátorka Vildumetzová. Návrhy STAN neprošly: podíl 6 procent ze spotřební daně z benzínu a nafty pro kraje Sněmovna odmítla a o zachování valorizace s regionální známkou za polovinu ceny se po přijetí 24hodinové známky už nehlasovalo."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Vláda poslala návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "30. 6. 2026",
+      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně krátkou novelu zákona o pozemních komunikacích. Předkládá ji ministr dopravy Ivan Bednárik, kterého do vlády nominovala SPD. Zmrazení ceny známky má koalice v programovém prohlášení. Sněmovna návrh vede jako tisk 246."
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "14. 7. 2026",
+      "schuze": 28,
+      "text": "Debata trvala s polední pauzou do odpoledne. Ministr mluvil o drahých známkách pro řidiče, opozice o penězích, které budou chybět na stavbu a opravy silnic.",
+      "vysledek": "Prošlo. Vrácení vládě (45 pro, 68 proti) ani zamítnutí (46 pro, 67 proti) neprošlo a zákon šel do hospodářského výboru.",
+      "kroky": [
+        {
+          "datum": "14. 7.",
+          "cas": "",
+          "text": "Ministr Bednárik návrh uvedl. Roční známka podle něj za tři roky zdražila z 1 500 na 2 570 Kč, tedy o víc než 71 procent. Bez zásahu by se od dalšího roku zase sama zvedla. Slíbil přidat i 24hodinovou známku.",
+          "steno_id": "2025_28_00017"
+        },
+        {
+          "datum": "",
+          "cas": "11:58",
+          "text": "Za omluveného Martina Kolovratníka (ANO) se zpravodajem stal Marek Novák (ANO).",
+          "steno_id": "2025_28_00018",
+          "hlasovani": {
+            "cislo": 3,
+            "co": "Změna zpravodaje pro první čtení."
+          }
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Jan Jakob (TOP 09) se ptal, kdo zaplatí výpadek ve Státním fondu dopravní infrastruktury: buď se postaví méně silnic, nebo se peníze vezmou z rozpočtu, nebo se stát víc zadluží. Jan Sviták (STAN) připomněl, že ANO v roce 2023 nazývalo známku za 2 300 Kč zlodějinou.",
+          "steno_id": "2025_28_00023"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Bednárik odpověděl čísly z mýta. Na mýtném se podle něj v roce 2023 vybralo 14,4 miliardy, v roce 2025 přes 18,1 miliardy. To podle něj pokryje výpadek asi 500 milionů z dálničních známek.",
+          "steno_id": "2025_28_00052"
+        },
+        {
+          "datum": "",
+          "cas": "15:17",
+          "text": "Michal Kučera (TOP 09) chtěl zákon vrátit vládě k dopracování. Neprošlo.",
+          "steno_id": "2025_28_00085",
+          "hlasovani": {
+            "cislo": 4,
+            "co": "Vrátit návrh vládě k dopracování.",
+            "kdo_navrhl": "Michal Kučera (TOP 09)"
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "15:17",
+          "text": "Návrh zákon zamítnout také padl. Tím prošel prvním čtením.",
+          "steno_id": "2025_28_00085",
+          "hlasovani": {
+            "cislo": 5,
+            "co": "Zamítnout návrh v prvním čtení.",
+            "kdo_navrhl": "Michal Kučera (TOP 09), Lucie Sedmihradská (STAN), Jan Bauer (ODS)"
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "15:18",
+          "text": "Zákon dostal hospodářský výbor, jednomyslně. Koalice pak zkrátila lhůtu pro výbor o devět dní na 51, aby se stihl zářijový termín výboru.",
+          "steno_id": "2025_28_00085",
+          "hlasovani": {
+            "cislo": 6,
+            "co": "Přikázat návrh hospodářskému výboru."
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 7,
+              "co": "Zkrátit lhůtu pro výbor o 9 dní na 51 dní.",
+              "kdo_navrhl": "Marek Novák (ANO)"
+            }
+          ],
+          "skupina_label": "Zkrácení lhůty"
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 28,
+          "datum_unl": "14.07.2026",
+          "slug": "novela-z-o-pozemnich-komunikacich-eu",
+          "label": "Zmrazená dálniční známka (14. 7.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Hospodářský výbor",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "3. 9. 2026",
+      "text": "Výbor projednal zákon 3. září a přijal jeden pozměňovací návrh: jednodenní známka bude platit 24 hodin od nákupu. Po druhém čtení se výbor 14. září sešel znovu a doporučil, jak hlasovat o všech třech pozměňovacích návrzích.",
+      "kroky": [
+        {
+          "datum": "3. 9. 2026",
+          "text": "Výbor přijal pozměňovací návrh, který mění platnost jednodenní známky z kalendářního dne na 24 hodin.",
+          "steno_id": "2025_30_00424"
+        },
+        {
+          "datum": "14. 9. 2026",
+          "text": "Výbor usnesením č. 102 navrhl postup hlasování ve třetím čtení a zaujal stanoviska k pozměňovacím návrhům.",
+          "steno_id": "2025_31_00249"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "10. 9. 2026",
+      "schuze": 30,
+      "text": "Debata se rychle stočila od známky ke státnímu dluhu a k tomu, co kdo zdědil po minulé vládě. STAN tu podal dva pozměňovací návrhy.",
+      "vysledek": "Hotovo. Sněmovna zkrátila lhůtu před třetím čtením na 7 dní.",
+      "kroky": [
+        {
+          "datum": "10. 9.",
+          "cas": "",
+          "text": "Bednárik zopakoval hlavní argument: známky za pět let zdražily o 71 procent, mýto od kamionů jen o 19,3 procenta.",
+          "steno_id": "2025_30_00422"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Martin Kupka (ODS) nazval vládu mistrem kulatých čtverců: mluví o šetření, a přitom se vzdává peněz na dálnice. Martin Kolovratník (ANO) odpověděl, že koalice slib plní a s výpadkem se vypořádá.",
+          "steno_id": "2025_30_00426"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Tomio Okamura (SPD) oznámil, že od ledna se známky zdražovat nebudou. Marian Jurečka (KDU-ČSL) spočítal, že řidič ušetří zhruba 17 korun měsíčně, zatímco krajům na silnice II. a III. třídy nepůjde ani koruna.",
+          "steno_id": "2025_30_00456"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Bednárik odmítl, že by se střílel do nohy: chce prý vybrat víc mýta od kamionů. Když mu to sál nebral, dodal, že ho buď neposlouchají, nebo neumí česky. V sále se smáli.",
+          "steno_id": "2025_30_00460"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "V podrobné rozpravě se Jan Papajanovský (STAN) přihlásil ke dvěma pozměňovacím návrhům STAN. Jeden dává krajům 6 procent ze spotřební daně z benzínu a nafty, druhý zachovává valorizaci a přidává regionální známku za polovinu ceny pro jednu dálnici.",
+          "steno_id": "2025_30_00462"
+        },
+        {
+          "datum": "",
+          "cas": "14:05",
+          "text": "Na návrh zpravodaje se lhůta před třetím čtením zkrátila na sedm dní.",
+          "steno_id": "2025_30_00465",
+          "hlasovani": {
+            "cislo": 58,
+            "co": "Zkrátit lhůtu před třetím čtením na 7 dní.",
+            "kdo_navrhl": "Marek Novák (ANO)"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 30,
+          "datum_unl": "10.09.2026",
+          "slug": "novela-z-o-pozemnich-komunikacich-eu",
+          "label": "Známka bez zdražení (10. 9.)"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "23. 9. 2026",
+      "schuze": 31,
+      "text": "Dopoledne se znovu debatovalo hlavně o krajských silnicích. Kolem poledne se hlasovalo.",
+      "vysledek": "Schváleno: 84 pro, 64 proti. Prošla i 24hodinová známka, krajské peníze ne.",
+      "kroky": [
+        {
+          "datum": "23. 9.",
+          "cas": "",
+          "text": "Okamura znovu ohlásil skvělou zprávu: dálniční známka se od příštího roku zdražovat nebude a 24hodinová známka bude platit od okamžiku nákupu.",
+          "steno_id": "2025_31_00255"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Poslanci STAN pak jeden po druhém četli, kolik kilometrů silnic II. a III. třídy má jejich kraj a kolik peněz na ně chybí. Předsedající Patrik Nacher (ANO) si psal, které kraje ještě zbývají.",
+          "steno_id": "2025_31_00285"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Jan Papajanovský (STAN) představil návrh dát krajům 6 procent z výnosu daně z minerálních olejů, rozdělených podle délky jejich silnic. Michal Kučera (TOP 09) varoval, že chybějící peníze jednou nějaká vláda dožene novým zdražením známky.",
+          "steno_id": "2025_31_00311"
+        },
+        {
+          "datum": "",
+          "cas": "12:50",
+          "text": "Michaela Šebelová (STAN) chtěla hlasovat nejdřív o návrzích STAN, aby se z nich nestaly nehlasovatelné. Neprošlo a platil postup, který navrhl výbor.",
+          "steno_id": "2025_31_00332",
+          "hlasovani_skupina": [
+            {
+              "cislo": 6,
+              "co": "Protinávrh postupu hlasování (nejdřív návrhy STAN).",
+              "kdo_navrhl": "Michaela Šebelová (STAN)"
+            },
+            {
+              "cislo": 7,
+              "co": "Postup hlasování podle hospodářského výboru.",
+              "kdo_navrhl": "Marek Novák (ANO)"
+            }
+          ],
+          "skupina_label": "Postup hlasování"
+        },
+        {
+          "datum": "",
+          "cas": "12:51",
+          "text": "Prošla 24hodinová jednodenní známka. Nikdo nebyl proti, ministr souhlasil.",
+          "steno_id": "2025_31_00337",
+          "hlasovani": {
+            "cislo": 8,
+            "co": "Pozměňovací návrh A: jednodenní známka platí 24 hodin.",
+            "kdo_navrhl": "hospodářský výbor"
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "12:52",
+          "text": "Návrh STAN na 6 procent ze spotřební daně z benzínu a nafty pro kraje padl. Výbor i ministr byli proti. Druhý návrh STAN (valorizace a regionální známka) se tím, že prošlo A, stal nehlasovatelným.",
+          "steno_id": "2025_31_00339",
+          "hlasovani": {
+            "cislo": 9,
+            "co": "Pozměňovací návrh B1: krajům 6 procent z daně z minerálních olejů.",
+            "kdo_navrhl": "Jan Papajanovský (STAN)"
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "12:53",
+          "text": "Sněmovna zákon schválila.",
+          "steno_id": "2025_31_00341",
+          "hlasovani": {
+            "cislo": 10,
+            "co": "Návrh zákona jako celek."
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 31,
+          "datum_unl": "23.09.2026",
+          "slug": "novela-z-o-pozemnich-komunikacich",
+          "label": "Známka už sama zdražovat nebude (23. 9.)"
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "29. 9. až 22. 10. 2026",
+      "text": "Senát dostal zákon 29. září. Ve lhůtě 30 dní se k němu nevyjádřil, takže zákon šel dál k prezidentovi.",
+      "vysledek": "Senát nechal uplynout lhůtu.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "hotovo",
+      "datum": "4. 11. 2026",
+      "text": "Prezident dostal zákon 30. října a 4. listopadu ho podepsal.",
+      "vysledek": "Podepsal.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "ceka",
+      "datum": "Sbírka zákonů 19. 11. 2026",
+      "text": "Zákon vyšel ve Sbírce zákonů 19. 11. 2026 jako č. 221/2026 Sb. Ministr Bednárik i Tomio Okamura ve Sněmovně řekli, že má platit od 1. 1. 2027. Přesný den účinnosti stanoví zákon."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Údaje o Senátu, prezidentovi a Sbírce zákonů jsou z historie tisku na psp.cz.",
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministr dopravy Ivan Bednárik (za SPD) tvrdí, že známka zdražila příliš rychle: za tři roky z 1 500 na 2 570 Kč. Řidiči osobních aut podle něj nesou větší zátěž než kamiony, kterým mýto za stejnou dobu stouplo o 19 procent. Chybějící peníze chce vybrat na mýtu, hlavně od zahraničních kamionů. O ceně známky má podle koalice rozhodovat politická debata, ne automatický vzorec. Okamura (SPD) a Kolovratník (ANO) připomínali, že koalice tím plní slib. Kolovratník zrušení valorizace navrhoval už v minulém období.",
+    "argumenty": [
+      {
+        "titulek": "Známka zdražila o 71 procent",
+        "text": "Roční známka stála v roce 2023 1 500 Kč, dnes 2 570 Kč. Bez zásahu by podle ministra na konci volebního období stála kolem 3 200 Kč a Česko by patřilo k nejdražším zemím v Evropě."
+      },
+      {
+        "titulek": "Zaplatit mají kamiony, ne řidiči aut",
+        "text": "Mýtné pro nejběžnější kamiony vzrostlo od roku 2022 o 19 procent, známka o 71 procent. Víc než polovina těžkých kamionů je podle ministra zahraničních a právě těžká vozidla ničí dálnice a silnice I. třídy."
+      },
+      {
+        "titulek": "Peníze na silnice jsou",
+        "text": "Výběr mýta stoupl ze 14,4 miliardy v roce 2023 na přes 18 miliard v roce 2025. To podle ministra pokryje výpadek kolem 500 milionů z dálničních známek a nemusí se kvůli tomu půjčovat."
+      },
+      {
+        "titulek": "O ceně má rozhodnout debata, ne automat",
+        "text": "Vzorec nebere ohled na sociální situaci lidí ani na dálnice rozkopané kvůli opravám. Když bude chtít příští vláda známku zdražit, musí to otevřeně obhájit."
+      },
+      {
+        "titulek": "Splněný slib a férovější jednodenní známka",
+        "text": "Zmrazení je v programovém prohlášení. Jednodenní známka bude nově platit 24 hodin, což má pomoct řidičům, kteří dálnici používají jen občas."
+      }
+    ],
+    "navrhy": [
+      "24hodinová jednodenní známka místo kalendářní (pozměňovací návrh hospodářského výboru, převzatý ze senátního návrhu)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_28_00017",
+        "jmeno": "Ivan Bednárik",
+        "strana": "SPD",
+        "funkce": "ministr dopravy",
+        "citace": "V posledních třech letech totiž cena roční známky vzrostla z 1 500 korun na dnešních 2 570, tedy o více než 71 procent.",
+        "kontext": "Úvodní slovo v prvním čtení."
+      },
+      {
+        "steno_id": "2025_28_00017",
+        "jmeno": "Ivan Bednárik",
+        "strana": "SPD",
+        "funkce": "ministr dopravy",
+        "citace": "Chcete, aby dálniční známka v České republice stála 3 200 korun za tři roky?",
+        "kontext": "Otázka na konci úvodního slova."
+      },
+      {
+        "steno_id": "2025_30_00460",
+        "jmeno": "Ivan Bednárik",
+        "strana": "SPD",
+        "funkce": "ministr dopravy",
+        "citace": "Já odmítám střílet do nohy občany České republiky a chci vybrat od kamionů vyšší mýto.",
+        "kontext": "Odpověď Martinu Kupkovi (ODS), podle kterého se vláda střílí do vlastní nohy."
+      },
+      {
+        "steno_id": "2025_31_00247",
+        "jmeno": "Ivan Bednárik",
+        "strana": "SPD",
+        "funkce": "ministr dopravy",
+        "citace": "Každá vláda, každý ministr dopravy bude mít možnost přistoupit ke zvýšení cen dálničních známek, pokud si vyhodnotí tento krok jako žádoucí, ale bude tomu muset předcházet legitimní odborná politická debata a nikdo se nebude moci schovávat za automaty a vymlouvat se na automatické vzorečky.",
+        "kontext": "Úvodní slovo ve třetím čtení."
+      },
+      {
+        "steno_id": "2025_28_00052",
+        "jmeno": "Ivan Bednárik",
+        "strana": "SPD",
+        "funkce": "ministr dopravy",
+        "citace": "Já to vykryté mám, nemusím si na to půjčovat peníze, nemusím nikoho ochuzovat, že ti, kteří nevyužijí dálnici, budou zatíženi nějakým výnosem daní.",
+        "kontext": "Odpověď opozici, která se ptala, kdo zaplatí výpadek."
+      },
+      {
+        "steno_id": "2025_31_00255",
+        "jmeno": "Tomio Okamura",
+        "strana": "SPD",
+        "funkce": "předseda Sněmovny",
+        "citace": "Protože my, naše vláda, chce vám občanům nechávat více peněz v peněženkách, takže je to skvělý návrh.",
+        "kontext": "Vystoupení s přednostním právem před závěrečným hlasováním."
+      },
+      {
+        "steno_id": "2025_30_00428",
+        "jmeno": "Martin Kolovratník",
+        "strana": "ANO",
+        "citace": "Říkali jsme OK, tak tu cenu nechme, kterou jste zvýšili na 2 300, ale nezvyšujte ji lidem a nezatěžujte je každý rok.",
+        "kontext": "Připomínal, že valorizaci chtěl zrušit už v minulém období. Reagoval na Martina Kupku (ODS)."
+      },
+      {
+        "steno_id": "2025_31_00269",
+        "jmeno": "Berenika Peštová",
+        "strana": "ANO",
+        "citace": "Já si myslím, že je podstatně lepší právě se zaměřit na ty kamiony, ne?",
+        "kontext": "Reagovala na Julii Smejkalovou (STAN): silnice podle ní ničí hlavně kamiony a těžká elektroauta."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Opozice tvrdí, že vláda nic nezlevňuje, jen zmrazí cenu, kterou nastavila minulá vláda, a že tím přijde o peníze na dálnice a silnice. Valorizace podle ní zdražovala známku o malé a předvídatelné částky, kolem 120 až 140 Kč ročně. Výpadek se podle opozice zaplatí z rozpočtu, tedy dluhem s úroky, nebo menšími investicemi, a za pár let přijde skokové zdražení. STAN, TOP 09 a KDU-ČSL navíc upozorňovaly, že kraje nedostanou nic na silnice II. a III. třídy. Připomínaly také, že ANO v roce 2023 označovalo známku za 2 300 Kč za zlodějinu.",
+    "argumenty": [
+      {
+        "titulek": "Nikdo nic nezlevňuje",
+        "text": "Zákon jen zapíše dnešní ceny, které nastavila vláda Petra Fialy. Řidič podle Jurečky ušetří zhruba 17 korun měsíčně a vládní analýza dopadů sama nazvala zdražení nepodstatným výdajem."
+      },
+      {
+        "titulek": "Kdo zaplatí díru",
+        "text": "Peníze ze známek jdou do Státního fondu dopravní infrastruktury. Když chybí, postaví se méně silnic, nebo se dorovnají z rozpočtu, tedy na dluh. Jurečka počítal s 1,2 miliardy za dva roky a zhruba půl miliardou na úrocích za deset let."
+      },
+      {
+        "titulek": "Zdražení jen přijde později a skokem",
+        "text": "Před zavedením valorizace se cena 12 let neměnila a pak skočila o 800 korun. Podle Kučery a Smejkalové nějaká příští vláda známku znovu zdraží najednou."
+      },
+      {
+        "titulek": "Kraje zůstanou bez peněz",
+        "text": "Kraje se starají o desítky tisíc kilometrů silnic II. a III. třídy. Poslanci STAN je četli kraj po kraji a navrhli dát krajům 6 procent ze spotřební daně z paliv. Neprošlo to."
+      },
+      {
+        "titulek": "Dřív zlodějina, teď v pořádku",
+        "text": "V roce 2023 ANO podle Svitáka označovalo známku za 2 300 Kč za zlodějinu a nehoráznost. Dnes je vyšší cena v pořádku a jen se zmrazí."
+      },
+      {
+        "titulek": "Co navrhovala opozice místo toho",
+        "text": "STAN chtěl zachovat valorizaci a přidat regionální známku za polovinu ceny pro jednu dálnici, třeba pro druhé auto v rodině. O tom se nakonec nehlasovalo."
+      }
+    ],
+    "navrhy": [
+      "vrátit zákon vládě k dopracování (Michal Kučera, TOP 09)",
+      "zamítnout zákon v prvním čtení (Michal Kučera, Lucie Sedmihradská, Jan Bauer)",
+      "dát krajům 6 procent z výnosu spotřební daně z minerálních olejů podle délky jejich silnic (Jan Papajanovský, Lucie Sedmihradská, STAN); neprošlo 33:100",
+      "zachovat valorizaci a zavést regionální roční známku za polovinu ceny pro jednu vybranou dálnici (STAN); po přijetí 24hodinové známky nehlasovatelné",
+      "hlasovat nejdřív o návrzích STAN (Michaela Šebelová); neprošlo 72:79"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_28_00033",
+        "jmeno": "Jan Bauer",
+        "strana": "ODS",
+        "citace": "Nikdo nic nezlevňuje, nikdo nikomu nic nevrací. Vláda bere současnou cenu, kterou nastavila minulá vláda a zmrazuje ji.",
+        "kontext": "Bauer v prvním čtení navrhl zákon zamítnout."
+      },
+      {
+        "steno_id": "2025_28_00023",
+        "jmeno": "Jan Jakob",
+        "strana": "TOP 09",
+        "citace": "Žádná čtvrtá jiná možnost neexistuje. Peníze totiž nevznikají tím, že odhlasujete levnější dálniční známku.",
+        "kontext": "Předtím vyjmenoval tři možnosti: méně silnic, peníze z rozpočtu, nebo vyšší dluh."
+      },
+      {
+        "steno_id": "2025_28_00027",
+        "jmeno": "Jan Sviták",
+        "strana": "STAN",
+        "citace": "V roce 2023 byla podle hnutí ANO cena 2 300 korun za dálniční známku již zmiňovaná zlodějina a nehoráznost. A v roce 2026 je ta samá, respektive ještě vyšší cena najednou v naprostém pořádku.",
+        "kontext": "Stanovisko klubu STAN v prvním čtení."
+      },
+      {
+        "steno_id": "2025_30_00426",
+        "jmeno": "Martin Kupka",
+        "strana": "ODS",
+        "citace": "Ve skutečnosti úplně bez uzardění, jenom v rámci naplňování populistických slibů, se vy střílíte do nohy a berete si příjmy, které ten stát nutně potřebuje, a příjmy zcela spravedlivé.",
+        "kontext": "Druhé čtení. Kupka předtím vládu nazval mistrem kulatých čtverců."
+      },
+      {
+        "steno_id": "2025_30_00456",
+        "jmeno": "Marian Jurečka",
+        "strana": "KDU-ČSL",
+        "citace": "To znamená, vláda přichází s tím, že říká: ušetříme vám 17 korun měsíčně zhruba. Zároveň ta stejná vláda říká: ale krajům na silnice druhých a třetích tříd, po kterých všichni jezdíme, nepošleme ani korunu.",
+        "kontext": "Reakce na Okamurovo oznámení, že známky od ledna nezdraží."
+      },
+      {
+        "steno_id": "2025_30_00434",
+        "jmeno": "Michal Zuna",
+        "strana": "TOP 09",
+        "citace": "ale já mám za to a i s kolegy v TOP 09, že odpovědná politika tak nezačíná otázkou, co můžeme slíbit a co můžeme zlevnit, ale je to především o tom, kde na to vezmeme a kdo to zaplatí.",
+        "kontext": "Novelu předtím označil za na první pohled velmi líbivou."
+      },
+      {
+        "steno_id": "2025_31_00267",
+        "jmeno": "Julie Smejkalová",
+        "strana": "STAN",
+        "citace": "Plošné zmrazení ceny dálniční známky podle mě neřeší problém tam, kde skutečně vzniká. Jenom odkládá rozhodnutí, kdo bude platit rostoucí náklady na dopravní infrastrukturu.",
+        "kontext": "Třetí čtení. Podpořila regionální známku za polovinu ceny."
+      },
+      {
+        "steno_id": "2025_31_00325",
+        "jmeno": "Michal Kučera",
+        "strana": "TOP 09",
+        "citace": "Z čeho se budou dálnice opravovat, z čeho se budou opravovat silnice, protože dnes to je 700 milionů, ale samozřejmě ta částka bude v příštích letech narůstat a prostě bude jednoznačně chybět, takže se bude muset vzít odněkud, zajímalo by mě odkud, a dospěje do stavu, že nějaká příští vláda bude prostě muset opět dálniční známku navýšit, takže na sebe převezme to nepopulární rozhodnutí a rozhodne o navýšení dálniční známky.",
+        "kontext": "Poslední projev před hlasováním ve třetím čtení."
+      },
+      {
+        "steno_id": "2025_31_00257",
+        "jmeno": "Zdeněk Hřib",
+        "strana": "Piráti",
+        "citace": "Vy jenom děláte to, že utrácíte peníze, které nemáte a chcete žít na dluh budoucích generací, které se na nás dívají.",
+        "kontext": "Reagoval na Okamurovu skvělou zprávu o známce."
+      },
+      {
+        "steno_id": "2025_31_00313",
+        "jmeno": "Michaela Šebelová",
+        "strana": "STAN",
+        "citace": "Nemůžeme akceptovat, že je to čistá nula.",
+        "kontext": "O tom, že kraje mají ze Státního fondu dopravní infrastruktury dostat na své silnice nulu."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

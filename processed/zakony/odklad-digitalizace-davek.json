@@ -1,0 +1,532 @@
+{
+  "slug": "odklad-digitalizace-davek",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 124,
+  "eyebrow": "Sněmovní tisk 124 · poslanecký návrh",
+  "nazev": "Odklad digitalizace dávek státní sociální podpory",
+  "nazev_kratky": "Odklad digitalizace dávek",
+  "perex": "Od 1. července 2026 se měly dávky státní sociální podpory vyřizovat nově a hlavně digitálně. Ministr práce Aleš Juchelka (ANO) tvrdil, že to úřady kvůli superdávce nestihnou, a jako poslanec navrhl termíny posunout. Sněmovna zákon schválila bez jediného hlasu proti a od června 2026 platí.",
+  "meta": "Odklad digitalizace dávek státní sociální podpory (tisk 124) krok po kroku: veto zrychleného projednání, hlasování a citace vlády i opozice ze stenozáznamů.",
+  "seo_title": "Odklad digitalizace dávek (tisk 124): celá cesta zákona",
+  "nazev_oficialni": "Návrh poslance Aleše Juchelky na vydání zákona, kterým se mění zákon č. 117/1995 Sb., o státní sociální podpoře, ve znění pozdějších předpisů, a zákon č. 152/2025 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o dávce státní sociální pomoci, ve znění zákona č. 300/2025 Sb.",
+  "typ_predpisu": "novela zákona",
+  "meni_predpisy": [
+    "zákon č. 117/1995 Sb., o státní sociální podpoře",
+    "zákon č. 152/2025 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o dávce státní sociální pomoci"
+  ],
+  "klicova_slova": [
+    "státní sociální podpora",
+    "digitalizace dávek",
+    "superdávka",
+    "klientská zóna Jenda",
+    "rodičovský příspěvek",
+    "Úřad práce"
+  ],
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "s14:novela-z-o-statni-socialni-podpore",
+    "s16:novela-z-o-statni-socialni-podpore",
+    "s19:novela-z-o-statni-socialni-podpore"
+  ],
+  "stav": "Platí. Sněmovna zákon schválila 15. 5. 2026 (128 pro, nikdo proti), Senát ho schválil 28. 5., prezident podepsal 5. 6. a ve Sbírce zákonů vyšel jako č. 93/2026 Sb.",
+  "predkladatel": "poslanec Aleš Juchelka (ANO), ministr práce a sociálních věcí; spolupředkladatelé Jana Pastuchová a Igor Hendrych (oba ANO)",
+  "zpravodaj": "Renata Oulehlová (ANO)",
+  "garancni_vybor": "výbor pro sociální politiku",
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Prošlo, jak bylo navrženo",
+    "text": "Zákon nic neruší, jen posouvá termíny. Změny v tom, jak úřady vyřizují dávky státní sociální podpory, měly podle zákonů z minulého volebního období naběhnout k 1. červenci 2026.",
+    "body": [
+      "Odkládá digitalizaci řízení o dávkách státní sociální podpory, která měla začít 1. 7. 2026. Jde třeba o podávání žádostí přes klientskou zónu Jenda, doručování do ní, spis vedený jen elektronicky a nové lhůty navázané na digitální doručování.",
+      "Důvodem podle předkladatelů je, že informační systémy jsou plně vytížené zaváděním superdávky (dávky státní sociální pomoci), která platí od 1. října 2025.",
+      "Rodičovský příspěvek před porodem a příspěvek na vysokoškolské studium se podle ministra Juchelky digitalizují podle původního plánu, k 1. 1. 2027 a k 1. 9. 2027.",
+      "Jednorázové dávky jako porodné a pohřebné zůstávají mimo digitalizovaný systém.",
+      "Upravuje i pravidla rodičovského příspěvku před porodem (§ 30d). Opozice se je pokusila vrátit do původního znění, neuspěla.",
+      "Mění také doprovodný zákon k superdávce (č. 152/2025 Sb.).",
+      "Účinnost: podle předkladatele den po vyhlášení ve Sbírce zákonů."
+    ],
+    "zmeny": "Žádné. Výbor pro sociální politiku nenavrhl žádnou změnu a všechny tři pozměňovací návrhy opozice (dva pirátské na vyšší rodičovský příspěvek s valorizací a jeden k rodičovskému příspěvku před porodem) ve třetím čtení padly. Nový konkrétní termín digitalizace ve Sněmovně souhrnně nezazněl."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Ministr podal návrh jako poslanec",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "únor až březen 2026",
+      "text": "Aleš Juchelka (ANO) je ministr práce a sociálních věcí, návrh ale podal jako poslanec, ne jako vládní. Podle svých slov kvůli časové tísni. Sněmovna ho podle své evidence přijala 6. 2. 2026 a vede jako tisk 124. Vláda s ním 30. 3. 2026 vyslovila souhlas. Juchelka chtěl, aby Sněmovna zákon schválila rovnou v prvním čtení. Souvisí s ním tisk 125 o sociálních službách, který šel Sněmovnou souběžně.",
+      "kroky": [
+        {
+          "datum": "22. 4. 2026",
+          "text": "Jan Bureš (ODS) v rozpravě vyčítal, že návrh se v systému eKLEP objevil až 13. března a vláda ho projednala 30. března.",
+          "steno_id": "2025_14_01076"
+        }
+      ]
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "22. 4. 2026",
+      "schuze": 14,
+      "text": "Předkladatel chtěl schválení už v prvním čtení (§ 90 odst. 2 jednacího řádu). To jde jen tehdy, když proti tomu nevznesou námitku dva kluby nebo 50 poslanců. ODS a TOP 09 námitku vznesly, takže zákon musel projít všemi třemi čteními. STAN veto nedal. Debata byla ostrá: ministr tvrdil, že bez zákona hrozí kolaps výplaty dávek a že termíny nastavila minulá vláda, opozice mu vyčítala pozdní předložení a aroganci.",
+      "vysledek": "Zrychlené schválení zablokovalo veto ODS a TOP 09. Zákon šel do výboru pro sociální politiku se lhůtou zkrácenou na 10 dní.",
+      "kroky": [
+        {
+          "datum": "22. 4.",
+          "text": "Juchelka návrh uvedl. Mluvil o legislativním a kompetenčním patu, kolapsu informačních systémů, zastavení výplaty dávek a žalobách na stát. Prosil, ať kluby zrychlené projednání nevetují, protože jde o technickou věc.",
+          "steno_id": "2025_14_01052"
+        },
+        {
+          "datum": "",
+          "cas": "16:58",
+          "text": "Zpravodajkou místo Jany Pastuchové (ANO) se stala Renata Oulehlová (ANO). V prvním čtení se o změně zpravodaje musí hlasovat.",
+          "steno_id": "2025_14_01053",
+          "hlasovani": {
+            "cislo": 140,
+            "co": "Změna zpravodajky pro první čtení na Renatu Oulehlovou.",
+            "kdo_navrhl": "předsedající Jiří Barták (Motoristé)"
+          }
+        },
+        {
+          "datum": "",
+          "text": "Pavla Pivoňka Vaňková (STAN) oznámila, že Starostové zrychlené projednání vetovat nebudou, i když odklad podle nich vznikl špatným řízením ministerstva. Zdeňka Blišťanová (TOP 09) naopak řekla, že TOP 09 zrychlené schválení nepodpoří, protože chce ještě řešit rodičovský příspěvek před porodem a další věci.",
+          "steno_id": "2025_14_01054"
+        },
+        {
+          "datum": "",
+          "text": "Juchelka řekl, že za případný kolaps výplat bude moct TOP 09. Marek Benda (ODS) mluvil o vydírání Sněmovny, Marek Výborný (KDU-ČSL) poradil ministrovi cestu do Canossy.",
+          "steno_id": "2025_14_01072"
+        },
+        {
+          "datum": "",
+          "text": "Vítězslav Schrek (ODS) jménem klubů ODS a TOP 09 vznesl námitku proti projednání podle § 90. Zákon tím šel standardní cestou.",
+          "steno_id": "2025_14_01088",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "17:48",
+          "text": "Návrh dostal výbor pro sociální politiku. Návrh na zamítnutí ani vrácení nezazněl.",
+          "steno_id": "2025_14_01091",
+          "hlasovani": {
+            "cislo": 141,
+            "co": "Přikázat návrh výboru pro sociální politiku jako garančnímu."
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "17:50",
+          "text": "Lhůta pro výbor se na Juchelkův návrh zkrátila o 50 dní na 10 dní. Nikdo nebyl proti.",
+          "steno_id": "2025_14_01091",
+          "hlasovani": {
+            "cislo": 142,
+            "co": "Zkrátit lhůtu k projednání ve výboru o 50 dní na 10 dní.",
+            "kdo_navrhl": "Aleš Juchelka (ANO)"
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 14,
+          "datum_unl": "22.04.2026",
+          "slug": "novela-z-o-statni-socialni-podpore",
+          "label": "Dávky se digitalizují později (22. 4.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbor pro sociální politiku",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "29. 4. 2026",
+      "text": "Výbor projednal návrh na své 7. schůzi 29. 4. 2026 a doporučil Sněmovně ho schválit (usnesení č. 25, tisk 124/2). Žádné pozměňovací návrhy na výboru nepadly. Podle Vítězslava Schreka (ODS) se tam díky řádnému projednání podařilo s úředníky ministerstva vyjasnit skutečné příčiny odkladu.",
+      "kroky": [
+        {
+          "datum": "6. 5. 2026",
+          "text": "Zpravodajka Renata Oulehlová (ANO) ve druhém čtení shrnula, že výbor vydal doporučující usnesení a pozměňovací návrhy nebyly.",
+          "steno_id": "2025_16_00486"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "6. 5. 2026",
+      "schuze": 16,
+      "text": "Večer 6. května. Ministr Juchelka byl omluven, návrh uváděl spolupředkladatel Igor Hendrych (ANO). Opozice podala tři pozměňovací návrhy: Piráti dva k výši a valorizaci rodičovského příspěvku, TOP 09 s dalšími poslankyněmi jeden k rodičovskému příspěvku před porodem. Druhé čtení skončilo zkrácením lhůty pro třetí čtení.",
+      "vysledek": "Pozměňovací návrhy podány, lhůta pro třetí čtení zkrácena na 7 dní.",
+      "kroky": [
+        {
+          "datum": "6. 5.",
+          "cas": "19:31",
+          "text": "Na návrh Taťány Malé (ANO) Sněmovna zařadila tisk 124 jako druhý bod dne. Nikdo nebyl proti.",
+          "steno_id": "2025_16_00381",
+          "hlasovani": {
+            "cislo": 52,
+            "co": "Tisk 124 jako druhý bod dne 6. 5.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          }
+        },
+        {
+          "datum": "",
+          "text": "Igor Hendrych (ANO) zopakoval, že termín 1. července 2026 je kvůli superdávce nerealizovatelný. Jiří Havránek (ODS) litoval, že ministr Juchelka u projednání chybí.",
+          "steno_id": "2025_16_00484"
+        },
+        {
+          "datum": "",
+          "text": "Olga Richterová (Piráti) přednesla dva návrhy: zvýšit rodičovský příspěvek na 420 000 korun a pravidelně ho valorizovat, buď jako důchody, nebo jako dvacetinásobek minimální mzdy.",
+          "steno_id": "2025_16_00492"
+        },
+        {
+          "datum": "",
+          "text": "Zdeňka Blišťanová (TOP 09) navrhla, aby žena, která porodí až v měsíci po plánovaném termínu, dostala rodičovský příspěvek i za měsíc plánovaného porodu, a aby se příspěvek před porodem po narození dítěte sám změnil na běžný bez nové žádosti.",
+          "steno_id": "2025_16_00494"
+        },
+        {
+          "datum": "",
+          "text": "Marian Jurečka (KDU-ČSL) navrhoval tisk o týden nebo dva pozdržet a přidat do něj úpravy superdávky. Koalice druhé čtení uzavřela.",
+          "steno_id": "2025_16_00498"
+        },
+        {
+          "datum": "",
+          "cas": "21:18",
+          "text": "Hendrych navrhl zkrátit lhůtu pro třetí čtení na sedm dní. První pokus (hlasování 68) předsedající prohlásil za zmatečný, protože v sále nebyl dost poslanců. Napodruhé to prošlo.",
+          "steno_id": "2025_16_00507",
+          "hlasovani": {
+            "cislo": 69,
+            "co": "Zkrátit lhůtu pro třetí čtení na 7 dní.",
+            "kdo_navrhl": "Igor Hendrych (ANO)"
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 16,
+          "datum_unl": "06.05.2026",
+          "slug": "novela-z-o-statni-socialni-podpore",
+          "label": "Dávky se digitalizují později (6. 5.)"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "15. 5. 2026",
+      "schuze": 19,
+      "text": "V pátek ráno. Výbor pro sociální politiku 12. 5. schválil proceduru. Debata se točila hlavně kolem rodičovského příspěvku. Všechny tři pozměňovací návrhy padly a zákon prošel v původním znění. Nikdo nebyl proti, část opozice se zdržela.",
+      "vysledek": "Schváleno: 128 pro, nikdo proti.",
+      "kroky": [
+        {
+          "datum": "15. 5.",
+          "text": "Juchelka připomněl, proč odklad navrhuje, a požádal o podporu.",
+          "steno_id": "2025_19_00014"
+        },
+        {
+          "datum": "",
+          "text": "Lenka Martínková Španihelová (Piráti) obhajovala valorizaci rodičovského příspěvku. Miroslav Ševčík (SPD) připomněl, že Piráti se v roce 2022 u podobného návrhu zdrželi. Marian Jurečka (KDU-ČSL) si od něj nechal potvrdit, že SPD by teď pro valorizaci hlasovala.",
+          "steno_id": "2025_19_00022"
+        },
+        {
+          "datum": "",
+          "text": "Pavla Pivoňka Vaňková (STAN) a Jan Jakob (TOP 09) oznámili, že když neprojde návrh k rodičovskému příspěvku před porodem, jejich kluby se u zákona zdrží.",
+          "steno_id": "2025_19_00028"
+        },
+        {
+          "datum": "",
+          "cas": "09:46",
+          "text": "Pozměňovací návrhy padly. U návrhu Blišťanové bylo pro víc poslanců než proti, ale 50 se zdrželo a k přijetí je potřeba většina přítomných.",
+          "steno_id": "2025_19_00041",
+          "hlasovani": {
+            "cislo": 6,
+            "co": "Pozměňovací návrh B: vrátit původní znění § 30d (rodičovský příspěvek před porodem).",
+            "kdo_navrhl": "Zdeňka Blišťanová (TOP 09)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 3,
+              "co": "Procedura hlasování."
+            },
+            {
+              "cislo": 4,
+              "co": "Pozměňovací návrh A1: rodičovský příspěvek 420 000 Kč a valorizace.",
+              "kdo_navrhl": "Olga Richterová (Piráti)"
+            },
+            {
+              "cislo": 5,
+              "co": "Pozměňovací návrh A2: rodičovský příspěvek jako 20násobek minimální mzdy.",
+              "kdo_navrhl": "Olga Richterová (Piráti)"
+            }
+          ],
+          "skupina_label": "Procedura a pirátské návrhy",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "09:48",
+          "text": "Zákon jako celek prošel. Nikdo nebyl proti.",
+          "steno_id": "2025_19_00043",
+          "hlasovani": {
+            "cislo": 7,
+            "co": "Závěrečné hlasování o zákonu."
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 19,
+          "datum_unl": "15.05.2026",
+          "slug": "novela-z-o-statni-socialni-podpore",
+          "label": "Dávky se digitalizují později (15. 5.)"
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "28. 5. 2026",
+      "text": "Senát dostal zákon 15. 5. 2026 a 28. 5. ho schválil (usnesení č. 445). Do Sněmovny se tak už nevracel.",
+      "vysledek": "Schválil.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "hotovo",
+      "datum": "5. 6. 2026",
+      "text": "Prezident zákon dostal 29. 5. 2026 a 5. 6. ho podepsal.",
+      "vysledek": "Podepsal."
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "hotovo",
+      "datum": "červen 2026",
+      "text": "Zákon vyšel ve Sbírce zákonů 10. 6. 2026 jako č. 93/2026 Sb. Podle předkladatele nabývá účinnosti dnem po vyhlášení, tedy ještě před původním termínem digitalizace 1. 7. 2026."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny, termíny Senátu, prezidenta a Sbírky z evidence tisku na psp.cz. Čísla u hlasování vedou na psp.cz.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Opozice odklad většinou nezpochybňovala a nikdo nehlasoval proti. Lidovci ho podpořili jako úpravu tempa, ne směru, Starostové nevetovali zrychlené projednání kvůli lidem, kteří na dávky čekají. Vadilo jí ale, jak se k odkladu došlo: podle ní ministerstvo místo digitalizace řešilo personální audity, návrh přišel pozdě a ministr pak opozici vyhrožoval, že za kolaps výplat bude moct ona. ODS a TOP 09 proto zrychlené schválení vetovaly. Opozice chtěla zákon využít i k dalším změnám: Piráti k valorizaci rodičovského příspěvku, poslankyně TOP 09, STAN, KDU-ČSL a Pirátů k úpravě rodičovského příspěvku před porodem. Nic z toho neprošlo.",
+    "argumenty": [
+      {
+        "titulek": "Chyba je v řízení, ne v cíli",
+        "text": "Digitalizaci opozice podporuje. Za odklad podle ní může vedení ministerstva, které se místo digitalizace věnovalo personálním auditům. Jmenovala Karla Trpkoše, který měl digitalizaci na starosti."
+      },
+      {
+        "titulek": "Pozdě a bez dohody",
+        "text": "Návrh prošel vládou až 30. března a opozice ho podle Mariana Jurečky dostala až potom, stylem ber, nebo nech být. Podle ODS měl ministr přijít za opozicí předem a říct, že má problém, místo aby jí vyčítal veto."
+      },
+      {
+        "titulek": "Veto je legitimní",
+        "text": "ODS a TOP 09 trvaly na tom, že námitka proti schválení v prvním čtení je řádný nástroj jednacího řádu, ne obstrukce. Řádné projednání podle nich umožnilo vyjasnit příčiny odkladu a podat pozměňovací návrhy. Se zkrácením lhůt souhlasily."
+      },
+      {
+        "titulek": "Výpadek peněz při porodu po termínu",
+        "text": "Žena, která porodí až v měsíci po plánovaném termínu, by podle TOP 09 za jeden měsíc nedostala nic a po porodu by musela podávat novou žádost. Návrh to opravit byl podle předkladatelek rozpočtově neutrální. Padl a STAN proto ohlásil, že se u zákona zdrží."
+      },
+      {
+        "titulek": "Rodičák má růst jako důchody",
+        "text": "Piráti navrhli zvýšit rodičovský příspěvek na 420 000 korun a valorizovat ho, buď podle inflace jako důchody, nebo jako násobek minimální mzdy. KDU-ČSL a STAN valorizaci také podporují. Koalice návrhy zamítla."
+      },
+      {
+        "titulek": "Využít tisk i pro superdávku",
+        "text": "Marian Jurečka navrhoval zákon o týden či dva pozdržet a doplnit do něj úpravy parametrů superdávky, aby platily už od října, ne až od ledna 2027."
+      }
+    ],
+    "navrhy": [
+      "námitka proti schválení už v prvním čtení podle § 90 odst. 2 (kluby ODS a TOP 09, přednesl Vítězslav Schrek); uplatněna",
+      "zvýšit rodičovský příspěvek z 350 000 na 420 000 korun a zavést valorizaci (Olga Richterová a klub Pirátů, A1); neprošlo",
+      "stanovit rodičovský příspěvek jako dvacetinásobek minimální mzdy (Olga Richterová a klub Pirátů, A2); neprošlo",
+      "vrátit původní znění § 30d: příspěvek i za měsíc plánovaného porodu a automatický přechod na běžný rodičovský příspěvek (Zdeňka Blišťanová, Eliška Olšáková, Lenka Martínková Španihelová, Jana Filipovičová, Marie Kršková, Pavla Pivoňka Vaňková, B); neprošlo"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_14_01054",
+        "jmeno": "Pavla Pivoňka Vaňková",
+        "strana": "STAN",
+        "citace": "Problém není v cíli. Problém je v řízení.",
+        "kontext": "Stanovisko klubu STAN v prvním čtení. Starostové přesto zrychlené projednání nevetovali."
+      },
+      {
+        "steno_id": "2025_14_01068",
+        "jmeno": "Zdeňka Blišťanová",
+        "strana": "TOP 09",
+        "citace": "Požadavky na schválení tisku ve zrychleném režimu právě nás staví do role rukojmích.",
+        "kontext": "Proč TOP 09 nepodpořila schválení už v prvním čtení."
+      },
+      {
+        "steno_id": "2025_14_01072",
+        "jmeno": "Marek Benda",
+        "strana": "ODS",
+        "citace": "Vy byste měl klečet před tou Sněmovnou na kolenou a říkat, prosím, my jsme to nepředložili včas, my jsme všechno zvorali",
+        "kontext": "Reakce na ministra Juchelku, podle kterého by za kolaps výplat mohla opozice."
+      },
+      {
+        "steno_id": "2025_14_01088",
+        "jmeno": "Vítězslav Schrek",
+        "strana": "ODS",
+        "citace": "Na závěr mi, prosím, ještě dovolte zmínit, že uplatnění námitky proti režimu v § 90 je zcela legitimním nástrojem poslanců v této Poslanecké sněmovně, takže moc prosím o vzetí na vědomí, že se nejedná o žádnou nepovolenou techniku či obstrukci.",
+        "kontext": "Když jménem ODS a TOP 09 vznesl veto proti zrychlenému projednání."
+      },
+      {
+        "steno_id": "2025_14_01084",
+        "jmeno": "Monika Brzesková",
+        "strana": "KDU-ČSL",
+        "citace": "Tento návrh nepřináší změnu směru, ale úpravu tempa. A v některých situacích je úprava tempa tím nejodpovědnějším rozhodnutím.",
+        "kontext": "Lidovci odklad podpořili."
+      },
+      {
+        "steno_id": "2025_16_00494",
+        "jmeno": "Zdeňka Blišťanová",
+        "strana": "TOP 09",
+        "citace": "Těžko je představitelné, že by si žena těsně před zpožděným porodem obíhala úřad práce, podávala složité žádosti s přílohami a čekala na jejich schválení.",
+        "kontext": "Ministerstvo podle ní radilo řešit výpadek příspěvku dávkou mimořádné okamžité pomoci."
+      },
+      {
+        "steno_id": "2025_16_00492",
+        "jmeno": "Olga Richterová",
+        "strana": "Piráti",
+        "citace": "Protože konkrétní záležitostí, a sice neustále klesající hodnotou rodičovského příspěvku, dává Česká republika najevo, že na mladé a rodiny prostě kašle.",
+        "kontext": "Úvod k pirátským návrhům na valorizaci rodičovského příspěvku."
+      },
+      {
+        "steno_id": "2025_16_00498",
+        "jmeno": "Marian Jurečka",
+        "strana": "KDU-ČSL",
+        "funkce": "bývalý ministr práce a sociálních věcí",
+        "citace": "Já bych v dané situaci, s ohledem na vyhodnocování dat ze superdávky, tento tisk, kdybych já o tom rozhodoval, bych využil jako nosič pro úpravu těch parametrů, protože toho času je strašně málo.",
+        "kontext": "Navrhoval přidat do zákona změny superdávky."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministr práce a sociálních věcí Aleš Juchelka (ANO) opakoval, že jde o čistě technickou věc: nic se neruší, jen posouvá, protože systémy úřadů zaměstnává superdávka. Kdyby termín 1. července 2026 zůstal, hrozil by podle něj legislativní pat, kolaps informačních systémů, zastavení výplaty dávek statisícům lidí a žaloby na stát. Termíny podle koalice nastavila minulá vláda, i když jí odborníci říkali, že se nestihnou, a nová vláda za sto dní jejich práci nedohoní. Zrychlené projednání proto žádala jako pomoc lidem, kteří na dávky čekají. Pozměňovací návrhy opozice k rodičovskému příspěvku ministr nepodpořil.",
+    "argumenty": [
+      {
+        "titulek": "Technická věc, ne politika",
+        "text": "Zákon podle předkladatelů nic neruší, jen posouvá náběh digitalizace. Směr ke klientské zóně Jenda a elektronickému spisu zůstává."
+      },
+      {
+        "titulek": "Systémy žere superdávka",
+        "text": "Úpravy vyžadují velké zásahy do aplikací pro dávky. Kvůli zavádění superdávky je termín 1. července 2026 nerealizovatelný."
+      },
+      {
+        "titulek": "Bez odkladu hrozí kolaps výplat",
+        "text": "Platný zákon by svěřil agendu úřadu bez dat a systémů. Ruční zpracování dávek pro statisíce klientů je podle ministra fyzicky nemožné, hrozilo by zastavení výplat a žaloby na nečinnost."
+      },
+      {
+        "titulek": "Termíny nastavila minulá vláda",
+        "text": "Koalice připomínala, že termíny schválila vláda Petra Fialy, i když jí podle Juchelky odborníci říkali, že se nestihnou. Nová vláda tak podle něj tahá horké kameny z ohně."
+      },
+      {
+        "titulek": "Co šlo stihnout, se stihne",
+        "text": "Rodičovský příspěvek před porodem a příspěvek na vysokoškolské studium se podle ministra digitalizují podle plánu, k 1. 1. 2027 a k 1. 9. 2027."
+      }
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_14_01052",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "Nic z toho se nezastavuje, jenom se to posouvá dál, protože v tom minulém volebním období ta legislativa předběhla tu samotnou realizaci.",
+        "kontext": "Úvodní slovo v prvním čtení."
+      },
+      {
+        "steno_id": "2025_14_01052",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "Vzhledem k objemu vyplacených dávek, což jsou stovky tisíc klientů, je manuální administrace fyzicky nemožná. Výsledkem by byl absolutní kolaps agendy dotčených úřadů.",
+        "kontext": "Co by podle něj hrozilo, kdyby odklad neprošel včas."
+      },
+      {
+        "steno_id": "2025_14_01052",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "Ale všichni víme, že 1. 1. 2027 to tak nebude, i když jsme si to tady všichni odsouhlasili, protože nemáme ani kosmonauta ani raketu.",
+        "kontext": "Přirovnání k zákonu, který by Sněmovně nařídil mít vlastního kosmonauta."
+      },
+      {
+        "steno_id": "2025_14_01056",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "Za čtyři měsíce neuděláte digitalizaci toho všeho, co vy jste tam připravili, včetně superdávky, jednotného měsíčního hlášení zaměstnavatelů.",
+        "kontext": "Odpověď Pavle Pivoňka Vaňkové (STAN), podle které odklad zavinilo vedení ministerstva."
+      },
+      {
+        "steno_id": "2025_14_01058",
+        "jmeno": "Jana Pastuchová",
+        "strana": "ANO",
+        "funkce": "spolupředkladatelka",
+        "citace": "Prostě se to nestihne, dáte veto, dejte ho, ale opravdu budete mít ostudu jenom vy, protože my ty argumenty máme.",
+        "kontext": "Vzkaz opozici před vetem zrychleného projednání."
+      },
+      {
+        "steno_id": "2025_14_01074",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "A my vám tady taháme ty horké kameny z toho ohně.",
+        "kontext": "Reakce na Marka Bendu (ODS), který mu vyčítal vydírání Sněmovny."
+      },
+      {
+        "steno_id": "2025_16_00484",
+        "jmeno": "Igor Hendrych",
+        "strana": "ANO",
+        "funkce": "spolupředkladatel",
+        "citace": "A vzhledem k náběhu nové dávky státní sociální pomoci se stanovené datum náběhu těchto opatření k 1. červenci 2026 stalo bohužel nerealizovatelným.",
+        "kontext": "Uvedení návrhu ve druhém čtení za omluveného ministra."
+      },
+      {
+        "steno_id": "2025_19_00020",
+        "jmeno": "Miroslav Ševčík",
+        "strana": "SPD",
+        "citace": "Vy tady, paní kolegyně, prostřednictvím předsedajícího, pláčete úplně na špatném hrobě.",
+        "kontext": "Reakce na pirátskou poslankyni Martínkovou Španihelovou: Piráti se podle něj v roce 2022 u valorizace rodičovského příspěvku zdrželi."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

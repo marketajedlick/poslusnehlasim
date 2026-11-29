@@ -1,0 +1,750 @@
+{
+  "slug": "jednaci-rad",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 72,
+  "eyebrow": "Sněmovní tisk 72 · poslanecký návrh",
+  "nazev": "Nová pravidla pro Sněmovnu: kratší řeči a hlasování na čas",
+  "nazev_kratky": "Jednací řád Sněmovny",
+  "perex": "Poslanci změnili pravidla, podle kterých sami jednají. Řeči k programu schůze a přednostní práva mají časový limit a Sněmovna může pevně určit, kdy debata skončí a hlasuje se. Opozice si uhájila neomezené faktické poznámky.",
+  "meta": "Novela jednacího řádu Sněmovny (tisk 72) krok po kroku: co se mění, hlasování ze všech tří čtení a citace koalice i opozice ze stenozáznamů.",
+  "seo_title": "Novela jednacího řádu Sněmovny: cesta zákona a hlasování",
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "novela-z-o-jednacim-radu-ps"
+  ],
+  "stav": "Platí. Sněmovna novelu schválila 3. 7. 2026 (110 pro, 12 proti), Senát se jí nezabýval, prezident ji 27. 8. 2026 podepsal a vyšla ve Sbírce jako zákon č. 157/2026 Sb.",
+  "predkladatel": "skupina poslanců: Radek Vondráček (ANO), Andrej Babiš (ANO), Tomio Okamura (SPD), Petr Macinka (Motoristé), Marek Benda (ODS), Taťána Malá (ANO), Radim Fiala (SPD) a Boris Šťastný (Motoristé)",
+  "zpravodaj": "Renata Vesecká (Motoristé)",
+  "garancni_vybor": "ústavně-právní výbor",
+  "nazev_oficialni": "Návrh poslanců Radka Vondráčka, Andreje Babiše, Tomia Okamury, Petra Macinky, Marka Bendy, Taťány Malé, Radima Fialy a Borise Šťastného na vydání zákona, kterým se mění zákon č. 90/1995 Sb., o jednacím řádu Poslanecké sněmovny, ve znění pozdějších předpisů",
+  "typ_predpisu": "poslanecký návrh zákona",
+  "meni_predpisy": [
+    "Zákon č. 90/1995 Sb., o jednacím řádu Poslanecké sněmovny"
+  ],
+  "klicova_slova": [
+    "jednací řád Poslanecké sněmovny",
+    "novela jednacího řádu",
+    "obstrukce",
+    "hlasování na pevný čas",
+    "faktické poznámky",
+    "přednostní právo",
+    "Lex střízlivost",
+    "sněmovní tisk 72",
+    "zákon č. 157/2026 Sb.",
+    "Radek Vondráček"
+  ],
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Schválené znění: limity pro řeči, hlasování na čas, faktické poznámky bez omezení",
+    "text": "Novela mění zákon o jednacím řádu Sněmovny z roku 1995. Podle předkladatelů jde o největší změnu pravidel jednání Sněmovny za 30 let. Vyšla jako zákon č. 157/2026 Sb.",
+    "body": [
+      "Návrhy ke změně programu schůze: na začátku schůze má poslanec nejvýš 5 minut, poslanec s přednostním právem 30 minut, a to jen jednou. Při pozdějších změnách programu mají poslanci 2 minuty.",
+      "Přednostní právo mimo projednávaný bod má limit 30 minut a jedno vystoupení a mluvit se má k věci. Bez limitu zůstávají jen ti, komu přednostní právo dává přímo Ústava, tedy prezident a členové vlády. Předseda Sněmovny výjimku nemá.",
+      "Sněmovna může hlasováním určit pevný čas, kdy rozprava skončí, i když ještě nepromluvili všichni přihlášení (§ 66). Dosud se to dělalo bez opory v jednacím řádu.",
+      "Počet faktických poznámek se omezovat nebude. Faktická poznámka se ale má týkat projednávané věci a reagovat na vystoupení jiného řečníka.",
+      "Třetí čtení může Sněmovna ve středu projednávat do 19 hodin, a když nebudou proti dva kluby, až do 21 hodin.",
+      "Přihlášky k ústním interpelacím se podávají do 10 hodin, losuje se v 10.30.",
+      "Zákony vrácené Senátem nebo vetované prezidentem půjde projednat i na mimořádné schůzi svolané na žádost poslanců. Předseda Sněmovny může zařadit zprávy na program, když to neudělá organizační výbor.",
+      "Nová Sněmovna může po volbách dokončit projednání návrhu státního rozpočtu a státního závěrečného účtu, které dostala ta předchozí. Závěrečný účet se má projednat do konce roku, kdy ho vláda předložila. Když Sněmovna vrací rozpočet vládě, je vázaná výdajovými rámci.",
+      "Mediální výbor se jmenuje výbor pro média a kulturu, petiční výbor výbor pro lidská práva a petice. Do zákona přibyl i elektronický systém tvorby předpisů (eLegislativa)."
+    ],
+    "zmeny": "Proti původnímu návrhu se změnilo hlavně tohle: faktické poznámky nepůjde hlasováním omezit (původně až na dvě na poslance), předseda Sněmovny přišel o neomezené přednostní právo, výbory dostaly nová jména a přibyla pravidla pro státní rozpočet po volbách. Účinnost zůstala podle návrhu, patnáctým dnem po vyhlášení. Návrhy opozice na pozdější účinnost, na střízlivost v jednacím sále nebo na pokuty ministrům za neúčast na interpelacích neprošly."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Poslanci koalice poslali návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "prosinec 2025",
+      "text": "Novelu předložila 18. 12. 2025 skupina poslanců v čele s Radkem Vondráčkem (ANO). Podepsali ji i Andrej Babiš (ANO), Tomio Okamura (SPD) a Petr Macinka (Motoristé). Mezi podepsanými jsou i opoziční poslanci ODS Marek Benda, Karel Haas a Štěpán Slovák. Vychází z návrhu poslanců ODS z minulého volebního období. Vláda s návrhem vyslovila souhlas. Sněmovna ho vede jako tisk 72.",
+      "kroky": [
+        {
+          "datum": "prosinec 2025",
+          "text": "Předkladatelé se podle Vondráčka v prosinci dvakrát sešli se zástupci opozice a některým jejím námitkám vyhověli. Výchozím bodem byl návrh skupiny poslanců ODS z minulého období, v debatě se připomínala i iniciativa Moderní Sněmovna.",
+          "steno_id": "2025_7_00068"
+        },
+        {
+          "datum": "23. 12. 2025",
+          "text": "Vláda poslala k návrhu souhlasné stanovisko. Předseda Sněmovny ho 5. 1. 2026 doporučil projednat a navrhl jako garanční ústavně-právní výbor.",
+          "steno_id": "2025_7_00070"
+        }
+      ]
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "10., 11. a 13. 2. 2026",
+      "schuze": 7,
+      "text": "Debata se táhla přes tři jednací dny 7. schůze. Začala v úterý večer po dlouhém sporu o program a skončila v pátek ve 13 hodin. Nikdo nenavrhl zákon zamítnout ani vrátit k dopracování.",
+      "vysledek": "Prošlo. Novela jde do ústavně-právního výboru, dostal ji i mediální a petiční výbor. Delší lhůta pro výbory neprošla (57 pro, 77 proti).",
+      "kroky": [
+        {
+          "datum": "10. 2.",
+          "cas": "po 18:10",
+          "text": "Radek Vondráček (ANO) novelu uvedl jako největší změnu pravidel Sněmovny za 30 let. Sám připustil, že na tom, jak se k sobě poslanci chovají, nezmění nic. Shrnul hlavní body: limity pro řeči k programu a pro přednostní práva, hlasování na pevný čas, delší třetí čtení ve středu a nová pravidla pro faktické poznámky.",
+          "steno_id": "2025_7_00068",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Zpravodajka Renata Vesecká (Motoristé) nejdřív navrhla schválit novelu hned v prvním čtení. Předsedající Jiří Barták (Motoristé) namítl, že to v důvodové zprávě nenašel, a Vesecká to změnila na návrh přikázat novelu ústavně-právnímu výboru. Olga Richterová (Piráti) to označila za návrh schválit to na sílu.",
+          "steno_id": "2025_7_00070"
+        },
+        {
+          "datum": "11. 2.",
+          "cas": "",
+          "text": "Rozprava pokračovala ve středu ráno. František Talíř (KDU-ČSL) řekl, že měnit pravidla během zápasu není fér, a protože novela přejmenovává i mediální výbor, navrhl ho přizvat.",
+          "steno_id": "2025_7_00211"
+        },
+        {
+          "datum": "13. 2.",
+          "cas": "",
+          "text": "V pátek Jan Jakob (TOP 09) navrhl dát výborům na novelu o 20 dní víc. Vondráček v závěrečném slově mluvil o vzorové debatě a připomněl, že nepadl návrh na zamítnutí ani vrácení.",
+          "steno_id": "2025_7_00975"
+        },
+        {
+          "datum": "",
+          "cas": "12:56",
+          "text": "Garančním výborem je ústavně-právní výbor. Novelu dostal i výbor pro mediální záležitosti a petiční výbor.",
+          "steno_id": "2025_7_00976",
+          "hlasovani": {
+            "cislo": 87,
+            "co": "Přikázat novelu ústavně-právnímu výboru jako garančnímu."
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 88,
+              "co": "Přikázat i výboru pro mediální záležitosti.",
+              "kdo_navrhl": "František Talíř (KDU-ČSL)"
+            },
+            {
+              "cislo": 89,
+              "co": "Přikázat i petičnímu výboru.",
+              "kdo_navrhl": "Jan Hrnčíř (SPD)"
+            }
+          ],
+          "skupina_label": "Další výbory"
+        },
+        {
+          "datum": "",
+          "cas": "13:02",
+          "text": "Delší lhůta pro výbory neprošla, zůstává 60 dní.",
+          "steno_id": "2025_7_00978",
+          "hlasovani": {
+            "cislo": 90,
+            "co": "Prodloužit lhůtu pro projednání ve výborech o 20 dní.",
+            "kdo_navrhl": "Jan Jakob (TOP 09)"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 7,
+          "datum_unl": "13.02.2026",
+          "slug": "novela-z-o-jednacim-radu-ps",
+          "label": "Pravidla hry v sále (13. 2.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbory",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "březen a duben 2026",
+      "text": "Novelu projednaly tři výbory a stálá komise pro Ústavu a parlamentní procedury. Mediální a petiční výbor chtěly hlavně nová jména. Garanční ústavně-právní výbor nepřijal žádný pozměňovací návrh a doporučil novelu schválit tak, jak přišla.",
+      "kroky": [
+        {
+          "datum": "19. 3. 2026",
+          "text": "Výbor pro mediální záležitosti doporučil novelu schválit a sám sebe přejmenovat na výbor pro média a kulturu, protože nově má na starosti i kulturu.",
+          "steno_id": "2025_17_00353"
+        },
+        {
+          "datum": "31. 3. 2026",
+          "text": "Petiční výbor doporučil novelu schválit a přejmenovat se na výbor pro lidská práva a petice.",
+          "steno_id": "2025_17_00355"
+        },
+        {
+          "datum": "1. 4. 2026",
+          "text": "Ústavně-právní výbor neschválil žádný z pozměňovacích návrhů, které poslanci podali (mimo jiné zrušit omezení faktických poznámek a neomezené přednostní právo předsedy Sněmovny). Doporučil novelu schválit v předloženém znění.",
+          "steno_id": "2025_17_00351"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "13. a 26. 5. 2026",
+      "schuze": 20,
+      "text": "Druhé čtení začalo na 17. schůzi a dokončila ho 20. schůze pozdě večer. Mezitím se zástupci všech klubů dohodli na kompromisu u faktických poznámek a u předsedy Sněmovny.",
+      "vysledek": "Hotovo. Poslanci podali pozměňovací návrhy, o kterých se hlasovalo ve třetím čtení.",
+      "kroky": [
+        {
+          "datum": "13. 5.",
+          "cas": "20:25",
+          "text": "Vondráček oznámil křehkou dohodu všech klubů na třech pozměňovacích návrzích. Faktické poznámky zůstanou, jen se mají týkat projednávané věci. Předseda Sněmovny bude mít přednostní právo omezené jako ostatní, návrh jako první podepsal sám Tomio Okamura (SPD). Třetí návrh propisuje změny i do legislativní nouze.",
+          "steno_id": "2025_17_00347",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "22:27",
+          "text": "Po dohodě předsedů klubů Okamura jednání přerušil.",
+          "steno_id": "2025_17_00387"
+        },
+        {
+          "datum": "26. 5.",
+          "cas": "po 22:00",
+          "text": "Patrik Pařil (ANO) přidal se spolupředkladateli dva návrhy ke státnímu rozpočtu. Nová Sněmovna má po volbách navázat na rozpočet, který dostala ta stará, a nemusí čekat, až ho vláda předloží znovu.",
+          "steno_id": "2025_20_00163"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Michaela Šebelová (STAN) řekla, že Starostové změnu jednacího řádu podporují, a navrhla s poslanci STAN, Pirátů a KDU-ČSL odložit účinnost na 1. 1. 2027. Přiznala, že s Lex střízlivost, pod kterým je podepsaná, asi neuspějí.",
+          "steno_id": "2025_20_00167"
+        },
+        {
+          "datum": "",
+          "cas": "23:20",
+          "text": "Podrobná rozprava skončila, poslanci se přihlásili ke svým pozměňovacím návrhům. Návrh na vrácení nebo zkrácení lhůty nezazněl.",
+          "steno_id": "2025_20_00208"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "1. a 3. 7. 2026",
+      "schuze": 24,
+      "text": "Ve středu 1. 7. se rozprava zasekla na hodinové přestřelce faktickými poznámkami o tom, kdo víc obstruoval. V pátek 3. 7. se hlasovalo o 24 pozměňovacích návrzích. Prošlo osm: návrhy z dohody klubů, od předkladatelů a od výborů.",
+      "vysledek": "Schváleno. Pro bylo 110 poslanců, proti 12.",
+      "kroky": [
+        {
+          "datum": "1. 7.",
+          "cas": "12:21",
+          "text": "Hned po hlasování o doprovodném zákonu k zákonu o státních zaměstnancích začalo třetí čtení. Vondráček popřál konstruktivní a gentlemanskou debatu.",
+          "steno_id": "2025_24_01339"
+        },
+        {
+          "datum": "",
+          "cas": "12:34",
+          "text": "Matěj Ondřej Havel (TOP 09) navrhl přerušit třetí čtení až do 30. 6. 2027. Podle něj koalice mění pravidla kvůli chystanému zákonu o České televizi a Českém rozhlasu. Vondráček a další poslanci podali protinávrhy přerušit jen do 12.33 až 13.00. Pro ně pak hlasovali nejvýš tři poslanci. Vondráček poznamenal, že právě takové překvapivé procedurální návrhy chce novela omezit. Havlův návrh padl.",
+          "steno_id": "2025_24_01350",
+          "hlasovani": {
+            "cislo": 189,
+            "co": "Přerušit projednávání do 30. 6. 2027.",
+            "kdo_navrhl": "Matěj Ondřej Havel (TOP 09)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 186,
+              "co": "Přerušit do 12.50.",
+              "kdo_navrhl": "Berenika Peštová (ANO)"
+            },
+            {
+              "cislo": 187,
+              "co": "Přerušit do 13.00.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 188,
+              "co": "Přerušit do 12.44.",
+              "kdo_navrhl": "David Pražák (nezařazený)"
+            }
+          ],
+          "skupina_label": "Protinávrhy"
+        },
+        {
+          "datum": "",
+          "cas": "do 14:00",
+          "text": "Následovaly desítky faktických poznámek o tom, kdo obstruoval víc. Barbora Urbanová (STAN) pak řekla, že STAN novelu podpoří, pokud dohoda o pozměňovacích návrzích vydrží. Debata se stočila i k Lex střízlivost, návrhu STAN zakázat poslancům jednat pod vlivem alkoholu. Ve 14 hodin se jednání přerušilo.",
+          "steno_id": "2025_24_01421"
+        },
+        {
+          "datum": "3. 7.",
+          "cas": "09:20",
+          "text": "Na návrh Taťány Malé (ANO) se v pátek pokračovalo hned ráno. Michal Zuna (TOP 09) zopakoval, že TOP 09 novelu podpoří jen s účinností od příštího volebního období. Ester Weimerová (STAN) prosila o podporu Lex střízlivost, ministr Boris Šťastný (Motoristé) ho označil za zbytečnou regulaci.",
+          "steno_id": "2025_24_01856"
+        },
+        {
+          "datum": "",
+          "cas": "12:32",
+          "text": "Hlasování začalo novými jmény výborů. Marek Benda (ODS) žádal nepřejmenovávat petiční výbor, lidská práva podle něj patří do všech výborů. Prošlo obojí.",
+          "steno_id": "2025_24_01968",
+          "hlasovani_skupina": [
+            {
+              "cislo": 217,
+              "co": "Schválit hlasovací proceduru."
+            },
+            {
+              "cislo": 218,
+              "co": "Návrh A: mediální výbor se přejmenuje na výbor pro média a kulturu.",
+              "kdo_navrhl": "výbor pro mediální záležitosti"
+            },
+            {
+              "cislo": 219,
+              "co": "Návrh B: petiční výbor se přejmenuje na výbor pro lidská práva a petice.",
+              "kdo_navrhl": "petiční výbor"
+            }
+          ],
+          "skupina_label": "Procedura a názvy výborů"
+        },
+        {
+          "datum": "",
+          "cas": "12:35",
+          "text": "Prošel návrh, který ruší plánované omezení počtu faktických poznámek. Pro byli všichni přítomní kromě jednoho, který se zdržel. Před tím prošla Vondráčkova úprava, podle které se faktická poznámka má týkat projednávané věci. Jiné vymezení od Jana Berkiho (STAN) padlo.",
+          "steno_id": "2025_24_01984",
+          "hlasovani": {
+            "cislo": 222,
+            "co": "Návrh E1: zrušit navržené omezení počtu faktických poznámek.",
+            "kdo_navrhl": "Barbora Urbanová (STAN)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 220,
+              "co": "Návrh D: jiné vymezení faktických poznámek.",
+              "kdo_navrhl": "Jan Berki (STAN)"
+            },
+            {
+              "cislo": 221,
+              "co": "Návrh H1: faktická poznámka se má týkat projednávané věci.",
+              "kdo_navrhl": "Radek Vondráček (ANO)"
+            }
+          ],
+          "skupina_label": "Faktické poznámky"
+        },
+        {
+          "datum": "",
+          "cas": "12:38",
+          "text": "Další návrhy Barbory Urbanové (STAN) neprošly: projednávání naléhavých záležitostí, oslovování přes předsedajícího, poměrné zastoupení ve vedení Sněmovny a výborů a svolávání neúplně obsazených výborů.",
+          "steno_id": "2025_24_01992",
+          "hlasovani_skupina": [
+            {
+              "cislo": 223,
+              "co": "Návrh E2: nový § 54a o projednávání naléhavých záležitostí.",
+              "kdo_navrhl": "Barbora Urbanová (STAN)"
+            },
+            {
+              "cislo": 224,
+              "co": "Návrh E3: oslovování osob v sále prostřednictvím předsedajícího.",
+              "kdo_navrhl": "Barbora Urbanová (STAN)"
+            },
+            {
+              "cislo": 225,
+              "co": "Návrh E4: poměrné zastoupení při obsazování vedení Sněmovny, výborů, komisí a delegací.",
+              "kdo_navrhl": "Barbora Urbanová (STAN)"
+            },
+            {
+              "cislo": 226,
+              "co": "Návrh E5: počet podpisů pro svolání výboru podle skutečně zvolených členů.",
+              "kdo_navrhl": "Barbora Urbanová (STAN)"
+            }
+          ],
+          "skupina_label": "Návrhy Barbory Urbanové"
+        },
+        {
+          "datum": "",
+          "cas": "12:41",
+          "text": "Lex střízlivost, tedy povinnost účastnit se jednání ve střízlivém stavu, neprošel. Pro bylo 47 poslanců, proti 48, k přijetí bylo potřeba 66 hlasů.",
+          "hlasovani": {
+            "cislo": 227,
+            "co": "Návrh E6: nový § 9a, účast na jednání ve střízlivém stavu.",
+            "kdo_navrhl": "Barbora Urbanová (STAN)"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "12:43",
+          "text": "Prošla pravidla pro státní rozpočet po volbách a pro jeho vrácení vládě. Návrh Barbory Urbanové (STAN), aby vláda k rozpočtu přikládala informace o souladu s výdajovým rámcem, neprošel.",
+          "steno_id": "2025_24_01974",
+          "hlasovani_skupina": [
+            {
+              "cislo": 228,
+              "co": "Návrh G1: nová Sněmovna dokončí rozpočet a závěrečný účet z minulého období, lhůta pro závěrečný účet.",
+              "kdo_navrhl": "Patrik Pařil (ANO)"
+            },
+            {
+              "cislo": 229,
+              "co": "Návrh G2: pravidla pro přepracování rozpočtu po jeho vrácení v prvním čtení.",
+              "kdo_navrhl": "Patrik Pařil (ANO)"
+            },
+            {
+              "cislo": 230,
+              "co": "Návrh E7 (bod 18): vláda přiloží k rozpočtu informace o souladu s výdajovým rámcem.",
+              "kdo_navrhl": "Barbora Urbanová (STAN)"
+            }
+          ],
+          "skupina_label": "Státní rozpočet"
+        },
+        {
+          "datum": "",
+          "cas": "12:46",
+          "text": "Předseda Sněmovny přišel o zvláštní výjimku z omezení řečnické doby a počtu vystoupení. Prošlo to bez jediného hlasu proti, stejně jako sjednocení pravidel pro legislativní nouzi.",
+          "hlasovani": {
+            "cislo": 232,
+            "co": "Návrh H2: vypustit zvláštní oprávnění předsedy Sněmovny při omezení řečnické doby a počtu vystoupení.",
+            "kdo_navrhl": "Radek Vondráček (ANO)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 233,
+              "co": "Návrh H3: stejná pravidla pro přednostní práva i ve stavu legislativní nouze a mimořádných režimech.",
+              "kdo_navrhl": "Radek Vondráček (ANO)"
+            }
+          ],
+          "skupina_label": "Souvisí"
+        },
+        {
+          "datum": "",
+          "cas": "12:53",
+          "text": "Neprošel žádný z dalších opozičních návrhů: otázky na členy vlády, pokuta 20 procent platu ministrům za opakovanou neúčast na interpelacích, úpravy předchozího souhlasu Sněmovny a odůvodněných stanovisek ani to, aby Sněmovna nejednala první a poslední školní den, o prázdninách a v čase interpelací.",
+          "steno_id": "2025_24_02005",
+          "hlasovani_skupina": [
+            {
+              "cislo": 231,
+              "co": "Návrh F: otázky na členy vlády ve středu nebo v pátek od 9 do 10 hodin.",
+              "kdo_navrhl": "Petr Hladík (KDU-ČSL)"
+            },
+            {
+              "cislo": 234,
+              "co": "Návrh J: pokuty ministrům za opakovanou neúčast na ústních interpelacích.",
+              "kdo_navrhl": "Olga Richterová (Piráti)"
+            },
+            {
+              "cislo": 235,
+              "co": "Návrh K1: zrušit lhůtu u návrhů na předchozí souhlas Sněmovny.",
+              "kdo_navrhl": "Petr Sokol (ODS)"
+            },
+            {
+              "cislo": 236,
+              "co": "Návrh K2: zpřesnit projednávání odůvodněných stanovisek.",
+              "kdo_navrhl": "Petr Sokol (ODS)"
+            },
+            {
+              "cislo": 237,
+              "co": "Návrh L1: Sněmovna nejedná první a poslední školní den.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 238,
+              "co": "Návrh L2: Sněmovna nejedná o podzimních a pololetních prázdninách.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 239,
+              "co": "Návrh L3: mimořádnou schůzi nelze svolat na dobu interpelací.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            }
+          ],
+          "skupina_label": "Všechna hlasování"
+        },
+        {
+          "datum": "",
+          "cas": "12:54",
+          "text": "Oba návrhy na pozdější účinnost padly. Novela tak nabývá účinnosti 15. dnem po vyhlášení, jak ji předkladatelé navrhli.",
+          "steno_id": "2025_24_02009",
+          "hlasovani": {
+            "cislo": 240,
+            "co": "Návrh M: účinnost od 1. 7. 2029, tedy až od příštího volebního období.",
+            "kdo_navrhl": "Michal Zuna (TOP 09)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 241,
+              "co": "Návrh C: účinnost od 1. 1. 2027.",
+              "kdo_navrhl": "Michaela Šebelová (STAN)"
+            }
+          ],
+          "skupina_label": "Druhý návrh"
+        },
+        {
+          "datum": "",
+          "cas": "12:56",
+          "text": "Sněmovna novelu schválila. Tleskala pravá polovina sálu. Vondráček před hlasováním mluvil o téměř historické události a ohlásil, že po prázdninách se začne psát úplně nový jednací řád.",
+          "steno_id": "2025_24_02017",
+          "hlasovani": {
+            "cislo": 242,
+            "co": "Schválit novelu jednacího řádu jako celek."
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 24,
+          "datum_unl": "03.07.2026",
+          "slug": "novela-z-o-jednacim-radu-ps",
+          "label": "Bojiště, ne jeviště (3. 7.)"
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "21. 7. až 24. 8. 2026",
+      "text": "Senát zákon dostal 21. 7. 2026. Usnesením z 24. 8. 2026 rozhodl, že se jím nebude zabývat. Tím byl zákon přijat a šel rovnou k prezidentovi.",
+      "vysledek": "Senát se zákonem nezabýval.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "hotovo",
+      "datum": "27. 8. 2026",
+      "text": "Prezident zákon dostal 25. 8. 2026 a 27. 8. ho podepsal.",
+      "vysledek": "Podepsal."
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "hotovo",
+      "datum": "vyhlášeno 31. 8. 2026",
+      "text": "Zákon vyšel ve Sbírce zákonů 31. 8. 2026 jako č. 157/2026 Sb. Účinnosti nabývá patnáctým dnem po vyhlášení, jak stálo v návrhu. Pozměňovací návrhy na pozdější účinnost (1. 1. 2027 a 1. 7. 2029) neprošly.",
+      "kroky": [
+        {
+          "datum": "",
+          "text": "Na patnáctý den po vyhlášení upozorňovala ve třetím čtení Zdeňka Blišťanová (TOP 09). Podle ní se v demokraciích změny jednacího řádu odkládají na další volební období.",
+          "steno_id": "2025_24_01906"
+        }
+      ]
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Opozice nepostupovala jednotně. Marek Benda (ODS) novelu spolupodepsal, protože vychází z návrhu ODS z minulého období a podle něj je vyrovnaná pro koalici i opozici. STAN změnu v zásadě podporoval a vyjednal si ústupky. TOP 09, KDU-ČSL a Piráti hlavně vytýkali, že se pravidla mění uprostřed volebního období. Podle nich si koalice chce usnadnit prosazení sporných zákonů, především o veřejnoprávních médiích. Opozice prosadila, že počet faktických poznámek se omezovat nebude a předseda Sněmovny nebude mít výjimku z limitů. Návrhy na pozdější účinnost a většina dalších opozičních návrhů neprošly. V závěrečném hlasování bylo proti jen 12 poslanců.",
+    "argumenty": [
+      {
+        "titulek": "Pravidla se nemají měnit během zápasu",
+        "text": "TOP 09 i KDU-ČSL chtěly, aby nová pravidla platila až od příštích voleb, kdy nikdo neví, kdo bude vládnout. TOP 09 navrhla účinnost od 1. 7. 2029, poslanci STAN, Pirátů a KDU-ČSL od 1. 1. 2027. Obojí padlo."
+      },
+      {
+        "titulek": "Jde o zákon o médiích",
+        "text": "Matěj Ondřej Havel (TOP 09) a František Talíř (KDU-ČSL) tvrdili, že koalice bere opozici nástroje kvůli chystaným zákonům, hlavně o České televizi a Českém rozhlasu. Havel řekl, že ten zákon bude TOP 09 obstruovat."
+      },
+      {
+        "titulek": "Hlasování na čas utne debatu",
+        "text": "Podle Zdeňky Blišťanové (TOP 09) umožňuje nový § 66 ukončit rozpravu v pevný čas, i když jsou přihlášení další řečníci. Pod záminkou plynulosti se podle ní omezují práva poslanců."
+      },
+      {
+        "titulek": "Faktické poznámky jako jediná šance",
+        "text": "Pro řadové poslance jsou faktické poznámky často jediný způsob, jak se zapojit do debaty, řekla Michaela Šebelová (STAN). Omezení jejich počtu opozice nakonec zrušila, stejně jako výjimku pro předsedu Sněmovny, kterou Michaela Moricová (Piráti) nazvala extrabuřtem."
+      },
+      {
+        "titulek": "Obstrukce nezmizí",
+        "text": "Barbora Urbanová (STAN) řekla, že nový jednací řád obstrukcím nezabrání. Opozice podle ní bude obstruovat dál, jen víc obsahově, a jednání bude aspoň přehlednější."
+      },
+      {
+        "titulek": "Vlastní návrhy neprošly",
+        "text": "Opozice chtěla pokuty pro ministry, kteří nechodí na interpelace, otázky na členy vlády, poměrné zastoupení ve vedení Sněmovny, nejednat o školních prázdninách nebo povinnou střízlivost v sále. Nic z toho neprošlo. Pro Lex střízlivost hlasovalo 47 poslanců, proti 48."
+      }
+    ],
+    "navrhy": [
+      "prodloužit výborům lhůtu o 20 dní (Jan Jakob, TOP 09); neprošlo 57:77",
+      "zrušit navržené omezení počtu faktických poznámek (Barbora Urbanová, STAN); prošlo 135:0",
+      "účinnost od 1. 7. 2029 (Michal Zuna, TOP 09) nebo od 1. 1. 2027 (Michaela Šebelová, STAN, a další); neprošlo",
+      "přerušit třetí čtení do 30. 6. 2027 (Matěj Ondřej Havel, TOP 09); neprošlo",
+      "Lex střízlivost: jednat jen ve střízlivém stavu (Barbora Urbanová, STAN); neprošlo 47:48",
+      "pokuta 20 procent platu ministrům za opakovanou neúčast na interpelacích (Olga Richterová, Piráti); neprošlo",
+      "otázky na členy vlády ve středu nebo v pátek od 9 do 10 hodin (Petr Hladík, KDU-ČSL); neprošlo",
+      "nejednat první a poslední školní den a o prázdninách, nesvolávat schůze na dobu interpelací (Marian Jurečka, KDU-ČSL); neprošlo",
+      "poměrné zastoupení ve vedení Sněmovny a výborů a projednávání naléhavých záležitostí (Barbora Urbanová, STAN); neprošlo"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_24_01968",
+        "jmeno": "Marek Benda",
+        "strana": "ODS",
+        "funkce": "předseda klubu ODS, spolupředkladatel",
+        "citace": "Vzhledem k tomu, že se jedná o návrh z minulého volební období, myslím si, že ten návrh je vyrovnaný pro koalici i pro opozici.",
+        "kontext": "Vysvětloval, proč se jako opoziční poslanec pod novelu podepsal."
+      },
+      {
+        "steno_id": "2025_24_01341",
+        "jmeno": "Matěj Ondřej Havel",
+        "strana": "TOP 09",
+        "funkce": "předseda TOP 09",
+        "citace": "V následujících měsících vy chcete zařadit řadu velmi kontroverzních zákonů, a to zejména je vaše snaha destruovat svobodu a nezávislost veřejnoprávních médií.",
+        "kontext": "Na začátku třetího čtení, kdy navrhl odložit novelu o rok."
+      },
+      {
+        "steno_id": "2025_7_00211",
+        "jmeno": "František Talíř",
+        "strana": "KDU-ČSL",
+        "citace": "Jenom si to představte na olympiádě, že by někdo biatlonistům řekl, no, tak nakonec střílíte na víc terčů, nebo slalomářům, že těch branek mají projet víc.",
+        "kontext": "O tom, proč by nová pravidla měla platit až od příštího volebního období."
+      },
+      {
+        "steno_id": "2025_24_01906",
+        "jmeno": "Zdeňka Blišťanová",
+        "strana": "TOP 09",
+        "citace": "Navrhovaný § 66 například umožňuje, aby Sněmovna hlasováním stanovila pevný čas ukončení rozpravy a předsedající ji v tuto chvíli ukončí bez ohledu na to, zda jsou do ní přihlášeni ještě další řečníci.",
+        "kontext": "Rozebírala, co se podle ní skrývá pod slovem efektivita."
+      },
+      {
+        "steno_id": "2025_24_01421",
+        "jmeno": "Barbora Urbanová",
+        "strana": "STAN",
+        "funkce": "místopředsedkyně Sněmovny",
+        "citace": "Pojďme si také nalít čistého vína. Ten nový jednací řád opravdu nezabrání obstrukcím.",
+        "kontext": "Ve shrnutí, proč STAN o novele jednal a proč ji může podpořit."
+      },
+      {
+        "steno_id": "2025_24_01904",
+        "jmeno": "Michaela Moricová",
+        "strana": "Piráti",
+        "citace": "jednací řád se nemá psát podle toho, kdo zrovna sedí v čele Sněmovny, nemá se psát na míru žádnému předsedovi",
+        "kontext": "Ocenila, že z novely zmizela výjimka pro předsedu Sněmovny, ale vadilo jí, že tam vůbec byla."
+      },
+      {
+        "steno_id": "2025_7_00074",
+        "jmeno": "Olga Richterová",
+        "strana": "Piráti",
+        "funkce": "předsedkyně klubu Pirátů",
+        "citace": "ten návrh, tenhle problém neřeší, ten návrh jenom usnadňuje, aby si tady mohl Andrej Babiš protlačit všechno, co bude potřebovat, co nejsnáze",
+        "kontext": "V prvním čtení. Piráti chtěli předvídatelnější Sněmovnu, která umožní sladit práci a rodinu."
+      },
+      {
+        "steno_id": "2025_24_01858",
+        "jmeno": "Ester Weimerová",
+        "strana": "STAN",
+        "citace": "Prosím podpořme pozměňovací návrh dnes známý jako Lex střízlivost, ukažme lidem, že normální je nechlastat.",
+        "kontext": "Jako psycholožka mluvila o dopadech alkoholu a o lahvích ve skříňkách v pracovnách."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká koalice",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Novelu předložili poslanci koalice v čele s Radkem Vondráčkem (ANO), podepsal ji i Marek Benda (ODS). Podle předkladatelů jednací řád z roku 1995 počítal se zdravým rozumem a vzájemným respektem, které ve Sněmovně chybí. Jednání se podle nich zasekává na schvalování programu a na dlouhých projevech s přednostním právem. Hlasování na pevný čas, které Ústavní soud označil za postup mimo jednací řád, ale ne v rozporu s Ústavou, chtěli mít výslovně v zákoně. Koalice zdůrazňovala, že s opozicí jednala a ustoupila jí u faktických poznámek i u výjimky pro předsedu Sněmovny. Ne všichni byli nadšení: Jaroslav Foldyna (SPD) řekl, že návrh podpoří, ale má s ním ohromný problém. Lex střízlivost koalici rozdělil, Helena Válková (ANO) ho chtěla podpořit, ministr Boris Šťastný (Motoristé) a Libor Vondráček (SPD) byli proti.",
+    "argumenty": [
+      {
+        "titulek": "Největší změna za 30 let",
+        "text": "Jednací řád platí od roku 1996 a podle Vondráčka nepočítal s tím, že se ze schvalování programu stane místo dlouhých politických debat. Vondráček na změnách pracuje podle svých slov deset let."
+      },
+      {
+        "titulek": "Kratší řeči o programu a mimo bod",
+        "text": "Návrhy k programu mají limit 5 minut, poslanci s přednostním právem 30 minut a jen jednou. Stejný limit platí pro přednostní právo mimo projednávaný bod a mluvit se má k věci. Neomezení zůstávají jen prezident a členové vlády, kterým to dává Ústava."
+      },
+      {
+        "titulek": "Hlasování na čas do zákona",
+        "text": "To, co začalo jako takzvaná Faltýnkova finta, použila podle Vondráčka v minulém volebním období tehdejší většina, dnešní opozice, zhruba patnáctkrát. Ústavní soud opakovaně řekl, že to s jednacím řádem v souladu není. Teď to bude výslovně v § 66, Sněmovna to má ale používat jen výjimečně."
+      },
+      {
+        "titulek": "Předvídatelnější týden",
+        "text": "Třetí čtení může ve středu běžet do 19 hodin, případně do 21 hodin. Interpelace se losují v 10.30, aby se ministři stihli připravit. Vondráček chce, aby poslanci trávili víc času s lidmi v regionech."
+      },
+      {
+        "titulek": "Rozpočet po volbách bez zdržení",
+        "text": "Když volby přijdou uprostřed přípravy rozpočtu, musí vláda podle Patrika Pařila (ANO) poslat nové Sněmovně tentýž návrh znovu a ztrácí se týdny. Nová Sněmovna teď může navázat a závěrečný účet má projednat do konce roku."
+      },
+      {
+        "titulek": "Hledali jsme shodu",
+        "text": "Předkladatelé jednali se zástupci všech klubů. Ustoupili u omezení faktických poznámek a Tomio Okamura (SPD) sám podepsal návrh, který bere předsedovi Sněmovny neomezené přednostní právo."
+      }
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_7_00068",
+        "jmeno": "Radek Vondráček",
+        "strana": "ANO",
+        "funkce": "za předkladatele",
+        "citace": "A z tohoto důvodu je předložena tato novela jednacího řádu, která v podstatě znamená největší změnu pravidel jednání Poslanecké sněmovny za uplynulých 30 let.",
+        "kontext": "Úvodní slovo v prvním čtení. Hned předtím řekl, že vzájemnému respektu poslance novela nenaučí."
+      },
+      {
+        "steno_id": "2025_7_00068",
+        "jmeno": "Radek Vondráček",
+        "strana": "ANO",
+        "funkce": "za předkladatele",
+        "citace": "Takže teď budeme mít ustanovení, které v § 66 jasně říká, že v případě hlasování na čas končí rozprava bez ohledu na to, zda vystoupili všichni přihlášení poslanci. K něčemu takovému by měla přikročit Poslanecká sněmovna opravdu jen ve výjimečných případech.",
+        "kontext": "O hlasování na pevný čas, které dosud nemělo oporu v jednacím řádu."
+      },
+      {
+        "steno_id": "2025_24_01351",
+        "jmeno": "Radek Vondráček",
+        "strana": "ANO",
+        "funkce": "za předkladatele",
+        "citace": "Je to otázka spíš opravdu stavu mysli, kdy opravdu považujete Poslaneckou sněmovnu za bojiště a nikoliv jeviště.",
+        "kontext": "Odpověď Havlovi (TOP 09), že novela s mediálním zákonem nesouvisí, protože ten v době přípravy ještě neznali."
+      },
+      {
+        "steno_id": "2025_24_01353",
+        "jmeno": "Patrik Nacher",
+        "strana": "ANO",
+        "funkce": "místopředseda Sněmovny",
+        "citace": "Když jsem si dělal statistiku, tak my jsme v průměru začali v úterý prvním bodem programu v 17.15. Teďka za vás, když jste v opozici, je to v 18.42.",
+        "kontext": "Tvrdil, že současná opozice obstruuje víc, než obstruovalo ANO."
+      },
+      {
+        "steno_id": "2025_20_00163",
+        "jmeno": "Patrik Pařil",
+        "strana": "ANO",
+        "citace": "Výsledkem tohoto formálního úkonu je tedy v zásadě totéž číslo znovu na stole, jen se celý proces o drahocenné týdny prodlužuje a roste riziko rozpočtového provizoria.",
+        "kontext": "O tom, proč musí vláda po volbách předkládat rozpočet znovu."
+      },
+      {
+        "steno_id": "2025_24_01393",
+        "jmeno": "Jaroslav Foldyna",
+        "strana": "SPD",
+        "citace": "Mám ohromný problém ukázat, že nejsem schopen vyhrát, aniž bych si řekl, že změním pravidla.",
+        "kontext": "Koaliční poslanec, který řekl, že novelu podpoří. Obstrukce podle něj patří k demokracii."
+      },
+      {
+        "steno_id": "2025_24_01860",
+        "jmeno": "Boris Šťastný",
+        "strana": "Motoristé",
+        "funkce": "ministr pro sport, prevenci a zdraví",
+        "citace": "V tomto ohledu si myslím, že to je zbytečná regulace a že bychom skutečně měli vzít rozum do hrsti a nechat stav, který je teď, protože ono to ani nejde rozumným způsobem kontrolovat.",
+        "kontext": "Reakce na Ester Weimerovou (STAN) a její Lex střízlivost."
+      },
+      {
+        "steno_id": "2025_24_01970",
+        "jmeno": "Radek Vondráček",
+        "strana": "ANO",
+        "funkce": "za předkladatele",
+        "citace": "A dnešek není vítězstvím ani koalice ani opozice, je to takový malý krok pro jednací řád, ale docela velká šance pro parlamentarismus v České republice.",
+        "kontext": "Závěrečné slovo před hlasováním. Ohlásil, že po prázdninách začne pracovní skupina psát úplně nový jednací řád."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

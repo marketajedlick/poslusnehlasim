@@ -28,7 +28,7 @@ from svejk.build.seo import (
     zakon_json_ld,
     zakony_index_json_ld,
 )
-from svejk.build.zakony import list_zakony
+from svejk.build.zakony import list_zakony, zakony_po_skupinach
 from svejk.newsletter.config import NewsletterConfig
 from svejk.strings import load_strings
 
@@ -120,6 +120,7 @@ def render_zakony_index_html(
         .get_template("zakony-stranka.html")
         .render(
             zakony=zakony,
+            skupiny=zakony_po_skupinach(zakony),
             page_heading=INDEX_TITLE,
             page_intro=INDEX_GLOSS,
             **ctx,

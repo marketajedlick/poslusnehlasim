@@ -1,0 +1,563 @@
+{
+ "slug": "ceny-pohonnych-hmot",
+ "publikovat": true,
+ "obdobi": 2025,
+ "tisk": 163,
+ "eyebrow": "Sněmovní tisk 163 · vládní návrh",
+ "nazev": "Vláda smí nařízením stropovat ceny benzínu a nafty",
+ "nazev_kratky": "Regulace cen pohonných hmot",
+ "perex": "Nový zákon dává vládě pravomoc stanovit ceny pohonných hmot svým nařízením, až na rok a opakovaně. Sněmovna ho schválila ve stavu legislativní nouze za jeden den a jednu noc. Senát ho zamítl, Sněmovna ho přehlasovala a platí jako zákon č. 63/2026 Sb.",
+ "meta": "Regulace cen benzínu a nafty nařízením vlády (tisk 163): legislativní nouze, noční hlasování, zamítnutí Senátem, přehlasování a citace ze stena.",
+ "seo_title": "Regulace cen benzínu a nafty vládou: cesta zákona a hlasování",
+ "nazev_oficialni": "Vládní návrh zákona o regulaci cen pohonných hmot vládou a o změně zákona č. 526/1990 Sb., o cenách, ve znění pozdějších předpisů",
+ "typ_predpisu": "vládní návrh zákona",
+ "meni_predpisy": [
+  "nový zákon o regulaci cen pohonných hmot vládou",
+  "Zákon č. 526/1990 Sb., o cenách"
+ ],
+ "klicova_slova": [
+  "regulace cen pohonných hmot",
+  "cena benzínu",
+  "cena nafty",
+  "maximální ceny",
+  "nařízení vlády",
+  "legislativní nouze",
+  "zkrácené jednání",
+  "Senát zamítl",
+  "sněmovní tisk 163",
+  "Alena Schillerová"
+ ],
+ "aktualizovano": "29.11.2026",
+ "aktualizovano_iso": "2026-11-29",
+ "publikovano": "29.11.2026",
+ "temata": [
+  "novela-z-o-cenach",
+  "novela-z-o-cenach-debata-1-cteni",
+  "novela-z-o-cenach-2"
+ ],
+ "stav": "Hotovo. Sněmovna zákon schválila v noci na 15. 4. 2026, Senát ho 22. 4. zamítl a Sněmovna ho 24. 4. přehlasovala 102 hlasy. Prezident podepsal 11. 5., zákon vyšel jako č. 63/2026 Sb.",
+ "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
+ "zpravodaj": "Patrik Pařil (ANO)",
+ "garancni_vybor": "rozpočtový výbor",
+ "zneni": {
+  "eyebrow": "Znění na stole",
+  "nadpis": "Vládní návrh beze změny",
+  "text": "Ceny pohonných hmot už reguloval stát i předtím. Ministerstvo financí od 8. dubna stropovalo marže a ceny opatřením obecné povahy. Nový zákon přidává silnější nástroj přímo pro vládu.",
+  "body": [
+   "Vláda může cenu pohonných hmot regulovat svým nařízením, když nastane mimořádná situace na trhu, a nově i tehdy, když trvají jen její důsledky.",
+   "Jedna regulace platí nejvýš 12 měsíců a dá se vydat znovu. Podle ministryně se musí zrušit, jakmile mimořádná situace pomine.",
+   "Nařízení se může vydat bez běžného připomínkového řízení a bez hodnocení dopadů.",
+   "Nařízení vlády nejde napadnout u správního soudu jako dosavadní opatření ministerstva. Zrušit ho může jen Ústavní soud.",
+   "Ministerstvo financí si ponechává i dosavadní pravomoc regulovat ceny samo.",
+   "Zákon nepočítá s náhradou pro čerpací stanice, kdyby kvůli regulaci prodávaly se ztrátou."
+  ],
+  "zmeny": "Žádná. Všech pět pozměňovacích návrhů opozice (kratší doba regulace, přesnější podmínky, povinné odůvodnění, souhlas Sněmovny s opakováním) Sněmovna odmítla. Den účinnosti ve Sněmovně nezazněl, stanoví ho zákon."
+ },
+ "faze": [
+  {
+   "id": "navrh",
+   "nazev": "Vláda poslala návrh a vyhlásila legislativní nouzi",
+   "kratce": "Návrh",
+   "stav": "hotovo",
+   "datum": "13. 4. 2026",
+   "text": "Vláda návrh schválila 2. dubna a do Sněmovny ho poslala 13. dubna. Předseda Sněmovny Tomio Okamura (SPD) téhož dne na návrh vlády vyhlásil stav legislativní nouze od 13. 4. do 29. 5. 2026 a rozhodl o zkráceném jednání. Rozpočtový výbor dostal na projednání čas do 14. 4. do 13 hodin. Vláda to zdůvodnila cenami ropy po konfliktu na Blízkém východě.",
+   "kroky": [
+    {
+     "datum": "14. 4.",
+     "cas": "14:07",
+     "text": "Hned na začátku schůze Taťána Malá (ANO) jménem koaličních klubů prosadila, že se bude jednat a hlasovat i po 19. a 21. hodině.",
+     "steno_id": "2025_14_00004",
+     "hlasovani": {
+      "cislo": 2,
+      "co": "Jednat a hlasovat i po 19. a 21. hodině.",
+      "kdo_navrhl": "Taťána Malá (ANO)"
+     },
+     "schuze": 14
+    },
+    {
+     "datum": "14. 4.",
+     "cas": "16:39",
+     "text": "Po dvou a půl hodinách debaty Sněmovna potvrdila, že legislativní nouze trvá. Opozice tvrdila, že k ní není důvod.",
+     "steno_id": "2025_14_00054",
+     "hlasovani": {
+      "cislo": 3,
+      "co": "Sněmovna potvrzuje trvání stavu legislativní nouze."
+     },
+     "schuze": 14,
+     "dulezite": true
+    }
+   ],
+   "slovnicek": "legislativni-nouze",
+   "slovnicek_label": "Co je legislativní nouze? →"
+  },
+  {
+   "id": "1-cteni",
+   "nazev": "První čtení",
+   "kratce": "1. čtení",
+   "stav": "neprobehlo",
+   "text": "Ve zkráceném jednání za legislativní nouze se první čtení nekoná. Zákon jde rovnou do výboru a pak na plénum, kde proběhne jedna rozprava a hned se hlasuje.",
+   "slovnicek": "prvni-cteni"
+  },
+  {
+   "id": "vybor",
+   "nazev": "Rozpočtový výbor",
+   "kratce": "Výbor",
+   "stav": "hotovo",
+   "datum": "14. 4. 2026",
+   "text": "Rozpočtový výbor zákon projednal 14. dubna od deseti ráno, tedy den po předložení. Doporučil ho schválit beze změn a navrhl, aby Sněmovna jednání ukončila nejpozději ve 22 hodin. Zpravodajem byl Patrik Pařil (ANO).",
+   "kroky": [
+    {
+     "datum": "14. 4.",
+     "text": "Pařil na plénu přečetl usnesení výboru č. 73.",
+     "steno_id": "2025_14_00119"
+    }
+   ],
+   "slovnicek": "garancni-vybor"
+  },
+  {
+   "id": "2-cteni",
+   "nazev": "Rozprava ve Sněmovně",
+   "kratce": "Rozprava",
+   "stav": "hotovo",
+   "datum": "14. 4. 2026",
+   "schuze": 14,
+   "text": "Místo prvního a druhého čtení jedna rozprava. Začala večer a skončila po 23. hodině. Opozice zákon odmítala jako socialistický experiment a hlavně kritizovala, že nařízení vlády nepůjde napadnout u správního soudu.",
+   "vysledek": "Rozprava skončila před půlnocí. Opozice podala pět pozměňovacích návrhů a jeden návrh na zamítnutí.",
+   "kroky": [
+    {
+     "cas": "20:17",
+     "text": "Sněmovna odhlasovala, že podmínky pro zkrácené jednání trvají.",
+     "steno_id": "2025_14_00113",
+     "hlasovani": {
+      "cislo": 48,
+      "co": "Podmínky pro projednání tisku 163 ve zkráceném jednání nadále existují."
+     },
+     "dulezite": true
+    },
+    {
+     "text": "Ministryně financí Alena Schillerová (ANO) návrh uvedla. Ministerstvo podle ní dnes může ceny regulovat jen opatřením obecné povahy, a to na hluboké krize nestačí. Odkazovala na regulaci elektřiny a plynu v roce 2022.",
+     "steno_id": "2025_14_00117"
+    },
+    {
+     "cas": "20:28",
+     "text": "Sněmovna odhlasovala, že povede obecnou rozpravu. Nikdo nebyl proti.",
+     "steno_id": "2025_14_00120",
+     "hlasovani": {
+      "cislo": 49,
+      "co": "Vést obecnou rozpravu."
+     }
+    },
+    {
+     "text": "Jan Jakob (TOP 09) řekl, že zákon neřeší ceny, ale politickou moc. Lucie Sedmihradská (STAN) navrhla zkrátit dobu regulace z 12 na 3 měsíce a její opakování podmínit souhlasem Sněmovny.",
+     "steno_id": "2025_14_00127"
+    },
+    {
+     "text": "Marek Výborný (KDU-ČSL) řekl, že regulace může být v mimořádné situaci legitimní, ale musí být dočasná a přesně vymezená. Marian Jurečka (KDU-ČSL) přidal čtyři pozměňovací návrhy.",
+     "steno_id": "2025_14_00129"
+    },
+    {
+     "text": "Jan Bureš (ODS) navrhl zákon zamítnout. Podle něj nařízení vlády vylučuje správní soudy a běžný podnikatel se k Ústavnímu soudu nedostane.",
+     "steno_id": "2025_14_00141"
+    },
+    {
+     "cas": "23:22",
+     "text": "Zdeněk Hřib (Piráti) chtěl znovu otevřít rozpravu, aby ministryně odpověděla na otázky. Neprošlo.",
+     "hlasovani": {
+      "cislo": 50,
+      "co": "Znovu otevřít obecnou rozpravu.",
+      "kdo_navrhl": "Zdeněk Hřib (Piráti)"
+     },
+     "zdroje": [
+      {
+       "href": "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/s014057.htm",
+       "label": "stenozáznam"
+      }
+     ]
+    }
+   ],
+   "vydani": [
+    {
+     "schuze": 14,
+     "datum_unl": "14.04.2026",
+     "slug": "novela-z-o-cenach-debata-1-cteni",
+     "label": "Noc o cenách benzínu (14. 4.)"
+    }
+   ]
+  },
+  {
+   "id": "3-cteni",
+   "nazev": "Hlasování",
+   "kratce": "Hlasování",
+   "stav": "hotovo",
+   "datum": "15. 4. 2026 po půlnoci",
+   "schuze": 14,
+   "text": "Hlasovalo se po půlnoci. Všechny návrhy opozice padly zhruba 72 hlasy proti 90. Závěrečné hlasování se opakovalo, protože Jan Skopeček (ODS) měl na sjetině jiný hlas, než dal.",
+   "vysledek": "Schváleno 90 hlasy proti 67. Žádný pozměňovací návrh neprošel.",
+   "kroky": [
+    {
+     "cas": "00:19",
+     "text": "Návrh Jana Bureše (ODS) zákon zamítnout neprošel.",
+     "hlasovani": {
+      "cislo": 52,
+      "co": "Zamítnout návrh zákona.",
+      "kdo_navrhl": "Jan Bureš (ODS)"
+     },
+     "dulezite": true,
+     "hlasovani_skupina": [
+      {
+       "cislo": 51,
+       "co": "Procedura hlasování."
+      }
+     ],
+     "skupina_label": "Předtím",
+     "zdroje": [
+      {
+       "href": "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/s014062.htm",
+       "label": "stenozáznam"
+      }
+     ]
+    },
+    {
+     "cas": "00:23",
+     "text": "Padlo všech pět pozměňovacích návrhů opozice: kratší doba regulace, přesnější vymezení krize, povinné odůvodnění a podklady, souhlas Sněmovny s opakováním.",
+     "hlasovani_skupina": [
+      {
+       "cislo": 53,
+       "co": "Regulace nejvýš 90 dní místo 12 měsíců.",
+       "kdo_navrhl": "KDU-ČSL (Marian Jurečka a další)"
+      },
+      {
+       "cislo": 54,
+       "co": "Přesnější definice krizové situace.",
+       "kdo_navrhl": "KDU-ČSL (Marian Jurečka a další)"
+      },
+      {
+       "cislo": 55,
+       "co": "Minimální standard odůvodnění nařízení.",
+       "kdo_navrhl": "KDU-ČSL (Marian Jurečka a další)"
+      },
+      {
+       "cislo": 56,
+       "co": "Povinné podklady před vydáním cenového výměru.",
+       "kdo_navrhl": "KDU-ČSL (Marian Jurečka a další)"
+      },
+      {
+       "cislo": 57,
+       "co": "Regulace nejvýš 3 měsíce, opakování jen se souhlasem Sněmovny, povinnost ji zrušit.",
+       "kdo_navrhl": "Lucie Sedmihradská, Jan Papajanovský (STAN) a další"
+      }
+     ],
+     "skupina_label": "Všechna hlasování",
+     "zdroje": [
+      {
+       "href": "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/s014063.htm",
+       "label": "stenozáznam"
+      }
+     ]
+    },
+    {
+     "cas": "00:24",
+     "text": "Zákon prošel 91 hlasy proti 68. Jan Skopeček (ODS) ale hlasování zpochybnil, protože hlasoval proti a na sjetině měl pro. Námitka prošla.",
+     "hlasovani": {
+      "cislo": 58,
+      "co": "Zákon jako celek (první pokus)."
+     },
+     "hlasovani_skupina": [
+      {
+       "cislo": 59,
+       "co": "Námitka proti hlasování 58. Prošla.",
+       "kdo_navrhl": "Jan Skopeček (ODS)"
+      }
+     ],
+     "skupina_label": "Námitka"
+    },
+    {
+     "cas": "00:29",
+     "text": "Opakované závěrečné hlasování. Zákon prošel.",
+     "hlasovani": {
+      "cislo": 60,
+      "co": "Zákon jako celek (opakované hlasování)."
+     },
+     "dulezite": true,
+     "zdroje": [
+      {
+       "href": "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/s014064.htm",
+       "label": "stenozáznam"
+      }
+     ]
+    }
+   ],
+   "vydani": [
+    {
+     "schuze": 14,
+     "datum_unl": "14.04.2026",
+     "slug": "novela-z-o-cenach",
+     "label": "Benzín pod dohledem státu (14. 4.)"
+    }
+   ],
+   "slovnicek": "zaverecne-hlasovani"
+  },
+  {
+   "id": "senat",
+   "nazev": "Senát zamítl, Sněmovna přehlasovala",
+   "kratce": "Senát",
+   "stav": "hotovo",
+   "datum": "22. a 24. 4. 2026",
+   "text": "Senát zákon dostal 15. dubna a 22. dubna ho zamítl. Oba senátní výbory podle STAN doporučily zamítnutí. Senát návrh neprojednal ve zrychleném režimu. Sněmovna se k zákonu vrátila v pátek 24. dubna. K přehlasování Senátu je potřeba 101 hlasů.",
+   "vysledek": "Senát zamítl. Sněmovna zákon přehlasovala 102 hlasy, proti bylo 45.",
+   "kroky": [
+    {
+     "datum": "24. 4.",
+     "text": "Schillerová vyčítala opozici, že z věcného opatření udělala politický boj. Připomněla, že ceny regulovala i minulá vláda u energií, a podle ní plná nádrž díky dosavadním opatřením vyjde zhruba o 400 korun levněji.",
+     "steno_id": "2025_14_01598",
+     "schuze": 14
+    },
+    {
+     "datum": "24. 4.",
+     "text": "Senátor Tomáš Goláň vysvětloval, proč Senát zákon zamítl. Ptal se, proč vláda potřebuje silnější nástroj, když opatření ministerstva fungují.",
+     "steno_id": "2025_14_01600",
+     "schuze": 14
+    },
+    {
+     "datum": "24. 4.",
+     "text": "Jakob (TOP 09) vyčítal vládě, že místo opravy podle Senátu jen počítá hlasy. Jan Sviták (STAN) řekl, že klub nehlasuje proti lidem, ale proti roční opakovatelné pravomoci bez pojistek.",
+     "steno_id": "2025_14_01604",
+     "schuze": 14
+    },
+    {
+     "datum": "24. 4.",
+     "cas": "14:28",
+     "text": "Sněmovna setrvala na svém znění a Senát přehlasovala.",
+     "steno_id": "2025_14_01629",
+     "schuze": 14,
+     "hlasovani": {
+      "cislo": 193,
+      "co": "Schválit zákon ve znění tisku 163/2 (přehlasování Senátu, potřeba 101 hlasů)."
+     },
+     "dulezite": true,
+     "vydani": {
+      "schuze": 14,
+      "datum_unl": "24.04.2026",
+      "slug": "novela-z-o-cenach-2",
+      "label": "Psali jsme →"
+     }
+    }
+   ],
+   "slovnicek": "senat"
+  },
+  {
+   "id": "prezident",
+   "nazev": "Prezident",
+   "kratce": "Prezident",
+   "stav": "hotovo",
+   "datum": "11. 5. 2026",
+   "text": "Zákon dostal 24. dubna a 11. května ho podepsal.",
+   "vysledek": "Podepsal.",
+   "slovnicek": "veto-prezidenta",
+   "slovnicek_label": "Co je veto prezidenta? →"
+  },
+  {
+   "id": "ucinnost",
+   "nazev": "Platí",
+   "kratce": "Účinnost",
+   "stav": "hotovo",
+   "datum": "vyhlášen 13. 5. 2026",
+   "text": "Zákon vyšel ve Sbírce zákonů 13. 5. 2026 jako zákon č. 63/2026 Sb. Den účinnosti stanoví zákon sám, ve Sněmovně nezazněl. Legislativní nouze byla vyhlášena do 29. 5. 2026."
+  }
+ ],
+ "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. U nočních hlasování 50 až 60 odkazujeme přímo na stenozáznam na psp.cz. Čísla u hlasování vedou na psp.cz.",
+ "opozice": {
+  "eyebrow": "Opozice",
+  "nadpis": "Co říká opozice",
+  "strany": [
+   "ODS",
+   "STAN",
+   "KDU-ČSL",
+   "TOP 09",
+   "Piráti"
+  ],
+  "shrnuti": "Opozice hlasovala proti. Nevadilo jí, že stát v krizi ceny reguluje, to dělá ministerstvo už teď. Vadilo jí, že vláda dostává trvalý, široce napsaný nástroj na rok a opakovaně, že nařízení nepůjde napadnout u správního soudu a že pumpy nedostanou náhradu, když budou muset prodávat se ztrátou. A vadil jí spěch: systémový zákon podle ní nepatří do legislativní nouze. KDU-ČSL a STAN regulaci za mimořádných okolností připouštěly, chtěly ale kratší lhůty a kontrolu Sněmovny.",
+  "argumenty": [
+   {
+    "titulek": "Přijdou podnikatelé o soud",
+    "text": "Dnešní opatření ministerstva jde napadnout u Nejvyššího správního soudu. Nařízení vlády zrušit může jen Ústavní soud, a k tomu se podle Jana Bureše (ODS) běžný podnikatel přímo nedostane."
+   },
+   {
+    "titulek": "Krize, pak důsledky, pak standard",
+    "text": "Zákon dovolí regulovat i tehdy, když trvají jen důsledky krize. Kdo určí, co to je? Podle Jakoba vláda sama. Až na rok a opakovaně, mluvilo se o bianco šeku."
+   },
+   {
+    "titulek": "Regulace bez náhrady",
+    "text": "U energií v roce 2022 zákon počítal s kompenzacemi pro firmy. Tady chybí, takže čerpací stanice by mohly být nuceny prodávat pod náklady."
+   },
+   {
+    "titulek": "Regulace už funguje",
+    "text": "Ministerstvo už od dubna stropovalo marže na 2,50 Kč za litr a maximální ceny. Opozice i Senát se ptali, proč je potřeba další, silnější zákon, když tento nástroj funguje."
+   },
+   {
+    "titulek": "Prázdné pumpy",
+    "text": "Zdeněk Hřib (Piráti) uváděl čerpací stanici děčínského dopravního podniku, která podle něj kvůli regulaci přestala prodávat naftu. Petr Bendl (ODS) varoval, že pumpy budou čekat, jak vláda rozhodne druhý den."
+   },
+   {
+    "titulek": "Systémový zákon v nouzovém režimu",
+    "text": "Legislativní nouze má sloužit k odvrácení bezprostřední hrozby. Podle STAN a ODS se v ní ale za jeden den a noc schválil trvalý zákon, bez prvního a druhého čtení."
+   }
+  ],
+  "navrhy": [
+   "zamítnout zákon (Jan Bureš, ODS); neprošlo",
+   "regulace nejvýš 3 měsíce, opakování jen se souhlasem Sněmovny a povinnost ji zrušit, jakmile pominou důvody (Lucie Sedmihradská, Jan Papajanovský a další, STAN); neprošlo",
+   "regulace nejvýš 90 dní, přesnější definice krize, povinné odůvodnění a podklady (KDU-ČSL, Marian Jurečka a další); neprošlo",
+   "znovu otevřít rozpravu, aby ministryně odpověděla na otázky (Zdeněk Hřib, Piráti); neprošlo"
+  ],
+  "citace": [
+   {
+    "steno_id": "2025_14_00123",
+    "jmeno": "Jan Jakob",
+    "strana": "TOP 09",
+    "citace": "Ten zákon totiž ve skutečnosti neřeší ceny. Ten zákon řeší politickou moc.",
+    "kontext": "Za klub TOP 09 v rozpravě 14. 4."
+   },
+   {
+    "steno_id": "2025_14_00125",
+    "jmeno": "Jan Jakob",
+    "strana": "TOP 09",
+    "citace": "Dnes mimořádná situace, zítra důsledky a pozítří standardní nástroj.",
+    "kontext": "O tom, že zákon dovolí regulovat i kvůli pouhým důsledkům krize."
+   },
+   {
+    "steno_id": "2025_14_00141",
+    "jmeno": "Jan Bureš",
+    "strana": "ODS",
+    "citace": "Jedinou instancí, která může nařízení vlády zrušit, je Ústavní soud. K němu ovšem běžný podnikatel nemá přímý přístup.",
+    "kontext": "Odůvodňoval návrh na zamítnutí."
+   },
+   {
+    "steno_id": "2025_14_00127",
+    "jmeno": "Lucie Sedmihradská",
+    "strana": "STAN",
+    "citace": "Co ale zpochybňuji je představa, že krize sama o sobě ospravedlňuje obejití standardních pravidel, oslabení parlamentní kontroly a omezení soudní ochrany.",
+    "kontext": "Stanovisko klubu STAN."
+   },
+   {
+    "steno_id": "2025_14_00129",
+    "jmeno": "Marek Výborný",
+    "strana": "KDU-ČSL",
+    "citace": "Čili regulace ano, může to být, může to být za určitých okolností legitimní nástroj k cenové politice, ale musí být jasně, striktně definován",
+    "kontext": "Stanovisko klubu KDU-ČSL."
+   },
+   {
+    "steno_id": "2025_14_00131",
+    "jmeno": "Zdeněk Hřib",
+    "strana": "Piráti",
+    "citace": "Například čerpací stanice provozovaná Dopravním podnikem v Děčíně přestala prodávat naftu.",
+    "kontext": "O tom, jak podle něj dopadá už dosavadní regulace ministerstva."
+   },
+   {
+    "steno_id": "2025_14_00147",
+    "jmeno": "Petr Bendl",
+    "strana": "ODS",
+    "citace": "Myslím si, že vyhrál populista, a je to ke škodě nejenom vládě a ukáže se to v čase.",
+    "kontext": "O premiérovi Babišovi, který podle Bendla jako podnikatel ví, co regulace firmám udělá."
+   },
+   {
+    "steno_id": "2025_14_01604",
+    "jmeno": "Jan Sviták",
+    "strana": "STAN",
+    "citace": "Hlasujeme proti tomu, aby se z mimořádného a časově omezeného zásahu stala pohodlná roční opakovatelná pravomoc vlády zasahovat do trhu bez dostatečných pojistek.",
+    "kontext": "Stanovisko STAN před přehlasováním Senátu 24. 4."
+   }
+  ],
+  "citace_nahore": 6
+ },
+ "vlada": {
+  "eyebrow": "Vládní koalice",
+  "nadpis": "Co říká vláda",
+  "strany": [
+   "ANO",
+   "SPD",
+   "Motoristé"
+  ],
+  "shrnuti": "Ministryně financí Alena Schillerová (ANO) říkala, že konflikt na Blízkém východě vyhnal ceny nafty a benzínu a stát musí mít silný a rychlý nástroj. Opatření ministerstva podle ní na hluboké krize nestačí, proto má ceny nově regulovat vláda nařízením, stejně jako minulá vláda regulovala elektřinu a plyn. Spěch vysvětlovala tím, že standardní cestou by zákon včas neprošel. Soudní ochrana podle ní zůstává u Ústavního soudu a dvanáct měsíců je jen maximum. Opozici vyčítala pokrytectví a politiku trucu. Koalice zákon prosadila ve vládním znění a přehlasovala i Senát.",
+  "argumenty": [
+   {
+    "titulek": "Nástroj pro hluboké krize",
+    "text": "Ministerstvo dnes může ceny regulovat jen opatřením obecné povahy. Vláda chce mít pravomoc stanovit regulaci přímo nařízením, jako orgán, který koordinuje celý stát."
+   },
+   {
+    "titulek": "Stejně jako u energií v roce 2022",
+    "text": "Schillerová připomínala, že podobnou cestu zvolila vláda ODS, TOP 09, KDU-ČSL, STAN a Pirátů u elektřiny a plynu. Tehdy podle ní nikdo neprotestoval."
+   },
+   {
+    "titulek": "Ceny se mohou držet uměle",
+    "text": "I když napětí na světových trzích opadne, vysoké ceny pro řidiče a firmy podle vlády mohou zůstat. Proto zákon míří i na důsledky krize, ne jen na krizi samu."
+   },
+   {
+    "titulek": "Dosavadní opatření fungují",
+    "text": "Snížení spotřební daně u nafty a regulace marží od 8. dubna podle ministryně zastavily růst cen. Plná nádrž podle ní vyjde asi o 400 korun levněji. Odvolávala se na viceguvernérku ČNB Evu Zamrazilovou a Radka Špicara ze Svazu průmyslu."
+   },
+   {
+    "titulek": "Není to Maďarsko",
+    "text": "Model má podle Schillerové jinak postavenou maximální cenu a marže než maďarský a je bližší polskému. Strašení nedostatkem paliv podle ní s návrhem nesedí."
+   }
+  ],
+  "citace": [
+   {
+    "steno_id": "2025_14_00117",
+    "jmeno": "Alena Schillerová",
+    "strana": "ANO",
+    "funkce": "ministryně financí",
+    "citace": "Naším cílem je, aby vláda jako hlavní koordinační orgán státu měla pravomoc stanovit cenovou regulaci přímo svým nařízením.",
+    "kontext": "Úvodní slovo 14. 4."
+   },
+   {
+    "steno_id": "2025_14_00117",
+    "jmeno": "Alena Schillerová",
+    "strana": "ANO",
+    "funkce": "ministryně financí",
+    "citace": "Nelze vyloučit, že i když napětí na světových trzích opadne, vysoké ceny pro koncové spotřebitele a firmy mohou být uměle udržovány dál.",
+    "kontext": "Proč zákon míří i na důsledky mimořádné situace."
+   },
+   {
+    "steno_id": "2025_14_00117",
+    "jmeno": "Alena Schillerová",
+    "strana": "ANO",
+    "funkce": "ministryně financí",
+    "citace": "Volíme obdobnou cestu, kterou v roce 2022 zvolila tehdejší vláda u elektřiny a plynu.",
+    "kontext": "Odpověď na námitku, že jde o experiment."
+   },
+   {
+    "steno_id": "2025_14_01598",
+    "jmeno": "Alena Schillerová",
+    "strana": "ANO",
+    "funkce": "ministryně financí",
+    "citace": "České řidiče dnes vyjde plná nádrž zhruba o 400 korun levněji, než kdybychom k regulaci marží a snížení daní nepřistoupili.",
+    "kontext": "O dosavadních opatřeních vlády, před přehlasováním Senátu."
+   },
+   {
+    "steno_id": "2025_14_01598",
+    "jmeno": "Alena Schillerová",
+    "strana": "ANO",
+    "funkce": "ministryně financí",
+    "citace": "Neomezujeme. Přezkum bude nadále možný, a to před Ústavním soudem.",
+    "kontext": "Reakce na námitku, že zákon omezuje soudní přezkum."
+   },
+   {
+    "steno_id": "2025_14_01598",
+    "jmeno": "Alena Schillerová",
+    "strana": "ANO",
+    "funkce": "ministryně financí",
+    "citace": "A stát, který by v takové chvíli jen bezmocně přihlížel a schovával se za ideologické fráze o čistém trhu, by nejednal odpovědně, jednal by zbaběle.",
+    "kontext": "Před hlasováním o přehlasování Senátu."
+   },
+   {
+    "steno_id": "2025_14_01598",
+    "jmeno": "Alena Schillerová",
+    "strana": "ANO",
+    "funkce": "ministryně financí",
+    "citace": "Ne, náš model není maďarský.",
+    "kontext": "Na opoziční varování před maďarskými stropy a prázdnými pumpami."
+   }
+  ],
+  "citace_nahore": 6
+ }
+}

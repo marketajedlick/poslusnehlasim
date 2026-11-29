@@ -1,0 +1,779 @@
+{
+  "slug": "verejne-rozpocty",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 90,
+  "eyebrow": "Sněmovní tisk 90 · vládní návrh",
+  "nazev": "Volnější rozpočtová pravidla: výjimky pro obranu, stavby a krize",
+  "nazev_kratky": "Rozpočtová pravidla",
+  "perex": "Zákon měl hlavně převzít nová evropská rozpočtová pravidla. Koalice do něj přidala výjimky, díky kterým se výdaje na obranu a velké stavby nebudou počítat do limitů a vláda může v bezpečnostní krizi utratit až o desetinu víc bez Sněmovny. Senát ho vrátil, prezident ho nepodepsal a Sněmovna oba přehlasovala.",
+  "meta": "Novela rozpočtových pravidel (tisk 90) krok po kroku: výjimky z výdajových limitů, senátní změny, veto prezidenta a jeho přehlasování, citace vlády i opozice.",
+  "seo_title": "Novela rozpočtových pravidel (tisk 90): cesta zákona, veto a hlasování",
+  "nazev_oficialni": "Vládní návrh zákona, kterým se mění některé zákony v oblasti veřejných rozpočtů",
+  "typ_predpisu": "vládní návrh zákona",
+  "meni_predpisy": [
+    "zákon o pravidlech rozpočtové odpovědnosti",
+    "zákon o rozpočtových pravidlech",
+    "některé další související zákony"
+  ],
+  "klicova_slova": [
+    "rozpočtová pravidla",
+    "rozpočtová odpovědnost",
+    "výdajové rámce",
+    "úniková doložka",
+    "dluhová brzda",
+    "Národní rozpočtová rada",
+    "výdaje na obranu",
+    "liniové stavby",
+    "veto prezidenta",
+    "sněmovní tisk 90",
+    "Alena Schillerová"
+  ],
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "vl-n-z-kt-se-meni-nektere-z-v-oblasti-verejnych-"
+  ],
+  "stav": "Zákon platí. Sněmovna 26. 8. 2026 přehlasovala veto prezidenta a zákon vyšel ve Sbírce jako č. 155/2026 Sb. Opozice ohlásila ústavní stížnost.",
+  "predkladatel": "vláda, místopředsedkyně vlády a ministryně financí Alena Schillerová (ANO)",
+  "zpravodaj": "Jana Murová (ANO)",
+  "garancni_vybor": "rozpočtový výbor",
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Platí sněmovní znění z 15. května",
+    "text": "Senátní změny Sněmovna odmítla, veto prezidenta přehlasovala. Platí tedy verze ze třetího čtení, včetně výjimek, které ministryně přidala ve druhém čtení.",
+    "body": [
+      "Česko přebírá nová evropská rozpočtová pravidla. Místo každoročního hlídání salda se sleduje růst čistých výdajů podle čtyřletého plánu, při reformách a investicích se může prodloužit o další tři roky. Lhůta pro převzetí směrnice vypršela 31. 12. 2025.",
+      "Posiluje se Národní rozpočtová rada a výbor pro rozpočtové prognózy se dostává přímo do zákona.",
+      "Ve výrazně zhoršené bezpečnostní situaci může vláda na základě opatření, které připraví Bezpečnostní rada státu, překročit výdaje státního rozpočtu až o 10 procent. Sněmovna o tom nehlasuje. Podle senátora Tomáše Goláně by to letos bylo asi 240 miliard.",
+      "Výdaje na obranu nad 2 procenta HDP se do výdajových limitů nepočítají až do roku 2036, dosud to platilo do roku 2028.",
+      "V letech 2026 až 2036 jde výdajové limity zvýšit o peníze na dálnice, silnice, železnice, vodní cesty, vodní infrastrukturu a energetické stavby, včetně plateb v projektech se soukromými partnery.",
+      "Ruší se zvláštní účet rezervy důchodového pojištění, kam se převáděl přebytek důchodového systému.",
+      "Sněmovna přichází o část kontroly: končí čtvrtletní zprávy o plnění rozpočtu, pololetní zprávu projedná jen rozpočtový výbor. U rozpočtů institucí jako Ústavní soud, NKÚ nebo Kancelář prezidenta už změny nepotřebují souhlas rozpočtového výboru."
+    ],
+    "zmeny": "Rozpočtový výbor doporučil zákon schválit. Hlavní výjimky (obrana mimo limity do roku 2036 a výjimka pro strategické stavby) přišly až ve druhém čtení v pozměňovacích návrzích ministryně Schillerové, ve třetím čtení vedených jako B1 a B2. Prošly spolu s technickými úpravami Patrika Pařila (ANO), návrhem Marka Nováka (ANO) o financování nízkouhlíkové energetiky a legislativně technickými úpravami. Všech 23 pozměňovacích návrhů opozice padlo."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Vláda poslala návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "27. 1. 2026",
+      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně novelu zákona o pravidlech rozpočtové odpovědnosti a rozpočtových pravidel. Předkládá ministryně financí Alena Schillerová (ANO). Obě hlavní části připravovala už minulá vláda. Organizační výbor 28. 1. doporučil, aby Sněmovna zákon schválila rovnou v prvním čtení (§ 90 odst. 2 jednacího řádu)."
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "3. 3. 2026",
+      "schuze": 10,
+      "text": "Vláda chtěla zákon schválit hned v prvním čtení kvůli prošlé lhůtě z EU. Pět opozičních klubů to zablokovalo, takže zákon šel normální cestou přes výbor. Návrh na zamítnutí ani vrácení nikdo nepodal.",
+      "vysledek": "Prošlo do rozpočtového výboru (149 pro, nikdo proti), lhůta zkrácena na 30 dní.",
+      "kroky": [
+        {
+          "datum": "3. 3.",
+          "text": "Schillerová (ANO) návrh uvedla jako převzetí evropských pravidel a zrychlení výdajů v bezpečnostních situacích. Požádala o schválení už v prvním čtení, protože lhůta uplynula 31. prosince 2025.",
+          "steno_id": "2025_10_00164"
+        },
+        {
+          "datum": "",
+          "text": "Lucie Sedmihradská (STAN) řekla, že tisk se jen tváří jako technická transpozice. Pavla Pivoňka Vaňková (STAN) pak za STAN, ODS, TOP 09, KDU-ČSL a Piráty vznesla námitku proti schválení v prvním čtení.",
+          "steno_id": "2025_10_00170",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "text": "Benjamin Činčila (KDU-ČSL) kritizoval hlavně možnost zvýšit schodek až o 10 procent bez Sněmovny. Vendula Svobodová (Piráti) varovala, že dluh poroste, i když dluhová brzda bude ukazovat, že je vše v pořádku.",
+          "steno_id": "2025_10_00178"
+        },
+        {
+          "datum": "",
+          "text": "Zpravodajka Jana Murová (ANO) odmítla, že by zákon posiloval vládu, a navrhla zkrátit lhůtu pro výbor na 30 dní.",
+          "steno_id": "2025_10_00186"
+        },
+        {
+          "datum": "",
+          "text": "Zákon dostal rozpočtový výbor, jednomyslně.",
+          "steno_id": "2025_10_00191",
+          "hlasovani": {
+            "cislo": 51,
+            "co": "Přikázat návrh rozpočtovému výboru."
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "text": "Lhůta pro výbor se zkrátila na 30 dní.",
+          "hlasovani": {
+            "cislo": 52,
+            "co": "Zkrátit lhůtu k projednání ve výboru na 30 dní.",
+            "kdo_navrhl": "Jana Murová (ANO)"
+          },
+          "vydani": {
+            "schuze": 10,
+            "datum_unl": "03.03.2026",
+            "slug": "vl-n-z-kt-se-meni-nektere-z-v-oblasti-verejnych-",
+            "label": "Psali jsme →"
+          }
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Rozpočtový výbor",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "1. a 22. 4. 2026",
+      "text": "Výbor jednal o zákonu celkem asi šest hodin a vyslechl i Nejvyšší kontrolní úřad a Národní rozpočtovou radu. Doporučil zákon schválit. Po druhém čtení všichni opoziční členové výboru podepsali oponentní zprávu (tisk 90/4), jejím zpravodajem byl Vojtěch Munzar (ODS).",
+      "kroky": [
+        {
+          "datum": "15. 4. 2026",
+          "text": "Zpravodajka Murová shrnula, o čem se ve výboru mluvilo: přechod na pravidlo čistých výdajů, výdaje v bezpečnostní krizi, rezerva důchodového pojištění a kontrola Sněmovny.",
+          "steno_id": "2025_14_00160"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "15. 4. 2026",
+      "schuze": 14,
+      "text": "Tady zákon změnil povahu. Ministryně přinesla dva vlastní pozměňovací návrhy, které vyjímají z výdajových limitů obranu do roku 2036 a strategické stavby. Opozice podala přes dvacet návrhů na zpřísnění.",
+      "vysledek": "Hotovo. Vrácení výboru neprošlo a lhůta před třetím čtením se zkrátila na sedm dní.",
+      "kroky": [
+        {
+          "datum": "15. 4.",
+          "text": "Schillerová (ANO) řekla, že pravidla po minulé vládě neumožňují sestavit reálný rozpočet. Navrhla nepočítat výdaje na obranu do limitů až do roku 2036 a v letech 2026 až 2036 vyjmout i výdaje na dopravní, vodní a energetické stavby.",
+          "steno_id": "2025_14_00162"
+        },
+        {
+          "datum": "",
+          "text": "Opozice v dlouhé rozpravě mluvila o rozvolnění rozpočtové odpovědnosti. Martin Kolovratník (ANO) odpověděl, že minulá vláda po sobě nechala rozpočtové bomby.",
+          "steno_id": "2025_14_00206"
+        },
+        {
+          "datum": "",
+          "text": "Jan Jakob (TOP 09) chtěl vrátit zákon rozpočtovému výboru. Neprošlo.",
+          "steno_id": "2025_14_00222",
+          "hlasovani": {
+            "cislo": 67,
+            "co": "Vrátit návrh garančnímu výboru k novému projednání.",
+            "kdo_navrhl": "Jan Jakob (TOP 09)"
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "text": "V podrobné rozpravě se poslanci přihlásili ke svým pozměňovacím návrhům, ministryně ke dvěma vlastním. Lhůta před třetím čtením se pak zkrátila na sedm dní.",
+          "steno_id": "2025_14_00249",
+          "hlasovani": {
+            "cislo": 68,
+            "co": "Zkrátit lhůtu mezi druhým a třetím čtením na sedm dní.",
+            "kdo_navrhl": "Jana Murová (ANO)"
+          },
+          "vydani": {
+            "schuze": 14,
+            "datum_unl": "15.04.2026",
+            "slug": "vl-n-z-kt-se-meni-nektere-z-v-oblasti-verejnych-",
+            "label": "Psali jsme →"
+          }
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "13. a 15. 5. 2026",
+      "schuze": 17,
+      "text": "Třetí čtení začalo ve středu 13. 5. V pátek koalice prosadila pevné hlasování ve 12.30, takže rozprava skončila dřív, než se dostalo na všechny přihlášené. Opozice prohrála všechna hlasování, zhruba 68 proti 90.",
+      "vysledek": "Schváleno: 91 pro, 68 proti. Zákon jde do Senátu.",
+      "kroky": [
+        {
+          "datum": "15. 5.",
+          "text": "Taťána Malá (ANO) spočítala, kolik hodin se o zákonu mluvilo, a navrhla hlasovat v 16 hodin, nebo ve 12.30. Opozice vznesla veto proti jednání po 14. hodině, a tak prošlo hlasování ve 12.30.",
+          "steno_id": "2025_17_00392",
+          "hlasovani": {
+            "cislo": 8,
+            "co": "Pevné hlasování o tisku 90 v pátek 15. 5. ve 12.30.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "text": "Jan Skopeček (ODS) navrhl přejmenovat Ministerstvo financí na ministerstvo dluhu. Benjamin Činčila (KDU-ČSL) upozornil, že na řadu ještě čeká 37 přihlášených.",
+          "steno_id": "2025_17_00428"
+        },
+        {
+          "datum": "",
+          "text": "Ve 12.30 Sněmovna ukončila rozpravu. Předsedající Patrik Nacher (ANO) pak vzal slovo zpravodaji opoziční menšiny Vojtěchu Munzarovi (ODS). Námitka Marka Bendy (ODS) neprošla a neprošel ani návrh opakovat druhé čtení.",
+          "steno_id": "2025_17_00443",
+          "hlasovani": {
+            "cislo": 9,
+            "co": "Ukončit rozpravu."
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 10,
+              "co": "Námitka proti postupu předsedajícího, který odebral slovo zpravodaji menšiny.",
+              "kdo_navrhl": "Marek Benda (ODS)"
+            },
+            {
+              "cislo": 11,
+              "co": "Opakovat druhé čtení.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS), Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 12,
+              "co": "Schválit hlasovací proceduru."
+            }
+          ],
+          "skupina_label": "Procedura"
+        },
+        {
+          "datum": "",
+          "text": "Všechny opoziční pozměňovací návrhy padly.",
+          "steno_id": "2025_17_00454",
+          "hlasovani_skupina": [
+            {
+              "cislo": 14,
+              "co": "A: překročit výdaje o 10 procent jen na obranu podle metodiky NATO.",
+              "kdo_navrhl": "Vendula Svobodová (Piráti)"
+            },
+            {
+              "cislo": 15,
+              "co": "E1: zachování rozpočtové odpovědnosti.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 16,
+              "co": "E2: stát má hospodařit jako rodina.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 17,
+              "co": "C1: zachovat čtvrtletní zprávy o plnění rozpočtu.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 18,
+              "co": "C2: zveřejňovat rozpočtová opatření.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 19,
+              "co": "C3: fiskálně strukturální plán projedná rozpočtový výbor.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 20,
+              "co": "C4: předběžný návrh státního rozpočtu.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 23,
+              "co": "D-a1: zachování rozpočtové odpovědnosti (varianty 2 a 3 v hlasování 24 a 25).",
+              "kdo_navrhl": "Karel Haas (ODS)"
+            },
+            {
+              "cislo": 26,
+              "co": "D-b1: omezit fiskální flexibilitu (varianty 2 a 3 v hlasování 27 a 28).",
+              "kdo_navrhl": "Karel Haas (ODS)"
+            },
+            {
+              "cislo": 31,
+              "co": "H1: rezerva výdajového rámce (tři varianty, hlasování 31 až 33).",
+              "kdo_navrhl": "Jan Jakob (TOP 09)"
+            },
+            {
+              "cislo": 34,
+              "co": "H2: náprava při porušení fiskálních pravidel (tři varianty, hlasování 34 až 36).",
+              "kdo_navrhl": "Jan Jakob (TOP 09)"
+            },
+            {
+              "cislo": 37,
+              "co": "H3: omezit odchylku od růstu čistých výdajů.",
+              "kdo_navrhl": "Jan Jakob (TOP 09)"
+            },
+            {
+              "cislo": 38,
+              "co": "H4: posílit roli Národní rozpočtové rady (tři varianty, hlasování 38 až 40).",
+              "kdo_navrhl": "Jan Jakob (TOP 09)"
+            }
+          ],
+          "skupina_label": "Opoziční návrhy"
+        },
+        {
+          "datum": "",
+          "text": "Prošly návrhy ministryně Schillerové a dvou poslanců ANO.",
+          "steno_id": "2025_17_00522",
+          "hlasovani": {
+            "cislo": 42,
+            "co": "B2: výjimky pro investice.",
+            "kdo_navrhl": "Alena Schillerová (ANO)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 13,
+              "co": "Legislativně technické úpravy."
+            },
+            {
+              "cislo": 29,
+              "co": "F: technické úpravy rozpočtu.",
+              "kdo_navrhl": "Patrik Pařil (ANO)"
+            },
+            {
+              "cislo": 30,
+              "co": "G: financování nízkouhlíkové energetiky.",
+              "kdo_navrhl": "Marek Novák (ANO)"
+            },
+            {
+              "cislo": 41,
+              "co": "B1: primární strukturální saldo.",
+              "kdo_navrhl": "Alena Schillerová (ANO)"
+            }
+          ],
+          "skupina_label": "Co prošlo"
+        },
+        {
+          "datum": "",
+          "text": "Sněmovna zákon schválila. Doprovodné usnesení Sedmihradské o zachování čtvrtletních zpráv neprošlo. Marek Benda (ODS) pak řekl, že návrhy ministryně dělají z Ústavy trhací kalendář.",
+          "steno_id": "2025_17_00527",
+          "hlasovani": {
+            "cislo": 43,
+            "co": "Souhlas s návrhem zákona ve znění pozměňovacích návrhů."
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 44,
+              "co": "Doprovodné usnesení: zachovat čtvrtletní informace o plnění rozpočtu.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            }
+          ],
+          "skupina_label": "Potom",
+          "vydani": {
+            "schuze": 17,
+            "datum_unl": "15.05.2026",
+            "slug": "vl-n-z-kt-se-meni-nektere-z-v-oblasti-verejnych-",
+            "label": "Psali jsme →"
+          }
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "26. 5. až 22. 6. 2026",
+      "text": "Senát zákon nezamítl, ale 22. června ho vrátil se změnami. Chtěl přesně vymezit, kdy smí vláda kvůli bezpečnosti utratit o 10 procent víc, a podmínit to usnesením Bezpečnostní rady státu a předchozím projednáním v rozpočtovém výboru. Výjimku pro stavby chtěl omezit stropem 1 procenta HDP, zachovat rezervu důchodového pojištění a vrátit povinnost dodržet pravidla i u přepracovaného rozpočtu.",
+      "vysledek": "Vrátil se změnami.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "senat-vratka",
+      "nazev": "Sněmovna o senátních změnách",
+      "kratce": "Vratka",
+      "stav": "hotovo",
+      "datum": "7. a 8. 7. 2026",
+      "schuze": 24,
+      "text": "Večer 7. července v hlučném sále obhajovala ministryně sněmovní verzi a senátor Tomáš Goláň senátní. Koalice určila pevné hlasování na jednu hodinu ráno. Senátní verzi podpořilo jen 29 poslanců, na své verzi Sněmovna setrvala těsně, 101 hlasy.",
+      "vysledek": "Sněmovna setrvala na svém znění (101 pro, 63 proti, potřeba 101).",
+      "kroky": [
+        {
+          "datum": "7. 7.",
+          "text": "Schillerová senátní změny odmítla. Podle ní v bezpečnosti rozhodují hodiny a rezerva důchodového pojištění je jen účetní operace, kvůli které by se stát musel víc zadlužit.",
+          "steno_id": "2025_24_02200"
+        },
+        {
+          "datum": "",
+          "text": "Senátor Goláň řekl, že vláda by bez kontroly Sněmovny mohla navýšit výdaje a schodek o 240 miliard.",
+          "steno_id": "2025_24_02202"
+        },
+        {
+          "datum": "",
+          "text": "Taťána Malá (ANO) navrhla pevné hlasování v jednu ráno. Vojtěch Munzar (ODS) chtěl hlasovat až 8. září. Prošel návrh Malé.",
+          "steno_id": "2025_24_02208",
+          "hlasovani": {
+            "cislo": 255,
+            "co": "Pevné hlasování ve středu 8. 7. v 1 hodinu ráno.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 254,
+              "co": "Pevné hlasování až 8. 9. 2026 v 19 hodin.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            }
+          ],
+          "skupina_label": "Protinávrh",
+          "vydani": {
+            "schuze": 24,
+            "datum_unl": "07.07.2026",
+            "slug": "vl-n-z-kt-se-meni-nektere-z-v-oblasti-verejnych-",
+            "label": "Psali jsme →"
+          }
+        },
+        {
+          "datum": "8. 7.",
+          "text": "V jednu ráno Sněmovna ukončila rozpravu. Senátní verze neprošla.",
+          "hlasovani": {
+            "cislo": 257,
+            "co": "Schválit zákon ve znění Senátu."
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 256,
+              "co": "Ukončit rozpravu."
+            }
+          ],
+          "skupina_label": "Předtím"
+        },
+        {
+          "datum": "",
+          "text": "Na původním znění Sněmovna napoprvé setrvala 102 hlasy. Zdeňka Blišťanová (TOP 09) hlasování zpochybnila, Sněmovna jí vyhověla a napodruhé to vyšlo přesně na potřebných 101.",
+          "hlasovani": {
+            "cislo": 260,
+            "co": "Setrvat na znění, které Sněmovna poslala Senátu (opakované hlasování, potřeba 101 hlasů)."
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 258,
+              "co": "Setrvat na sněmovním znění (první pokus)."
+            },
+            {
+              "cislo": 259,
+              "co": "Zpochybnění hlasování 258. Prošlo a hlasovalo se znovu.",
+              "kdo_navrhl": "Zdeňka Blišťanová (TOP 09)"
+            }
+          ],
+          "skupina_label": "Jak to šlo"
+        }
+      ],
+      "slovnicek": "veto-senatu",
+      "slovnicek_label": "Co je veto Senátu? →"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "hotovo",
+      "datum": "8. až 22. 7. 2026",
+      "text": "Prezident zákon dostal 8. července a 22. července ho nepodepsal a vrátil Sněmovně. Podle opozice uvedl dva hlavní důvody: dlouhodobou udržitelnost veřejných financí, s odkazem na náraz na dluhovou brzdu kolem roku 2037, a oslabení kontroly Parlamentu nad rozpočtem, včetně rozpočtů nezávislých institucí. Jeho stanovisko dostali poslanci jako tisk 90/8.",
+      "vysledek": "Vetoval.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "veto",
+      "nazev": "Přehlasování veta",
+      "kratce": "Veto",
+      "stav": "hotovo",
+      "datum": "25. a 26. 8. 2026",
+      "schuze": 29,
+      "text": "Debata o vetu začala 25. srpna večer a pokračovala druhý den. Ráno 26. srpna si koalice odhlasovala pevné hlasování ve 13.30. Podle Olgy Richterové (Piráti) zůstalo na tabuli 29 nebo 30 přihlášených, kteří nepromluvili.",
+      "vysledek": "Veto přehlasováno: 104 pro, 72 proti (potřeba 101).",
+      "kroky": [
+        {
+          "datum": "25. 8.",
+          "text": "Rozpravu otevřel Jan Jakob (TOP 09) dlouhým projevem, ve kterém rozebral důvody prezidenta.",
+          "steno_id": "2025_29_00106"
+        },
+        {
+          "datum": "26. 8.",
+          "text": "Taťána Malá (ANO) navrhla pevné hlasování ve 13.30. Prošlo.",
+          "steno_id": "2025_29_00116",
+          "hlasovani": {
+            "cislo": 58,
+            "co": "Pevné hlasování o tisku 90 ve 13.30.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          }
+        },
+        {
+          "datum": "",
+          "text": "Jakob řekl, že prezidentské veto je ústavní pojistka, ne útok na vládu, a že před zákonem varovali Senát, Národní rozpočtová rada, prezident i nezávislí ekonomové.",
+          "steno_id": "2025_29_00138"
+        },
+        {
+          "datum": "",
+          "text": "Schillerová zákon obhajovala už pošesté. Podle ní současná pravidla neumožňují sestavit odpovědný rozpočet zaměřený na investice a bezpečnost.",
+          "steno_id": "2025_29_00140"
+        },
+        {
+          "datum": "",
+          "text": "Vojtěch Munzar (ODS) připomněl Motoristům jejich heslo, že dnešní dluhy jsou budoucí daně. Petr Macinka (Motoristé) odpověděl, že příští rozpočet je pro Motoristy problém, ale ty další budou podmiňovat strukturálními změnami.",
+          "steno_id": "2025_29_00200"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Ve 13.30 Sněmovna ukončila rozpravu a pak veto přehlasovala.",
+          "steno_id": "2025_29_00243",
+          "hlasovani": {
+            "cislo": 60,
+            "co": "Setrvat na zákonu vráceném prezidentem (potřeba 101 hlasů)."
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 59,
+              "co": "Ukončit rozpravu."
+            }
+          ],
+          "skupina_label": "Předtím"
+        },
+        {
+          "datum": "",
+          "text": "Martin Kupka (ODS) nazval koalici hrobaři rozpočtu a ohlásil, že opoziční strany podají ústavní stížnost.",
+          "steno_id": "2025_29_00244",
+          "vydani": {
+            "schuze": 29,
+            "datum_unl": "26.08.2026",
+            "slug": "vl-n-z-kt-se-meni-nektere-z-v-oblasti-verejnych-",
+            "label": "Psali jsme →"
+          }
+        }
+      ],
+      "slovnicek": "veto-prezidenta"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "hotovo",
+      "datum": "28. 8. 2026 (vyhlášení)",
+      "text": "Zákon vyšel 28. srpna ve Sbírce zákonů jako č. 155/2026 Sb. Podle vládního návrhu měla většina změn platit den po vyhlášení a menší část rozpočtových pravidel od 1. ledna 2027. Přesné dny účinnosti stanoví zákon. Opozice ohlásila ústavní stížnost."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Některá hlasování proběhla v noci a v našich datech stenozáznamu chybí (s10 č. 52, s24 č. 254 až 260), jejich obsah je podle stenozáznamu na psp.cz. Čísla u hlasování vedou na psp.cz.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "KDU-ČSL",
+      "TOP 09",
+      "STAN",
+      "Piráti"
+    ],
+    "shrnuti": "Opozice zákon odmítala jednotně a podepsala společnou oponentní zprávu. Podle ní se novela jen tváří jako převzetí evropských pravidel, ve skutečnosti rozvolňuje rozpočtovou odpovědnost a otevírá cestu k vyšším dluhům. Nejvíc vadilo, že vláda může v bezpečnostní krizi utratit o 10 procent víc, tedy přes 200 miliard, bez hlasování Sněmovny. Výjimky pro obranu a stavby podle opozice jen vyřazují výdaje z limitů, ale dluh zůstává dluhem. Kritizovala i slabší kontrolu Sněmovny, zrušení rezervy důchodového pojištění a zásah do rozpočtů nezávislých institucí. Vadil jí i postup: hlavní výjimky přišly až ve druhém čtení, bez posouzení dopadů, a debata ve třetím čtení i při vetu skončila pevným hlasováním.",
+    "argumenty": [
+      {
+        "titulek": "Převlečené za evropskou směrnici",
+        "text": "Převzetí evropských pravidel opozice nezpochybňovala. Vadily jí domácí výjimky přibalené k němu. Senát, Národní rozpočtová rada, prezident i nezávislí ekonomové podle ní varovali."
+      },
+      {
+        "titulek": "200 miliard bez Sněmovny",
+        "text": "Při zhoršené bezpečnostní situaci může vláda překročit výdaje o 10 procent. Senátor Goláň to vyčíslil na 240 miliard letos. O státním rozpočtu má podle opozice rozhodovat Sněmovna, ne pár ministrů v Bezpečnostní radě státu."
+      },
+      {
+        "titulek": "Dluh zůstane dluhem",
+        "text": "Výjimky z limitů peníze nevytvoří, jen je vyřadí z počítání. Svobodová varovala, že dluh může přesáhnout 60 procent HDP, zatímco dluhová brzda bude ukazovat, že je vše v pořádku. Richterová mluvila o bankomatu s otevřenou kreditkou."
+      },
+      {
+        "titulek": "Slabší kontrola parlamentu",
+        "text": "Končí čtvrtletní zprávy o rozpočtu, pololetní zprávu projedná jen výbor a ministerstvo dostane víc slova do rozpočtů Ústavního soudu, NKÚ, Kanceláře prezidenta nebo ombudsmana."
+      },
+      {
+        "titulek": "Rezerva na důchody mizí",
+        "text": "Zrušit zvláštní účet rezervy důchodového pojištění chtěli zastavit poslanci ODS i Senát. Senátor Goláň připomněl, že demografický vývoj je neúprosný a přebytek by se neměl utrácet."
+      },
+      {
+        "titulek": "Spěch a utnuté debaty",
+        "text": "Hlavní výjimky přišly pozměňovacím návrhem, takže podle Senátu chyběla vyjádření institucí a vyčíslení dopadů. Ve třetím čtení i u veta koalice určila pevný čas hlasování a desítky přihlášených nepromluvily."
+      }
+    ],
+    "navrhy": [
+      "námitka proti schválení už v prvním čtení (pět opozičních klubů, přednesla Pavla Pivoňka Vaňková)",
+      "vrátit zákon rozpočtovému výboru (Jan Jakob) a opakovat druhé čtení (Vojtěch Munzar, Lucie Sedmihradská)",
+      "10procentní překročení výdajů jen na obranu podle metodiky NATO (Vendula Svobodová)",
+      "zachovat čtvrtletní zprávy o plnění rozpočtu, zveřejňovat rozpočtová opatření a projednávat fiskálně strukturální plán ve výboru (Lucie Sedmihradská)",
+      "zachovat rozpočtovou odpovědnost a omezit fiskální flexibilitu, ve třech variantách (Karel Haas a poslanci ODS)",
+      "rezerva výdajového rámce, náprava při porušení pravidel a silnější Národní rozpočtová rada (Jan Jakob a poslanci TOP 09)",
+      "stát má hospodařit jako rodina (Marian Jurečka)",
+      "hlasovat o senátních změnách až 8. září (Vojtěch Munzar)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_10_00168",
+        "jmeno": "Lucie Sedmihradská",
+        "strana": "STAN",
+        "citace": "Tento tisk se tváří jako technická transpozice evropských norem a adaptace na nová unijní nařízení o koordinaci hospodářských politik.",
+        "kontext": "Stanovisko klubu STAN v prvním čtení, před vetem proti zrychlenému schválení."
+      },
+      {
+        "steno_id": "2025_10_00178",
+        "jmeno": "Benjamin Činčila",
+        "strana": "KDU-ČSL",
+        "citace": "Všechno se to hlavně točí kolem rozvolnění až o 10 procent v krizových obdobích, kdy si pár ministrů na bezpečnostní radě schválí to, že se může navýšit schodek státního rozpočtu až o 10 procent.",
+        "kontext": "V prvním čtení o tom, co lidovcům na zákonu vadí nejvíc."
+      },
+      {
+        "steno_id": "2025_10_00176",
+        "jmeno": "Vendula Svobodová",
+        "strana": "Piráti",
+        "citace": "Takže, reálně může kabinet zvýšit dluh velmi výrazně, klidně i nad 60 procent i více, ale formální indikátor dluhové brzdy bude říkat, že je vše v pořádku.",
+        "kontext": "O výjimkách z dluhové brzdy v prvním čtení."
+      },
+      {
+        "steno_id": "2025_17_00530",
+        "jmeno": "Marek Benda",
+        "strana": "ODS",
+        "citace": "Pak ve druhém čtení paní ministryně financí přinesla návrhy, které tvoří z Ústavy České republiky trhací kalendář.",
+        "kontext": "Hned po schválení zákona ve třetím čtení."
+      },
+      {
+        "steno_id": "2025_29_00198",
+        "jmeno": "Vojtěch Munzar",
+        "strana": "ODS",
+        "citace": "Fiskální prostor není kreditka pro vaši vládu k vyčerpání. Fiskální prostor je rezerva pro případné krize.",
+        "kontext": "Při debatě o vetu reagoval na argument, že Česko je pod průměrem zadlužení EU."
+      },
+      {
+        "steno_id": "2025_29_00138",
+        "jmeno": "Jan Jakob",
+        "strana": "TOP 09",
+        "citace": "Prezidentské veto není útokem na vládu. Je ústavní pojistkou.",
+        "kontext": "Vyzýval Sněmovnu, aby veto nepřehlasovala."
+      },
+      {
+        "steno_id": "2025_29_00192",
+        "jmeno": "Věra Kovářová",
+        "strana": "STAN",
+        "citace": "Prezident vetoval novelu zákona, která této vládě výrazně a nebezpečně rozvolňuje pravidla pro hospodaření s veřejnými penězi.",
+        "kontext": "Odpovídala ministryni, podle které prezident vetoval růst, obranu nebo jaderné bloky."
+      },
+      {
+        "steno_id": "2025_29_00244",
+        "jmeno": "Martin Kupka",
+        "strana": "ODS",
+        "citace": "Začíná rozpočtová demolice. Začíná faktický konec odpovědného vládnutí a odpovědných rozpočtů. Jste hrobaři rozpočtu.",
+        "kontext": "Hned po přehlasování veta. Ohlásil ústavní stížnost."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) tvrdí, že pravidla, která nechala minulá vláda, by na rok 2027 dovolila schodek jen 0,9 procenta HDP a na rok 2028 jen 0,5 procenta, což podle ní nejde splnit bez škrtů v investicích a bezpečnosti. Novela proto podle vlády nic neruší, jen pravidla upravuje tak, aby šel sestavit reálný rozpočet. Výjimka pro obranu existovala už dřív a stavby jsou investice do růstu. Rychlé výdaje v bezpečnostní krizi chtěly podle ministryně bezpečnostní instituce a vyplynuly ze cvičení, část připravovala už minulá vláda. Rezervu důchodového pojištění označila za účetní nesmysl, kvůli kterému by si stát musel půjčovat. Motoristé zákon podpořili, ale Petr Macinka přiznal, že příští rozpočet je pro ně problém.",
+    "argumenty": [
+      {
+        "titulek": "Evropská pravidla s prošlou lhůtou",
+        "text": "Směrnice EU se měla převzít do konce roku 2025. Česko přechází na hlídání čistých výdajů ve čtyřletém plánu a posiluje Národní rozpočtovou radu."
+      },
+      {
+        "titulek": "Staré limity nejdou splnit",
+        "text": "Podle ministryně skončil rok 2025 schodkem 290,7 miliardy, ale pravidla po minulé vládě by na rok 2028 dovolila schodek jen asi 45 miliard. Bez úprav by stát nemohl investovat."
+      },
+      {
+        "titulek": "Obrana a stavby jsou investice",
+        "text": "Výjimka pro obranu nad 2 procenta HDP platila už za minulé vlády a nemá skončit v roce 2028, když výdaje na obranu nezmizí. Dálnice, železnice a energetické stavby mají pomoct hospodářskému růstu."
+      },
+      {
+        "titulek": "V krizi rozhodují hodiny",
+        "text": "Bezpečnostní situace se může změnit rychleji, než stihne Sněmovna. Opatření připraví Bezpečnostní rada státu, další podmínky by podle ministryně jen zdržovaly."
+      },
+      {
+        "titulek": "Důchodová rezerva je účetní trik",
+        "text": "Žádný důchodový účet neexistuje. Převádět přebytek na zvláštní účet znamená si na to půjčit, tedy zvýšit dluh. Důchody stát platí vždy."
+      },
+      {
+        "titulek": "Debaty bylo dost",
+        "text": "Podle Taťány Malé (ANO) se o zákonu jednalo hodiny v prvním a druhém čtení, šest hodin ve výboru a další hodiny ve třetím čtení. Opozice podle ní obstruovala."
+      }
+    ],
+    "navrhy": [
+      "výdaje na obranu nad 2 procenta HDP mimo výdajové limity až do roku 2036 (Alena Schillerová)",
+      "v letech 2026 až 2036 zvýšit limity o výdaje na strategické dopravní, vodní a energetické stavby (Alena Schillerová)",
+      "technické úpravy rozpočtu (Patrik Pařil)",
+      "financování nízkouhlíkové energetiky (Marek Novák)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_10_00164",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "místopředsedkyně vlády a ministryně financí",
+        "citace": "Důvodem je zejména to, že transpoziční lhůta uplynula již 31. prosince 2025 a včasné přijetí materiálu má zásadní dopady na bezpečnost České republiky.",
+        "kontext": "Proč chtěla zákon schválit už v prvním čtení."
+      },
+      {
+        "steno_id": "2025_10_00166",
+        "jmeno": "Jana Murová",
+        "strana": "ANO",
+        "funkce": "zpravodajka",
+        "citace": "Benefitem této legislativy je tedy kombinace odpovědnosti a flexibility.",
+        "kontext": "Zpravodajská zpráva v prvním čtení."
+      },
+      {
+        "steno_id": "2025_14_00162",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "místopředsedkyně vlády a ministryně financí",
+        "citace": "A zároveň za sebou nechali taková fiskální pravidla, že kdybychom je měli splnit, nezainvestujeme do ničeho potřebného jedinou korunu.",
+        "kontext": "Ve druhém čtení, kde představila své pozměňovací návrhy s výjimkami pro obranu a stavby."
+      },
+      {
+        "steno_id": "2025_14_00206",
+        "jmeno": "Martin Kolovratník",
+        "strana": "ANO",
+        "citace": "Takže, pánové, i když to můžete možná myslet dobře, tak nezlobte se na mě, ale vaše rady a vaše doporučení se poslouchají velmi těžko a působí velmi prázdně, když jste nám tady zanechali třeba takovéto rozpočtové bomby.",
+        "kontext": "Reagoval na Martina Kupku a Jana Skopečka (ODS), připomněl půjčku na dopravu z let 2023 a 2024."
+      },
+      {
+        "steno_id": "2025_24_02200",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "místopředsedkyně vlády a ministryně financí",
+        "citace": "V bezpečnostní oblasti totiž bohužel zpravidla rozhodují hodiny a stát, který bude mít dokonale napsané předpisy, ale nebude schopen podle nich včas jednat, své občany příliš neochrání.",
+        "kontext": "Proti senátnímu zpřesnění podmínek pro výdaje v bezpečnostní krizi."
+      },
+      {
+        "steno_id": "2025_29_00140",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "místopředsedkyně vlády a ministryně financí",
+        "citace": "Současné nastavení pravidel neumožňuje sestavit odpovědný rozpočet zaměřený na investice a bezpečnost. Naše vláda respektuje pravidla a proto připravila jejich dílčí úpravu tak, aby to bylo reálné.",
+        "kontext": "Odpověď na veto prezidenta."
+      },
+      {
+        "steno_id": "2025_29_00200",
+        "jmeno": "Petr Macinka",
+        "strana": "Motoristé",
+        "funkce": "místopředseda vlády a ministr zahraničních věcí",
+        "citace": "Ale mohu vás ubezpečit, že tento rozpočet na příští rok je pro nás problém, ale nedá se nic dělat",
+        "kontext": "Reagoval na Vojtěcha Munzara (ODS), který Motoristům připomínal jejich program. Další rozpočty chtějí Motoristé podmiňovat strukturálními změnami."
+      },
+      {
+        "steno_id": "2025_29_00246",
+        "jmeno": "Taťána Malá",
+        "strana": "ANO",
+        "funkce": "předsedkyně klubu ANO",
+        "citace": "Jenom je škoda, že jste na ně přišli až po volbách, protože kdybyste je aplikovali za poslední čtyři roky, tak jsme tady dneska nestáli.",
+        "kontext": "Opozici po přehlasování veta, o jejích návrzích."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

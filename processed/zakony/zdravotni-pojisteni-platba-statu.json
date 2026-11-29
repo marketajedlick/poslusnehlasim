@@ -1,0 +1,600 @@
+{
+  "slug": "zdravotni-pojisteni-platba-statu",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 235,
+  "eyebrow": "Sněmovní tisk 235 · vládní návrh",
+  "nazev": "Stát pošle pojišťovnám víc za děti, studenty a důchodce",
+  "nazev_kratky": "Platba státu za pojištěnce",
+  "perex": "Za děti, studenty, důchodce a další státní pojištěnce platí zdravotní pojištění stát. Vláda chtěla platbu na rok 2027 mimořádně zvýšit zhruba o 21 miliard korun, Sněmovna nakonec schválila 13 miliard. Senát zákon schválil, teď je na řadě prezident.",
+  "meta": "Platba státu za státní pojištěnce (tisk 235) krok po kroku: proč se 21 miliard změnilo na 13, hlasování a citace vlády i opozice ze stenozáznamů.",
+  "seo_title": "Platba státu za státní pojištěnce (tisk 235): cesta zákona a hlasování",
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "s26:novela-z-o-pojistnem-na-verejne-zdr-pojisteni",
+    "s34:novela-z-o-pojistnem-na-verejne-zdr-pojisteni"
+  ],
+  "stav": "Sněmovna zákon schválila 4. 11. 2026 se škrtem z 21 na 13 miliard, Senát ho schválil 26. 11. 2026. Teď čeká na podpis prezidenta.",
+  "predkladatel": "vláda, ministr zdravotnictví Adam Vojtěch (ANO)",
+  "zpravodaj": "Jiří Mašek (ANO), ve 2. čtení ho zastoupil Kamal Farhan (ANO)",
+  "garancni_vybor": "výbor pro zdravotnictví",
+  "nazev_oficialni": "Vládní návrh zákona, kterým se mění zákon č. 592/1992 Sb., o pojistném na veřejné zdravotní pojištění, ve znění pozdějších předpisů",
+  "typ_predpisu": "vládní návrh zákona",
+  "meni_predpisy": [
+    "Zákon č. 592/1992 Sb., o pojistném na veřejné zdravotní pojištění"
+  ],
+  "klicova_slova": [
+    "státní pojištěnci",
+    "platba za státní pojištěnce",
+    "vyměřovací základ",
+    "zdravotní pojištění",
+    "zdravotní pojišťovny",
+    "úhradová vyhláška",
+    "valorizace plateb za státní pojištěnce",
+    "pacientské organizace",
+    "sněmovní tisk 235",
+    "Adam Vojtěch",
+    "Boris Šťastný"
+  ],
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Schválené znění: 13 miliard místo 21",
+    "text": "Zákon mění částku, ze které stát počítá pojistné za lidi, za které zdravotní pojištění platí on (vyměřovací základ). Sněmovna ji na rok 2027 schválila nižší, než chtěla vláda. Vláda k tomu slibovala ještě asi 3 miliardy úspor na provozu pojišťoven, ty ale v tomto zákoně nejsou, mají přijít vyhláškou.",
+    "body": [
+      "Za státní pojištěnce platí pojistné stát. Jsou to hlavně děti, studenti, důchodci a nezaměstnaní, podle zpravodaje Jiřího Maška (ANO) zhruba 60 procent lidí.",
+      "Vláda navrhla zvýšit vyměřovací základ pro rok 2027 z 16 206 na 18 362 korun. Měsíční platba za jednoho člověka by stoupla z 2 188 na 2 479 korun, celkem zhruba o 21 miliard ročně.",
+      "Sněmovna schválila pozměňovací návrh Borise Šťastného (Motoristé): vyměřovací základ bude 17 540 korun a stát pošle pojišťovnám zhruba 13 miliard navíc.",
+      "Automatické zvyšování platby (valorizace) se na rok 2028 pozastaví a platba zůstane stejná. Od roku 2029 se má automat znovu rozběhnout.",
+      "Zdravotní pojišťovny budou moct dát pacientským organizacím víc peněz ze svého fondu obecně prospěšných činností. Limit 5 procent se ruší.",
+      "Vláda navrhla účinnost od 1. ledna 2027."
+    ],
+    "zmeny": "Oproti vládnímu návrhu prošly dvě změny. Návrh Borise Šťastného (Motoristé) snížil navýšení z 21 na 13 miliard. Podle něj a ministra Vojtěcha pojišťovny podle srpnové predikce vyberou víc pojistného a přibylo státních pojištěnců, takže celkový objem pro zdravotnictví (605 miliard v úhradové vyhlášce) se nemění. Z návrhu Michaely Šebelové (STAN) a dalších prošlo zrušení pětiprocentního limitu pro pacientské organizace. Zmocnění ministerstva vydat k jejich financování vyhlášku neprošlo."
+  },
+  "faze": [
+    {
+      "id": "predehra",
+      "nazev": "Než se o zákonu začalo jednat",
+      "kratce": "Předehra",
+      "stav": "hotovo",
+      "datum": "březen 2026",
+      "sbalit": true,
+      "sbalit_label": "Co se dělo předtím",
+      "text": "Pojišťovny už letos dostaly mimořádnou pomoc jiným zákonem. V debatě o tisku 235 se k ní poslanci pořád vraceli.",
+      "kroky": [
+        {
+          "datum": "25. 3. 2026",
+          "text": "Sněmovna schválila jednorázový přesun téměř 8 miliard z rezerv Všeobecné zdravotní pojišťovny ostatním pojišťovnám (tisk 70). Ministr Vojtěch tím chtěl stabilizovat systém pro letošek.",
+          "steno_id": "2025_13_00341",
+          "schuze": 13,
+          "hlasovani": {
+            "cislo": 86,
+            "co": "Zákon o přerozdělení rezerv VZP jako celek (tisk 70)."
+          },
+          "vydani": {
+            "schuze": 13,
+            "datum_unl": "25.03.2026",
+            "slug": "novela-z-o-pojistnem-na-verejne-zdravotni-pojist",
+            "label": "Psali jsme →"
+          }
+        }
+      ]
+    },
+    {
+      "id": "navrh",
+      "nazev": "Vláda poslala návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "23. 6. 2026",
+      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně novelu zákona o pojistném na veřejné zdravotní pojištění. Předkládá ministr zdravotnictví Adam Vojtěch (ANO). Sněmovna ji vede jako tisk 235. Organizační výbor doporučil, aby ji Sněmovna schválila zrychleně, rovnou v prvním čtení (podle § 90 odst. 2 jednacího řádu)."
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "8. 7. 2026",
+      "schuze": 26,
+      "text": "Vláda chtěla zákon schválit hned v prvním čtení, bez výboru a bez pozměňovacích návrhů. Všech pět opozičních klubů to vetovalo, a tak zákon šel normální cestou do výboru. O zamítnutí nikdo nenavrhl hlasovat.",
+      "vysledek": "Prošlo do výboru pro zdravotnictví (134 pro, nikdo proti). Rozpočtový výbor zákon nedostal.",
+      "kroky": [
+        {
+          "datum": "8. 7.",
+          "cas": "",
+          "text": "Ministr Adam Vojtěch (ANO) návrh uvedl. Vyměřovací základ se má zvýšit z 16 206 na 18 362 korun, stát tím od 1. 1. 2027 zaplatí asi o 21 miliard víc. Systém podle něj doplácí na to, že minulá vláda v roce 2022 základ snížila. Požádal o schválení už v prvním čtení.",
+          "steno_id": "2025_26_00007"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Michaela Šebelová (STAN) hned v úvodu rozpravy ohlásila veto jménem STAN, ODS, Pirátů, KDU-ČSL a TOP 09. O takové částce se podle ní musí jednat ve výboru. Návrh označila za nesystémové nalití peněz na dluh.",
+          "steno_id": "2025_26_00011",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Za Piráty Eva Šrámková řekla, že zákon je jen symptomatická léčba, paralen bez antibiotik. Piráti podle ní nevetují peníze, ale schvalování přes koleno.",
+          "steno_id": "2025_26_00041"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Boris Šťastný (Motoristé) přiznal, že radost z toho nemá nikdo. Nesystémové zalepování děr podle něj musí jednou skončit, potřeba jsou strukturální změny.",
+          "steno_id": "2025_26_00069"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Václav Pláteník (KDU-ČSL) z opozice řekl, že návrh podpoří. Ministrovi podle svých slov věří.",
+          "steno_id": "2025_26_00079"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Vojtěch v závěru slíbil, že jde o poslední takto mimořádné navýšení. Nový zákon o rozpočtové odpovědnosti už podle něj nedovolí deficitní úhradové vyhlášky.",
+          "steno_id": "2025_26_00085"
+        },
+        {
+          "datum": "",
+          "cas": "17:32",
+          "text": "Zákon dostal výbor pro zdravotnictví.",
+          "steno_id": "2025_26_00088",
+          "hlasovani": {
+            "cislo": 3,
+            "co": "Přikázat návrh výboru pro zdravotnictví."
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "17:33",
+          "text": "Vojtěch Munzar (ODS) chtěl zákon poslat i rozpočtovému výboru, protože 21 miliard není banální částka. Neprošlo.",
+          "steno_id": "2025_26_00090",
+          "hlasovani": {
+            "cislo": 4,
+            "co": "Přikázat návrh i rozpočtovému výboru.",
+            "kdo_navrhl": "Vojtěch Munzar (ODS)"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 26,
+          "datum_unl": "08.07.2026",
+          "slug": "novela-z-o-pojistnem-na-verejne-zdr-pojisteni",
+          "label": "Paralen za 21 miliard (8. 7.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbor pro zdravotnictví",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "8. 7. až 2. 9. 2026",
+      "text": "Výbor zákon projednal na začátku září a doporučil ho schválit tak, jak ho poslala vláda, tedy s 21 miliardami.",
+      "kroky": [
+        {
+          "datum": "2. 9. 2026",
+          "text": "Výbor pro zdravotnictví (10. schůze, usnesení 50) doporučil zákon schválit beze změn. Podle Evy Šrámkové (Piráti) už tehdy upozorňovala Michaela Šebelová (STAN), že návrh státního rozpočtu počítá jen s 18 miliardami.",
+          "steno_id": "2025_31_00508"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "23. 9. 2026",
+      "schuze": 31,
+      "text": "Ministr Vojtěch dál hájil 21 miliard, jeho kolega z vlády Boris Šťastný ale přišel s návrhem na 13. Ve druhém čtení se jen podávají pozměňovací návrhy, hlasovalo se o nich až ve třetím čtení.",
+      "vysledek": "Podány dva pozměňovací návrhy: snížení na 13 miliard (Boris Šťastný) a peníze pro pacientské organizace (Michaela Šebelová a další).",
+      "kroky": [
+        {
+          "datum": "23. 9.",
+          "cas": "",
+          "text": "Vojtěch zopakoval, že systém potřebuje zhruba 21 miliard. Dodal, že čeká návrh s nižší částkou.",
+          "steno_id": "2025_31_00506"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Zastupující zpravodaj Kamal Farhan (ANO) shrnul, že po výboru přibyl návrh Borise Šťastného: vyměřovací základ 17 540 korun místo 18 362.",
+          "steno_id": "2025_31_00508"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Eva Šrámková (Piráti) vypočítala, jak se částka měnila: 21, 18, 15 a teď 13 miliard. O snížení o 8 miliard výbor nikdy nejednal.",
+          "steno_id": "2025_31_00518"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Šťastný svůj návrh vysvětlil srpnovou predikcí ministerstva financí. Pojišťovny podle ní vyberou víc pojistného, celkem 605 miliard pro zdravotnictví zůstává a stát si nemusí půjčit 8 miliard navíc.",
+          "steno_id": "2025_31_00524",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Šebelová ohlásila, že Starostové Šťastného návrh podpoří. Ušetřených 8 miliard by ale podle ní měly snížit schodek rozpočtu.",
+          "steno_id": "2025_31_00528"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "V podrobné rozpravě se Šťastný přihlásil ke svému návrhu (sněmovní dokument 1796) a Šebelová k návrhu pro pacientské organizace (dokument 1813), který podala s Tomem Philippem (KDU-ČSL), Pavlou Pivoňka Vaňkovou a Barborou Urbanovou (obě STAN).",
+          "steno_id": "2025_31_00538"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "4. 11. 2026",
+      "schuze": 34,
+      "text": "Na třetí čtení se čekalo měsíc a půl. Úhradovou vyhlášku s 13 miliardami ministr mezitím vydal, takže Sněmovna schvalovala peníze, se kterými už pojišťovny počítaly.",
+      "vysledek": "Prošlo. Sněmovna schválila snížení na 13 miliard a zákon jako celek (90 pro, 18 proti).",
+      "kroky": [
+        {
+          "datum": "14. 10. 2026",
+          "text": "Výbor pro zdravotnictví (11. schůze, usnesení 58) doporučil Šťastného návrh a návrh pro pacientské organizace nedoporučil.",
+          "steno_id": "2025_34_02823"
+        },
+        {
+          "datum": "20. 10. 2026",
+          "text": "Sněmovna zařadila zákon jako druhý bod na pátek 23. 10. Ten den ale koalice ráno předřadila zrušení poplatků za ČT a ČRo, jednalo se o něm až do sobotního rána a na zdravotnictví nedošlo.",
+          "steno_id": "2025_34_01044",
+          "hlasovani": {
+            "cislo": 206,
+            "co": "Tisk 235 jako druhý bod v pátek 23. 10."
+          }
+        },
+        {
+          "datum": "3. 11. 2026",
+          "text": "Tom Philipp (KDU-ČSL) navrhl dát zákon jako první bod na středu 4. 11. Nejistotu pojišťoven nazval hanbou koalice. Prošlo.",
+          "steno_id": "2025_34_02714",
+          "hlasovani": {
+            "cislo": 369,
+            "co": "Tisk 235 jako první bod ve středu 4. 11.",
+            "kdo_navrhl": "Tom Philipp (KDU-ČSL)"
+          }
+        },
+        {
+          "datum": "4. 11.",
+          "cas": "",
+          "text": "Ministr Vojtěch se postavil za snížení na 13 miliard. Podle zpřesněné predikce se vybere víc pojistného a přibude státních pojištěnců, hospodaření pojišťoven tak zůstane vyrovnané.",
+          "steno_id": "2025_34_02821",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Šťastný řekl, že nejde o šetření na zdravotnictví. Osm miliard zůstalo ve státním rozpočtu, například na investice ministerstva zdravotnictví.",
+          "steno_id": "2025_34_02827"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Vlastimil Válek (TOP 09) spočítal, že skutečné navýšení je jen asi 10,6 miliardy, protože zákon zároveň zastavuje valorizaci, která by přinesla zhruba 3 miliardy.",
+          "steno_id": "2025_34_02829"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Eva Šrámková (Piráti) upozornila, že pojišťovnám na celý příští rok zbude rezerva 100 milionů. Podle náměstka VZP je to zhruba hodina provozu celého systému.",
+          "steno_id": "2025_34_02835"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Vojtěch v závěru řekl, že valorizace se neruší, jen se na rok 2028 pozastaví. Zrušení pětiprocentního limitu pro pacientské organizace podpořil, vyhlášku ne.",
+          "steno_id": "2025_34_02849"
+        },
+        {
+          "datum": "",
+          "cas": "13:41",
+          "text": "Prošlo snížení platby z 21 na 13 miliard.",
+          "steno_id": "2025_34_02854",
+          "hlasovani": {
+            "cislo": 399,
+            "co": "Pozměňovací návrh A: vyměřovací základ 17 540 korun, zhruba 13 miliard místo 21.",
+            "kdo_navrhl": "Boris Šťastný (Motoristé)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 398,
+              "co": "Postup hlasování: návrh B rozdělit na dvě části (po dohodě se Šebelovou ho přednesl zpravodaj Mašek)."
+            }
+          ],
+          "skupina_label": "Předtím"
+        },
+        {
+          "datum": "",
+          "cas": "13:42",
+          "text": "Pacientské organizace: zrušení limitu 5 procent prošlo bez jediného hlasu proti, zmocnění ministerstva vydat vyhlášku neprošlo.",
+          "steno_id": "2025_34_02856",
+          "hlasovani": {
+            "cislo": 400,
+            "co": "Pozměňovací návrh B1: zrušit limit 5 procent pro pacientské organizace.",
+            "kdo_navrhl": "Michaela Šebelová (STAN) a další"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 401,
+              "co": "Pozměňovací návrh B2: ministerstvo stanoví financování pacientských organizací vyhláškou.",
+              "kdo_navrhl": "Michaela Šebelová (STAN) a další"
+            }
+          ],
+          "skupina_label": "Druhá část návrhu"
+        },
+        {
+          "datum": "",
+          "cas": "13:44",
+          "text": "Zákon jako celek prošel.",
+          "steno_id": "2025_34_02860",
+          "hlasovani": {
+            "cislo": 402,
+            "co": "Zákon jako celek ve znění schválených pozměňovacích návrhů."
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 34,
+          "datum_unl": "04.11.2026",
+          "slug": "novela-z-o-pojistnem-na-verejne-zdr-pojisteni",
+          "label": "Rezerva na jednu hodinu (4. 11.)"
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "12. až 26. 11. 2026",
+      "text": "Senát zákon dostal 12. 11. 2026 a 26. 11. 2026 ho schválil (usnesení 43) ve znění, které poslala Sněmovna.",
+      "vysledek": "Schválil.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "probiha",
+      "text": "Prezident má na podpis 15 dní od chvíle, kdy mu je zákon postoupen. Zákon podepíše, nebo ho vrátí. Veto může Sněmovna přehlasovat 101 hlasy.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "ceka",
+      "text": "Zákon začne platit vyhlášením ve Sbírce zákonů. Vláda navrhla účinnost od 1. ledna 2027, aby s penězi mohly pojišťovny počítat už v plánech na příští rok."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Opozice nezpochybňovala, že pojišťovny peníze potřebují. Vadilo jí, že vláda jen dolévá peníze na dluh bez reformy a zároveň na rok 2028 vypíná automatickou valorizaci, kterou do zákona dala minulá vláda. V prvním čtení všech pět opozičních klubů zablokovalo schválení bez výboru. Kritizovala i to, jak se částka měnila (24, 21, 18, 15 a nakonec 13 miliard) a že ministr vydal úhradovou vyhlášku dřív, než Sněmovna zákon schválila. Starostové Šťastného škrt podpořili, protože čím méně peněz se jednorázově nalije, tím lépe. Václav Pláteník (KDU-ČSL) opakovaně řekl, že zákon podpoří, byť nerad.",
+    "argumenty": [
+      {
+        "titulek": "Paralen bez antibiotik",
+        "text": "Peníze podle opozice srazí horečku, ale neléčí příčinu. Změny dohadovacího řízení, lůžek nebo digitalizace jsou zatím jen v přípravě, bez paragrafu a bez termínu."
+      },
+      {
+        "titulek": "Na dluh",
+        "text": "Stát podle Michaely Šebelové (STAN) ty peníze nemá a bude si je muset půjčit. Šebelová chtěla, aby ušetřených 8 miliard snížilo schodek rozpočtu."
+      },
+      {
+        "titulek": "Konec předvídatelnosti",
+        "text": "Zákon na rok 2028 vypíná automatickou valorizaci, takže se o penězích pro zdravotnictví zase rozhoduje politicky. Vlastimil Válek (TOP 09) spočítal, že kvůli tomu je skutečné navýšení jen asi 10,6 miliardy."
+      },
+      {
+        "titulek": "Číselná diskotéka",
+        "text": "Vláda mluvila o 24 miliardách, v zákoně bylo 21, v rozpočtu 18, v návrhu vyhlášky 15 a nakonec prošlo 13. O snížení o 8 miliard výbor pro zdravotnictví nikdy nejednal."
+      },
+      {
+        "titulek": "Rezerva na hodinu",
+        "text": "Úhradová vyhláška počítá s příjmy 605 a výdaji 604,9 miliardy. Rezerva 100 milionů je podle náměstka VZP zhruba hodina provozu. Podle Evy Šrámkové (Piráti) to nejvíc pocítí regionální nemocnice a mobilní hospice."
+      },
+      {
+        "titulek": "Vyhláška dřív než zákon",
+        "text": "Ministr peníze rozdělil úhradovou vyhláškou dřív, než je Sněmovna schválila. Václav Pláteník (KDU-ČSL) to nazval cimrmanovským rozdáváním peněz, které ještě nemáme."
+      }
+    ],
+    "navrhy": [
+      "neschvalovat zákon zrychleně už v prvním čtení, ale poslat ho do výboru (veto všech pěti opozičních klubů, ohlásila Michaela Šebelová); prošlo, zákon šel do výboru",
+      "přikázat zákon i rozpočtovému výboru (Vojtěch Munzar); neprošlo",
+      "zrušit pětiprocentní limit na peníze pro pacientské organizace z fondů pojišťoven (Michaela Šebelová, Tom Philipp, Pavla Pivoňka Vaňková, Barbora Urbanová); prošlo",
+      "zmocnit ministerstvo zdravotnictví, aby financování pacientských organizací upravilo vyhláškou (titíž); neprošlo",
+      "zařadit zákon jako první bod na 4. 11. (Tom Philipp); prošlo"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_26_00011",
+        "jmeno": "Michaela Šebelová",
+        "strana": "STAN",
+        "funkce": "předsedkyně klubu STAN",
+        "citace": "Tímto návrhem si pan ministr pouze kupuje čas. Kupuje si čas, odkládá ten problém a prohlubuje problém.",
+        "kontext": "V prvním čtení, krátce poté, co jménem celé opozice vetovala schválení bez výboru."
+      },
+      {
+        "steno_id": "2025_26_00041",
+        "jmeno": "Eva Šrámková",
+        "strana": "Piráti",
+        "funkce": "lékařka",
+        "citace": "Když za mnou přijde pacient s horečkou, paralen mu samozřejmě dám. Uleví se mu, teplota klesne. Jenže pokud mu zároveň nenasadím antibiotika na zápal plic, který tu horečku způsobuje, do rána má horečku zpátky.",
+        "kontext": "Stanovisko klubu Pirátů v prvním čtení. Navýšení bez reformy přirovnala k paralenu za 21 miliard."
+      },
+      {
+        "steno_id": "2025_26_00075",
+        "jmeno": "Štěpán Slovák",
+        "strana": "ODS",
+        "citace": "A řeknu to jednoduše: do toho děravého hrnce českého zdravotnictví lejeme další vodu a doufáme, že ten hrnec nepoteče.",
+        "kontext": "Úvod projevu v prvním čtení."
+      },
+      {
+        "steno_id": "2025_26_00047",
+        "jmeno": "Zdeněk Hřib",
+        "strana": "Piráti",
+        "citace": "To, co my si kupujeme teďka, je odklad kolapsu toho systému, který je způsobený tím, že tam ty reformy provedeny nebyly.",
+        "kontext": "Reagoval na Milana Brázdila (ANO), podle kterého stát za své pojištěnce platí málo."
+      },
+      {
+        "steno_id": "2025_31_00526",
+        "jmeno": "Tom Philipp",
+        "strana": "KDU-ČSL",
+        "citace": "No, tak jestli tam mělo být 21 a bude tam 13, tak prostě tam ty peníze nejsou.",
+        "kontext": "Ve druhém čtení odpovídal Borisi Šťastnému, podle kterého škrt zdravotnictví žádné peníze nebere."
+      },
+      {
+        "steno_id": "2025_34_02835",
+        "jmeno": "Eva Šrámková",
+        "strana": "Piráti",
+        "citace": "Příjmy 605 miliard, výdaje 604,9, rezerva 100 milionů. Náměstek VZP minulý týden v rozhlase řekl, že je to zhruba hodina provozu celého systému.",
+        "kontext": "Ve třetím čtení o úhradové vyhlášce na rok 2027, která už počítá s 13 miliardami."
+      },
+      {
+        "steno_id": "2025_34_02829",
+        "jmeno": "Vlastimil Válek",
+        "strana": "TOP 09",
+        "funkce": "bývalý ministr zdravotnictví",
+        "citace": "Ale ani 13 miliard není pravda, ani 13 miliard není pravda, protože s navýšení o 13 miliard současně rušíme valorizační vzorec, který by, pokud by platil, přinesl zhruba 3 miliardy.",
+        "kontext": "Ve třetím čtení. Valorizační automat zavedla vláda, ve které byl ministrem."
+      },
+      {
+        "steno_id": "2025_34_02845",
+        "jmeno": "Václav Pláteník",
+        "strana": "KDU-ČSL",
+        "citace": "Dostali jsme se do situace, kdy my vlastně schvalujeme dneska peníze, které už nemáme. Pan ministr už je rozdal nebo alokoval v úhradové vyhlášce, tak je to takové cimrmanovské rozdávat peníze, i když je nemáme",
+        "kontext": "Ve stejném projevu zopakoval, že zákon podpoří, byť nerad."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministr zdravotnictví Adam Vojtěch (ANO) tvrdí, že pojišťovny dovedla do deficitu minulá vláda. V roce 2022 snížila vyměřovací základ za státní pojištěnce a systém tím do roku 2026 přišel podle modelu ministerstva o 35,9 miliardy. Mimořádné navýšení má zajistit, aby pojišťovny v roce 2027 poprvé po letech hospodařily vyrovnaně, s 605 miliardami na příjmech i výdajích. Škrt z 21 na 13 miliard podle koalice zdravotnictví nic nebere, protože pojišťovny podle srpnové predikce vyberou víc pojistného. Vojtěch slibuje, že jde o poslední takto mimořádné navýšení a že reformy (elektronizace, novela zákona o veřejném zdravotním pojištění, víc kompetencí pro nelékaře) do Sněmovny brzy dorazí.",
+    "argumenty": [
+      {
+        "titulek": "Díra po roce 2022",
+        "text": "Minulá vláda v roce 2022 snížila vyměřovací základ za státní pojištěnce ze 14 570 na 11 014 korun. Podle ministerstva tím systému do roku 2026 chybí skoro 36 miliard a pojišťovny vyčerpaly rezervy."
+      },
+      {
+        "titulek": "Bez peněz by pojišťovny nesestavily plány",
+        "text": "Bez navýšení by pojišťovny podle Vojtěcha nesestavily plány na rok 2027 a hrozilo by, že nezaplatí nemocnicím a lékařům včas."
+      },
+      {
+        "titulek": "Stát platí málo",
+        "text": "Státní pojištěnci jsou podle zpravodaje Jiřího Maška (ANO) asi 60 procent lidí a spotřebují 80 procent nákladů na péči. Podíl plateb státu přitom klesl z 31 procent v roce 2022 na 28,4 procenta v roce 2026."
+      },
+      {
+        "titulek": "Škrt neubírá péči",
+        "text": "Podle Borise Šťastného (Motoristé) pojišťovny vyberou víc pojistného, takže stát může poslat méně. Celkových 605 miliard zůstává a 8 miliard zůstalo ve státním rozpočtu, třeba na investice do zdravotnické infrastruktury."
+      },
+      {
+        "titulek": "Valorizace se jen pozastaví",
+        "text": "Na rok 2028 se automatické zvyšování zmrazí, aby byl systém tlačen k úsporám. Od roku 2029 se má podle Vojtěcha obnovit."
+      },
+      {
+        "titulek": "Další díry už nebudou",
+        "text": "Nový zákon o rozpočtové odpovědnosti podle Vojtěcha zakazuje deficitní úhradové vyhlášky. Ministerstvo zároveň chystá povinné e-žádanky, změnu dohodovacího řízení a víc kompetencí pro nelékaře."
+      }
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_26_00007",
+        "jmeno": "Adam Vojtěch",
+        "strana": "ANO",
+        "funkce": "ministr zdravotnictví",
+        "citace": "Pokud by nedošlo k umělému snížení toho vyměřovacího základu v roce 2022, získal by systém veřejného zdravotního pojištění podle modelu za období od roku 2022 do roku 2026 o 35,9 miliardy korun navíc.",
+        "kontext": "V úvodním slovu v prvním čtení vysvětloval, proč je potřeba mimořádné navýšení."
+      },
+      {
+        "steno_id": "2025_26_00007",
+        "jmeno": "Adam Vojtěch",
+        "strana": "ANO",
+        "funkce": "ministr zdravotnictví",
+        "citace": "Pokud by k tomu nedošlo, nebudou zdravotní pojišťovny schopny sestavit zdravotně pojistné plány pro rok 2027.",
+        "kontext": "Žádal Sněmovnu, aby zákon schválila včas, s účinností nejpozději od 1. 1. 2027."
+      },
+      {
+        "steno_id": "2025_26_00009",
+        "jmeno": "Jiří Mašek",
+        "strana": "ANO",
+        "funkce": "zpravodaj, předseda výboru pro zdravotnictví",
+        "citace": "Přitom 60 procent našich občanů, což jsou státní pojištěnci, konzumují 80 procent nákladů na zdravotní péči. Takže, tam se rozevírají nůžky.",
+        "kontext": "O tom, že podíl plateb státu na nákladech zdravotnictví léta klesá."
+      },
+      {
+        "steno_id": "2025_26_00033",
+        "jmeno": "Kamal Farhan",
+        "strana": "ANO",
+        "citace": "Je zřejmé, že pro zabránění finančnímu kolapsu systému veřejného zdravotního pojištění a zpožďování plateb pojišťoven bude nutné v roce 2026 provést mimořádné navýšení platby za státní pojištěnce, které systém finančně stabilizuje.",
+        "kontext": "Četl z úhradové vyhlášky na rok 2026, kterou připravoval bývalý ministr Vlastimil Válek (TOP 09)."
+      },
+      {
+        "steno_id": "2025_26_00069",
+        "jmeno": "Boris Šťastný",
+        "strana": "Motoristé",
+        "funkce": "ministr pro sport, prevenci a zdraví",
+        "citace": "Nemám radost z toho, že tady hlasujeme pro změny systému, toho vzorce, toho automatu, který se týká platby za státní pojištěnce. Já si myslím, že z toho nemá radost vlastně nikdo.",
+        "kontext": "V prvním čtení mluvil jako předseda klubu Motoristů."
+      },
+      {
+        "steno_id": "2025_34_02827",
+        "jmeno": "Boris Šťastný",
+        "strana": "Motoristé",
+        "funkce": "ministr pro sport, prevenci a zdraví",
+        "citace": "To znamená, pojišťovny zjednodušeně řečeno vyberou více peněz, a proto stát prostřednictvím platby za státní pojištěnce může poslat peněz naopak méně. To znamená, není to šetření, je to systém přerozdělení těch peněz.",
+        "kontext": "Ve třetím čtení vysvětloval svůj návrh na snížení z 21 na 13 miliard."
+      },
+      {
+        "steno_id": "2025_26_00085",
+        "jmeno": "Adam Vojtěch",
+        "strana": "ANO",
+        "funkce": "ministr zdravotnictví",
+        "citace": "Takže to mohu garantovat, že takto to bude a určitě ta valorizace právě za státní pojištěnce, tak jak ji dnes navrhuji, je poslední takto mimořádná pro ty následující roky.",
+        "kontext": "Závěrečné slovo v prvním čtení, po námitkách, že vláda přijde za rok znovu."
+      },
+      {
+        "steno_id": "2025_34_02849",
+        "jmeno": "Adam Vojtěch",
+        "strana": "ANO",
+        "funkce": "ministr zdravotnictví",
+        "citace": "On se pouze pozastavuje na rok 2028, ale pro rok 2029 se opět obnoví.",
+        "kontext": "Odmítal výtku opozice, že zákon ruší automatickou valorizaci."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

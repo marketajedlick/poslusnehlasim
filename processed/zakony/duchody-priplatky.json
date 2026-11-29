@@ -1,0 +1,486 @@
+{
+  "slug": "duchody-priplatky",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 270,
+  "eyebrow": "Sněmovní tisk 270 · vládní návrh",
+  "nazev": "Příplatky k důchodu podle věku a víc peněz za práci v důchodu",
+  "nazev_kratky": "Příplatky k důchodu",
+  "perex": "Vláda chce, aby se důchod sám zvýšil v 80, 85, 90 a 95 letech o 500 korun a ve 100 letech o tisícovku. Kdo pracuje i v důchodu, má si za každý rok práce přilepšit o 1,5 procenta. Výbor k tomu přidal jednorázové 2 000 korun pro důchodce v roce 2027.",
+  "meta": "Novela zákona o důchodovém pojištění (tisk 270) krok po kroku: věkové příplatky, práce v důchodu, 2 000 Kč navíc, hlasování a citace ze Sněmovny.",
+  "seo_title": "Příplatky k důchodu podle věku (tisk 270): cesta zákona a hlasování",
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "s31:novela-z-o-duchodovem-pojisteni",
+    "s34:novela-z-o-duchodovem-pojisteni"
+  ],
+  "stav": "Prošel druhým čtením 4. 11. 2026. Garanční výbor uzavřel projednávání 12. 11. a zákon teď čeká na třetí čtení, kde se rozhodne i o 2 000 korunách navíc.",
+  "predkladatel": "vláda, ministr práce a sociálních věcí Aleš Juchelka (ANO)",
+  "zpravodaj": "Pavla Pivoňka Vaňková (STAN), ve druhém čtení ji 4. 11. 2026 vystřídala Eliška Olšáková (STAN)",
+  "garancni_vybor": "výbor pro sociální politiku",
+  "nazev_oficialni": "Vládní návrh zákona, kterým se mění zákon č. 155/1995 Sb., o důchodovém pojištění, ve znění pozdějších předpisů, a další související zákony",
+  "typ_predpisu": "vládní návrh zákona",
+  "meni_predpisy": [
+    "Zákon č. 155/1995 Sb., o důchodovém pojištění",
+    "další související zákony"
+  ],
+  "klicova_slova": [
+    "věková valorizace",
+    "příplatek k důchodu",
+    "důchod 80 let",
+    "pracující důchodci",
+    "jednorázový příspěvek 2 000 Kč",
+    "zákon o důchodovém pojištění",
+    "sněmovní tisk 270",
+    "Aleš Juchelka"
+  ],
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Vládní návrh a dva tisíce od výboru",
+    "text": "Návrh má dvě hlavní části: příplatky podle věku a vyšší důchod pro ty, kdo pracují i v penzi. Výbor pro sociální politiku k tomu doporučil jednorázový příspěvek. Definitivně se o všem hlasuje až ve třetím čtení.",
+    "body": [
+      "Starobní důchod se sám zvýší v 80 letech o 500 korun, v 85, 90 a 95 letech vždy o dalších 500 korun a ve 100 letech o 1 000 korun. Zvýšení platí od měsíce, kdy člověk věku dosáhne.",
+      "Dnes zákon zvyšuje důchod v 85 letech o 1 000 korun a ve 100 letech o dalších 2 000 korun (připomněla Pavla Pivoňka Vaňková, STAN).",
+      "Kdo pobírá starobní důchod a dál pracuje, tomu se procentní výměra důchodu zvýší o 1,5 procenta za každý rok práce, při kratší práci poměrně. Sleva 6,5 procenta na sociálním pojistném pro pracující důchodce zůstává.",
+      "Zaměstnancům se důchod zvýší automaticky, živnostníci (OSVČ) si o zvýšení musí požádat. První takové zvýšení má přijít od 1. 1. 2028.",
+      "Důchody do ciziny půjde vyplácet i v cizí měně, náklady na směnu ponese příjemce. Podle vlády jde jen o uzákonění dnešní praxe.",
+      "Podle důvodové zprávy, jak ji shrnula zpravodajka, stojí balík v roce 2027 asi 2,6 miliardy korun navíc na důchodech a přinese asi 300 milionů na pojistném. Do roku 2060 mají roční výdaje navíc vystoupat těsně pod 60 miliard."
+    ],
+    "zmeny": "Výbor pro sociální politiku 14. 10. 2026 přijal jediný z osmi pozměňovacích návrhů: ministr Juchelka chce v roce 2027 vyplatit jednorázově 2 000 korun každému, kdo pobírá důchod přiznaný před 1. 1. 2027. Peníze přijdou samy, bez žádosti. Podle Elišky Olšákové (STAN) to stojí 5,9 miliardy. Ve druhém čtení přibyly další návrhy z koalice i opozice. Rozhodne se o nich ve třetím čtení."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Vláda poslala návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "27. 7. 2026",
+      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně novelu zákona o důchodovém pojištění. Předkládá ministr práce a sociálních věcí Aleš Juchelka (ANO). Předseda Sněmovny ji 30. 7. zařadil k prvnímu čtení a navrhl ji přikázat výboru pro sociální politiku."
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "11. 9. a 24. 9. 2026",
+      "schuze": 31,
+      "text": "Začalo 11. září v pátek těsně před koncem schůze a hned se přerušilo, protože koalice schůzi ukončila. Rozprava pokračovala až 24. září na další schůzi. Opozice se přela hlavně o to, jestli dávat peníze plošně podle věku, nebo do péče o seniory.",
+      "vysledek": "Prošlo. Zamítnutí neprošlo (33 pro, 69 proti), zákon jde do výboru pro sociální politiku se zkrácenou lhůtou 30 dní.",
+      "kroky": [
+        {
+          "datum": "11. 9.",
+          "cas": "",
+          "text": "Návrh uvedla místo ministra Juchelky ministryně financí Alena Schillerová (ANO). Zpravodajka Pavla Pivoňka Vaňková (STAN) shrnula dopady na rozpočet: 2,6 miliardy navíc v roce 2027, v roce 2060 téměř 60 miliard ročně.",
+          "steno_id": "2025_29_00445",
+          "schuze": 29
+        },
+        {
+          "datum": "",
+          "cas": "14:00",
+          "text": "Hned po zpravodajce navrhla Taťána Malá (ANO) vyřadit všechny neprojednané body. Prošlo, schůze skončila ve 14.01 a první čtení zůstalo rozjednané.",
+          "steno_id": "2025_29_00450",
+          "schuze": 29,
+          "hlasovani": {
+            "cislo": 115,
+            "co": "Vyřadit zbývající body 29. schůze (tím se jednání o tisku 270 přerušilo).",
+            "kdo_navrhl": "Taťána Malá (ANO)",
+            "navrhla": true
+          }
+        },
+        {
+          "datum": "24. 9.",
+          "cas": "",
+          "text": "Rozprava pokračovala na 31. schůzi. Za STAN, Piráty, TOP 09, ODS i KDU-ČSL zaznělo totéž: věk o potřebách člověka nic neříká a peníze by víc pomohly v pečovatelských a odlehčovacích službách. Zdeňka Blišťanová (TOP 09) navrhla zákon zamítnout, Jiří Havránek (ODS) se přidal.",
+          "steno_id": "2025_31_00648"
+        },
+        {
+          "datum": "",
+          "cas": "po 14:00",
+          "text": "Ministr Juchelka (ANO) navrhl zkrátit lhůtu pro výbor na 30 dní, aby zákon platil od 1. ledna 2027. Schillerová to 11. 9. jen ohlásila, schůze skončila dřív. Na kritiku odpověděl, že je potřeba obojí: vyšší důchody i víc lůžek. Ohlásil také, že do druhého čtení přinese 2 000 korun pro důchodce.",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/s031143.htm",
+              "label": "stenozáznam"
+            },
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/s031144.htm",
+              "label": "pokračování"
+            }
+          ]
+        },
+        {
+          "datum": "",
+          "cas": "14:21",
+          "text": "Návrh na zamítnutí neprošel, a tím zákon prvním čtením prošel.",
+          "hlasovani": {
+            "cislo": 37,
+            "co": "Zamítnout návrh v prvním čtení.",
+            "kdo_navrhl": "Zdeňka Blišťanová (TOP 09), přidal se Jiří Havránek (ODS)",
+            "navrhla": true
+          },
+          "dulezite": true,
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/s031145.htm",
+              "label": "stenozáznam"
+            }
+          ]
+        },
+        {
+          "datum": "",
+          "cas": "14:22",
+          "text": "Zákon dostal výbor pro sociální politiku. Nikdo nebyl proti.",
+          "hlasovani": {
+            "cislo": 38,
+            "co": "Přikázat návrh výboru pro sociální politiku."
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "14:23",
+          "text": "Lhůta pro výbor se zkrátila z 60 na 30 dní.",
+          "hlasovani": {
+            "cislo": 39,
+            "co": "Zkrátit lhůtu pro projednání ve výboru na 30 dní.",
+            "kdo_navrhl": "Aleš Juchelka (ANO)"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 31,
+          "datum_unl": "24.09.2026",
+          "slug": "novela-z-o-duchodovem-pojisteni",
+          "label": "Důchod podle narozenin (24. 9.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbor pro sociální politiku",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "24. 9. až 14. 10. 2026, lhůta 30 dní",
+      "text": "Výbor projednal zákon 14. října na své 12. schůzi. Z osmi pozměňovacích návrhů přijal jediný, ministrův jednorázový příspěvek 2 000 korun pro důchodce. Doporučil zákon schválit (usnesení č. 50, tisk 270/1).",
+      "kroky": [
+        {
+          "datum": "14. 10. 2026",
+          "text": "Koaliční poslanci ve výboru odhlasovali Juchelkův návrh: v roce 2027 dostane jednorázově 2 000 korun každý, kdo pobírá důchod přiznaný před 1. lednem 2027. Zpravodajka Pivoňka Vaňková (STAN) ho označila za příspěvek bez koncepce a bez ohledu na potřebnost.",
+          "steno_id": "2025_34_02935"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "4. 11. 2026",
+      "schuze": 34,
+      "text": "Debata se točila hlavně kolem dvou tisícovek. Poslanci STAN kraj po kraji vypočítávali, kolik míst v domovech pro seniory by se za ty peníze dalo postavit. Koalice i opozice načetly další pozměňovací návrhy. Ministr na otázky v rozpravě neodpověděl.",
+      "vysledek": "Ukončeno. Lhůta před třetím čtením se zkrátila na 10 dní (67 pro, 38 proti).",
+      "kroky": [
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Ministr Juchelka (ANO) zopakoval, co návrh dělá, a představil 2 000 korun z výboru. Připomněl, že zákon musí vyjít ve Sbírce do konce roku, jinak bude první zvýšení důchodu za práci od 1. 1. 2028 nižší.",
+          "steno_id": "2025_34_02933"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Eliška Olšáková (STAN) spočítala, že za 5,9 miliardy na jednorázový příspěvek by šlo postavit až 2 500 lůžek v pobytových zařízeních. Za ní poslanci STAN jeden po druhém hlásili, kolik žádostí o místo v domovech v jejich kraji zůstává neuspokojených. Václav Pláteník (KDU-ČSL) přidal, že za stejné peníze by pečující o člověka ve čtvrtém stupni závislosti dostávali celý rok 8 307 korun měsíčně.",
+          "steno_id": "2025_34_02939",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Za koalici se ozvaly Eva Fialová (ANO), která se ptala, kolik kapacit přidala minulá vláda, a Zuzana Ožanová (ANO): 2 000 korun podle ní pomůže na madlo, úpravu bytu nebo léky. Boris Šťastný (Motoristé) dodal, že kraje a obce staví lůžko dvakrát až třikrát dráž než soukromníci.",
+          "steno_id": "2025_34_02971"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Marian Jurečka (KDU-ČSL), Juchelkův předchůdce na ministerstvu, vládě v dlouhém projevu vyčetl, že nezvyšuje příspěvek na péči ani peníze na osobní asistenci. Představil šest pozměňovacích návrhů, mimo jiné důchod už po 25 letech pojištění a místo věkových příplatků peníze do sociálních služeb.",
+          "steno_id": "2025_34_02995"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Předsedající Jiří Barták (Motoristé) oznámil, že byl požádán o výměnu zpravodajky. Místo Pavly Pivoňka Vaňkové (STAN) jí je Eliška Olšáková (STAN). Hlasovat se o tom nemuselo.",
+          "steno_id": "2025_34_02996"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Jan Jakob (TOP 09) představil za Zdeňku Blišťanovou návrh nechat věkové zvýšení, jak je dnes, a vypustit 1,5 procenta za práci v důchodu. Z koalice přišly návrhy Jany Pastuchové (ANO) na zrušení přechodu výplaty důchodů na kalendářní měsíc, Miloslava Janulíka (ANO) na valorizaci výchovného, Renaty Oulehlové (ANO) k ocenění péče a ministra školství Roberta Plagy (ANO) na jednodušší uznávání studia v zahraničí.",
+          "steno_id": "2025_34_02997"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Juchelka navrhl zkrátit lhůtu mezi druhým a třetím čtením na 10 dní. Závěrečné slovo nevyužil. Jan Jakob (TOP 09) a Marek Výborný (KDU-ČSL) mu vyčetli, že na dotazy z rozpravy vůbec neodpověděl.",
+          "steno_id": "2025_34_03031"
+        },
+        {
+          "datum": "",
+          "cas": "18:40",
+          "text": "Zkrácení lhůty prošlo, třetí čtení tak mohlo přijít nejdřív za deset dní.",
+          "steno_id": "2025_34_03046",
+          "hlasovani": {
+            "cislo": 417,
+            "co": "Zkrátit lhůtu pro třetí čtení na 10 dní.",
+            "kdo_navrhl": "Aleš Juchelka (ANO)"
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 34,
+          "datum_unl": "04.11.2026",
+          "slug": "novela-z-o-duchodovem-pojisteni",
+          "label": "Dvě tisícovky, nebo postel (4. 11.)"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "probiha",
+      "text": "Podle historie tisku garanční výbor 12. 11. 2026 projednávání ukončil. Ve třetím čtení se hlasuje o návrzích, včetně 2 000 korun pro důchodce, a pak o zákonu jako celku. Stačí většina přítomných poslanců. Vláda chce zákon vyhlásit ještě do konce roku 2026.",
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "ceka",
+      "text": "Senát má 30 dní. Může zákon schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "ceka",
+      "text": "Prezident má 15 dní. Zákon podepíše, nebo ho vrátí. Veto může Sněmovna přehlasovat 101 hlasy.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "ceka",
+      "text": "Vládní návrh počítá s účinností od 1. ledna 2027. Povinnost zaměstnavatelů hlásit pracující důchodce a technické úpravy mají platit dřív, od prvního dne měsíce po vyhlášení. První zvýšení důchodu za práci má přijít od 1. ledna 2028. Konečné datum stanoví schválený zákon."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Částky dopadů pocházejí z vystoupení v sále, ne z našeho výpočtu.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Opozice netvrdí, že se seniorům nemá přidávat. Vadí jí, že příplatky podle věku dostane každý bez ohledu na výši důchodu, zdraví nebo to, jestli žije sám. Za miliardy, které to stojí, by podle ní šlo postavit lůžka v domovech, zaplatit terénní pracovníky nebo podpořit rodiny, které pečují doma. Dvě tisícovky pro všechny důchodce označila za předvolební dárek na dluh. Princip vyššího důchodu za práci část opozice uznává, jen se ptá, proč přidávat k slevě na pojistném, která platí teprve od roku 2025, další výhodu. Poslanci TOP 09 a ODS navrhli zákon zamítnout.",
+    "argumenty": [
+      {
+        "titulek": "Věk neříká, kdo pomoc potřebuje",
+        "text": "Příplatek dostane stejně zdravý osmdesátník s vysokým důchodem jako osamělá seniorka s nízkým důchodem, která potřebuje každodenní pomoc. Podle STAN to není cílená pomoc."
+      },
+      {
+        "titulek": "Peníze nenahradí službu",
+        "text": "Pětistovka navíc nevykouzlí pečovatelku tam, kde žádná není. Podle predikce MPSV bude do roku 2035 potřeba asi 34 700 nových pobytových lůžek a péče z velké části leží na rodinách."
+      },
+      {
+        "titulek": "Dvě výhody za práci najednou",
+        "text": "Pracující důchodci mají od roku 2025 slevu 6,5 procenta na pojistném. Vláda ji nechává a přidává ještě 1,5 procenta k důchodu za každý rok práce. Opozice chce nejdřív data, jestli sleva nestačí."
+      },
+      {
+        "titulek": "Trvalý účet pro další generace",
+        "text": "Výdaje navíc mají růst z 2,6 miliardy v roce 2027 až k 60 miliardám ročně v roce 2060, a to se státním rozpočtem v hlubokém schodku."
+      },
+      {
+        "titulek": "Dvě tisícovky plošně",
+        "text": "Jednorázový příspěvek dostanou i lidé, kteří ho nepotřebují, včetně poslanců v důchodu. Za 5,9 miliardy by se podle STAN dalo postavit až 2 500 lůžek. Podle Pirátů by za 5,5 miliardy šlo zaplatit pět až šest tisíc terénních sociálních pracovníků."
+      }
+    ],
+    "navrhy": [
+      "zamítnout zákon v prvním čtení (Zdeňka Blišťanová, Jiří Havránek); neprošlo",
+      "ponechat dnešní věkové zvýšení a vypustit 1,5 procenta za práci v důchodu (Zdeňka Blišťanová, sněmovní dokument 2171)",
+      "místo věkových příplatků peníze na pobytové a terénní sociální služby a důchodovou rezervu (Marian Jurečka, SD 1982)",
+      "starobní důchod už po 25 letech pojištění, zachovat valorizaci výchovného, práce na zkrácený úvazek při předčasném důchodu, ocenit péči o blízké i u přiznaných důchodů (Marian Jurečka, SD 1977 až 1981)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_31_00644",
+        "jmeno": "Pavla Pivoňka Vaňková",
+        "strana": "STAN",
+        "funkce": "zpravodajka",
+        "citace": "500 korun navíc je samozřejmě příjemných, ale pokud potřebujete pečovatelku a žádná ve vašem okolí není, těch 500 korun vám ji nevykouzlí.",
+        "kontext": "Vystupovala za klub STAN, ne jako zpravodajka."
+      },
+      {
+        "steno_id": "2025_31_00646",
+        "jmeno": "Hana Ančincová",
+        "strana": "Piráti",
+        "citace": "Otázka zvyšování důchodů nesmí být politickou soutěží a soubojem o to, kdo přidá víc.",
+        "kontext": "Stanovisko klubu Pirátů v prvním čtení."
+      },
+      {
+        "steno_id": "2025_31_00648",
+        "jmeno": "Zdeňka Blišťanová",
+        "strana": "TOP 09",
+        "citace": "Vážení senioři, navrhuji zamítnutí tohoto zákona proto, že si zasloužíte víc než předvolební peníze na dluh.",
+        "kontext": "Závěr projevu, ve kterém navrhla zákon zamítnout."
+      },
+      {
+        "steno_id": "2025_31_00654",
+        "jmeno": "Jiří Havránek",
+        "strana": "ODS",
+        "citace": "Dopady tohoto tisku v roce 2060 podle důvodové zprávy, to je vlastně vtipné, protože mně došlo, že v roce 2060 mně bude 67 a půjdu do důchodu, tak dopady na moji generaci budou v tom konečném roce ve výši zhruba 60 miliard.",
+        "kontext": "Přidal se k návrhu na zamítnutí."
+      },
+      {
+        "steno_id": "2025_31_00658",
+        "jmeno": "Jana Bačíková",
+        "strana": "ODS",
+        "citace": "Motivovat člověka k práci i po dosažení důchodového věku ano, odměnit ho za to, že dál pracuje a odvádí pojistné, ano, zjednodušit mu přístup k tomu, na co má nárok, ano, ale u nových automatických výdajů musíme být velmi opatrní.",
+        "kontext": "V návrhu viděla dvě tváře: práci v důchodu podpořila, k věkovým příplatkům byla opatrná."
+      },
+      {
+        "steno_id": "2025_34_02961",
+        "jmeno": "Václav Pláteník",
+        "strana": "KDU-ČSL",
+        "citace": "Místo toho my to rozdáme plošně po dvou tisícovkách všem. I těm kteří to nepotřebují, a zbytečně se o tyto peníze připravíme.",
+        "kontext": "Předtím spočítal, že za stejné peníze by pečující o člověka ve čtvrtém stupni závislosti dostávali 8 307 korun měsíčně."
+      },
+      {
+        "steno_id": "2025_34_03001",
+        "jmeno": "Eliška Olšáková",
+        "strana": "STAN",
+        "funkce": "zpravodajka pro druhé čtení",
+        "citace": "Plošný jednorázový příspěvek je politicky snadný krok, neřeší však problém, který už dnes vidíme v každém kraji a v každé rodině, která hledá péči pro někoho ze svých blízkých.",
+        "kontext": "O jednorázovém příspěvku 2 000 korun."
+      },
+      {
+        "steno_id": "2025_34_02989",
+        "jmeno": "Marian Jurečka",
+        "strana": "KDU-ČSL",
+        "funkce": "bývalý ministr práce a sociálních věcí",
+        "citace": "Ti lidé na to čekají. Čekají na to zoufale. Ale vy prostě toto nemáte jako prioritu.",
+        "kontext": "O zvýšení příspěvku na péči a peněz na sociální služby, které podle něj vláda odkládá."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Vláda říká, že nejstarší senioři odcházeli do důchodu v jiné mzdové realitě a jejich penze mohou zaostávat za nově přiznanými. Čím déle je člověk v důchodu, tím víc má dostat. Ve vyšším věku navíc rostou výdaje na pomoc, léky a služby, které si senior platí sám. Druhá část má lidi motivovat, aby pracovali co nejdéle: přidaných 1,5 procenta za rok práce zůstane v důchodu napořád. Ministr Juchelka odmítl stavět proti sobě důchody a lůžka v domovech, podle něj je potřeba obojí. Dvě tisícovky koalice hájí jako pomoc na pomůcky, úpravu bytu nebo léky.",
+    "argumenty": [
+      {
+        "titulek": "Nejstarší mají nejnižší důchody",
+        "text": "Lidé, kterým je dnes 80 nebo 90 let, dostali důchod vyměřený z mnohem nižších mezd. Věkové příplatky mají tento rozdíl zmírnit."
+      },
+      {
+        "titulek": "Ve stáří víc stojí péče",
+        "text": "Kdo už si sám nenakoupí nebo neuvaří, potřebuje asistenci. Terénní služby si senior platí, a proto podle ministra potřebuje víc peněz."
+      },
+      {
+        "titulek": "Práce v důchodu se má propsat do důchodu",
+        "text": "Sleva na pojistném zůstává na účtu jen, dokud člověk pracuje. Zvýšení o 1,5 procenta za rok práce zůstane v důchodu i potom, takže lidé méně spadnou do dávek, třeba do superdávky."
+      },
+      {
+        "titulek": "Bez žádostí a papírování",
+        "text": "Zaměstnancům se důchod zvýší automaticky a dvě tisícovky přijdou bez žádosti, s výplatou důchodu."
+      },
+      {
+        "titulek": "Domovy nejdou postavit za devět měsíců",
+        "text": "Nová vláda za devět měsíců domovy nepostaví. Ministr slíbil nový zákon o sociálních službách, registr sociálních služeb a evropské peníze na kapacity v letech 2028 až 2034. Boris Šťastný (Motoristé) dodal, že veřejní investoři stavějí lůžka zbytečně draze."
+      }
+    ],
+    "navrhy": [
+      "jednorázový příspěvek 2 000 Kč v roce 2027 pro důchodce s důchodem přiznaným před 1. 1. 2027 (Aleš Juchelka, přijal výbor)",
+      "zrušit přechod výplaty důchodů z klouzavého na kalendářní měsíc a úpravy pro OSVČ (Jana Pastuchová, Lenka Dražilová)",
+      "zrušit vynětí výchovného z valorizace (Miloslav Janulík)",
+      "úprava ocenění péče přes fiktivní vyměřovací základ (Renata Oulehlová)",
+      "seznam uznávaných zahraničních škol místo správního řízení (Robert Plaga)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_29_00443",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí, v zastoupení ministra práce",
+        "citace": "Čím déle je člověk v důchodu, tím větší dodatečnou podporu dostane.",
+        "kontext": "Úvodní slovo v prvním čtení."
+      },
+      {
+        "steno_id": "2025_29_00445",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Zkrátka a dobře, věkové valorizace mají nezpochybnitelnou logiku a jsou tím nejmenším, co může sociálně citlivá vláda pro seniory udělat.",
+        "kontext": "O tom, proč starší senioři potřebují víc peněz na pomoc a služby."
+      },
+      {
+        "steno_id": "2025_29_00445",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Ano, chceme zvýšit motivaci seniorů zůstat ekonomicky aktivní co nejdéle.",
+        "kontext": "O zvýšení důchodu o 1,5 procenta za každý rok práce."
+      },
+      {
+        "steno_id": "2025_34_02933",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "Stále trvá potřeba, aby byl zákon publikován ve Sbírce zákonů a mezinárodních smluv a tedy nabyl platnosti nejpozději do konce roku. To opravdu s velkou vážností připomínám.",
+        "kontext": "Na začátku druhého čtení, kvůli prvnímu zvýšení důchodů za práci od 1. 1. 2028."
+      },
+      {
+        "steno_id": "2025_34_02971",
+        "jmeno": "Zuzana Ožanová",
+        "strana": "ANO",
+        "citace": "Protože víte, kolik stojí madlo, když ho potřebujete nainstalovat? Jak udělat bezbariérový byt? Kde na to vzít peníze?",
+        "kontext": "Hájila dvě tisícovky proti výčtu chybějících lůžek od poslanců STAN."
+      },
+      {
+        "steno_id": "2025_34_02965",
+        "jmeno": "Eva Fialová",
+        "strana": "ANO",
+        "citace": "Kolik kapacit jste navýšili vy, když jste byli u vlády?",
+        "kontext": "Reagovala na poslance STAN."
+      },
+      {
+        "steno_id": "2025_34_03003",
+        "jmeno": "Boris Šťastný",
+        "strana": "Motoristé",
+        "funkce": "ministr pro sport, prevenci a zdraví",
+        "citace": "Čili ten stát, ti veřejní poskytovatelé, staví dvoj, trojnásobně, já jsem zažil za 6 milionů, 8 milionů v Královéhradeckém kraji, stát, který staví, za jedno lůžko sociální péče. Pak se prostě nedivme, že ta lůžka nejsou.",
+        "kontext": "Srovnával ceny lůžek u krajů a měst se soukromými investory."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

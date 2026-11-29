@@ -1,0 +1,731 @@
+{
+  "slug": "statni-rozpocet-2026",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 94,
+  "eyebrow": "Sněmovní tisk 94 · vládní návrh",
+  "nazev": "Státní rozpočet na rok 2026: schodek 310 miliard",
+  "nazev_kratky": "Rozpočet 2026",
+  "perex": "Rozpočet na rok 2026 se psal dvakrát. První návrh odcházející Fialovy vlády Sněmovna v listopadu 2025 vrátila, vláda Andreje Babiše pak poslala vlastní verzi se schodkem 310 miliard korun. Sněmovna ji schválila 11. března 2026, do té doby stát hospodařil v rozpočtovém provizoriu.",
+  "meta": "Státní rozpočet na rok 2026 krok po kroku: vrácený návrh Fialovy vlády, schodek 310 miliard, hlasování a citace vlády i opozice ze Sněmovny.",
+  "seo_title": "Státní rozpočet 2026: cesta zákona a hlasování",
+  "nazev_oficialni": "Vládní návrh zákona o státním rozpočtu České republiky na rok 2026",
+  "typ_predpisu": "vládní návrh zákona",
+  "klicova_slova": [
+    "státní rozpočet 2026",
+    "schodek 310 miliard",
+    "rozpočtové provizorium",
+    "zákon o pravidlech rozpočtové odpovědnosti",
+    "Národní rozpočtová rada",
+    "výdaje na obranu",
+    "Alena Schillerová",
+    "sněmovní tisk 94",
+    "sněmovní tisk 17"
+  ],
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "vl-n-z-o-statnim-rozpoctu-cr-na-rok-2026",
+    "statni-rozpocet-2026-debata-1-cteni",
+    "statni-rozpocet-2026-debata-2-cteni"
+  ],
+  "stav": "Schválený a platný. Sněmovna rozpočet schválila 11. 3. 2026 (104 pro, 87 proti), prezident ho podepsal 20. 3. 2026 a vyšel jako zákon č. 38/2026 Sb.",
+  "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
+  "zpravodaj": "Vladimír Pikora (Motoristé), předseda rozpočtového výboru",
+  "garancni_vybor": "rozpočtový výbor",
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Schválený rozpočet: schodek 310 miliard",
+    "text": "Rozpočet je jeden zákon s velkými tabulkami. Základní čísla schválila Sněmovna už v prvním čtení a pak se měnit nesměla. Ve druhém a třetím čtení se hlasovalo jen o přesunech peněz mezi kapitolami.",
+    "body": [
+      "Příjmy 2 117,8 miliardy korun, výdaje 2 427,8 miliardy korun, schodek 310 miliard korun.",
+      "Oproti listopadovému návrhu Fialovy vlády (schodek 286 miliard) přidala vláda 17 miliard na sociální dávky a 26 miliard Státnímu fondu dopravní infrastruktury.",
+      "Snížila odhad příjmů z pojistného o 9 miliard a z dividend státních firem o 12,3 miliardy.",
+      "Ministerstvu obrany ubrala 21 miliard a na nový jaderný zdroj v Dukovanech 18,3 miliardy. Podle ministryně by se tyto peníze letos stejně neutratily.",
+      "Na provozních a dalších výdajích státu má ušetřit 11,4 miliardy korun.",
+      "Vládní rozpočtová rezerva byla 8 miliard. Zákon nedovoluje, aby klesla pod 0,3 procenta výdajů."
+    ],
+    "zmeny": "Ve druhém čtení poslanci načetli 116 pozměňovacích návrhů. Prošlo pět, všechny se souhlasem ministryně financí: 800 milionů na sportovní infrastrukturu, 120 milionů na humanitární program MEDEVAC, 50 milionů na práci s dětmi a mládeží a 100 milionů na prevenci závislostí (všechny podal Andrej Babiš s dalšími), plus přesun 50 milionů na podporu bydlení uvnitř kapitoly Ministerstva pro místní rozvoj (Zuzana Mrázová). Peníze na Babišovy návrhy šly z kapitoly Všeobecná pokladní správa. Příjmy, výdaje ani schodek se nezměnily."
+  },
+  "faze": [
+    {
+      "id": "predehra",
+      "nazev": "První návrh: rozpočet Fialovy vlády (tisk 17)",
+      "kratce": "Předehra",
+      "stav": "hotovo",
+      "datum": "listopad a prosinec 2025",
+      "sbalit": true,
+      "sbalit_label": "Jak dopadl první návrh",
+      "text": "Rozpočet na rok 2026 připravila ještě vláda Petra Fialy, v listopadu 2025 už v demisi. Nová většina ANO, SPD a Motoristů ho v prvním čtení neschválila a vrátila vládě k přepracování. Do konce roku tak rozpočet nebyl.",
+      "kroky": [
+        {
+          "datum": "12. 11. 2025",
+          "text": "Vláda Petra Fialy poslala Sněmovně návrh rozpočtu na rok 2026 jako tisk 17. Počítal se schodkem 286 miliard korun.",
+          "steno_id": null
+        },
+        {
+          "datum": "24. 11. 2025",
+          "text": "Rozpočtový výbor navrhl, aby Sněmovna základní údaje neschválila a vrátila rozpočet vládě. Ta měla upravit příjmy podle listopadové predikce, doplnit peníze Státnímu fondu dopravní infrastruktury, prověřit sociální výdaje a do 20 dnů poslat nový návrh.",
+          "steno_id": "2025_3_00030"
+        },
+        {
+          "datum": "26. 11. 2025",
+          "cas": "12:18",
+          "text": "Ve Sněmovně se o rozpočtu mluvilo od rána do noci. Ministr financí Zbyněk Stanjura poznamenal, že debata začala ještě před schválením programu. Jiří Pospíšil (TOP 09) řekl, že vracet rozpočet odcházející vládě je nestandardní a nová většina má převzít odpovědnost sama.",
+          "steno_id": "2025_3_00026"
+        },
+        {
+          "datum": "",
+          "cas": "před 22:00",
+          "text": "Stanjura v závěrečném slově řekl, že vláda v demisi nepřinese rozpočet s vyšším schodkem, protože by porušila zákon. Kluby se pak dohodly na pořadí hlasování.",
+          "steno_id": "2025_3_00235"
+        },
+        {
+          "datum": "",
+          "cas": "22:02",
+          "schuze": 3,
+          "text": "Sněmovna schválila usnesení rozpočtového výboru: základní údaje neschválila a rozpočet vrátila vládě. Předtím padl návrh Jiřího Havránka (ODS) rozpočet schválit a návrh Pirátů přidat 14 miliard na dostupné bydlení.",
+          "steno_id": "2025_3_00251",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 8,
+            "co": "Usnesení rozpočtového výboru: neschválit základní údaje a vrátit rozpočet vládě.",
+            "kdo_navrhl": "rozpočtový výbor"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 6,
+              "co": "Protinávrh: schválit základní údaje rozpočtu.",
+              "kdo_navrhl": "Jiří Havránek (ODS)"
+            },
+            {
+              "cislo": 7,
+              "co": "Doplnit do usnesení 14 miliard na dostupné bydlení.",
+              "kdo_navrhl": "Vendula Svobodová (Piráti)"
+            }
+          ],
+          "skupina_label": "Předtím",
+          "vydani": {
+            "schuze": 3,
+            "datum_unl": "26.11.2025",
+            "slug": "vl-n-z-o-statnim-rozpoctu-cr-na-rok-2026",
+            "label": "Psali jsme →"
+          }
+        },
+        {
+          "datum": "15. 12. 2025",
+          "text": "Začala vládnout vláda Andreje Babiše. Rozpočet do konce roku schválený nebyl, a tak stát hospodařil v rozpočtovém provizoriu.",
+          "steno_id": "2025_7_00247"
+        }
+      ]
+    },
+    {
+      "id": "navrh",
+      "nazev": "Nová vláda poslala přepracovaný návrh",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "3. 2. 2026",
+      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně přepracovaný rozpočet. Předkládá ministryně financí Alena Schillerová (ANO). Sněmovna ho vede jako tisk 94. Schodek je 310 miliard, o 24 miliard víc než v listopadovém návrhu Fialovy vlády.",
+      "slovnicek": "schodek",
+      "slovnicek_label": "Co je schodek rozpočtu? →"
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "11. a 12. 2. 2026",
+      "schuze": 7,
+      "text": "U rozpočtu je první čtení jiné než u ostatních zákonů. Sněmovna rovnou schvaluje základní údaje: příjmy, výdaje a schodek. Pak už je pozměňovací návrhy nesmí změnit. Debata začala dopoledne a hlasovalo se po jedné v noci.",
+      "vysledek": "Prošlo. Sněmovna schválila základní údaje 90 hlasy proti 68. Všechny čtyři opoziční návrhy vrátit rozpočet vládě padly.",
+      "kroky": [
+        {
+          "datum": "11. 2.",
+          "cas": "11:11",
+          "text": "Sněmovna nejdřív schválila harmonogram, podle kterého se bude rozpočet projednávat ve Sněmovně a ve výborech.",
+          "steno_id": "2025_7_00246",
+          "hlasovani": {
+            "cislo": 59,
+            "co": "Časový harmonogram projednávání rozpočtu.",
+            "kdo_navrhl": "rozpočtový výbor"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "po 11:11",
+          "text": "Alena Schillerová (ANO) rozpočet uvedla jako první úplný, pravdivý a reálný po čtyřech letech. Schodek 310 miliard je podle ní odpovědností minulé vlády. K zákonu o rozpočtové odpovědnosti řekla, že jeho výdajové rámce vládu při přepracování nevážou, a kdyby vázaly, jsou překročené o 17 miliard, ne o víc než 60.",
+          "steno_id": "2025_7_00247"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Zpravodaj Vladimír Pikora (Motoristé) přečetl usnesení rozpočtového výboru z 10. 2. Výbor doporučil základní údaje schválit. Při jednání výboru byl i předseda Národní rozpočtové rady Mojmír Hampl.",
+          "steno_id": "2025_7_00249"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Martin Kupka (ODS) odpověděl, že rozpočet porušuje zákon. Podle Národní rozpočtové rady překračuje výdajové limity o 64 miliard korun.",
+          "steno_id": "2025_7_00251"
+        },
+        {
+          "datum": "12. 2.",
+          "cas": "01:01",
+          "text": "Opozice měla čtyři návrhy usnesení, podle kterých by Sněmovna základní údaje neschválila a rozpočet vrátila vládě. Všechny padly.",
+          "steno_id": "2025_7_00594",
+          "hlasovani_skupina": [
+            {
+              "cislo": 61,
+              "co": "Vrátit vládě, ušetřit nejméně 64 miliard a dodržet zákon o rozpočtové odpovědnosti.",
+              "kdo_navrhl": "Jan Jakob (TOP 09)"
+            },
+            {
+              "cislo": 62,
+              "co": "Vrátit vládě, dodržet limit schodku 246 miliard a dát na obranu 2 procenta HDP.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 63,
+              "co": "Vrátit vládě, dodržet zákon a dát na obranu 2,35 procenta HDP.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 64,
+              "co": "Vrátit vládě, dodržet zákon a přidat nejméně 14 miliard na dostupné nájemní bydlení.",
+              "kdo_navrhl": "Vendula Svobodová (Piráti)"
+            }
+          ],
+          "skupina_label": "Opoziční návrhy"
+        },
+        {
+          "datum": "",
+          "cas": "01:09",
+          "text": "Sněmovna schválila základní údaje rozpočtu podle usnesení rozpočtového výboru. V sále se tleskalo a bušilo do lavic. Schůze skončila ve 1.12.",
+          "steno_id": "2025_7_00603",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 65,
+            "co": "Schválit základní údaje rozpočtu: příjmy, výdaje a schodek 310 miliard.",
+            "kdo_navrhl": "rozpočtový výbor"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 7,
+          "datum_unl": "11.02.2026",
+          "slug": "statni-rozpocet-2026-debata-1-cteni",
+          "label": "První kolo rozpočtu (11. 2.)"
+        },
+        {
+          "schuze": 7,
+          "datum_unl": "11.02.2026",
+          "slug": "vl-n-z-o-statnim-rozpoctu-cr-na-rok-2026",
+          "label": "Rozpočet na první pokus (12. 2.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbory a rozpočtový výbor",
+      "kratce": "Výbory",
+      "stav": "hotovo",
+      "datum": "12. až 25. 2. 2026",
+      "text": "Jednotlivé kapitoly rozpočtu projednaly sněmovní výbory podle usnesení Sněmovny z 12. 2. Rozpočtový výbor pak 25. 2. projednal celý rozpočet. Ze čtyř pozměňovacích návrhů nepřijal žádný. Výbor pro vědu ke kapitole Grantové agentury usnesení nepřijal, výbor pro bezpečnost navrhl doprovodné usnesení k penězům pro BIS.",
+      "kroky": [
+        {
+          "datum": "25. 2. 2026",
+          "text": "Rozpočtový výbor přijal usnesení k celému rozpočtu. Žádný ze čtyř pozměňovacích návrhů na výboru neprošel.",
+          "steno_id": "2025_10_00222"
+        }
+      ]
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "4. 3. 2026",
+      "schuze": 10,
+      "text": "Ve druhém čtení se o rozpočtu jen mluví a načítají se pozměňovací návrhy. Smí jen přesouvat peníze mezi kapitolami a nesmí rezervu vlády stáhnout pod zákonné minimum. Debata trvala podle ministryně dvanáct hodin.",
+      "vysledek": "Načteno 116 pozměňovacích návrhů. Hlasovalo se o nich až ve třetím čtení.",
+      "kroky": [
+        {
+          "datum": "",
+          "cas": "po 09:50",
+          "text": "Schillerová připomněla pravidla: příjmy, výdaje a schodek se už měnit nesmí a rezerva musí zůstat aspoň 7,28 miliardy korun.",
+          "steno_id": "2025_10_00220"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Premiér Andrej Babiš (ANO) se přihlásil ke čtyřem pozměňovacím návrhům. První přidával 800 milionů Národní sportovní agentuře na sportovní infrastrukturu.",
+          "steno_id": "2025_10_00363"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Na konci Schillerová spočítala, že druhé čtení trvalo dvanáct hodin, první čtení čtrnáct a půl. Opozice podle ní načetla přes tři desítky návrhů, kam přidat peníze.",
+          "steno_id": "2025_10_00482"
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 10,
+          "datum_unl": "04.03.2026",
+          "slug": "statni-rozpocet-2026-debata-2-cteni",
+          "label": "Druhé kolo rozpočtu (4. 3.)"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "11. 3. 2026",
+      "schuze": 10,
+      "text": "Dopoledne debata, odpoledne přes sto dvacet hlasování. Stanovisko ke každému návrhu říkala jen ministryně financí, výbor u rozpočtu stanoviska nedává. Prošlo pět návrhů, které podpořila. Opoziční návrhy padly, i ty na obranu.",
+      "vysledek": "Schváleno 104 hlasy proti 87.",
+      "kroky": [
+        {
+          "datum": "",
+          "cas": "dopoledne",
+          "text": "Zpravodaj Pikora vysvětlil postup: hlasuje se o 116 návrzích podle tabulky. Návrhy, které formálně nesplňovaly podmínky, se po dohodě vedení výboru hlasovaly také.",
+          "steno_id": "2025_10_00949"
+        },
+        {
+          "datum": "",
+          "cas": "16:59",
+          "text": "Sněmovna schválila postup hlasování. Tři legislativně technické úpravy pak neprošly.",
+          "steno_id": "2025_10_01072",
+          "hlasovani": {
+            "cislo": 110,
+            "co": "Postup hlasování o pozměňovacích návrzích.",
+            "kdo_navrhl": "Vladimír Pikora (Motoristé), zpravodaj"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 111,
+              "co": "Úprava návrhu č. 4 (bydlení).",
+              "kdo_navrhl": "Vendula Svobodová (Piráti)"
+            },
+            {
+              "cislo": 112,
+              "co": "Úprava návrhů č. 16 až 22 (životní prostředí).",
+              "kdo_navrhl": "Petr Hladík (KDU-ČSL)"
+            },
+            {
+              "cislo": 113,
+              "co": "Úprava návrhu č. 12 (sociální služby).",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            }
+          ],
+          "skupina_label": "Technické úpravy"
+        },
+        {
+          "datum": "",
+          "cas": "17:04",
+          "text": "Padly velké opoziční návrhy: 14 miliard na dostupné bydlení, úsporný balíček TOP 09 i několik návrhů vrátit armádě 17 až 21 miliard. Neprošel ani návrh ODS ušetřit 27 miliard na výdajích za státní dluh.",
+          "steno_id": "2025_10_01086",
+          "hlasovani_skupina": [
+            {
+              "cislo": 117,
+              "co": "Č. 4: 14 miliard na dostupné bydlení.",
+              "kdo_navrhl": "Vendula Svobodová (Piráti), Veronika Kovářová (Piráti)"
+            },
+            {
+              "cislo": 118,
+              "co": "Č. 5, varianta 1: úsporný balíček, víc na obranu, BIS a NÚKIB, celkem 64,3 miliardy.",
+              "kdo_navrhl": "Jiří Pospíšil (TOP 09), Jan Jakob (TOP 09)"
+            },
+            {
+              "cislo": 150,
+              "co": "Č. 5, varianta 2: totéž s jinými zdroji.",
+              "kdo_navrhl": "Jiří Pospíšil (TOP 09), Jan Jakob (TOP 09)"
+            },
+            {
+              "cislo": 136,
+              "co": "Č. 23: 17 miliard na obranu.",
+              "kdo_navrhl": "Vít Rakušan (STAN)"
+            },
+            {
+              "cislo": 151,
+              "co": "Č. 34: 21,3 miliardy na obranu a bezpečnostní instituce.",
+              "kdo_navrhl": "Michal Zuna (TOP 09), Jan Jakob (TOP 09)"
+            },
+            {
+              "cislo": 182,
+              "co": "Č. 65: 21 miliard na modernizaci armády.",
+              "kdo_navrhl": "Matěj Hlavatý (STAN), Vít Rakušan (STAN)"
+            },
+            {
+              "cislo": 188,
+              "co": "Č. 70: snížit výdaje kapitoly Státní dluh o 27,3 miliardy.",
+              "kdo_navrhl": "Jan Skopeček (ODS), Jiří Havránek (ODS)"
+            },
+            {
+              "cislo": 196,
+              "co": "Č. 78: 21 miliard na armádu.",
+              "kdo_navrhl": "Jana Černochová (ODS)"
+            }
+          ],
+          "skupina_label": "Vybraná zamítnutá hlasování"
+        },
+        {
+          "datum": "",
+          "cas": "17:23",
+          "text": "U návrhu na paměťové organizace se hlasovaly dvě varianty najednou. Předseda Tomio Okamura (SPD) chtěl hlasování prohlásit za zmatečné, Jan Bartošek (KDU-ČSL) upozornil, že ho Sněmovna musí nejdřív zrušit. Tak se i stalo a hlasovalo se znovu.",
+          "steno_id": "2025_10_01164",
+          "hlasovani_skupina": [
+            {
+              "cislo": 146,
+              "co": "Č. 33 (obě varianty najednou).",
+              "kdo_navrhl": "Jakub Janda (ODS), Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 147,
+              "co": "Zrušení hlasování 146.",
+              "kdo_navrhl": "Tomio Okamura (SPD)"
+            }
+          ],
+          "skupina_label": "Jak to šlo"
+        },
+        {
+          "datum": "",
+          "cas": "17:47",
+          "text": "Prošly čtyři návrhy Andreje Babiše, se kterými souhlasila ministryně. Pro hlasovala i opozice.",
+          "steno_id": "2025_10_01220",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 172,
+            "co": "Č. 55: 800 milionů na rozvoj a podporu sportu.",
+            "kdo_navrhl": "Andrej Babiš (ANO), Boris Šťastný (Motoristé)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 173,
+              "co": "Č. 56: 120 milionů na program MEDEVAC.",
+              "kdo_navrhl": "Andrej Babiš (ANO), Lubomír Metnar (ANO)"
+            },
+            {
+              "cislo": 174,
+              "co": "Č. 57: 50 milionů organizacím pracujícím s dětmi a mládeží.",
+              "kdo_navrhl": "Andrej Babiš (ANO), Alena Schillerová (ANO)"
+            },
+            {
+              "cislo": 175,
+              "co": "Č. 58: 100 milionů na prevenci závislostí.",
+              "kdo_navrhl": "Andrej Babiš (ANO)"
+            }
+          ],
+          "skupina_label": "Další přijaté"
+        },
+        {
+          "datum": "",
+          "cas": "18:15",
+          "text": "Jako pátý a poslední prošel přesun 50 milionů na podporu bydlení uvnitř kapitoly Ministerstva pro místní rozvoj.",
+          "steno_id": "2025_10_01310",
+          "hlasovani": {
+            "cislo": 212,
+            "co": "Č. 94: 50 milionů na podporu bydlení.",
+            "kdo_navrhl": "Zuzana Mrázová (ANO)"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "18:30",
+          "text": "Sněmovna vyslovila souhlas s rozpočtem jako celkem.",
+          "steno_id": "2025_10_01354",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 235,
+            "co": "Souhlas se zákonem o státním rozpočtu na rok 2026.",
+            "kdo_navrhl": ""
+          }
+        },
+        {
+          "datum": "",
+          "cas": "18:32",
+          "text": "Ze tří doprovodných usnesení prošlo jen to od výboru pro bezpečnost, aby vláda myslela na investice BIS. Výzvy Pirátů k rozpočtům ústavních institucí a STAN k vyšším výdajům na obranu v roce 2027 padly.",
+          "steno_id": "2025_10_01358",
+          "hlasovani": {
+            "cislo": 236,
+            "co": "Vyzvat vládu, aby zohlednila požadavky BIS.",
+            "kdo_navrhl": "výbor pro bezpečnost"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 237,
+              "co": "Respektovat rozpočty Kanceláře prezidenta, Sněmovny, Senátu, Ústavního soudu, NKÚ a dalších, jak je schválil rozpočtový výbor.",
+              "kdo_navrhl": "Vendula Svobodová (Piráti)"
+            },
+            {
+              "cislo": 238,
+              "co": "Uložit vládě zvýšit výdaje na obranu v rozpočtu na rok 2027.",
+              "kdo_navrhl": "Vít Rakušan (STAN)"
+            }
+          ],
+          "skupina_label": "Doprovodná usnesení"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Marek Výborný (KDU-ČSL) po hlasování řekl, že Sněmovna možná poprvé v historii schválila rozpočet v rozporu s platným zákonem.",
+          "steno_id": "2025_10_01365"
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 10,
+          "datum_unl": "11.03.2026",
+          "slug": "vl-n-z-o-statnim-rozpoctu-cr-na-rok-2026",
+          "label": "Rozpočet schválen (11. 3.)"
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "neprobehlo",
+      "text": "Zákon o státním rozpočtu Senát neprojednává. Schvaluje ho jen Poslanecká sněmovna, a tak šel po třetím čtení rovnou k prezidentovi.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "hotovo",
+      "datum": "20. 3. 2026",
+      "text": "Prezident dostal zákon 13. 3. 2026 a 20. 3. 2026 ho podepsal.",
+      "vysledek": "Podepsal.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "hotovo",
+      "datum": "vyhlášen 20. 3. 2026",
+      "text": "Zákon vyšel ve Sbírce zákonů 20. 3. 2026 jako zákon č. 38/2026 Sb. Den účinnosti stanoví zákon sám, ve Sněmovně nezazněl. Rozpočet nahradil rozpočtové provizorium, ve kterém stát hospodařil od začátku roku."
+    }
+  ],
+  "poznamka": "Stránka spojuje dva sněmovní tisky: tisk 17 (návrh Fialovy vlády, vrácený v listopadu 2025) a tisk 94 (návrh Babišovy vlády, schválený). Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Opozice tvrdí, že rozpočet porušuje zákon o pravidlech rozpočtové odpovědnosti. Opírala se o Národní rozpočtovou radu, podle které je schodek o 64 miliard vyšší, než zákon dovoluje. Vadilo jí, že vláda v době růstu ekonomiky zvyšuje schodek a přitom ubírá 21 miliard armádě. Při třetím čtení opoziční kluby navrhovaly peníze na obranu, bydlení a vědu i úspory. Neprošel žádný jejich návrh. V listopadu 2025 část opozice (TOP 09, ODS) naopak kritizovala, že nová většina vrátila rozpočet odcházející vládě místo toho, aby za něj převzala odpovědnost.",
+    "argumenty": [
+      {
+        "titulek": "Rozpočet porušuje zákon",
+        "text": "Zákon o pravidlech rozpočtové odpovědnosti podle opozice dovoloval pro rok 2026 schodek 246 miliard. Návrh se 310 miliardami ho překračuje o 64 miliard. Posoudit to má Národní rozpočtová rada, ne ministerstvo."
+      },
+      {
+        "titulek": "Méně peněz na obranu",
+        "text": "Vláda vzala Ministerstvu obrany 21 miliard. Podle opozice ohrožuje závazek dávat na obranu 2 procenta HDP a důvěru spojenců v NATO."
+      },
+      {
+        "titulek": "Velký schodek v dobrých časech",
+        "text": "Ministerstvo samo čeká růst ekonomiky 2,4 procenta, přesto schodek roste. Jen obsluha státního dluhu má letos stát 110 miliard korun."
+      },
+      {
+        "titulek": "Je to rozpočet Aleny Schillerové",
+        "text": "Vláda si vzala čas na přepracování, takže rozpočet je podle opozice její, ne Stanjurův. Zbyněk Stanjura v listopadu odmítl přinést vyšší schodek s tím, že by porušil zákon."
+      },
+      {
+        "titulek": "Peníze na bydlení",
+        "text": "Piráti dvakrát chtěli 14 miliard na dostupné obecní bydlení. Podle nich mají obce připravené projekty za 60 miliard."
+      }
+    ],
+    "navrhy": [
+      "listopad 2025, tisk 17: schválit základní údaje návrhu Fialovy vlády (Jiří Havránek); přidat 14 miliard na bydlení (Vendula Svobodová)",
+      "1. čtení: neschválit základní údaje a vrátit rozpočet vládě s úsporami 64 miliard (Jan Jakob), s limitem schodku 246 miliard a obranou na 2 procentech HDP (Lucie Sedmihradská), s obranou na 2,35 procenta HDP (Vojtěch Munzar), se 14 miliardami na bydlení (Vendula Svobodová)",
+      "3. čtení: přesunout 17 až 21 miliard na obranu (Vít Rakušan, Matěj Hlavatý, Michal Zuna, Jana Černochová)",
+      "3. čtení: úsporný balíček TOP 09 (Jiří Pospíšil, Jan Jakob) a snížení výdajů na státní dluh o 27,3 miliardy (Jan Skopeček)",
+      "3. čtení: 14 miliard na dostupné bydlení (Vendula Svobodová, Veronika Kovářová)",
+      "doprovodná usnesení: vyšší výdaje na obranu v roce 2027 (Vít Rakušan), respektovat rozpočty ústavních institucí (Vendula Svobodová)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_7_00251",
+        "jmeno": "Martin Kupka",
+        "strana": "ODS",
+        "citace": "To, že předkládá rozpočet se schodkem 310 miliard korun, není závažné jen v tom směru, že se oproti všem předchozím čtyřem letům schodek významně zvyšuje, ale především proto, že porušuje zákon.",
+        "kontext": "První reakce na úvodní slovo ministryně Schillerové v prvním čtení."
+      },
+      {
+        "steno_id": "2025_7_00424",
+        "jmeno": "Lucie Sedmihradská",
+        "strana": "STAN",
+        "citace": "Závazný limit deficitu podle zákona o pravidlech rozpočtové odpovědnosti činí 246 miliard korun a návrh státního rozpočtu tento zákonný strop překračuje o 64 miliard.",
+        "kontext": "Stanovisko klubu STAN v prvním čtení."
+      },
+      {
+        "steno_id": "2025_7_00259",
+        "jmeno": "Jan Jakob",
+        "strana": "TOP 09",
+        "citace": "Návrh státního rozpočtu, který máme před sebou, je v rozporu s platným zákonem České republiky.",
+        "kontext": "Jakob pak navrhl vrátit rozpočet vládě s úsporami 64 miliard."
+      },
+      {
+        "steno_id": "2025_7_00271",
+        "jmeno": "Zdeněk Hřib",
+        "strana": "Piráti",
+        "citace": "tohle je prostě rozpočet Aleny Schillerové, takže i ten dluh, ten schodek 310 miliard, je prostě schodkem Aleny Schillerové a nikoho jiného.",
+        "kontext": "Odpověď na tvrzení vlády, že za schodek může minulá vláda."
+      },
+      {
+        "steno_id": "2025_7_00440",
+        "jmeno": "Jana Černochová",
+        "strana": "ODS",
+        "funkce": "bývalá ministryně obrany",
+        "citace": "Zahráváme si tímto snižováním rozpočtu obrany s ohněm, zahráváme si s důvěrou, na které stojí naše spojenectví v alianci.",
+        "kontext": "O tom, že Ministerstvo obrany přišlo o 21 miliard."
+      },
+      {
+        "steno_id": "2025_7_00474",
+        "jmeno": "Vendula Svobodová",
+        "strana": "Piráti",
+        "citace": "Deficit 310 miliard korun, to nepřestanu opakovat, znamená také vysokou částku na jeho obsluhu.",
+        "kontext": "Na obsluhu dluhu má podle ní letos padnout 110 miliard, třetina schodku."
+      },
+      {
+        "steno_id": "2025_10_01365",
+        "jmeno": "Marek Výborný",
+        "strana": "KDU-ČSL",
+        "citace": "Já patetický nebudu, já prostě suše konstatuji, že jste teď tady schválili možná poprvé v historii této Sněmovny státní rozpočet, který je schválen v rozporu s platným zákonem.",
+        "kontext": "Hned po závěrečném hlasování 11. 3. 2026."
+      },
+      {
+        "steno_id": "2025_3_00231",
+        "jmeno": "Jiří Pospíšil",
+        "strana": "TOP 09",
+        "citace": "Je zde zjevná stoosmička a je jen otázkou času, kdy nová vláda vznikne.",
+        "kontext": "V listopadu 2025 TOP 09 nesouhlasila s vrácením rozpočtu Fialově vládě. Nová většina má podle ní za rozpočet převzít odpovědnost sama."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) mluvila o prvním poctivém rozpočtu po čtyřech letech. Fialova vláda podle ní předstírala schodek 286 miliard, ale po započtení chybějících výdajů by byl nejméně 350 miliard. Babišova vláda proto návrh přepracovala: přidala na sociální dávky a dopravní stavby, snížila nadsazené příjmy a ušetřila 11,4 miliardy na provozu. Výsledný schodek 310 miliard je podle koalice z velké části dědictví minulé vlády. Námitku, že rozpočet porušuje zákon, koalice odmítla: výdajové rámce podle ministryně vládu při přepracování nevázaly a evropská pravidla s únikovou doložkou pro obranu dovolují víc. Peníze vzaté armádě podle ní neměly krytí v závazcích.",
+    "argumenty": [
+      {
+        "titulek": "Poctivá čísla místo triků",
+        "text": "Původní návrh podle vlády nadsadil příjmy z pojistného o 9 miliard a z dividend o 12,3 miliardy a chyběly v něm zákonné výdaje. Nový rozpočet má být úplný, pravdivý a reálný."
+      },
+      {
+        "titulek": "Zalepené díry",
+        "text": "Vláda přidala 17 miliard na sociální dávky, na které je ze zákona nárok, a 26 miliard Státnímu fondu dopravní infrastruktury, aby se nezastavily stavby dálnic a obchvatů."
+      },
+      {
+        "titulek": "Úspory na provozu státu",
+        "text": "Provozní a další výdaje klesly o 11,4 miliardy. Schodek je jen o 24 miliard vyšší než v listopadovém návrhu a rozdíl jde podle ministryně do investic."
+      },
+      {
+        "titulek": "Obrana efektivně, ne zálohově",
+        "text": "21 miliard z obrany podle vlády nebylo pod závazky. Ministr obrany má prověřit nákupy a zálohy. Výdaje na obranu podle Schillerové meziročně přesto rostou."
+      },
+      {
+        "titulek": "Zákon se podle vlády neporušuje",
+        "text": "Výdajové rámce podle ministryně platí jen pro první sestavení rozpočtu, ne pro přepracování po vrácení Sněmovnou. SPD vyzvala opozici, ať podá žalobu, když si je jistá."
+      },
+      {
+        "titulek": "Konec provizoria",
+        "text": "Bez schváleného rozpočtu stát od ledna hospodařil v provizoriu. Země podle ministryně potřebuje rozpočet, aby provizorium skončilo."
+      }
+    ],
+    "navrhy": [
+      "800 milionů na sportovní infrastrukturu (Andrej Babiš, Boris Šťastný), přijato",
+      "120 milionů na program MEDEVAC (Andrej Babiš, Lubomír Metnar), přijato",
+      "50 milionů na práci s dětmi a mládeží (Andrej Babiš, Alena Schillerová), přijato",
+      "100 milionů na prevenci závislostí (Andrej Babiš), přijato",
+      "přesun 50 milionů na podporu bydlení v kapitole Ministerstva pro místní rozvoj (Zuzana Mrázová), přijato"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_7_00247",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Po dlouhých čtyřech letech se totiž do Poslanecké sněmovny dostává návrh státního rozpočtu, který je úplný, pravdivý a reálný.",
+        "kontext": "Začátek úvodního slova v prvním čtení 11. 2. 2026."
+      },
+      {
+        "steno_id": "2025_7_00247",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Opozice, která na letošní rok připravila rozpočet s reálným schodkem 350 miliard korun, nemůže kritizovat, nemá právo kritizovat schodek 310 miliard korun, aniž by byla směšná.",
+        "kontext": "O tom, kolik by podle ní byl skutečný schodek původního návrhu."
+      },
+      {
+        "steno_id": "2025_7_00247",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Armáda nestíhá utrácet, takže tam nebudou peníze ležet jako mrtvý kapitál.",
+        "kontext": "Vysvětlení, proč Ministerstvo obrany dostane o 21 miliard méně."
+      },
+      {
+        "steno_id": "2025_3_00030",
+        "jmeno": "Vladimír Pikora",
+        "strana": "Motoristé",
+        "funkce": "předseda rozpočtového výboru",
+        "citace": "Tento rozpočet není náš. Neumím si představit, že bychom pro něj zvedli ruku.",
+        "kontext": "Listopad 2025, o návrhu Fialovy vlády (tisk 17) před jeho vrácením."
+      },
+      {
+        "steno_id": "2025_7_00261",
+        "jmeno": "Boris Šťastný",
+        "strana": "Motoristé",
+        "funkce": "ministr pro sport, prevenci a zdraví",
+        "citace": "Prostě tato vláda neměla možnost a nemá možnost měnit některé věci, které jsou stanoveny zákony.",
+        "kontext": "Přirovnal vládu k majiteli, který převezme firmu i se všemi závazky."
+      },
+      {
+        "steno_id": "2025_10_00236",
+        "jmeno": "Miroslav Ševčík",
+        "strana": "SPD",
+        "citace": "jestliže je rozpočet podle některých z vás sestaven v rozporu se zákonem o rozpočtové zodpovědnosti, tak bych předpokládal, že budete natolik seriózní, že podáte nějakou žalobu",
+        "kontext": "Stanovisko klubu SPD ve druhém čtení."
+      },
+      {
+        "steno_id": "2025_10_00482",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Neubráníme se zálohovou fakturou na stíhačky, které dostaneme za 10 let.",
+        "kontext": "Odpověď opozici na kritiku nižších výdajů na obranu na konci druhého čtení."
+      },
+      {
+        "steno_id": "2025_10_00955",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Tato země potřebuje ukončit rozpočtové provizorium, potřebuje rozpočet.",
+        "kontext": "Úvodní slovo ve třetím čtení 11. 3. 2026."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

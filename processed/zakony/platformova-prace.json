@@ -1,0 +1,492 @@
+{
+  "slug": "platformova-prace",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 301,
+  "eyebrow": "Sněmovní tisk 301 · vládní návrh",
+  "nazev": "Pravidla pro kurýry a řidiče, kterým práci přiděluje aplikace",
+  "nazev_kratky": "Platformová práce",
+  "perex": "Vláda přepisuje do českého práva evropskou směrnici o práci přes digitální platformy. Kdo pro aplikaci pracuje jako zaměstnanec, má se tak počítat, a když to platforma vidí jinak, bude muset dokázat opak. Algoritmy, které přidělují zakázky, mají být pod lidským dohledem.",
+  "meta": "Zákon o platformové práci (tisk 301) krok po kroku: hlasování, pozměňovací návrhy a citace vlády i opozice ze stenozáznamů.",
+  "seo_title": "Zákon o platformové práci: cesta zákona a hlasování",
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "vl-n-z-o-platformove-praci"
+  ],
+  "stav": "Druhé čtení skončilo 26. 11. 2026 a lhůta před třetím čtením se zkrátila na sedm dní. Na řadě je třetí čtení s hlasováním o pozměňovacích návrzích. Evropská lhůta pro převzetí směrnice vyprší 2. 12. 2026.",
+  "predkladatel": "vláda, ministr práce a sociálních věcí Aleš Juchelka (ANO)",
+  "zpravodaj": "Marek Novák (ANO)",
+  "garancni_vybor": "výbor pro sociální politiku",
+  "nazev_oficialni": "Vládní návrh zákona o platformové práci",
+  "typ_predpisu": "vládní návrh zákona",
+  "meni_predpisy": [
+    "nový zákon o platformové práci",
+    "související změny zákoníku práce a dalších zákonů jsou v samostatném tisku 300"
+  ],
+  "klicova_slova": [
+    "platformová práce",
+    "digitální platformy",
+    "kurýři",
+    "rozvoz jídla",
+    "švarcsystém",
+    "závislá práce",
+    "algoritmické řízení",
+    "směrnice o platformové práci",
+    "sněmovní tisk 301",
+    "Aleš Juchelka"
+  ],
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Vládní návrh, zatím beze změny",
+    "text": "Vláda mluví o minimalistické transpozici: do zákona dává jen to, co požaduje evropská směrnice o zlepšení pracovních podmínek při práci prostřednictvím platforem. Výbory nic nezměnily.",
+    "body": [
+      "Když práce přes aplikaci nese znaky závislé práce, platí, že jde o zaměstnance. Platforma, která to vidí jinak, musí dokázat, že jde o obchodní vztah.",
+      "Platformy budou evidované a stát bude mít lepší možnost kontrolovat i ty zahraniční.",
+      "Automatizované systémy, které přidělují a hodnotí práci, smějí zpracovávat osobní údaje jen omezeně. Pracovník má vědět, jak fungují, a u důležitých rozhodnutí musí být lidský dohled a přezkum.",
+      "Platformy musí poskytovat informace o platformové práci úřadům a zástupcům zaměstnanců.",
+      "Za porušení povinností zavádí zákon nové přestupky.",
+      "Účinnost vláda navrhuje od 1. 1. 2027."
+    ],
+    "zmeny": "Hospodářský výbor doporučil zákon schválit bez změn, výbor pro sociální politiku usnesení nepřijal. Pozměňovací návrhy padly až ve druhém čtení 26. 11. a hlasovat se o nich bude ve třetím čtení. Nejspornější věc, novou definici závislé práce, obsahuje související tisk 300. Podle Pavly Pivoňka Vaňkové (STAN) ministr 25. 11. večer oznámil, že od ní ustoupí."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Vláda poslala návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "8. 9. 2026",
+      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně nový zákon o platformové práci. Předkládá ho ministr práce a sociálních věcí Aleš Juchelka (ANO). Navazující změny zákoníku práce, včetně nové definice závislé práce, jsou v samostatném tisku 300. Podle ministra na zákonu našel shodu s Hospodářskou komorou, Svazem průmyslu a dopravy a dalšími svazy zaměstnavatelů."
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "16. 10. 2026",
+      "schuze": 34,
+      "text": "Debata byla krátká a věcná. Opozice se rozdělila: STAN a TOP 09 chtěly zákon zamítnout, Piráti vrátit vládě, KDU-ČSL zákon pochválila, ale varovala před změnou definice závislé práce v tisku 300. Ministr Juchelka prosadil, že výbory budou mít místo 60 dní jen 30.",
+      "vysledek": "Prošlo. Zamítnutí ani vrácení neprošlo a zákon dostal výbor pro sociální politiku a hospodářský výbor.",
+      "kroky": [
+        {
+          "datum": "16. 10.",
+          "cas": "",
+          "text": "Ministr Juchelka (ANO) řekl, že transpozice je povinnost, ne volba, a že vláda dává do zákona jen nezbytné minimum. Důkazní břemeno bude nově na platformě.",
+          "steno_id": "2025_34_00959"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Hana Ančincová (Piráti) uvedla, že v Česku přes platformy pracuje až 546 000 lidí, z toho 139 000 víc než 20 hodin týdně. Navrhla zákon vrátit k dopracování.",
+          "steno_id": "2025_34_00971"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Eliška Olšáková (STAN) navrhla zákon zamítnout. Vadí jí hlavně změna obecné definice závislé práce, kterou podle ní evropská směrnice nevyžaduje.",
+          "steno_id": "2025_34_00973"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Marian Jurečka (KDU-ČSL) ministerstvo u tisku 301 pochválil. Varoval ale, že nízké odvody OSVČ budou platformy dál zvýhodňovat a inspekce práce nemá kapacitu kontrolovat desetitisíce případů.",
+          "steno_id": "2025_34_00977"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Zdeňka Blišťanová (TOP 09) navrhla zamítnutí, případně vrácení. Podle ní vláda zvolila variantu domněnky, kterou vlastní hodnocení dopadů označilo za nejméně účinnou.",
+          "steno_id": "2025_34_00983"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Ministr Juchelka v závěru odmítl, že by zákon legalizoval švarcsystém.",
+          "steno_id": "2025_34_00987"
+        },
+        {
+          "datum": "",
+          "cas": "13:16",
+          "text": "Návrh na zamítnutí neprošel.",
+          "steno_id": "2025_34_00988",
+          "hlasovani": {
+            "cislo": 184,
+            "co": "Zamítnout návrh v prvním čtení.",
+            "kdo_navrhl": "Eliška Olšáková (STAN), Zdeňka Blišťanová (TOP 09)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 185,
+              "co": "Vrátit návrh vládě k dopracování.",
+              "kdo_navrhl": "Hana Ančincová (Piráti)"
+            }
+          ],
+          "skupina_label": "Vrácení"
+        },
+        {
+          "datum": "",
+          "cas": "13:18",
+          "text": "Zákon dostal výbor pro sociální politiku jako garanční a na návrh zpravodaje Marka Nováka (ANO) i hospodářský výbor. Obojí bez hlasu proti.",
+          "steno_id": "2025_34_00990",
+          "hlasovani": {
+            "cislo": 186,
+            "co": "Přikázat návrh výboru pro sociální politiku jako garančnímu."
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 187,
+              "co": "Přikázat i hospodářskému výboru.",
+              "kdo_navrhl": "Marek Novák (ANO)"
+            }
+          ],
+          "skupina_label": "Další výbor"
+        },
+        {
+          "datum": "",
+          "cas": "13:20",
+          "text": "Lhůta pro výbory se zkrátila z 60 na 30 dní, kvůli plánované účinnosti od 1. 1. 2027.",
+          "steno_id": "2025_34_00990",
+          "hlasovani": {
+            "cislo": 188,
+            "co": "Zkrátit lhůtu pro projednání ve výborech o 30 dní na 30 dní.",
+            "kdo_navrhl": "Aleš Juchelka (ANO)"
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 34,
+          "datum_unl": "16.10.2026",
+          "slug": "vl-n-z-o-platformove-praci",
+          "label": "Zaměstnanec nebo živnostník? (16. 10.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbor pro sociální politiku a hospodářský výbor",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "říjen a listopad 2026, lhůta 30 dní",
+      "text": "Hospodářský výbor zákon projednal 27. 10. a 12. 11. a doporučil ho schválit bez pozměňovacích návrhů. Garanční výbor pro sociální politiku ho projednal 11. 11., ale nepřijal žádné usnesení ani pozměňovací návrh.",
+      "kroky": [
+        {
+          "datum": "26. 11. 2026",
+          "text": "Zpravodaj Marek Novák (ANO) ve druhém čtení shrnul, jak dopadly oba výbory.",
+          "steno_id": "2025_37_00739"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "26. 11. 2026",
+      "schuze": 37,
+      "text": "Den předtím ministr podle opozice ustoupil od sporné nové definice závislé práce v souvisejícím tisku 300. U tisku 301 se proto debata točila hlavně kolem kurýrů, flotil a algoritmů. Pozměňovací návrhy podali Piráti, ANO i trojice poslanců KDU-ČSL, TOP 09 a ODS.",
+      "vysledek": "Druhé čtení skončilo. Lhůta před třetím čtením se zkrátila na sedm dní.",
+      "kroky": [
+        {
+          "datum": "26. 11.",
+          "cas": "",
+          "text": "Ještě před otevřením bodu Pavla Pivoňka Vaňková (STAN) řekla, že ministr předchozí večer oznámil ústup od změny definice závislé práce a do systému přišel ministerský pozměňovací návrh. Rozhodne se o tom u tisku 300.",
+          "steno_id": "2025_37_00732",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Ministr Juchelka připomněl, že evropská lhůta vyprší 2. 12. 2026, a ohlásil, že požádá o zkrácení lhůty před třetím čtením na sedm dní.",
+          "steno_id": "2025_37_00737"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Irena Ferčíková Konečná (Piráti) přišla k pultu s kurýrním batohem Wolt a četla zkušenosti kurýrů. Představila pět pozměňovacích návrhů: širší definici platformy, ochranu během kontroly inspekce, společnou odpovědnost platformy a zprostředkovatele, stejná práva pro zástupce pracovníků na IČO a pokuty až do dvou procent obratu.",
+          "steno_id": "2025_37_00751",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Ministryně financí Alena Schillerová (ANO) odpověděla, že vláda není obhájcem platforem, a připomněla společný kontrolní tým Kobra 26, který se teď zaměřuje i na platformy.",
+          "steno_id": "2025_37_00753"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Zpravodaj Marek Novák (ANO) podal dva pozměňovací návrhy: jasnější odpovědnost platformy za zprostředkovatele a možnost zajistit komunikaci mezi pracovníky přes třetí stranu.",
+          "steno_id": "2025_37_00775"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Monika Brzesková (KDU-ČSL) se Zdeňkou Blišťanovou (TOP 09) a Jiřím Havránkem (ODS) navrhla doplnit do definice platformy slova „nikoliv podružnou“, aby zákon nedopadl na běžné firmy, které jen plánují směny v aplikaci (návrh 2589).",
+          "steno_id": "2025_37_00783"
+        },
+        {
+          "datum": "",
+          "cas": "21:19",
+          "text": "Na konci druhého čtení Sněmovna podle historie tisku zkrátila lhůtu pro pozměňovací návrhy před třetím čtením. Ministr předem avizoval sedm dní.",
+          "hlasovani": {
+            "cislo": 162,
+            "co": "Zkrátit lhůtu před třetím čtením.",
+            "kdo_navrhl": "Aleš Juchelka (ANO)"
+          },
+          "dulezite": true
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "probiha",
+      "text": "Hlasuje se o pozměňovacích návrzích a pak o zákonu jako celku. Stačí většina přítomných poslanců. Díky zkrácené lhůtě se může hlasovat zhruba týden po druhém čtení.",
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "ceka",
+      "text": "Senát má 30 dní. Může zákon schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "ceka",
+      "text": "Prezident má 15 dní. Zákon podepíše, nebo ho vrátí. Veto může Sněmovna přehlasovat 101 hlasy.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "ceka",
+      "text": "Zákon nabude platnosti vyhlášením ve Sbírce zákonů. Vláda navrhuje účinnost od 1. 1. 2027. Evropská lhůta pro převzetí směrnice vyprší už 2. 12. 2026."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Stenozáznam z konce druhého čtení 26. 11. zatím není zveřejněný, popis hlasování 162 vychází z historie tisku na psp.cz.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Opozice není jednotná. Ochranu lidí, kteří pracují přes aplikace, chtějí všichni. STAN a TOP 09 v prvním čtení navrhly zákon zamítnout a Piráti vrátit, hlavně kvůli změně definice závislé práce v souvisejícím tisku 300, která podle nich jde nad rámec Evropy a mohla by oslabit boj se švarcsystémem. KDU-ČSL tisk 301 pochválila, ale varovala před stejnou věcí. Piráti chtějí zákon silnější: větší pokuty, odpovědnost platforem za flotily a práva i pro pracovníky na IČO, kterých je podle nich přes 90 procent. ODS minimalistickou transpozici podporuje.",
+    "argumenty": [
+      {
+        "titulek": "Kurýr je pro aplikaci číslo",
+        "text": "Algoritmus přiděluje zakázky, hodnotí rychlost a může člověka ze dne na den zablokovat. Pracovník často neví, podle čeho aplikace rozhoduje, a za odmítnutou zakázku ho může potrestat horším hodnocením."
+      },
+      {
+        "titulek": "Definice závislé práce nad rámec Evropy",
+        "text": "Změnu obecné definice závislé práce v tisku 300 směrnice nevyžaduje a dopadla by na celý trh práce. Pivoňka Vaňková citovala analýzu PAQ Research, podle které by z postihu vypadlo 70 až 90 procent dnešního švarcsystému. Ministr od změny 25. 11. ustoupil."
+      },
+      {
+        "titulek": "Ochrana jen pro zaměstnance nestačí",
+        "text": "Řada práv v zákoně patří zaměstnancům a jejich zástupcům. Podle Pirátů je ale většina platformových pracovníků na IČO, takže by z ochrany vypadli."
+      },
+      {
+        "titulek": "Flotily a směšné pokuty",
+        "text": "Mezi platformou a kurýrem často stojí zprostředkovatel, takzvaná flotila. Piráti chtějí, aby za nároky pracovníka ručila i platforma, na stejné riziko upozornil Václav Pláteník (KDU-ČSL). Pokuty 2 a 1 milion korun u dvou klíčových přestupků jsou podle Pirátů pro velké platformy drobné, navrhují až dvě procenta obratu."
+      },
+      {
+        "titulek": "Inspekce na to nemá lidi",
+        "text": "Marian Jurečka upozornil, že inspekce práce nedokáže ročně prověřit desetitisíce případů, a dokud budou odvody OSVČ tak nízké, bude tlak na práci přes platformy růst."
+      },
+      {
+        "titulek": "Nezasáhnout běžné firmy",
+        "text": "Poslanci ODS, TOP 09 a KDU-ČSL navrhují zpřesnit definici platformy, aby se zákon nevztahoval na firmy, které jen používají aplikaci k plánování směn."
+      }
+    ],
+    "navrhy": [
+      "zamítnout zákon v prvním čtení (Eliška Olšáková, Zdeňka Blišťanová)",
+      "vrátit zákon vládě k dopracování (Hana Ančincová)",
+      "širší definice platformy, ochrana pracovníka během kontroly inspekce, společná odpovědnost platformy a zprostředkovatele, práva pro zástupce pracovníků na IČO a pokuty až 2 procenta obratu (Irena Ferčíková Konečná)",
+      "do definice platformy doplnit slova „nikoliv podružnou“ (návrh 2589, Monika Brzesková, Zdeňka Blišťanová, Jiří Havránek)",
+      "pozměňovací návrhy pro lepší vymahatelnost ochrany platformových pracovníků (Pavla Pivoňka Vaňková)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_34_00971",
+        "jmeno": "Hana Ančincová",
+        "strana": "Piráti",
+        "citace": "Ať vezete jídlo, zákazníka, nebo nákup, pro platformu je ten člověk především číslo v tabulce a výkonnostní jednotka.",
+        "kontext": "Stanovisko klubu Pirátů v prvním čtení."
+      },
+      {
+        "steno_id": "2025_34_00973",
+        "jmeno": "Eliška Olšáková",
+        "strana": "STAN",
+        "citace": "Obecnou definici závislé práce pro všechny zaměstnance a zaměstnavatele si měníme sami.",
+        "kontext": "Odpověď na argument, že zákon po Česku chce Evropa."
+      },
+      {
+        "steno_id": "2025_34_00983",
+        "jmeno": "Zdeňka Blišťanová",
+        "strana": "TOP 09",
+        "citace": "Pod záminkou regulace tak vláda navrhuje změnu, která může ovlivnit také tisíce legitimních OSVČ, například v řemeslech nebo v konzultačních službách.",
+        "kontext": "Zdůvodnění návrhu na zamítnutí."
+      },
+      {
+        "steno_id": "2025_34_00975",
+        "jmeno": "Marian Jurečka",
+        "strana": "KDU-ČSL",
+        "funkce": "bývalý ministr práce",
+        "citace": "chci pochválit pana ministra, ministerstvo, protože u tohoto konkrétního tisku 301 musím říct, že v naprosté většině kroků vlastně je ten postup Ministerstva práce a sociálních věcí v pořádku.",
+        "kontext": "Kritiku si nechal na související tisk 300."
+      },
+      {
+        "steno_id": "2025_34_00985",
+        "jmeno": "Václav Pláteník",
+        "strana": "KDU-ČSL",
+        "citace": "Já kdybych měl takhle silnou podporu, tak se opravdu bojím, jestli náhodou nemám nějaký slepý úhel ve svém uvažování.",
+        "kontext": "Na ministrovo chlubení podporou svazů zaměstnavatelů. Upozornil, že s odbory zůstalo 12 rozporů."
+      },
+      {
+        "steno_id": "2025_37_00745",
+        "jmeno": "Irena Ferčíková Konečná",
+        "strana": "Piráti",
+        "citace": "Tohle je pracovní nástroj lidí, které tady zastupuji v tomhle historickém sále.",
+        "kontext": "O kurýrním batohu Wolt, se kterým přišla k pultu. Předsedající Jan Skopeček (ODS) jí doporučil ho sundat."
+      },
+      {
+        "steno_id": "2025_37_00751",
+        "jmeno": "Irena Ferčíková Konečná",
+        "strana": "Piráti",
+        "citace": "Prosím vás, tohle odpovídá tržbám za špičku v průběhu obědu těchto platforem. To je pro ně bakšiš.",
+        "kontext": "O pokutách 2 a 1 milion korun ve vládním návrhu."
+      },
+      {
+        "steno_id": "2025_37_00732",
+        "jmeno": "Pavla Pivoňka Vaňková",
+        "strana": "STAN",
+        "citace": "Přitom řešení bylo od začátku velmi jednoduché; zachovat současnou definici závislé práce a provést potřebnou evropskou transpozici.",
+        "kontext": "Po ústupu ministra od změny definice závislé práce."
+      },
+      {
+        "steno_id": "2025_37_00757",
+        "jmeno": "Jiří Havránek",
+        "strana": "ODS",
+        "citace": "Do budoucna to může být budoucnost celé ekonomiky a proto je důležité, a to já jsem kvitoval od samého začátku, že ta původní implementace tohoto tisku a této směrnice je opravdu minimalistická",
+        "kontext": "ODS na rozdíl od zbytku opozice minimalistickou transpozici chválí."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministr práce Aleš Juchelka (ANO) opakuje, že převzít směrnici je povinnost, ne volba, a že vláda dává do zákona jen nezbytné minimum, aby zbytečně nekomplikovala podnikání. Lidé, kteří pracují přes aplikace, podle něj získají ochranu, kterou dnes nemají: domněnku zaměstnání, důkazní břemeno na straně platformy a lidský dohled nad algoritmy. Švarcsystém podle vlády zůstává nelegální a bude ho hlídat inspekce práce i nový kontrolní tým Kobra 26. Koaliční poslanci odmítají, že by stáli na straně platforem. Zpravodaj Marek Novák (ANO) podal vlastní návrh na přísnější odpovědnost platforem za zprostředkovatele.",
+    "argumenty": [
+      {
+        "titulek": "Povinnost z Evropy, splněná minimalisticky",
+        "text": "Směrnici je třeba převzít do 2. 12. 2026. Vláda podle ministra nepřidává nic, co by zbytečně komplikovalo podnikání, a návrh nemá negativní dopad na veřejné rozpočty."
+      },
+      {
+        "titulek": "Platforma musí dokázat, že nejde o zaměstnance",
+        "text": "Když práce nese znaky závislé práce, platí, že jde o zaměstnance. Důkazní břemeno se přesouvá na platformu, což má usnadnit prokazování závislé práce."
+      },
+      {
+        "titulek": "Algoritmus pod lidským dohledem",
+        "text": "Aplikace nesmí člověka řídit bez lidského dohledu. Platforma musí pracovníkovi odpovědět, podle zákona do 14 dnů."
+      },
+      {
+        "titulek": "Švarcsystém zůstává nelegální",
+        "text": "Smlouva na IČO podle ministra nic nezmění, když člověk fakticky pracuje jako zaměstnanec. Rozhoduje skutečný výkon práce, ne text smlouvy."
+      },
+      {
+        "titulek": "Kontroly už běží",
+        "text": "Ministryně financí Alena Schillerová připomněla Kobru 26, společný tým policie, inspekce práce, správy sociálního zabezpečení, finanční a celní správy, který se teď zaměřuje i na platformy."
+      },
+      {
+        "titulek": "Odpovědnost i za flotily",
+        "text": "Marek Novák (ANO) chce jasněji určit, co musí platforma udělat, aby její zprostředkovatel plnil povinnosti. Jeho ideálem je svět bez flotil."
+      }
+    ],
+    "navrhy": [
+      "zkrátit lhůtu pro výbory z 60 na 30 dní a lhůtu před třetím čtením na 7 dní (Aleš Juchelka)",
+      "jasnější odpovědnost platformy za zprostředkovatele a komunikace mezi pracovníky přes třetí stranu (Marek Novák)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_34_00959",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "Zdůrazňuji, že provést transpozici je naše povinnost, nikoliv volba.",
+        "kontext": "Úvodní slovo v prvním čtení."
+      },
+      {
+        "steno_id": "2025_34_00959",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "Pokud si to ale daná platforma nemyslí, bude muset nově dokázat opak: že jde opravdu o obchodní vztah. Důkazní břemeno bude nově na straně platforem.",
+        "kontext": "O domněnce pracovního poměru."
+      },
+      {
+        "steno_id": "2025_34_00987",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "Švarcsystém, prosím vás, zůstává nelegální. Když člověk pracuje jako zaměstnanec, smlouva na IČO nic nezmění.",
+        "kontext": "Reakce na kritiku odborů a opozice."
+      },
+      {
+        "steno_id": "2025_37_00737",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "Účinnost je navržena již od 1. ledna 2027, neboť nás velmi tlačí čas. Transpoziční lhůta totiž uplyne již 2. prosince 2026.",
+        "kontext": "Zdůvodnění, proč chce zkrátit lhůtu před třetím čtením."
+      },
+      {
+        "steno_id": "2025_37_00753",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "A ta legislativa pro potírání právě i takovýchto praktik, o kterých jste hovořila, je v zákoníku práce sněmovního tisku 300.",
+        "kontext": "Odpověď Ireně Ferčíkové Konečné (Piráti) na příběhy kurýrů."
+      },
+      {
+        "steno_id": "2025_37_00775",
+        "jmeno": "Marek Novák",
+        "strana": "ANO",
+        "funkce": "zpravodaj",
+        "citace": "Proto já platformám říkám, že můj ideální svět je bez flotil, protože mnohdy právě v těch flotilách je to bezpráví a to ne úplně důstojné zacházení.",
+        "kontext": "Novákovy děti si přivydělávaly u platforem, nejdřív přes flotilu, pak přímo."
+      },
+      {
+        "steno_id": "2025_37_00761",
+        "jmeno": "Hubert Lang",
+        "strana": "ANO",
+        "citace": "Ono můžete někomu dát někde nějakou volnost, jo, ale musí tam být nějaká kontrola, musí tam být prostě nastavené nějaké parametry.",
+        "kontext": "O kontrolním týmu Kobra 26, do kterého přispívá i cizinecká policie."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

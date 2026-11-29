@@ -483,11 +483,11 @@ def _topics_by_slug(paths: SchuzePaths) -> dict[str, dict[str, Any]]:
 _DEN_CONTENT_CACHE: dict[tuple, "DenContent"] = {}
 
 
-def _zakon_link_fields(slug: str, base_path: str) -> dict[str, str]:
+def _zakon_link_fields(slug: str, base_path: str, schuze: int | None = None) -> dict[str, str]:
     """Článek patří k zákonu se stránkou /zakony/{slug}/ → odkaz pod článkem."""
     from svejk.build.zakony import zakon_for_topic
 
-    hit = zakon_for_topic(slug, base_path)
+    hit = zakon_for_topic(slug, base_path, schuze=schuze)
     if not hit:
         return {}
     href, label = hit
@@ -676,7 +676,7 @@ def build_den_content(
                 mean_links=mean_links,
                 kuriozita_links=kuriozita_links,
                 slug=slug,
-                **_zakon_link_fields(slug, base_path),
+                **_zakon_link_fields(slug, base_path, paths.schuze),
             )
         )
 

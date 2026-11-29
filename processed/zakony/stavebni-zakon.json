@@ -1,0 +1,914 @@
+{
+  "slug": "stavebni-zakon",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 67,
+  "eyebrow": "Sněmovní tisk 67 · poslanecký návrh",
+  "nazev": "Novela stavebního zákona: povolování staveb přechází pod stát",
+  "nazev_kratky": "Stavební zákon",
+  "perex": "Koalice přepsala stavební zákon. Stavby má povolovat státní Úřad rozvoje území v jednom řízení s jedním povolením a územní plány si budou pořizovat obce samy. Sněmovna zákon schválila v červenci, Senát ho zamítl a Sněmovna ho v září přehlasovala 105 hlasy.",
+  "meta": "Novela stavebního zákona (tisk 67) krok po kroku: hlasování, co zákon mění, přehlasování Senátu a citace koalice i opozice ze stenozáznamů.",
+  "seo_title": "Novela stavebního zákona: cesta zákona a hlasování",
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "s5:novela-z-stavebni-zakon",
+    "s20:novela-z-stavebni-zakon",
+    "s23:novela-z-stavebni-zakon",
+    "s24:novela-z-stavebni-zakon",
+    "s27:novela-z-stavebni-zakon",
+    "s30:novela-z-stavebni-zakon",
+    "debata-kovarova-stavebni-zakon",
+    "debata-turek-stavebni-zakon",
+    "s34:odpoved-na-pisemnou-interpelaci-e-olsakove-na-a-"
+  ],
+  "stav": "Platí. Vyšel ve Sbírce zákonů jako č. 215/2026 Sb. Úřad rozvoje území má podle ministryně financí začít fungovat 1. 1. 2027, krajské úřady rozvoje území 1. 1. 2028.",
+  "predkladatel": "poslanci ANO, SPD a Motoristů v čele s Andrejem Babišem (ANO); v jejich zastoupení ministryně pro místní rozvoj Zuzana Mrázová (ANO)",
+  "zpravodaj": "Zuzana Ožanová (ANO)",
+  "garancni_vybor": "hospodářský výbor",
+  "nazev_oficialni": "Návrh poslanců Andreje Babiše, Karla Havlíčka, Tomia Okamury, Petra Macinky, Aleny Schillerové, Zuzany Schwarz Bařtipánové, Radima Fialy, Borise Šťastného, Vojtěcha Krňanského a Marie Pošarové na vydání zákona, kterým se mění zákon č. 283/2021 Sb., stavební zákon, ve znění pozdějších předpisů, a některé další související zákony",
+  "typ_predpisu": "poslanecký návrh zákona",
+  "meni_predpisy": [
+    "Zákon č. 283/2021 Sb., stavební zákon",
+    "desítky souvisejících zákonů (podle senátního zpravodaje v konečné podobě 55 zákonů včetně stavebního)"
+  ],
+  "klicova_slova": [
+    "stavební zákon",
+    "novela stavebního zákona",
+    "Úřad rozvoje území",
+    "stavební povolení",
+    "územní plán",
+    "památková péče",
+    "sněmovní tisk 67",
+    "Zuzana Mrázová",
+    "Karel Havlíček",
+    "přehlasování Senátu"
+  ],
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Platí znění Sněmovny, přepsané výborem",
+    "text": "Původní poslanecký návrh nahradil komplexní pozměňovací návrh hospodářského výboru na víc než tisíci stranách. Senát zákon zamítl, Sněmovna ho přehlasovala beze změny. Body níže popisují zákon tak, jak ho ve Sněmovně představovala ministryně Mrázová.",
+    "body": [
+      "Jeden úřad, jedno řízení, jedno povolení. Stavební úřad rozhodne i za úřady, které dnes vydávají samostatná stanoviska (třeba k vodě, půdě, lesu nebo veřejnému zdraví).",
+      "Výjimky zůstávají: u kulturních památek, památkových rezervací a zvláště chráněných území platí dál závazná stanoviska, u požárně rizikových budov se vyjadřují hasiči.",
+      "Stavební úřady přecházejí od obcí pod stát. Z Dopravního a energetického stavebního úřadu vzniká Úřad rozvoje území České republiky, od roku 2028 i krajské úřady rozvoje území.",
+      "Územní plány si pořizují obce a kraje samy. Obec, která na to nemá, si ho může nechat zdarma pořídit od Úřadu rozvoje území.",
+      "Bytové stavby od 10 000 m² podlahové plochy povoluje v jednom stupni přímo Úřad rozvoje území. Výstavba veřejné infrastruktury je ze zákona ve veřejném zájmu.",
+      "Konec úředního ping-pongu: odvolací úřad nesmí rozhodnutí zrušit a vrátit k novému projednání. Žádost se posuzuje podle předpisů platných v den podání.",
+      "Rada obce může u konkrétní stavby povolit odchylku od územního plánu, pokud splní podmínky v zákoně. Právě tohle opozice kritizovala nejvíc."
+    ],
+    "zmeny": "Komplexní pozměňovací návrh hospodářského výboru zvýšil počet měněných zákonů ze 42 na 50, dalších zhruba šedesát přijatých návrhů ve třetím čtení na 55 (podle senátního zpravodaje Plevného). Prošly mimo jiné úpravy archeologických výzkumů a ochranných pásem ministra Klempíře, stavby u hranic národních parků bez souhlasu jejich správy, širší kolaudace autorizovanými inspektory, několik návrhů Karla Haase (ODS) a přejmenování ministerstva průmyslu a obchodu na ministerstvo hospodářství. Opoziční návrhy na zachování ochrany památek a bezbariérových staveb neprošly."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Koaliční poslanci poslali návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "12. 12. 2025",
+      "text": "Novelu podali poslanci vládních stran ANO, SPD a Motoristů v čele s Andrejem Babišem, Karlem Havlíčkem (oba ANO), Tomiem Okamurou (SPD) a Petrem Macinkou (Motoristé). Předtím ji předkladatelé představovali na takzvané roadshow s profesními asociacemi a tajemníky úřadů. Jako poslanecký návrh nemusela projít připomínkovým řízením ani hodnocením dopadů, což jí opozice vyčítala celou dobu. Původní text měnil stavební zákon a 41 dalších zákonů. Vláda k němu poslala stanovisko 16. 12. 2025. Ve Sněmovně návrh za předkladatele hájila ministryně pro místní rozvoj Zuzana Mrázová (ANO)."
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "28. a 30. 1. 2026",
+      "schuze": 5,
+      "text": "Debata zabrala dva jednací dny. Opozice nezpochybňovala, že povolování staveb je pomalé, ale vadil jí postup: obří změna jako poslanecký návrh bez připomínek. Zamítnout zákon nikdo nenavrhl.",
+      "vysledek": "Prošlo. Vrácení k přepracování neprošlo (34 pro, 93 proti) a zákon šel do tří výborů.",
+      "kroky": [
+        {
+          "datum": "28. 1.",
+          "cas": "",
+          "text": "Ministryně Zuzana Mrázová (ANO) návrh uvedla. Slíbila jeden úřad, jedno řízení a jedno povolení a stavební úřady pod státem. Jako příklad uvedla japonské investory, kteří kvůli pomalému povolování stavěli raději v Polsku. Zpravodajkou byla Zuzana Ožanová (ANO).",
+          "steno_id": "2025_5_01468"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Michal Kučera (TOP 09) uznal, že Česko patří k zemím s nejpomalejším povolováním staveb, ale rychlost podle něj nesmí být na úkor právní jistoty. Vrátit návrh k přepracování navrhli on, Gabriela Svárovská (Zelení), Petr Hladík (KDU-ČSL) a Lukáš Vlček (STAN).",
+          "steno_id": "2025_5_01472"
+        },
+        {
+          "datum": "30. 1.",
+          "cas": "18:19",
+          "text": "Vrácení předkladatelům k přepracování neprošlo.",
+          "steno_id": "2025_5_01846",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 150,
+            "co": "Vrátit návrh předkladatelům k přepracování.",
+            "kdo_navrhl": "Michal Kučera (TOP 09), Gabriela Svárovská (Zelení), Petr Hladík (KDU-ČSL), Lukáš Vlček (STAN)"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "18:20",
+          "text": "Garančním výborem se jednomyslně stal hospodářský výbor. Zákon dostal i výbor pro veřejnou správu a regionální rozvoj a ústavně-právní výbor.",
+          "steno_id": "2025_5_01846",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 151,
+            "co": "Přikázat návrh hospodářskému výboru jako garančnímu."
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 152,
+              "co": "Přikázat i výboru pro veřejnou správu a regionální rozvoj."
+            },
+            {
+              "cislo": 153,
+              "co": "Přikázat i ústavně-právnímu výboru."
+            }
+          ],
+          "skupina_label": "Další výbory"
+        },
+        {
+          "datum": "",
+          "cas": "18:23",
+          "text": "Návrhy poslat zákon ještě do dalších čtyř výborů neprošly. Pro bylo vždy víc poslanců než proti, ale většina se zdržela, a k přijetí je potřeba většina přítomných.",
+          "steno_id": "2025_5_01846",
+          "hlasovani_skupina": [
+            {
+              "cislo": 154,
+              "co": "Přikázat i výboru pro životní prostředí.",
+              "kdo_navrhl": "Gabriela Svárovská (Zelení), Petr Hladík (KDU-ČSL)"
+            },
+            {
+              "cislo": 155,
+              "co": "Přikázat i zemědělskému výboru.",
+              "kdo_navrhl": "Gabriela Svárovská (Zelení), Petr Hladík (KDU-ČSL)"
+            },
+            {
+              "cislo": 156,
+              "co": "Přikázat i výboru pro mediální záležitosti.",
+              "kdo_navrhl": "Gabriela Svárovská (Zelení), Petr Hladík (KDU-ČSL)"
+            },
+            {
+              "cislo": 157,
+              "co": "Přikázat i výboru pro bezpečnost.",
+              "kdo_navrhl": "Michal Zuna (TOP 09)"
+            }
+          ],
+          "skupina_label": "Všechna hlasování"
+        },
+        {
+          "datum": "",
+          "cas": "18:27",
+          "text": "Delší lhůta pro výbory neprošla. Kratší lhůtu, kterou původně navrhl Vojtěch Krňanský (Motoristé), předkladatelé stáhli. Mrázová varovala, že když novela neprojde do konce června, hrozí od 1. 7. potíže s Národním geoportálem územního plánování.",
+          "steno_id": "2025_5_01845",
+          "hlasovani": {
+            "cislo": 158,
+            "co": "Prodloužit výborům lhůtu o 20 dní.",
+            "kdo_navrhl": "Lukáš Vlček, Jan Papajanovský (oba STAN)"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 5,
+          "datum_unl": "30.01.2026",
+          "slug": "novela-z-stavebni-zakon",
+          "label": "Stavba jde do výborů (30. 1.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbory a komplexní pozměňovací návrh",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "30. 1. až 7. 5. 2026",
+      "text": "Garanční byl hospodářský výbor, zákon projednal i výbor pro veřejnou správu a ústavně-právní výbor. Jednání se několikrát přerušovalo. Výsledkem byl komplexní pozměňovací návrh, tedy nové znění celého zákona na víc než tisíci stranách. Počet měněných zákonů stoupl na 50.",
+      "kroky": [
+        {
+          "datum": "30. 4. 2026",
+          "text": "Ústavně-právní výbor doporučil zákon schválit. Výbor pro veřejnou správu a regionální rozvoj doporučil schválit ho ve znění komplexního pozměňovacího návrhu.",
+          "steno_id": "2025_20_00420"
+        },
+        {
+          "datum": "7. 5. 2026",
+          "text": "Hospodářský výbor doporučil komplexní pozměňovací návrh a k němu řadu dalších úprav. Vše je v tisku 67/11.",
+          "steno_id": "2025_20_00416"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "27. a 28. 5. a 11. 6. 2026",
+      "schuze": 20,
+      "text": "Druhé čtení se táhlo přes dvě schůze. V květnu se dva večery hlasovalo hlavně o tom, kdy jednání přerušit. Dokončilo se až na mimořádné schůzi 11. června.",
+      "vysledek": "Prošlo. Vrácení výboru neprošlo (22 pro, 75 proti) a poslanci se přihlásili k desítkám pozměňovacích návrhů.",
+      "kroky": [
+        {
+          "datum": "27. 5.",
+          "cas": "",
+          "text": "Mrázová zopakovala, co zákon přináší: méně duplicitních stanovisek, jasné oddělení odpovědnosti projektanta a úřadu a víc práce pro autorizované inspektory.",
+          "steno_id": "2025_20_00391"
+        },
+        {
+          "datum": "",
+          "cas": "18:21",
+          "text": "Marek Benda (ODS) chtěl vyzkoušet, jestli má koalice v sále dost poslanců, a navrhl bod přerušit do příští středy. Koaliční poslanci podali protinávrhy přerušit jen do večera téhož dne. Neprošlo nic.",
+          "steno_id": "2025_20_00404",
+          "hlasovani": {
+            "cislo": 86,
+            "co": "Přerušit bod do příští středy do 14 hodin.",
+            "kdo_navrhl": "Marek Benda (ODS)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 82,
+              "co": "Přerušit do 19.30.",
+              "kdo_navrhl": "Tomáš Helebrant (ANO)"
+            },
+            {
+              "cislo": 83,
+              "co": "Přerušit do 18.23.",
+              "kdo_navrhl": "Lucie Šafránková (SPD)"
+            },
+            {
+              "cislo": 84,
+              "co": "Přerušit do 18.35.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 85,
+              "co": "Přerušit do 18.30.",
+              "kdo_navrhl": "Robert Králíček (ANO)"
+            }
+          ],
+          "skupina_label": "Protinávrhy"
+        },
+        {
+          "datum": "",
+          "cas": "19:42",
+          "text": "Totéž se večer opakovalo ještě dvakrát (hlasování 87 až 102). Koaliční poslanci navrhovali přerušit třeba do 19.46, do 21.32 nebo do půlnoci. Všechno padlo.",
+          "steno_id": "2025_20_00439"
+        },
+        {
+          "datum": "28. 5.",
+          "cas": "22:59",
+          "text": "Ve čtvrtek večer další kola (hlasování 127 až 149). Kvórum padalo, u jednoho hlasování zbylo přihlášených jen 62 poslanců. Tomio Okamura (SPD) podezíral kolegy, že si hrají s vytahováním karet. Prošel až návrh přerušit do druhého dne. Za dva večery padlo 44 hlasování a ani jedno nebylo o obsahu zákona.",
+          "steno_id": "2025_20_00977",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 149,
+            "co": "Přerušit do zítřka do 14 hodin.",
+            "kdo_navrhl": "Eva Fialová (ANO)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 147,
+              "co": "Přerušit do 23.23.",
+              "kdo_navrhl": "Tomáš Helebrant (ANO)"
+            },
+            {
+              "cislo": 148,
+              "co": "Přerušit do příští středy do 9 hodin.",
+              "kdo_navrhl": "Marek Benda (ODS)"
+            }
+          ],
+          "skupina_label": "Předtím",
+          "vydani": {
+            "schuze": 20,
+            "datum_unl": "28.05.2026",
+            "slug": "novela-z-stavebni-zakon",
+            "label": "Psali jsme →"
+          }
+        },
+        {
+          "datum": "11. 6.",
+          "cas": "15:04",
+          "schuze": 23,
+          "text": "Druhé čtení pokračovalo na 23. schůzi, kterou předseda svolal na žádost 86 poslanců. Koalice si hned na začátku odhlasovala jednání i po 19. a 21. hodině.",
+          "steno_id": "2025_23_00003",
+          "hlasovani": {
+            "cislo": 2,
+            "co": "Jednat a hlasovat i po 19. a 21. hodině.",
+            "kdo_navrhl": "Radim Fiala (SPD) za SPD, ANO a Motoristy"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Kateřina Stojanová (Piráti) připomněla, že dnes je 626 stavebních úřadů a pořád není jasné, které zaniknou. Veronika Kovářová (Piráti) v dlouhém projevu rozebrala srovnání s Nigérií: podle ní stojí na zrušeném žebříčku Doing Business, který neměřil jen samotné stavební povolení.",
+          "steno_id": "2025_23_00070",
+          "vydani": {
+            "schuze": 23,
+            "datum_unl": "11.06.2026",
+            "slug": "debata-kovarova-stavebni-zakon",
+            "label": "Psali jsme →"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Filip Turek (Motoristé) měl u stavebního zákona svůj první projev ve Sněmovně. Mluvil hlavně o Green Dealu a akceleračních oblastech pro obnovitelné zdroje.",
+          "steno_id": "2025_23_00026",
+          "vydani": {
+            "schuze": 23,
+            "datum_unl": "11.06.2026",
+            "slug": "debata-turek-stavebni-zakon",
+            "label": "Psali jsme →"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "19:44",
+          "schuze": 23,
+          "text": "Vrátit zákon garančnímu výboru neprošlo. Návrhy Zdeňka Hřiba a Kateřiny Stojanové (oba Piráti) na vrácení k přepracování už v tomto čtení hlasovat nešlo.",
+          "steno_id": "2025_23_00119",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 4,
+            "co": "Vrátit návrh garančnímu výboru k novému projednání.",
+            "kdo_navrhl": "Lukáš Vlček (STAN)"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "20:14",
+          "text": "V podrobné rozpravě se poslanci přihlásili k desítkám pozměňovacích návrhů, mezi nimi i ministr kultury Oto Klempíř (Motoristé) k návrhu o památkách. Pak předsedající Jiří Barták (Motoristé) druhé čtení ukončil.",
+          "steno_id": "2025_23_00191"
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 20,
+          "datum_unl": "28.05.2026",
+          "slug": "novela-z-stavebni-zakon",
+          "label": "44 hlasování o ničem (28. 5.)"
+        },
+        {
+          "schuze": 23,
+          "datum_unl": "11.06.2026",
+          "slug": "novela-z-stavebni-zakon",
+          "label": "Druhé čtení doběhlo (11. 6.)"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "3., 8. a 10. 7. 2026",
+      "schuze": 27,
+      "text": "Třetí čtení se podle jednacího řádu smí jednat jen do 14 hodin, a tak se dvakrát zastavilo. Dokončilo se 10. července na 27. schůzi. O pozměňovacích návrzích se hlasovalo přes sto krát, s dobou na hlasování zkrácenou na 15 vteřin.",
+      "vysledek": "Schváleno 88 hlasy proti 79. Starostové a lidovci po hlasování ohlásili, že byli proti, Piráti zákon označili za prokorupční.",
+      "kroky": [
+        {
+          "datum": "30. 6.",
+          "text": "Hospodářský výbor projednal pozměňovací návrhy z druhého čtení. Podle Veroniky Kovářové (Piráti) měl na 135 návrhů zhruba čtyři hodiny.",
+          "steno_id": "2025_24_02353"
+        },
+        {
+          "datum": "3. 7.",
+          "cas": "14:00",
+          "text": "Mrázová třetí čtení zahájila. Ve 14 hodin předseda Okamura přerušil Zdeňka Hřiba (Piráti) uprostřed projevu, protože třetí čtení se dál jednat nesmí.",
+          "steno_id": "2025_24_02064"
+        },
+        {
+          "datum": "8. 7.",
+          "cas": "",
+          "text": "Poprvé k zákonu promluvil místopředseda vlády Karel Havlíček (ANO), podle svých slov jeden z jeho tvůrců. Opozici vyčetl zpackaný zákon minulé vlády. Michal Kučera (TOP 09) mu odpověděl: drzé čelo, poplužní dvůr.",
+          "steno_id": "2025_24_02297",
+          "vydani": {
+            "schuze": 24,
+            "datum_unl": "08.07.2026",
+            "slug": "novela-z-stavebni-zakon",
+            "label": "Psali jsme →"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "14:01",
+          "schuze": 24,
+          "text": "Ve 14 hodin se jednání zastavilo podruhé. Sněmovna pak vyřadila zbylé body 24. schůze a stavební zákon se dokončil na 27. schůzi.",
+          "steno_id": "2025_24_02370",
+          "hlasovani": {
+            "cislo": 286,
+            "co": "Vyřadit neprojednané body z 24. schůze.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          }
+        },
+        {
+          "datum": "10. 7.",
+          "cas": "",
+          "text": "Poslední kolo debaty. Adriana Chochelová (STAN) mluvila o největším zásahu do památkové péče od roku 1989, Gabriela Svárovská (Zelení) o developerském manuálu, Ivan Adamec (ODS) citoval Wericha o kvaltování.",
+          "steno_id": "2025_27_00014"
+        },
+        {
+          "datum": "",
+          "cas": "11:42",
+          "text": "Opakovat druhé čtení neprošlo.",
+          "steno_id": "2025_27_00053",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 3,
+            "co": "Vrátit návrh do druhého čtení.",
+            "kdo_navrhl": "Lukáš Vlček (STAN), Veronika Kovářová (Piráti), Michal Kučera (TOP 09)"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "11:46",
+          "text": "Prošlo nové znění celého zákona z hospodářského výboru. Podpořili ho i Starostové, podle Michaely Šebelové (STAN) jen proto, aby se text zpřesnil.",
+          "steno_id": "2025_27_00058",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 5,
+            "co": "Komplexní pozměňovací návrh hospodářského výboru.",
+            "kdo_navrhl": "hospodářský výbor"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 4,
+              "co": "Hlasovací procedura."
+            }
+          ],
+          "skupina_label": "Předtím"
+        },
+        {
+          "datum": "",
+          "cas": "11:50",
+          "text": "Prošla řada dalších návrhů, i takových, které se stavěním souvisí jen volně. Roman Kubíček (ANO) přes stavební zákon přejmenoval ministerstvo průmyslu a obchodu na ministerstvo hospodářství.",
+          "steno_id": "2025_27_00068",
+          "hlasovani": {
+            "cislo": 10,
+            "co": "Archeologické výzkumy a přechodné ustanovení k ochranným pásmům.",
+            "kdo_navrhl": "Oto Klempíř (Motoristé)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 12,
+              "co": "Stavby do 150 metrů od hranice národního parku bez souhlasu jeho správy.",
+              "kdo_navrhl": "Boris Šťastný (Motoristé)"
+            },
+            {
+              "cislo": 63,
+              "co": "Ministerstvo průmyslu a obchodu se mění na ministerstvo hospodářství.",
+              "kdo_navrhl": "Roman Kubíček (ANO)"
+            },
+            {
+              "cislo": 68,
+              "co": "Plánovací smlouva.",
+              "kdo_navrhl": "Karel Haas (ODS)"
+            },
+            {
+              "cislo": 70,
+              "co": "Strategicky významné stavby mezi veřejně prospěšné stavby.",
+              "kdo_navrhl": "Karel Haas (ODS)"
+            },
+            {
+              "cislo": 71,
+              "co": "Stavby pro energetickou bezpečnost i v nezastavitelném území.",
+              "kdo_navrhl": "Karel Haas (ODS)"
+            },
+            {
+              "cislo": 84,
+              "co": "Zřízení registru krajiny.",
+              "kdo_navrhl": "Filip Turek (Motoristé)"
+            },
+            {
+              "cislo": 86,
+              "co": "Odklad monitoringu znečištění vod a sankcí.",
+              "kdo_navrhl": "Filip Turek (Motoristé)"
+            },
+            {
+              "cislo": 98,
+              "co": "Menší bytové projekty jako jednoduché stavby.",
+              "kdo_navrhl": "Martin Kolovratník (ANO)"
+            },
+            {
+              "cislo": 99,
+              "co": "Kolaudace autorizovanými inspektory ve větším rozsahu.",
+              "kdo_navrhl": "Martin Kolovratník (ANO)"
+            }
+          ],
+          "skupina_label": "Další přijaté návrhy"
+        },
+        {
+          "datum": "",
+          "cas": "11:52",
+          "text": "Opoziční návrhy na zachování ochrany památek, bezbariérových staveb nebo zákazu dodatečně povolit černou stavbu neprošly. Dva návrhy Petra Bendla (ODS) měly víc hlasů pro než proti, ale k přijetí je potřeba většina přítomných, tedy 87.",
+          "steno_id": "2025_27_00074",
+          "hlasovani": {
+            "cislo": 13,
+            "co": "Zachovat přístupnost staveb pro lidi s omezenou pohyblivostí.",
+            "kdo_navrhl": "Václav Pláteník (KDU-ČSL)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 21,
+              "co": "Památková péče.",
+              "kdo_navrhl": "Bohuslav Niemiec (KDU-ČSL)"
+            },
+            {
+              "cislo": 23,
+              "co": "Znovu zavést postupy v památkové péči.",
+              "kdo_navrhl": "Adriana Chochelová (STAN)"
+            },
+            {
+              "cislo": 25,
+              "co": "Vrátit závazná stanoviska památkářů do rezervací a zón.",
+              "kdo_navrhl": "Jan Bartošek (KDU-ČSL)"
+            },
+            {
+              "cislo": 35,
+              "co": "Zrušit možnost dodatečně povolit černou stavbu.",
+              "kdo_navrhl": "Bohuslav Niemiec (KDU-ČSL)"
+            },
+            {
+              "cislo": 57,
+              "co": "Zdanění nevyužitelných pozemků, varianta 1.",
+              "kdo_navrhl": "Petr Bendl (ODS)"
+            },
+            {
+              "cislo": 58,
+              "co": "Zdanění nevyužitelných pozemků, varianta 2.",
+              "kdo_navrhl": "Petr Bendl (ODS)"
+            },
+            {
+              "cislo": 72,
+              "co": "Vzít městské stavební předpisy všem městům kromě Prahy.",
+              "kdo_navrhl": "Karel Haas (ODS)"
+            },
+            {
+              "cislo": 103,
+              "co": "Možnost zdesetinásobit daň z neobsazených bytů a domů.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            }
+          ],
+          "skupina_label": "Co neprošlo"
+        },
+        {
+          "datum": "",
+          "cas": "12:58",
+          "text": "Ondřej Babka (ANO) zpochybnil hlasování o návrhu Matěje Gregora (Motoristé), který napoprvé neprošel o jediný hlas (86 pro, potřeba bylo 87). Po poradě předsedů klubů se hlasovalo znovu a návrh prošel.",
+          "steno_id": "2025_27_00280",
+          "hlasovani": {
+            "cislo": 112,
+            "co": "Pravidla vypouštění jedinců do přírody (opakované hlasování).",
+            "kdo_navrhl": "Matěj Gregor (Motoristé)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 105,
+              "co": "První pokus.",
+              "kdo_navrhl": "Matěj Gregor (Motoristé)"
+            },
+            {
+              "cislo": 111,
+              "co": "Zpochybnění hlasování 105.",
+              "kdo_navrhl": "Ondřej Babka (ANO)"
+            }
+          ],
+          "skupina_label": "Jak to šlo"
+        },
+        {
+          "datum": "",
+          "cas": "13:04",
+          "text": "Sněmovna zákon schválila. Hned potom řada poslanců hlásila, že na sjetině mají jiný hlas, než chtěli. Michaela Šebelová (STAN) to nazvala komedií omylů.",
+          "steno_id": "2025_27_00305",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 117,
+            "co": "Zákon jako celek."
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 24,
+          "datum_unl": "08.07.2026",
+          "slug": "novela-z-stavebni-zakon",
+          "label": "Stavba půjde snáz (8. 7.)"
+        },
+        {
+          "schuze": 27,
+          "datum_unl": "10.07.2026",
+          "slug": "novela-z-stavebni-zakon",
+          "label": "Developerský manuál (10. 7.)"
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát zákon zamítl, Sněmovna ho přehlasovala",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "srpen a 9. 9. 2026",
+      "schuze": 30,
+      "text": "Senát dostal zákon 23. července a zamítl ho (usnesení č. 515). K tomu přijal doprovodné usnesení, ať vláda novelu předloží znovu řádným legislativním procesem. Zamítnutí může Sněmovna přehlasovat jen nadpoloviční většinou všech poslanců, tedy 101 hlasy.",
+      "vysledek": "Sněmovna trvala na svém znění, 105 hlasy proti 52.",
+      "kroky": [
+        {
+          "datum": "9. 9.",
+          "cas": "",
+          "text": "Mrázová řekla, že velká část senátní kritiky nevychází z textu zákona. Odmítla třeba, že by rada obce mohla dávat výjimky z územního plánu bez omezení. Senát podle ní není volební mítink.",
+          "steno_id": "2025_30_00148"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Senátor Miroslav Plevný zamítnutí odůvodnil: návrh je gigantický a nepřehledný, prošel bez připomínek a bez hodnocení dopadů a v konečné podobě mění 55 zákonů. Náklady nového úřadu podle něj nikdo nevyčíslil a digitalizace se odsouvá až do roku 2030.",
+          "steno_id": "2025_30_00150"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Opozice chtěla Senát podpořit. Lukáš Vlček (STAN) řekl, že si developeři zákon v mnoha ohledech napsali sami. Ivan Adamec (ODS) ohlásil, že ODS je ráda za některé své prošlé návrhy, ale zákon jako celek nepodpoří.",
+          "steno_id": "2025_30_00183"
+        },
+        {
+          "datum": "",
+          "cas": "18:47",
+          "text": "Po pauze, o kterou požádal klub ANO, Sněmovna zákon schválila ve svém znění. Potřebovala 101 hlasů, dostala 105.",
+          "steno_id": "2025_30_00253",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 36,
+            "co": "Setrvat na znění Sněmovny (tisk 67/14), přehlasovat Senát."
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 30,
+          "datum_unl": "09.09.2026",
+          "slug": "novela-z-stavebni-zakon",
+          "label": "Senát nestačil (9. 9.)"
+        }
+      ],
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "hotovo",
+      "datum": "17. 9. 2026",
+      "text": "Sněmovna zákon prezidentovi postoupila 11. září. Prezident ho podepsal 17. září 2026, veto nepoužil.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "probiha",
+      "datum": "od 1. 1. 2027",
+      "text": "Zákon vyšel ve Sbírce zákonů jako č. 215/2026 Sb. Podle ministryně financí Aleny Schillerové (ANO) má Úřad rozvoje území České republiky začít fungovat 1. ledna 2027 a krajské úřady rozvoje území 1. ledna 2028. Rok 2026 je podle ní rokem přípravy. Přesná data účinnosti jednotlivých částí stanoví zákon.",
+      "kroky": [
+        {
+          "datum": "22. 10. 2026",
+          "schuze": 34,
+          "text": "Eliška Olšáková (STAN) se ptala, kolik reforma stojí. Schillerová odpověděla, že rozpočet na rok 2027 počítá pro nový úřad s 1,222 miliardy korun a zhruba 402 zaměstnanci, pro rok 2028 s 2,144 miliardy a 5 838 zaměstnanci. Olšáková s odpovědí nesouhlasila, Sněmovna její nesouhlas nepřijala.",
+          "steno_id": "2025_34_01497",
+          "hlasovani": {
+            "cislo": 223,
+            "co": "Nesouhlas s odpovědí ministryně Schillerové.",
+            "kdo_navrhl": "Eliška Olšáková (STAN)"
+          },
+          "vydani": {
+            "schuze": 34,
+            "datum_unl": "22.10.2026",
+            "slug": "odpoved-na-pisemnou-interpelaci-e-olsakove-na-a-",
+            "label": "Psali jsme →"
+          }
+        }
+      ]
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Nezaměňovat s tiskem 167, samostatnou menší novelou stavebního zákona, kterou Sněmovna projednávala zvlášť.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti",
+      "Zelení"
+    ],
+    "shrnuti": "Opozice se s koalicí shodla, že se v Česku povoluje pomalu. Vadilo jí, jak a co koalice změnila. Obří reformu podala jako poslanecký návrh bez připomínek a bez vyčíslení dopadů, pak ji přepsala komplexním pozměňovacím návrhem na víc než tisíc stran a nakonec mění 55 zákonů. Podle opozice zákon nahrává developerům, oslabuje ochranu památek a přírody a dovoluje radě obce za zavřenými dveřmi povolit odchylku od územního plánu. ODS nebyla proti všemu: Karel Haas chválil jedno řízení i méně stavebních úřadů a prosadil několik svých návrhů. Zákon jako celek ale ODS nepodpořila a při přehlasování stála za Senátem.",
+    "argumenty": [
+      {
+        "titulek": "Obří změna bez přípravy",
+        "text": "Poslanecký návrh nemusel projít připomínkovým řízením ani hodnocením dopadů. Michal Kučera (TOP 09) mluvil o předvolební roadshow místo připomínek. Senátor Plevný připomněl, že zákon nakonec mění 55 zákonů a důvodová zpráva je po změnách nepoužitelná."
+      },
+      {
+        "titulek": "Zákon pro developery",
+        "text": "Lukáš Vlček (STAN) tvrdil, že si developeři zákon v mnoha ohledech napsali sami. Olga Richterová (Piráti) ho označila za prokorupční a podle Petra Hladíka (KDU-ČSL) pomáhá bohatým a těm, kdo staví načerno."
+      },
+      {
+        "titulek": "Výjimky za zavřenými dveřmi",
+        "text": "Rada obce může u konkrétní stavby povolit odchylku od územního plánu. Rada jedná neveřejně, takže podle opozice o tom rozhodne pár lidí bez občanů. Marie Kršková (KDU-ČSL) chtěla, aby výjimky schvalovalo veřejně zastupitelstvo."
+      },
+      {
+        "titulek": "Památky přijdou o ochranu",
+        "text": "Podle opozice se ruší ochranná pásma a u památkových zón i závazná stanoviska památkářů. Marian Jurečka (KDU-ČSL) jmenoval Telč, Český Krumlov nebo Kutnou Horu, Adriana Chochelová (STAN) mluvila o největším zásahu do památkové péče od roku 1989."
+      },
+      {
+        "titulek": "Úřady a peníze bez plánu",
+        "text": "Dnes je 626 stavebních úřadů a podle Kateřiny Stojanové (Piráti) pořád nikdo neví, které zaniknou. Při hlasování neležely na stole náklady. Čísla přinesla až v říjnu ministryně financí s rozpočtem na rok 2027."
+      },
+      {
+        "titulek": "Byty nezlevní",
+        "text": "Ivan Bartoš (Piráti) připomněl Polsko, kde víc komerční výstavby ceny bytů nesrazilo. Byty podle něj nejsou rohlíky."
+      }
+    ],
+    "navrhy": [
+      "vrátit návrh k přepracování v prvním čtení (Michal Kučera, Gabriela Svárovská, Petr Hladík, Lukáš Vlček)",
+      "prodloužit výborům lhůtu o 20 dní (Lukáš Vlček, Jan Papajanovský)",
+      "poslat zákon i výborům pro životní prostředí, zemědělskému, mediálnímu a pro bezpečnost",
+      "ve druhém čtení vrátit zákon garančnímu výboru (Lukáš Vlček)",
+      "odložit účinnost o rok (Lukáš Vlček); ve třetím čtení se o něm nakonec nehlasovalo",
+      "zachovat ochranu památkových zón a stanoviska památkářů (Jan Bartošek, Adriana Chochelová, Bohuslav Niemiec); neprošlo",
+      "zachovat přístupnost staveb pro lidi s omezenou pohyblivostí (Václav Pláteník); neprošlo",
+      "ve třetím čtení opakovat druhé čtení (Lukáš Vlček, Veronika Kovářová, Michal Kučera)",
+      "prošlo několik návrhů ODS, třeba plánovací smlouva nebo stavby pro energetickou bezpečnost (Karel Haas)",
+      "nepřehlasovat Senát a připravit zákon znovu řádným postupem"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_5_01472",
+        "jmeno": "Michal Kučera",
+        "strana": "TOP 09",
+        "citace": "Česká republika dlouhodobě patří mezi státy s nejpomalejšími a nejsložitějšími povolovacími procesy. Na druhou stranu rychlost ale nesmí být vykoupena ztrátou kvality, právní jistoty a důvěry veřejnosti.",
+        "kontext": "Stanovisko TOP 09 v prvním čtení."
+      },
+      {
+        "steno_id": "2025_27_00046",
+        "jmeno": "Veronika Kovářová",
+        "strana": "Piráti",
+        "citace": "schválit tuto novelu je jako podepsat se pod prázdný papír. Nevíte, kolik bude úřadů, kdo v nich bude pracovat, ani čím je zaplatíte.",
+        "kontext": "Poslední projev před hlasováním ve třetím čtení."
+      },
+      {
+        "steno_id": "2025_27_00014",
+        "jmeno": "Adriana Chochelová",
+        "strana": "STAN",
+        "citace": "Místo zrychlení povolování staveb se však novelou propašuje do našeho právního řádu, mimo jiné, největší zásah do systému státní památkové péče od roku 1989.",
+        "kontext": "O rušení ochranných pásem a stanovisek památkářů."
+      },
+      {
+        "steno_id": "2025_27_00018",
+        "jmeno": "Marie Kršková",
+        "strana": "KDU-ČSL",
+        "citace": "Výjimka z územního plánu není běžné administrativní rozhodnutí, je to rozhodnutí, kterým obec říká: V tomto konkrétním případě se odchýlíme od pravidel, které jsme si sami stanovili.",
+        "kontext": "Chtěla, aby o výjimkách veřejně rozhodovalo zastupitelstvo, ne rada obce."
+      },
+      {
+        "steno_id": "2025_30_00183",
+        "jmeno": "Lukáš Vlček",
+        "strana": "STAN",
+        "citace": "Ani sami vládní představitelé se netají tím, že si to ti developeři napsali sami v mnoha ohledech.",
+        "kontext": "Stanovisko STAN před přehlasováním Senátu."
+      },
+      {
+        "steno_id": "2025_27_00022",
+        "jmeno": "Gabriela Svárovská",
+        "strana": "Zelení",
+        "citace": "Tento stavební zákon se psal jako developerský manuál. Je neopravitelný a proto ho nepodpořím.",
+        "kontext": "Třetí čtení. Podle ní zákon omezí práva veřejnosti a umožní rychlejší kácení stromů."
+      },
+      {
+        "steno_id": "2025_23_00098",
+        "jmeno": "Kateřina Stojanová",
+        "strana": "Piráti",
+        "citace": "Dnes máme v České republice 626 stavebních úřadů, z toho 206 na obcích s rozšířenou působností a dalších 420 na menších obcích. Přesto stále nevíme, jak ta budoucí síť stavebních úřadů bude v budoucnosti vypadat.",
+        "kontext": "Druhé čtení, o přechodu stavebních úřadů pod stát."
+      },
+      {
+        "steno_id": "2025_30_00199",
+        "jmeno": "Ivan Adamec",
+        "strana": "ODS",
+        "citace": "Jsme rádi, že nám prošly některé pozměňovací návrhy, které jsou pro dobro věci, ale jako celek samozřejmě to podpořit nemůžeme",
+        "kontext": "Stanovisko ODS před přehlasováním Senátu. Klub měl podle Adamce k zákonu rezervovaný postoj."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Koalice tvrdí, že stavební řízení po zákonech minulé vlády a nepovedené digitalizaci nefunguje a stavební úřady jsou zahlcené. Novela má podle ní přinést jeden úřad, jedno řízení a jedno povolení: stavební úřady přejdou pod stát, úřad rozhodne i za ostatní dotčené orgány a odvolací úřad už nebude rozhodnutí vracet zpátky. Obce si samy pořídí územní plány a velké bytové stavby jsou veřejným zájmem. Předkladatelé odmítali, že by šlo o zákon bez debaty: navazuje podle nich na zákon Kláry Dostálové a probrali ho se svazy měst, komorami i podnikateli. Senátní zamítnutí podle Mrázové stálo na tom, co v zákoně není.",
+    "argumenty": [
+      {
+        "titulek": "Jeden úřad, jedno povolení",
+        "text": "Stavební úřad posoudí i to, k čemu dnes vydávají stanoviska jiné úřady. Výjimkou zůstávají památky, chráněná území a požárně rizikové stavby. Z Dopravního a energetického stavebního úřadu vznikne Úřad rozvoje území."
+      },
+      {
+        "titulek": "Konec úředního ping-pongu",
+        "text": "Odvolací úřad nesmí rozhodnutí zrušit a poslat zpátky a žádost se posuzuje podle předpisů platných v den podání. Karel Havlíček (ANO) sliboval závazné lhůty: 60 dní pro rodinný dům, 12 měsíců pro velké projekty."
+      },
+      {
+        "titulek": "Napravit zákon minulé vlády",
+        "text": "Podle Havlíčka se v roce 2021 povolilo asi 34 tisíc bytových budov, v roce 2025 jen 23 tisíc. Mrázová mluvila o zpackané digitalizaci Ivana Bartoše (Piráti) a o japonských investorech, kteří kvůli pomalému povolování stavěli v Polsku."
+      },
+      {
+        "titulek": "Víc slova pro obce",
+        "text": "Územní plány si budou pořizovat obce a kraje samy, malé obce je můžou nechat zdarma pořídit Úřad rozvoje území. Vojtěch Krňanský (Motoristé) říkal, že starostové nejlíp vědí, co jejich města potřebují."
+      },
+      {
+        "titulek": "Bydlení jako veřejný zájem",
+        "text": "Bytové stavby od 10 000 m² podlahové plochy povolí v jednom stupni přímo Úřad rozvoje území. Výstavba veřejné infrastruktury a vyhrazených staveb je ze zákona ve veřejném zájmu."
+      },
+      {
+        "titulek": "Projednáno, jen jinou cestou",
+        "text": "Podle Krňanského předkladatelé návrh probrali se Svazem měst a obcí, komorou architektů, Hospodářskou komorou i odbory. Berenika Peštová (ANO) připomněla, že poslanecký návrh analýzu dopadů mít nemusí."
+      }
+    ],
+    "navrhy": [
+      "komplexní pozměňovací návrh hospodářského výboru, nové znění celého zákona (přijat 127:24)",
+      "archeologické výzkumy a ochranná pásma (ministr kultury Oto Klempíř)",
+      "stavby do 150 metrů od hranice národního parku bez souhlasu jeho správy (Boris Šťastný)",
+      "přejmenování ministerstva průmyslu a obchodu na ministerstvo hospodářství (Roman Kubíček)",
+      "menší bytové projekty jako jednoduché stavby a širší kolaudace autorizovanými inspektory (Martin Kolovratník)",
+      "registr krajiny a odklad monitoringu znečištění vod (Filip Turek)",
+      "zkrátit výborům lhůtu na 30 dní (Vojtěch Krňanský); předkladatelé návrh stáhli"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_5_01468",
+        "jmeno": "Zuzana Mrázová",
+        "strana": "ANO",
+        "funkce": "ministryně pro místní rozvoj",
+        "citace": "Budeme rádi za vaši podporu, protože efektivnější stavební právo není otázkou ideologie, ale budoucnosti České republiky.",
+        "kontext": "Závěr úvodního slova v prvním čtení."
+      },
+      {
+        "steno_id": "2025_24_02297",
+        "jmeno": "Karel Havlíček",
+        "strana": "ANO",
+        "funkce": "místopředseda vlády a ministr průmyslu a obchodu",
+        "citace": "Jeden úřad, jedno řízení, jedno razítko a stavebník má jednoho partnera. Proboha svatého, to snad nemůže nikdo rozporovat.",
+        "kontext": "Ve třetím čtení promluvil poprvé, jako jeden z tvůrců zákona."
+      },
+      {
+        "steno_id": "2025_5_01480",
+        "jmeno": "Marie Pošarová",
+        "strana": "SPD",
+        "citace": "Lidé ani investoři nebudou tedy obíhat více institucí, vše vyřídí na jednom místě a potřebná stanoviska si zajistí úřad sám.",
+        "kontext": "Stanovisko klubu SPD, který je pod návrhem podepsaný."
+      },
+      {
+        "steno_id": "2025_5_01542",
+        "jmeno": "Vojtěch Krňanský",
+        "strana": "Motoristé",
+        "citace": "Kdo ten zákon četl, a předpokládám, že kolegové poslanci určitě ano, tak zjistí, že to je modifikace stavebního zákona, který předkládala již Klára Dostálová, a zpracovalo ho Ministerstvo pro místní rozvoj tehdy.",
+        "kontext": "Krňanský je jeden z předkladatelů. Odpovídal na otázky opozice, kdo zákon napsal."
+      },
+      {
+        "steno_id": "2025_5_01676",
+        "jmeno": "Vojtěch Krňanský",
+        "strana": "Motoristé",
+        "citace": "Pouze se mění to, že ten člověk, který má kulaté razítko, si za svoje rozhodnutí ponese zodpovědnost.",
+        "kontext": "O požární bezpečnosti a odpovědnosti autorizovaných projektantů."
+      },
+      {
+        "steno_id": "2025_30_00146",
+        "jmeno": "Zuzana Mrázová",
+        "strana": "ANO",
+        "funkce": "ministryně pro místní rozvoj",
+        "citace": "Respekt k Senátu však neznamená povinnost přijmout jeho závěr tehdy, jestliže významná část jeho kritiky nevychází z toho, co návrh skutečně říká.",
+        "kontext": "Před přehlasováním senátního zamítnutí."
+      },
+      {
+        "steno_id": "2025_5_01468",
+        "jmeno": "Zuzana Mrázová",
+        "strana": "ANO",
+        "funkce": "ministryně pro místní rozvoj",
+        "citace": "Sám pan japonský velvyslanec mě upozornil na zdlouhavé povolování staveb v České republice, které vedlo v posledních letech k tomu, že několik japonských investorů se rozhodlo neinvestovat v České republice, ale raději investovali své prostředky a vystavěli nové výrobní provozy v Polsku, kde se proces povolování staveb v posledních letech zrychlil.",
+        "kontext": "Ráno před prvním čtením se sešla s japonským velvyslancem."
+      },
+      {
+        "steno_id": "2025_23_00092",
+        "jmeno": "Oto Klempíř",
+        "strana": "Motoristé",
+        "funkce": "ministr kultury",
+        "citace": "Klíčové pro mě bylo zachovat ochranu památkových zón, ale nekonzervovat je.",
+        "kontext": "Podával vlastní návrh k památkám. Přiznal, že ne všechny požadavky ministerstva kultury se do zákona propsaly."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

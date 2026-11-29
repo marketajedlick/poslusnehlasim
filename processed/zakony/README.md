@@ -17,11 +17,12 @@ Rozložení stránky: **vlevo opozice · uprostřed průběh a znění · vpravo
 | `stav` | jedna věta „kde je zákon teď“ |
 | `aktualizovano` | `D.M.YYYY`, jde i do sitemapy |
 | `predkladatel`, `zpravodaj`, `garancni_vybor` | řádek metadat pod hlavičkou |
-| `temata` | slugy témat z `facts/by_topic/` — pod těmi články ve vydání se objeví tlačítko „Celá cesta zákona →“ |
+| `temata` | slugy témat z `facts/by_topic/` — pod těmi články ve vydání se objeví tlačítko „Celá cesta zákona →“. Když stejný slug mají různé tisky (stejný název novely), piš `s{N}:slug` = jen téma ve schůzi N |
 | `zneni` | box „Znění na stole“: `nadpis`, `text`, `body[]`, `zmeny` (co se oproti vládnímu návrhu změnilo) |
 | `faze[]` | fáze cesty (viz níže), pořadí = pořadí na stránce |
 | `vlada`, `opozice` | boční sloupce: `eyebrow`, `nadpis`, `strany[]`, `shrnuti`, `argumenty[{titulek,text}]`, `navrhy[]`, `citace[]`, `citace_nahore` (kolik citací je vidět bez rozbalení, výchozí 6) |
 | `poznamka` | drobná poznámka pod průběhem |
+| `skupina` | volitelně `projednava` / `schvaleno` / `skoncilo` — skupina na rozcestníku `/zakony/`; bez pole se odvodí z fází (vše před účinností hotové = schváleno) |
 
 ### `faze[]`
 

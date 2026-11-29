@@ -27,12 +27,15 @@
   {% include "page-head.html" %}
 
   {% if zakony %}
+  {% set card_h = 'h3' if skupiny|length > 1 else 'h2' %}
+  {% for sk in skupiny %}
+  {% if skupiny|length > 1 %}<h2 class="zakony-group-title" id="{{ sk.id }}">{{ sk.nazev }} <span class="zakony-group-count">{{ sk.zakony|length }}</span></h2>{% endif %}
   <ul class="zakony-list">
-    {% for z in zakony %}
+    {% for z in sk.zakony %}
     <li class="zakony-card">
       <a class="zakony-card-link" href="{{ z.href }}">
         <p class="zakony-card-eyebrow">{{ z.eyebrow }}</p>
-        <h2 class="zakony-card-title">{{ z.nazev }}</h2>
+        <{{ card_h }} class="zakony-card-title">{{ z.nazev }}</{{ card_h }}>
         {% if z.perex %}<p class="zakony-card-perex">{{ z.perex }}</p>{% endif %}
         <ol class="zakon-track zakon-track--mini" aria-hidden="true">
           {% for f in z.faze %}<li class="zakon-track-step zakon-track-step--{{ f.stav }}"><span class="zakon-track-dot"></span></li>{% endfor %}
@@ -42,6 +45,7 @@
     </li>
     {% endfor %}
   </ul>
+  {% endfor %}
   {% else %}
   <p class="zakony-empty">Zatím tu nic není.</p>
   {% endif %}

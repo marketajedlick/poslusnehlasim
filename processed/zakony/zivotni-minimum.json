@@ -1,0 +1,392 @@
+{
+  "slug": "zivotni-minimum",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 85,
+  "eyebrow": "Sněmovní tisk 85 · poslanecký návrh",
+  "nazev": "Odklad změn životního minima, který skončil jako nadbytečný",
+  "nazev_kratky": "Odklad životního minima",
+  "perex": "Ministr práce Aleš Juchelka (ANO) podal jako poslanec návrh, který odkládá změny životního a existenčního minima. Sněmovna ho schválila jednomyslně hned v prvním čtení. Senát ho ale zamítl jako nadbytečný, protože stejné změny obsahoval širší tisk 88, a Sněmovna ho pak na Juchelkovu žádost nepřijala.",
+  "meta": "Novela zákona o životním a existenčním minimu (tisk 85): schválení v 1. čtení, zamítnutí v Senátu, konec ve Sněmovně a proč stejné změny prošly v tisku 88.",
+  "seo_title": "Odklad změn životního minima (tisk 85): cesta zákona",
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "s9:novela-z-o-zivotnim-a-existencnim-minimu",
+    "s13:novela-z-o-zivotnim-a-existencnim-minimu"
+  ],
+  "stav": "Zákon nebyl přijat. Senát ho 4. 3. 2026 zamítl a Sněmovna 24. 3. 2026 zamítnutí nepřehlasovala. Stejné změny životního minima podle Juchelky prošly v tisku 88, který vyšel jako zákon č. 35/2026 Sb.",
+  "predkladatel": "poslanec Aleš Juchelka (ANO), ministr práce a sociálních věcí",
+  "zpravodaj": "Lucie Šafránková (SPD)",
+  "garancni_vybor": "výbor pro sociální politiku",
+  "nazev_oficialni": "Návrh poslance Aleše Juchelky na vydání zákona, kterým se mění zákon č. 110/2006 Sb., o životním a existenčním minimu, ve znění pozdějších předpisů, a další související zákony",
+  "typ_predpisu": "poslanecký návrh zákona",
+  "meni_predpisy": [
+    "Zákon č. 110/2006 Sb., o životním a existenčním minimu",
+    "další související zákony"
+  ],
+  "klicova_slova": [
+    "životní minimum",
+    "existenční minimum",
+    "odklad účinnosti",
+    "superdávka",
+    "dávka státní sociální pomoci",
+    "započitatelné příjmy",
+    "úřad práce",
+    "sněmovní tisk 85",
+    "sněmovní tisk 88",
+    "Aleš Juchelka"
+  ],
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Návrh, který neplatí",
+    "text": "Návrh měnil jen data, od kdy mají platit už schválené změny. Sněmovna ho schválila beze změn, ale zákonem se nestal. Stejný obsah prošel v souběžném tisku 88.",
+    "body": [
+      "Odkládá účinnost novely zákona o životním a existenčním minimu z doprovodného balíčku k superdávce (zákon č. 152/2025 Sb.). Ta upravuje výši některých částek životního minima a to, které příjmy se započítávají.",
+      "Novela měla platit od 1. května 2026. Návrh ji posouvá na 1. července 2026.",
+      "Změny v tom, které příjmy se započítávají, posouvá až na 1. června 2028.",
+      "Důvod je technický: úřady práce a jejich informační systémy nemají změny dělat dvakrát, k 1. květnu a k 1. červenci.",
+      "Podle navrhovatele návrh nemá dopad na státní rozpočet ani na rozpočty obcí a krajů."
+    ],
+    "zmeny": "Beze změn, Sněmovna ho schválila v prvním čtení bez pozměňovacích návrhů. Zákonem se ale nestal. Souběžný tisk 88, také od Juchelky, obsahoval podle něj shodné změny životního minima a navíc tříměsíční prodloužení přechodného období pro superdávku. Senát schválil ten širší a tento zamítl."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Poslanec Juchelka podal návrh",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "22. 1. 2026",
+      "text": "Aleš Juchelka (ANO) je ministr práce a sociálních věcí, návrh ale podal jako poslanec. Podle svých slov to udělal kvůli časové tísni, vládní návrh by trval déle. Vláda poslala ke zákonu stanovisko 2. února (tisk 85/1). Juchelka zároveň podal širší tisk 88 o dávce státní sociální pomoci, který měnil i životní minimum.",
+      "kroky": [
+        {
+          "datum": "22. 1. 2026",
+          "text": "Návrh dorazil do Sněmovny a šel vládě k vyjádření."
+        },
+        {
+          "datum": "2. 2. 2026",
+          "text": "Vláda zaslala stanovisko. Návrh byl rozeslán poslancům jako tisk 85."
+        }
+      ]
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení se schválením hned",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "13. 2. 2026",
+      "schuze": 9,
+      "text": "Mimořádná schůze svolaná na žádost 87 poslanců. Juchelka navrhl schválit zákon rovnou v prvním čtení podle § 90 odst. 2 jednacího řádu. Opozice mohla zrychlené projednání vetovat, ale neudělala to, i když měla k superdávce řadu výhrad. Rozprava se týkala zároveň tisku 85 i 88.",
+      "vysledek": "Schváleno: 137 pro, nikdo proti.",
+      "kroky": [
+        {
+          "datum": "13. 2.",
+          "cas": "",
+          "text": "Juchelka návrh zdůvodnil. Jde o odklad, aby se úřady práce nadechly a z původního dávkového systému přešly na nový bez chyb. Předtím byl s návrhem mimo jiné na klubech Pirátů a STAN.",
+          "steno_id": "2025_9_00006"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Zpravodajka Lucie Šafránková (SPD) označila návrh za čistě legislativně technický, bez změny sociální politiky.",
+          "steno_id": "2025_9_00008"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Za STAN Pavla Pivoňka Vaňková řekla, že zrychlené projednání vetovat nebudou, ale budou hlídat, jak vláda prodloužený čas využije. Za Piráty totéž oznámila Hana Ančincová. Juchelka slíbil, že úpravy superdávky bude jednat i s opozicí.",
+          "steno_id": "2025_9_00014"
+        },
+        {
+          "datum": "",
+          "cas": "10:26",
+          "text": "Sněmovna souhlasila, že o zákonu rozhodne už v prvním čtení.",
+          "steno_id": "2025_9_00047",
+          "hlasovani": {
+            "cislo": 3,
+            "co": "Pokračovat tak, aby mohl být vysloven souhlas už v prvním čtení (§ 90 odst. 5)."
+          }
+        },
+        {
+          "datum": "",
+          "cas": "10:27",
+          "text": "Zákon schválen. Nikdo nebyl proti.",
+          "steno_id": "2025_9_00047",
+          "hlasovani": {
+            "cislo": 4,
+            "co": "Návrh zákona jako celek."
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 9,
+          "datum_unl": "13.02.2026",
+          "slug": "novela-z-o-zivotnim-a-existencnim-minimu",
+          "label": "Psali jsme (13. 2.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbor",
+      "kratce": "Výbor",
+      "stav": "neprobehlo",
+      "text": "Neproběhlo. Sněmovna zákon schválila už v prvním čtení, výbor ho předtím neprojednával.",
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "neprobehlo",
+      "text": "Neproběhlo. Při schválení v prvním čtení podle § 90 odst. 2 se druhé čtení nekoná.",
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "neprobehlo",
+      "text": "Neproběhlo. O zákonu jako celku se hlasovalo hned na konci prvního čtení.",
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "4. 3. 2026",
+      "text": "Senát dostal zákon 16. února a souběžně i tisk 88 se stejnými změnami životního minima. Po debatě se zástupcem navrhovatele a na doporučení svého výboru pro sociální politiku schválil širší tisk 88. Tisk 85 zamítl jako nadbytečný (usnesení č. 375).",
+      "vysledek": "Zamítl, kvůli duplicitě s tiskem 88.",
+      "kroky": [
+        {
+          "datum": "24. 3. 2026",
+          "text": "Senátor Martin Bednář ve Sněmovně vysvětlil, že Senát dostal dva návrhy s v podstatě duplicitní úpravou a schválil ten širší.",
+          "steno_id": "2025_13_00085"
+        }
+      ],
+      "slovnicek": "senat"
+    },
+    {
+      "id": "snemovna-po-senatu",
+      "nazev": "Sněmovna po zamítnutí v Senátu",
+      "kratce": "Znovu Sněmovna",
+      "stav": "hotovo",
+      "datum": "24. 3. 2026",
+      "schuze": 13,
+      "text": "Když Senát zákon zamítne, může ho Sněmovna přesto přijmout, ale potřebuje 101 hlasů. Tady o to nestál ani navrhovatel. Bod přišel na řadu večer, po dlouhém hlasování o pořadu schůze.",
+      "vysledek": "Nepřijat: 5 pro, 85 proti. Zákon definitivně skončil.",
+      "kroky": [
+        {
+          "datum": "24. 3.",
+          "cas": "",
+          "text": "Juchelka sám požádal, aby Sněmovna zákon nepřijala. Tisk 88 už podle něj vyšel ve Sbírce zákonů jako č. 35/2026 Sb. Stejně se vyjádřil i senátor Bednář. Do rozpravy se nikdo nepřihlásil.",
+          "steno_id": "2025_13_00083"
+        },
+        {
+          "datum": "",
+          "cas": "19:18",
+          "text": "Pro setrvání na zákonu hlasovalo jen 5 poslanců, potřeba bylo 101. Zákon nebyl přijat.",
+          "steno_id": "2025_13_00087",
+          "hlasovani": {
+            "cislo": 46,
+            "co": "Schválit návrh zákona ve znění tisku 85/2 (přehlasovat Senát, potřeba 101 hlasů)."
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 13,
+          "datum_unl": "24.03.2026",
+          "slug": "novela-z-o-zivotnim-a-existencnim-minimu",
+          "label": "Minimum neprošlo (24. 3.)"
+        }
+      ],
+      "slovnicek": "veto-senatu"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "neprobehlo",
+      "text": "Neproběhlo. Zákon, který Sněmovna po zamítnutí v Senátu nepřijme, k prezidentovi nejde.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "neprobehlo",
+      "text": "Neproběhlo, zákon nevznikl. Stejné změny zákona o životním a existenčním minimu podle Juchelky obsahoval tisk 88, který vyšel jako zákon č. 35/2026 Sb."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Údaje o Senátu jsou z historie tisku na psp.cz a z vystoupení senátora ve Sněmovně. Rozprava 13. 2. se týkala zároveň tisku 85 i 88.",
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministr práce Aleš Juchelka (ANO) podal návrh jako poslanec kvůli časové tísni. Úřady práce podle něj potřebují víc času, aby přechod na nový dávkový systém a úpravy informačních systémů zvládly bez chyb a nemusely změny zavádět dvakrát. Zpravodajka Lucie Šafránková (SPD) mluvila o čistě technické úpravě. Když Senát schválil souběžný širší tisk 88, Juchelka sám požádal, aby Sněmovna tisk 85 nepřijala.",
+    "argumenty": [
+      {
+        "titulek": "Úřady práce se musí nadechnout",
+        "text": "Přechod ze starých dávek na superdávku je náročný. Odklad má zajistit, aby dávky chodily včas a bez chyb a aby se úřad práce nezastavil."
+      },
+      {
+        "titulek": "Jen technická změna",
+        "text": "Návrh mění jen data účinnosti. Sociální politiku státu nemění a podle navrhovatele nemá nové dopady na státní rozpočet ani na obce a kraje."
+      },
+      {
+        "titulek": "Proč poslanecký návrh",
+        "text": "Juchelka ho podal jako poslanecký kvůli časové tísni. Zákon musel nabýt účinnosti nejpozději 30. dubna 2026, jinak by odklad nestihl začít."
+      },
+      {
+        "titulek": "Proč ho nakonec nechtěli",
+        "text": "Senát schválil širší tisk 88 se stejnými změnami a tento zamítl jako nadbytečný. Juchelka proto Sněmovnu požádal, ať ho nepřijme."
+      }
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_9_00006",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí, navrhovatel",
+        "citace": "Hlavním účelem navrhovaných úprav je především odklad účinnosti novely zákona o životním a existenční minimu.",
+        "kontext": "Úvodní slovo. Návrh podal jako poslanec kvůli časové tísni."
+      },
+      {
+        "steno_id": "2025_9_00006",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí, navrhovatel",
+        "citace": "Je to opravdu z toho důvodu, aby se nadechly úřady práce a mohly z toho starého dávkového systému přejít co nejlépe, co nejvíce bezchybně, na ten systém nový.",
+        "kontext": "Proč odklad potřebuje tisk 85 i 88."
+      },
+      {
+        "steno_id": "2025_9_00006",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí, navrhovatel",
+        "citace": "Navrhovanými úpravami nevznikají nové dopady na výdaje státního rozpočtu ani na rozpočty územních samosprávných celků.",
+        "kontext": "Úvodní slovo."
+      },
+      {
+        "steno_id": "2025_9_00008",
+        "jmeno": "Lucie Šafránková",
+        "strana": "SPD",
+        "funkce": "zpravodajka",
+        "citace": "Návrh má čistě legislativně technický charakter a nemění věcnou podstatu sociální politiky státu.",
+        "kontext": "Zpravodajka doporučila schválit zákon už v prvním čtení."
+      },
+      {
+        "steno_id": "2025_9_00016",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí, navrhovatel",
+        "citace": "Děláme společně něco vstřícného pro občany České republiky a pro to, aby ty dávky byly vyplaceny bezchybně, včas, transparentně a aby se prostě Úřad práce nezastavil a nevznikl tady v tomto chaos.",
+        "kontext": "Odpověď Pavle Pivoňce Vaňkové (STAN), že nejde o vstřícnost opozice ke koalici."
+      },
+      {
+        "steno_id": "2025_13_00083",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí, navrhovatel",
+        "citace": "Z tohoto důvodu byl Senátem schválen sněmovní tisk 88 a jako nadbytečný zamítnut sněmovní tisk 85, který se proto nyní vrátil zpátky do Poslanecké sněmovny.",
+        "kontext": "Juchelka pak požádal, aby Sněmovna zákon nepřijala."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Superdávku připravila minulá vláda, a opozice proto odklad nebrzdila. Nikdo nebyl proti a kluby zrychlené projednání nevetovaly. Využila ale debatu k výhradám: STAN řekl, že odklad je přiznání, že stát není připravený, Piráti upozorňovali, že superdávka je tvrdá k jednočlenným domácnostem, a Marian Jurečka (KDU-ČSL) chtěl systém po vyhodnocení dat doladit. Marek Benda (ODS) odklad označil za trochu alibi a vyčítal ministrovi, že s kluby nejednal. Opozice chtěla, aby velké změny sociálního systému vláda dál probírala s ní.",
+    "argumenty": [
+      {
+        "titulek": "Odklad ano, ať se systém nezhroutí",
+        "text": "STAN i Piráti řekli, že nechtějí ohrozit náběh superdávky ani nechat rodiny, seniory a lidi s postižením v nejistotě."
+      },
+      {
+        "titulek": "Přiznání, že stát není připravený",
+        "text": "Podle Pavly Pivoňky Vaňkové (STAN) prodloužení o tři měsíce není drobnost. Čas se musí využít na informační systémy, metodiku pro úřady práce a komunikaci s klienty."
+      },
+      {
+        "titulek": "Superdávka potřebuje doladit",
+        "text": "Opozice zmiňovala tvrdost k jednočlenným domácnostem, normativy na bydlení, které neodpovídají cenám, exekuce a dopady na pěstouny."
+      },
+      {
+        "titulek": "Mluvte s opozicí",
+        "text": "Benda vyčítal ministrovi, že tvrdil, že s kluby jedná, a nejednal. Richterová chtěla příslib, že velké změny dávek a důchodů se budou probírat napříč kluby i s odborníky."
+      }
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_9_00014",
+        "jmeno": "Pavla Pivoňka Vaňková",
+        "strana": "STAN",
+        "citace": "My tento krok chápeme, a proto nebudeme vetovat toto zrychlené projednání.",
+        "kontext": "Stanovisko klubu STAN."
+      },
+      {
+        "steno_id": "2025_9_00014",
+        "jmeno": "Pavla Pivoňka Vaňková",
+        "strana": "STAN",
+        "citace": "Prodloužení o tři měsíce není drobná administrativní změna. Je to přiznání, že stát není plně připraven.",
+        "kontext": "Stanovisko klubu STAN."
+      },
+      {
+        "steno_id": "2025_9_00018",
+        "jmeno": "Hana Ančincová",
+        "strana": "Piráti",
+        "citace": "Nicméně už teďka z terénu se nám například potvrzuje, že systém je velmi tvrdý vůči jednočlenným domácnostem například.",
+        "kontext": "Stanovisko klubu Pirátů o superdávce."
+      },
+      {
+        "steno_id": "2025_9_00018",
+        "jmeno": "Hana Ančincová",
+        "strana": "Piráti",
+        "citace": "Za nás, můžu říct, za Českou pirátskou stranu, že jsme opravdu připraveni spolupracovat na těch konkrétních řešeních, my tyto tisky podpoříme, mluvím k tomuto i k tomu následujícímu, nebudeme vetovat.",
+        "kontext": "Podpora tisku 85 i 88."
+      },
+      {
+        "steno_id": "2025_9_00010",
+        "jmeno": "Marian Jurečka",
+        "strana": "KDU-ČSL",
+        "funkce": "bývalý ministr práce a sociálních věcí",
+        "citace": "Ten systém nejde dopředu namodelovat na 100 procent všech situací životních, které mohou nastat.",
+        "kontext": "Stanovisko KDU-ČSL. Superdávku připravovalo jeho ministerstvo."
+      },
+      {
+        "steno_id": "2025_9_00032",
+        "jmeno": "Marek Benda",
+        "strana": "ODS",
+        "citace": "jsme od začátku byli přesvědčeni, že jednotná dávka je v pořádku a že je nezbytně nutné, abychom ten odklad učinili, i když vím, že je to trošku alibi",
+        "kontext": "Pak vyčítal ministrovi, že tvrdil, že s kluby jedná."
+      },
+      {
+        "steno_id": "2025_9_00040",
+        "jmeno": "Olga Richterová",
+        "strana": "Piráti",
+        "citace": "Je jasné, že prostě není tomu tak, že bychom se na všem úplně přesně shodli, ale velmi bych stála tedy o ten jasný příslib, že ty největší dopady na sociální služby, sociální dávky a podporu a důchodový systém budou přinejmenším diskutovány",
+        "kontext": "Faktická poznámka k ministrovi."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}
