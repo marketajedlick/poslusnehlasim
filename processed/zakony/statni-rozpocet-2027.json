@@ -253,7 +253,15 @@
           "steno_id": "2025_37_00509"
         }
       ],
-      "slovnicek": "druhe-cteni"
+      "slovnicek": "druhe-cteni",
+      "vydani": [
+        {
+          "schuze": 37,
+          "datum_unl": "25.11.2026",
+          "slug": "rozpocet-2027-druhe-kolo-25-listopadu",
+          "label": "Stěhování peněz do půlnoci (25. 11.)"
+        }
+      ]
     },
     {
       "id": "3-cteni",
