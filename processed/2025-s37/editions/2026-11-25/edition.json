@@ -4,7 +4,7 @@
   "schuze": 37,
   "datum_unl": "25.11.2026",
   "iso": "2026-11-25",
-  "state": "draft",
+  "state": "published",
   "topic_slugs": [
     "novela-z-o-rostlinolekarske-peci-eu",
     "rozpocet-2027-druhe-kolo-25-listopadu",
@@ -19,17 +19,17 @@
   "brief_path": "editions/2026-11-25/brief.md",
   "feedback": [],
   "metrics": {
-    "state": "draft",
-    "stale": false,
+    "state": "stale",
+    "stale": true,
     "link_phrase_coverage": {
-      "total": 50,
-      "linked": 50,
+      "total": 27,
+      "linked": 27,
       "percent": 100.0,
       "missing": []
     },
     "citace_in_steno": {
-      "checked": 50,
-      "ok": 50,
+      "checked": 27,
+      "ok": 27,
       "percent": 100.0,
       "bad": []
     },
@@ -40,8 +40,8 @@
       "items": []
     },
     "generic_topic_count": 0,
-    "steno_passages": 51,
-    "steno_missing_article_phrase": 0,
+    "steno_passages": 30,
+    "steno_missing_article_phrase": 2,
     "jazykolam_duplicates": [],
     "shared_topics": {},
     "ok": true,
@@ -66,5 +66,9 @@
       "carousel/05-skore.png"
     ],
     "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-25/assets/caption.txt"
-  }
+  },
+  "approved_hash": "2db40d1eae8f4d5f",
+  "published_at": "2026-11-29T20:44:55.005751+00:00",
+  "published_hash": "2db40d1eae8f4d5f",
+  "snapshot_dir": "published/2025/37/25.11.2026"
 }
