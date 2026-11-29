@@ -69,5 +69,14 @@
       "carousel/05-skore.png"
     ],
     "caption": "/Users/marketa/Desktop/poslusne_hlasim/processed/2025-s31/editions/2026-09-23/assets/caption.txt"
-  }
+  },
+  "republished_at": "2026-11-29T20:45:50.456460+00:00",
+  "revisions": [
+    {
+      "at": "2026-11-29T20:45:50.456671+00:00",
+      "reason": "Oprava: ministr dopravy Ivan Bednárik je ministrem za SPD, ne za ANO.",
+      "content_hash": "5098d8f67899af87"
+    }
+  ],
+  "published_hash": "5098d8f67899af87"
 }

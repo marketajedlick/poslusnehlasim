@@ -1,0 +1,38 @@
+{
+  "key": "2025/14/14.04.2026",
+  "obdobi": 2025,
+  "schuze": 14,
+  "datum_unl": "14.04.2026",
+  "iso": "2026-04-14",
+  "state": "published",
+  "topic_slugs": [
+    "porad-14-schuze",
+    "novela-z-o-cenach",
+    "novela-z-o-cenach-debata-1-cteni"
+  ],
+  "recommended_slugs": [],
+  "rejected_slugs": [],
+  "brief_path": "editions/2026-04-14/brief.md",
+  "feedback": [],
+  "metrics": {},
+  "inputs": {
+    "votes_count": 194,
+    "votes_max_cislo": 194,
+    "steno_count": 1635,
+    "steno_last_poradi": 1635,
+    "topics_built_at": "2026-07-10T17:51:38.120260+00:00",
+    "fingerprint": "b1818daeeb5cc116"
+  },
+  "published_at": "backfill",
+  "snapshot_dir": "published/2025/14/14.04.2026",
+  "supersedes": null,
+  "republished_at": "2026-11-29T20:40:22.640727+00:00",
+  "revisions": [
+    {
+      "at": "2026-11-29T20:40:22.641036+00:00",
+      "reason": "Oprava: zákon o cenách pohonných hmot Sněmovna schválila po půlnoci 90:67. Hlasování 49 (100:0) bylo o vedení obecné rozpravy, 51 (160:0) procedurální, 50 (64:89) o znovuotevření rozpravy, nešlo o čtení zákona.",
+      "content_hash": "c724bf5f3ab2e633"
+    }
+  ],
+  "published_hash": "c724bf5f3ab2e633"
+}

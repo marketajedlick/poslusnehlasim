@@ -23,5 +23,14 @@
   },
   "published_at": "backfill",
   "snapshot_dir": "published/2025/17/06.05.2026",
-  "supersedes": null
+  "supersedes": null,
+  "republished_at": "2026-11-29T20:39:13.899064+00:00",
+  "revisions": [
+    {
+      "at": "2026-11-29T20:39:13.899280+00:00",
+      "reason": "Oprava: novela Ústavy (NKÚ a ČT/ČRo) 6. 5. schválena nebyla. Hlasování 5 (71:16) bylo přerušení schůze do 13. 5., druhé čtení teprve začalo.",
+      "content_hash": "6750c68a9ed1020f"
+    }
+  ],
+  "published_hash": "6750c68a9ed1020f"
 }

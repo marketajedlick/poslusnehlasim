@@ -25,5 +25,14 @@
   },
   "published_at": "backfill",
   "snapshot_dir": "published/2025/14/14.04.2026",
-  "supersedes": null
+  "supersedes": null,
+  "republished_at": "2026-11-29T20:40:22.640727+00:00",
+  "revisions": [
+    {
+      "at": "2026-11-29T20:40:22.641036+00:00",
+      "reason": "Oprava: zákon o cenách pohonných hmot Sněmovna schválila po půlnoci 90:67. Hlasování 49 (100:0) bylo o vedení obecné rozpravy, 51 (160:0) procedurální, 50 (64:89) o znovuotevření rozpravy, nešlo o čtení zákona.",
+      "content_hash": "c724bf5f3ab2e633"
+    }
+  ],
+  "published_hash": "c724bf5f3ab2e633"
 }

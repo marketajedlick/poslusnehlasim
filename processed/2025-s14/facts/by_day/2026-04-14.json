@@ -15,13 +15,13 @@
     "zamitnuto": 0,
     "dlouha_debata": true
   },
-  "dnesni_ucet": "Zrychlené projednávání kvůli cenám benzínu, večer boj o pořad.\nNoc o regulaci cen, desítky hlasování do rána.",
-  "zaver": "že Sněmovna schválila zrychlené projednávání kvůli cenám benzínu, večer po čtyřiceti čtyřech hlasech o pořadu otevřela maraton o cenách pohonných hmot až do půlnoci.",
+  "dnesni_ucet": "Zrychlené projednávání kvůli cenám benzínu, večer boj o pořad.\nPo půlnoci zákon o cenách prošel.",
+  "zaver": "že Sněmovna schválila zrychlené projednávání kvůli cenám benzínu, po čtyřiceti čtyřech hlasech o pořadu otevřela debatu o cenách pohonných hmot a po půlnoci zákon schválila.",
   "vysledek": [
-    "* zrychlené projednávání potvrzeno kvůli zákonu o cenách benzínu",
+    "* legislativní nouze potvrzena kvůli zákonu o cenách benzínu",
     "* pořad schválen po čtyřiceti čtyřech hlasech o pořadu",
-    "* zkrácená debata schváleno 79:51",
-    "* první kolo zákona o cenách 100:0, druhé kolo večer padlo 64:89",
-    "* noční první kolo 160:0, druhé kolo po půlnoci opozice udržela 64:89"
+    "* zkrácené jednání potvrzeno 79:51",
+    "* opozice chtěla rozpravu znovu otevřít, padlo 64:89",
+    "* po půlnoci zákon o cenách schválen 90:67, návrhy opozice padly"
   ]
 }

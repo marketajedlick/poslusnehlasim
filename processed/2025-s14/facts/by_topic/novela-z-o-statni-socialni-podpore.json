@@ -2,30 +2,37 @@
   "slug": "novela-z-o-statni-socialni-podpore",
   "nazev": "Novela z. o státní sociální podpoře",
   "datum": "22.04.2026",
-  "verdikt": "schvaleno",
+  "verdikt": "prvni_cteni",
   "predmet_lidsky": "státní sociální podpoře",
   "koho": [
     "Koho se to týká? Rodiny čekající na příspěvek na bydlení, přídavek na dítě nebo další dávky z Úřadu práce."
   ],
   "fakty": [
     {
-      "text": "Brzesková řekla, že úřady nestihnou digitalizaci dávek k 1. červenci 2026.",
+      "text": "Brzesková: směr digitalizace je správný.",
       "source": "steno",
       "steno_id": "2025_14_01084",
-      "citace": "Tato novela fakticky odkládá náběh digitalizačních změn, které měly být účinné od 1.",
-      "link_phrase": "Brzesková říkala"
+      "citace": "Směr, kterým se vydáváme je správný.",
+      "link_phrase": "směr digitalizace je správný"
     },
     {
       "text": "Brzesková uvedl, že kapacity IT systémů jsou vytíženy zavedením superdávky.",
       "source": "steno",
       "steno_id": "2025_14_01084",
       "citace": "současné kapacity informačních systémů jsou plně vytíženy implementací nové dávky státní sociální pomoci, takzvané superdávky.",
-      "link_phrase": "Brzesková říkala"
+      "link_phrase": "kapacity žere superdávka"
     },
     {
-      "text": "Hlasování číslo 140, sto dvacet dva hlasů pro, zákon schválen.",
+      "text": "Schrek uplatnil jménem ODS a TOP 09 námitku proti zrychlenému projednání podle § 90.",
+      "source": "steno",
+      "steno_id": "2025_14_01088",
+      "citace": "přicházím se stanoviskem dvou poslaneckých klubů, ODS a TOP 09, jejichž jménem uplatňuji námitku proti zrychlenému projednávání tohoto návrhu podle § 90.",
+      "link_phrase": "uplatnil námitku proti zrychlenému projednání"
+    },
+    {
+      "text": "Hlasování 141 a 142: návrh dostal výbor pro sociální politiku a lhůta se zkrátila o 50 na 10 dní. Hlasování 140 (122:0) byla změna zpravodajky.",
       "source": "votes",
-      "link_phrase": "schválila technickou novelu"
+      "link_phrase": "se lhůtou zkrácenou na deset dní"
     }
   ],
   "publikovat": true,
@@ -41,7 +48,7 @@
     "prazdny_sal": true
   },
   "steno_slov": 8449,
-  "lead": "Sněmovna schválila technickou novelu, která odkládá digitalizaci dávek státní sociální podpory. Úřad práce nestihne nový systém k červenci, protože kapacity žere superdávka.",
-  "pointa": "Směr digitalizace zůstává, mění se tempo. Brzesková říkala, že jinak by chyby odnesli senioři, rodiče a samoživitelé.",
-  "mean": "Dávky z Úřadu práce se zatím nebudou převádět do plně digitálního režimu podle původního harmonogramu. Lidé u pokladny úřadu zatím neuvidí změnu."
+  "lead": "Ministr práce Aleš Juchelka (ANO) chtěl hned v prvním kole schválit novelu, která odkládá digitalizaci dávek státní sociální podpory. Úřad práce podle něj nový systém k červenci nestihne, protože kapacity žere superdávka. ODS a TOP 09 zrychlené schválení zablokovaly a zákon šel do výboru, se lhůtou zkrácenou na deset dní.",
+  "pointa": "Monika Brzesková (KDU-ČSL) řekla, že směr digitalizace je správný, mění se jen tempo. Vítězslav Schrek (ODS) jménem ODS a TOP 09 uplatnil námitku proti zrychlenému projednání. STAN veto nedal.",
+  "mean": "Zákon neprošel, jen postoupil do výboru. Schválit ho Sněmovna může nejdřív za pár týdnů ve třetím čtení."
 }

@@ -23,5 +23,14 @@
   },
   "published_at": "backfill",
   "snapshot_dir": "published/2025/14/17.04.2026",
-  "supersedes": null
+  "supersedes": null,
+  "republished_at": "2026-11-29T20:45:13.721382+00:00",
+  "revisions": [
+    {
+      "at": "2026-11-29T20:45:13.721617+00:00",
+      "reason": "Oprava: zákon o státních zaměstnancích 17. 4. jen prošel druhým čtením, hlasování 78 (113:0) bylo sloučení rozpravy. Citace Pivoňka Vaňkové patřila k jinému bodu (penzijní spoření).",
+      "content_hash": "c1ebe31f015540a3"
+    }
+  ],
+  "published_hash": "c1ebe31f015540a3"
 }

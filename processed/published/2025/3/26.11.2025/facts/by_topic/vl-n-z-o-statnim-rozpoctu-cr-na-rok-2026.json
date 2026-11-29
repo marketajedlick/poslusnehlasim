@@ -2,14 +2,14 @@
   "slug": "vl-n-z-o-statnim-rozpoctu-cr-na-rok-2026",
   "nazev": "Vl. n. z. o státním rozpočtu ČR na rok 2026",
   "datum": "26.11.2025",
-  "verdikt": "prvni_cteni",
+  "verdikt": "zamiteno",
   "predmet_lidsky": "o státním rozpočtu ČR na rok 2026",
   "koho": [
     "Koho se to týká? Všech. Rozpočet určuje, kolik stát utratí za zdravotnictví, obranu, školství i dávky."
   ],
   "fakty": [
     {
-      "text": "Zbyněk Stanjura hájil rozpočet daty Evropské komise, Schillerová mluvila o opakovaných lžích o stavu země.",
+      "text": "Zbyněk Stanjura hájil rozpočet daty Evropské komise a o řečech, že země není v kondici, řekl, že stokrát opakovaná lež se nestane pravdou.",
       "source": "steno",
       "steno_id": "2025_3_00026",
       "citace": "stokrát opakovaná lež se nestane pravdou, i kdyby to bylo 101-,102-,105krát řečeno.",
@@ -23,21 +23,21 @@
       "link_phrase": "Stanjura"
     },
     {
-      "text": "Závěrečné hlasování číslo 8: sto pět pro, šedesát čtyři proti, návrh v prvním čtení prošel.",
+      "text": "Hlasování číslo 8: sto pět pro, šedesát čtyři proti. Sněmovna schválila usnesení rozpočtového výboru, základní údaje neschválila a rozpočet vrátila vládě.",
       "source": "votes",
-      "link_phrase": "sto pět pro, šedesát čtyři proti"
+      "link_phrase": "sto pět hlasů proti šedesáti čtyřem"
     },
     {
-      "text": "Předtím padly dva návrhy opozice: 67 proti 105 a 39 proti 35 se 80 zdrželými.",
+      "text": "Předtím padl návrh ODS schválit rozpočet (hlasování 6, 67 pro, 105 proti) a návrh Pirátů na peníze na bydlení (hlasování 7, 39 pro, 35 proti, 80 se zdrželo).",
       "source": "votes",
-      "link_phrase": "67 proti 105 a 39 proti 35 se 80 zdrželými"
+      "link_phrase": "67 pro, 105 proti"
     }
   ],
   "publikovat": true,
   "priorita": 3,
-  "nadpis": "Rozpočet na první pokus",
+  "nadpis": "Rozpočet zpátky vládě",
   "pocet_hlasovani": 4,
-  "proslo": true,
+  "proslo": false,
   "signaly": {
     "proti_max": 105,
     "pritomno_min": 180,
@@ -46,7 +46,7 @@
     "prazdny_sal": false
   },
   "steno_slov": 15143,
-  "lead": "Středa patřila maratonu o státním rozpočtu na rok 2026. Od deseti hodin do půlnoci debatovali ministři i opozice, první kolo prošlo sto pěti hlasy proti šedesáti čtyřem.",
-  "pointa": "Schillerová porovnávala schodek 376 miliard z roku 2021 s dnešními čísly, Stanjura odpověděl daty z Bruselu a „stokrát opakovanou lží“. Odcházející Fialova vláda předložila rozpočet v demisi, Babišova vláda ho stejně přepíše, přesto první kolo prošlo, sto pět pro, šedesát čtyři proti. Předtím padly dva opoziční návrhy, které ho chtěly shodit, 67 proti 105 a 39 proti 35 se 80 zdrželými.",
-  "mean": "První kolo neukončuje rozpočet, jen ho posílá do výborů k detailnímu projednání. Tentokrát šlo o rozpočet odcházející vlády, kterou stejně nahradí nová koalice s vlastní verzí."
+  "lead": "Středa patřila maratonu o státním rozpočtu na rok 2026. Od deseti hodin do noci debatovali ministři i opozice. Ve 22.02 Sněmovna základní údaje rozpočtu neschválila a vrátila ho vládě k přepracování, sto pět hlasů proti šedesáti čtyřem.",
+  "pointa": "Schillerová porovnávala schodek 376 miliard z roku 2021 s dnešními čísly, Stanjura odpověděl daty z Bruselu a „stokrát opakovanou lží“. Rozpočet předložila odcházející Fialova vláda v demisi a nová většina ANO, SPD a Motoristů chce vlastní. Předtím padl návrh ODS rozpočet schválit (67 pro, 105 proti) a návrh Pirátů přidat peníze na bydlení.",
+  "mean": "Sněmovna rozpočet v prvním kole neschválila a vrátila ho vládě s úkoly, co v něm změnit. Nový návrh přinese až vláda Andreje Babiše, do té doby stát pojede v rozpočtovém provizoriu."
 }

@@ -16,11 +16,11 @@
     "dlouha_debata": true
   },
   "dnesni_ucet": "Paralelně sedmnáctá schůze řeší ústavu a rozpočet.\nVečer tři zákony, sjezd v Brně patří k úterku.",
-  "zaver": "že středa patřila třem zákonům od staveb po sociální dávky, sjezd sudetoněmeckých krajanů skončil už v úterý po půlnoci.",
+  "zaver": "že středa poslala do Senátu malou novelu stavebního zákona a dva sociální odklady posunula ke třetímu čtení, sjezd sudetoněmeckých krajanů skončil už v úterý po půlnoci.",
   "vysledek": [
-    "* stavební zákon ve dvou hlasováních 110:0 a 123:0",
-    "* digitalizace dávek odložena, schváleno 100:1",
-    "* převod péče OZP na 2028, schváleno 111:0"
+    "* novela stavebního zákona (geoportál o rok později) schválena hned v prvním čtení 123:0",
+    "* odklad digitalizace dávek po druhém čtení, lhůta zkrácena 100:1",
+    "* odklad převodu péče na 2028 po druhém čtení, lhůta zkrácena 111:0"
   ],
   "proslo": 3,
   "zamitnuto": 1

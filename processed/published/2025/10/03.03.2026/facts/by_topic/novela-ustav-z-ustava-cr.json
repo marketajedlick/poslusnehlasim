@@ -13,16 +13,19 @@
       "source": "steno",
       "steno_id": "2025_10_00092",
       "citace": "Hnutí STAN předmětnou ústavní novelu v této chvíli, a to podtrhuji, v této chvíli, nepodpoří.",
-      "link_phrase": "Urbanová ze STAN řekla"
+      "link_phrase": "Barbora Urbanová (STAN)"
     },
     {
-      "text": "Rozšíření působnosti NKÚ proto považuji za jeden z nejdůležitějších protikorupčních návrhů, protože posiluje prevenci.",
-      "link_phrase": "Rozšíření působnosti NKÚ proto považuji za jeden z nejdůležitějších protikorupčních"
+      "text": "Volpe: rozšíření působnosti NKÚ je jeden z nejdůležitějších protikorupčních návrhů.",
+      "source": "steno",
+      "steno_id": "2025_10_00102",
+      "citace": "Rozšíření působnosti NKÚ proto považuji za jeden z nejdůležitějších protikorupčních návrhů, protože posiluje prevenci",
+      "link_phrase": "jeden z nejdůležitějších protikorupčních návrhů"
     },
     {
-      "text": "Hlasování číslo 47, pro 154, proti nikdo. S návrhem ústavního zákona byl vysloven souhlas.",
+      "text": "Hlasování 45 až 48: návrh dostal ústavně-právní výbor jako garanční (159 pro, nikdo proti) a další dva výbory a komise pro Ústavu. O zamítnutí se nehlasovalo, nikdo ho nenavrhl.",
       "source": "votes",
-      "link_phrase": "154 hlasy, nikdo proti"
+      "link_phrase": "poslala do čtyř výborů"
     }
   ],
   "publikovat": true,
@@ -38,7 +41,7 @@
     "prazdny_sal": true
   },
   "steno_slov": 462,
-  "lead": "Senát poslal do sněmovny úpravu ústavy, která rozšiřuje kompetence NKÚ vůči České televizi a rozhlasu. V prvním kole prošla 154 hlasy, nikdo proti.",
-  "pointa": "Urbanová ze STAN řekla, že návrh teď nepodpoří. Volpe z Motoristů naopak mluvil o veřejné kontrole peněz v médiích. Rozšíření působnosti NKÚ proto považuji za jeden z nejdůležitějších protikorupčních.",
+  "lead": "Senát poslal do Sněmovny úpravu Ústavy, která rozšiřuje kompetence NKÚ vůči České televizi a rozhlasu. Prvním kolem prošla bez jediného hlasu proti: nikdo nenavrhl zamítnutí a Sněmovna ji poslala do čtyř výborů.",
+  "pointa": "Barbora Urbanová (STAN) řekla, že STAN návrh teď nepodpoří. Samuel Volpe (Piráti) by naopak NKÚ pustil i do státních firem. Rozšíření působnosti NKÚ prý považuje za jeden z nejdůležitějších protikorupčních návrhů.",
   "mean": "Ústava není papírová úprava. Debata je o tom, jestli má kontrolor zasahovat do veřejnoprávních médií, nebo zůstane mimo."
 }

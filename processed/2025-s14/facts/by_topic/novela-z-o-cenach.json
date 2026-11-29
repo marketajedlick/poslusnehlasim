@@ -9,28 +9,33 @@
   ],
   "fakty": [
     {
-      "text": "Okamura vyhlásil legislativní nouzi kvůli sněmovnímu tisku 163 o cenách pohonných hmot.",
-      "source": "steno",
-      "steno_id": "2025_14_00002",
-      "citace": "Vážené paní poslankyně, vážení páni poslanci, vážení členové vlády, zahajuji 14.",
-      "link_phrase": "Okamura vyhlásil legislativní nouzi kvůli sněmovnímu tisku 163 o cenách"
-    },
-    {
-      "text": "Schillerová představila vládní návrh o regulaci cen pohonných hmot.",
+      "text": "Schillerová: model není žádným experimentem.",
       "source": "steno",
       "steno_id": "2025_14_00117",
-      "citace": "stojím tu teď před vámi, abych vám jménem vlády uvedla návrh zákona o regulaci cen pohonných hmot",
-      "link_phrase": "regulaci cen pohonných hmot"
+      "citace": "Chci zdůraznit, že tento model není žádným experimentem.",
+      "link_phrase": "model není žádným experimentem"
     },
     {
-      "text": "Zkrácené jednání schváleno 79:51, první čtení 100:0.",
-      "source": "votes",
-      "link_phrase": "Zkrácené jednání schváleno 79:51, první čtení 100:0"
+      "text": "Sedmihradská (STAN): oslabení soudního přezkumu.",
+      "source": "steno",
+      "steno_id": "2025_14_00127",
+      "citace": "za problematické považujeme oslabení možnosti soudního přezkumu, a to tím, že se mění právní forma cenové regulace z opatření obecné povahy na nařízení vlády.",
+      "link_phrase": "nepůjde napadnout u správního soudu"
     },
     {
-      "text": "Pokus o druhé čtení večer padl 64:89.",
+      "text": "Hlasování 48: podmínky pro zkrácené jednání trvají, 79 pro, 51 proti.",
       "source": "votes",
-      "link_phrase": "Pokus o druhé čtení večer padl 64:89"
+      "link_phrase": "potvrdila zkrácené jednání"
+    },
+    {
+      "text": "Hlasování 52 až 57: zamítnutí i pět pozměňovacích návrhů opozice padlo, vždy zhruba 72 proti 90.",
+      "source": "votes",
+      "link_phrase": "Všech pět jejích pozměňovacích návrhů padlo"
+    },
+    {
+      "text": "Hlasování 60 (opakované): zákon schválen, 90 pro, 67 proti.",
+      "source": "votes",
+      "link_phrase": "devadesát hlasů proti šedesáti sedmi"
     }
   ],
   "publikovat": true,
@@ -46,7 +51,7 @@
     "prazdny_sal": true
   },
   "steno_slov": 14898,
-  "lead": "Večer na čtrnácté schůzi schválili zkrácenou debatu o cenách benzínu a první kolo stovkou hlasů. Středeční noc a pátek čtyřiadvacátého dubna na tento zákon navážou.",
-  "pointa": "Vláda spustila zrychlené projednávání kvůli cenám na čerpacích stanicích. Schillerová představila vládní návrh o regulaci cen pohonných hmot. Opozice mluvila o socialistických experimentech, ale první kolo prošlo bez odporu. Okamura vyhlásil legislativní nouzi kvůli sněmovnímu tisku 163 o cenách. Zkrácené jednání schváleno 79:51, první čtení 100:0. Pokus o druhé čtení večer padl 64:89.",
+  "lead": "Vláda poslala Sněmovně v legislativní nouzi zákon, podle kterého smí nařízením stropovat ceny benzínu a nafty. Večer Sněmovna potvrdila zkrácené jednání a po půlnoci zákon schválila, devadesát hlasů proti šedesáti sedmi.",
+  "pointa": "Ministryně financí Alena Schillerová (ANO) řekla, že model není žádným experimentem a že podobně v roce 2022 regulovala ceny elektřiny a plynu minulá vláda. Opozice mluvila o socialistickém experimentu a vadilo jí hlavně, že nařízení vlády nepůjde napadnout u správního soudu. Všech pět jejích pozměňovacích návrhů padlo, stejně jako návrh zákon zamítnout. Závěrečné hlasování se opakovalo, napoprvé i napodruhé prošlo.",
   "mean": "Zákon má vládě dát nástroj na regulaci cen benzínu a nafty v krizových situacích. Ve zkrácené debatě jde o rychlou cestu bez standardních lhůt."
 }

@@ -26,7 +26,7 @@
   "published_at": "backfill",
   "snapshot_dir": "published/2025/14/22.04.2026",
   "supersedes": null,
-  "republished_at": "2026-10-28T09:38:13.671719+00:00",
+  "republished_at": "2026-11-29T20:42:58.864811+00:00",
   "revisions": [
     {
       "at": "2026-10-28T09:30:47.098760+00:00",
@@ -42,7 +42,12 @@
       "at": "2026-10-28T09:38:13.671725+00:00",
       "reason": "Skóre hlasování ve tvaru 27:68 / 66:88 (číslovky slovy byly ve špatném pádě).",
       "content_hash": "cef180bca1c4ba9e"
+    },
+    {
+      "at": "2026-11-29T20:42:58.865085+00:00",
+      "reason": "Oprava: odklad digitalizace dávek a převodu péče 22. 4. neprošly, ODS a TOP 09 vetovaly schválení v prvním čtení a zákony šly do výboru. Hlasování 140 a 143 (122:0) byla změna zpravodajky. Brzesková je z KDU-ČSL.",
+      "content_hash": "a1c17d519d7f5cfc"
     }
   ],
-  "published_hash": "cef180bca1c4ba9e"
+  "published_hash": "a1c17d519d7f5cfc"
 }
