@@ -22,7 +22,7 @@
     <section class="soukromi-section">
       <h2 class="soukromi-heading">Co je Poslušně hlásím</h2>
       <p>Deník z Poslanecké sněmovny, satirické texty z reálných stenozáznamů a hlasování.</p>
-      <p>Poslušně hlásím, že web neprovozuje stát, ministerstvo ani žádný poslanecký klub. Jen jeden občan s přístupem k veřejným datům.</p>
+      <p>Poslušně hlásím, že web neprovozuje stát, ministerstvo ani žádný poslanecký klub. Jen jedna občanka s přístupem k veřejným datům, Markéta Jedličková.</p>
     </section>
     <section class="soukromi-section">
       <h2 class="soukromi-heading">Obsah a odpovědnost</h2>
@@ -37,11 +37,9 @@
       <p>Poslušně hlásím, že pivo, rum i Štamgast jsou čistě dobrovolná záležitost. Noviny čte každý stejně, ať přispěje nebo ne. Když nastane administrativní zmatek, obraťte se na <a href="{{ support_href }}">zákaznickou podporu</a>.</p>
     </section>
     <section class="soukromi-section">
-      <h2 class="soukromi-heading">Kontakt</h2>
-      {% if contact_email %}
-      <p><a href="mailto:{{ contact_email }}">{{ contact_email }}</a></p>
-      {% endif %}
-      <p class="soukromi-operator">Provozovatel: Markéta Jedličková, IČO 74980700</p>
+      <h2 class="soukromi-heading">Provozovatel a kontakt</h2>
+      <p>Web provozuje:</p>
+      {% include "provozovatel.html" %}
     </section>
   </div>
 </div>

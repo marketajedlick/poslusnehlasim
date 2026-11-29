@@ -2115,6 +2115,26 @@ h1.edition-day-meta{
   line-height:1.75;
   color:var(--char);
 }
+.soukromi-section p + p,
+.soukromi-section p + ul,
+.soukromi-section ul + p,
+.soukromi-section p + .soukromi-operator{margin-top:10px}
+.soukromi-section ul{
+  margin:0;
+  padding-left:1.2em;
+  font-family:var(--font-serif);
+  font-size:1rem;
+  line-height:1.75;
+  color:var(--char);
+}
+.soukromi-section li + li{margin-top:6px}
+.soukromi-operator{
+  font-style:normal;
+  font-family:var(--font-serif);
+  font-size:1rem;
+  line-height:1.75;
+  color:var(--char);
+}
 .soukromi-section a{
   color:var(--orange);
   text-decoration:none;

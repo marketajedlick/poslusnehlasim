@@ -1,0 +1,9 @@
+{# Identifikace provozovatele (§ 435 OZ). Jediný zdroj: strings.json → operator. #}
+{% set op = t.operator %}
+<address class="soukromi-operator">
+  <strong>{{ op.name }}</strong><br />
+  IČO {{ op.ico }}<br />
+  Místo podnikání: {{ op.address }}<br />
+  {{ op.register }} {{ op.vat }}<br />
+  E-mail: {% if contact_email %}<a href="mailto:{{ contact_email }}">{{ contact_email }}</a>{% else %}<a href="mailto:svejk@poslusnehlasim.cz">svejk@poslusnehlasim.cz</a>{% endif %}
+</address>

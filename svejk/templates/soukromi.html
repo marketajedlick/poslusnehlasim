@@ -20,36 +20,51 @@
 
   <div class="soukromi-body">
     <section class="soukromi-section">
-      <h2 class="soukromi-heading">Co sbíráme</h2>
-      <p>Pro odběr novinek potřebujeme pouze e-mailovou adresu. Na webu sledujeme základní statistiky návštěvnosti, například kolik lidí stránku otevřelo, které články čtou a odkud přišli. U článků můžeš anonymně reagovat emoji; ukládáme jen souhrnné počty, ne kdo konkrétně hlasoval. Jméno, adresu ani platební kartu nepotřebujeme.</p>
+      <h2 class="soukromi-heading">Kdo je správce</h2>
+      <p>Správcem osobních údajů na webu poslusnehlasim.cz je:</p>
+      {% include "provozovatel.html" %}
+      <p>Pověřence pro ochranu osobních údajů nemáme, zákon ho u takhle malého projektu nevyžaduje. S čímkoliv ohledně údajů piš na e-mail výše.</p>
     </section>
     <section class="soukromi-section">
-      <h2 class="soukromi-heading">K čemu to je</h2>
-      <p>E-mail používáme k zasílání nových vydání Deníku sněmovny. Analytika nám pomáhá zjistit, jestli web někdo čte a co čtenáře zajímá. Neslouží k prodeji reklamy ani marketingu cizích firem. Žádné nabídky hrnců. Žádná překvapení.</p>
+      <h2 class="soukromi-heading">Co zpracováváme, proč a jak dlouho</h2>
+      <ul>
+        <li><strong>Odběr novinek.</strong> E-mailová adresa, čas přihlášení a potvrzení. Slouží k rozesílce nových vydání. Právní základ: tvůj souhlas (čl. 6 odst. 1 písm. a GDPR), který dáváš přihlášením a potvrzením odkazu v e-mailu. Adresu držíme, dokud se neodhlásíš. Po odhlášení ji v rozesílce necháme jen označenou jako odhlášenou, abychom ti omylem znovu nepsali (oprávněný zájem). Když chceš úplný výmaz, napiš. Odkaz pro potvrzení platí 7 dní, nepotvrzené přihlášky mažeme nejpozději do 3 měsíců.</li>
+        <li><strong>Korektury a dotazy.</strong> Text návrhu, případně e-mail, pokud ho vyplníš, a obsah zprávy, když napíšeš přímo. Slouží k opravě chyb a k odpovědi. Právní základ: oprávněný zájem na přesnosti textů a na vyřízení zprávy (čl. 6 odst. 1 písm. f). Zprávy mažeme do 12 měsíců od vyřízení.</li>
+        <li><strong>Statistiky Google Analytics.</strong> Které stránky se čtou, odkud čtenáři přišli, typ zařízení a přibližná poloha. Google k tomu ukládá cookies (<code>_ga</code>, <code>_ga_*</code>). Spouští se jen s tvým souhlasem (čl. 6 odst. 1 písm. a a § 89 zákona o elektronických komunikacích). Reklamní funkce máme vypnuté. Data se v Google Analytics drží nejvýše 14 měsíců.</li>
+        <li><strong>Statistiky Cloudflare Web Analytics.</strong> Web načítá měřicí skript Cloudflare (<code>static.cloudflareinsights.com</code>). Ten nepoužívá cookies ani úložiště prohlížeče a nesleduje tě napříč weby. Zaznamená jen adresu stránky, předchozí stránku, typ prohlížeče, zemi a rychlost načtení. Právní základ: oprávněný zájem na tom vědět, jestli web funguje a někdo ho čte (čl. 6 odst. 1 písm. f). Cloudflare drží podrobná data 7 dní, souhrnné přehledy 6 měsíců.</li>
+        <li><strong>Provoz a ochrana webu.</strong> Při každé návštěvě zpracovávají poskytovatelé hostingu a sítě (GitHub Pages, Cloudflare) IP adresu a technické údaje o požadavku. Formuláře chrání Cloudflare Turnstile, který ověřuje, že nejsi robot. Kvůli limitům proti spamu si na chvíli (zhruba hodinu) pamatujeme IP adresu, ze které formulář přišel. Právní základ: oprávněný zájem na bezpečném provozu (čl. 6 odst. 1 písm. f).</li>
+        <li><strong>Reakce emoji.</strong> Prohlížeč si uloží náhodné ID (<code>ph_rx_client</code>) a tvé reakce. U nás je jen jeho jednosměrný otisk (solený hash), ze kterého ID ani IP nejde zpětně zjistit. Slouží k tomu, aby šlo hlasovat jednou a svůj hlas vzít zpět. Otisk mažeme po roce. Právní základ: oprávněný zájem (čl. 6 odst. 1 písm. f).</li>
+        <li><strong>Dobrovolné příspěvky.</strong> Platby za „pivo“, „rum“ nebo „Štamgasta“ zpracovává <a href="https://stripe.com/privacy" rel="noopener">Stripe</a>. Kartu zadáváš přímo u Stripe, k nám se nedostane. My vidíme jméno, e-mail, částku a datum. Právní základ: plnění smlouvy (čl. 6 odst. 1 písm. b) a u dokladů zákonná povinnost (písm. c). Údaje o platbách držíme po dobu, kterou ukládají daňové předpisy, nejvýše 10 let.</li>
+      </ul>
+      <p>Údaje neprodáváme, nepoužíváme je k reklamě ani k automatizovanému rozhodování nebo profilování. Žádné nabídky hrnců.</p>
     </section>
     <section class="soukromi-section">
-      <h2 class="soukromi-heading">Kde data držíme</h2>
-      <p>E-maily neukládáme přímo ve webu. Rozesílku pro nás zajišťuje <a href="https://ecomail.cz/gdpr" rel="noopener">Ecomail</a>. Statistiky návštěvnosti měří <a href="https://policies.google.com/privacy" rel="noopener">Google Analytics</a>; vidíme jen souhrnné přehledy.</p>
+      <h2 class="soukromi-heading">Kdo s daty pracuje za nás</h2>
+      <ul>
+        <li><a href="https://ecomail.cz/gdpr" rel="noopener">Ecomail.cz, s.r.o.</a> (Česko): seznam odběratelů a rozesílka.</li>
+        <li><a href="https://resend.com/legal/privacy-policy" rel="noopener">Resend</a> (USA): odeslání potvrzovacího e-mailu a doručení korektur.</li>
+        <li><a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare</a> (USA): síť, ochrana formulářů (Turnstile), Web Analytics a zpracování formulářů a reakcí.</li>
+        <li><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub</a> (USA): hosting webu.</li>
+        <li><a href="https://policies.google.com/privacy" rel="noopener">Google</a> (USA/Irsko): Google Analytics, jen se souhlasem.</li>
+        <li><a href="https://stripe.com/privacy" rel="noopener">Stripe</a> (Irsko/USA): platby.</li>
+      </ul>
     </section>
     <section class="soukromi-section">
-      <h2 class="soukromi-heading">Cookies</h2>
-      <p>Google Analytics používáme jen s tvým souhlasem. <button type="button" class="cookie-settings-btn" onclick="window.phOpenCookieSettings && window.phOpenCookieSettings()">Změnit volbu cookies</button>.</p>
+      <h2 class="soukromi-heading">Předávání mimo EU</h2>
+      <p>Resend, Cloudflare, GitHub, Google a Stripe mohou údaje zpracovávat i v USA. U firem zapojených do rámce EU–US Data Privacy Framework se předání opírá o rozhodnutí Evropské komise o odpovídající ochraně (čl. 45 GDPR). Jinak se opírá o standardní smluvní doložky schválené Komisí (čl. 46 GDPR). Ecomail data drží v EU.</p>
     </section>
     <section class="soukromi-section">
-      <h2 class="soukromi-heading">Odběr a uchování dat</h2>
-      <p>V každém e-mailu najdeš odkaz pro odhlášení. Po odhlášení e-mail z rozesílky odstraníme.</p>
+      <h2 class="soukromi-heading">Cookies a úložiště prohlížeče</h2>
+      <p>Bez souhlasu ukládáme jen to, co web nutně potřebuje: tvou volbu cookies (<code>ph_cookie_consent</code>) a u reakcí náhodné ID a tvé hlasy (<code>ph_rx_client</code>, <code>ph_reaction_v1</code>). Google Analytics a jeho cookies se načtou až po souhlasu. <button type="button" class="cookie-settings-btn" onclick="window.phOpenCookieSettings && window.phOpenCookieSettings()">Změnit volbu cookies</button>.</p>
     </section>
     <section class="soukromi-section">
       <h2 class="soukromi-heading">Tvá práva</h2>
-      <p>Kdykoliv můžeš požádat o informaci, jaké údaje o tobě vedeme, nebo o jejich výmaz. U analytiky můžeš kdykoliv změnit volbu cookies na této stránce, případně cookies smazat v prohlížeči.</p>
+      <p>Máš právo na přístup ke svým údajům, jejich opravu, výmaz, omezení zpracování a přenositelnost. Proti zpracování na základě oprávněného zájmu můžeš vznést námitku. Souhlas můžeš kdykoliv odvolat: u odběru odkazem v každém e-mailu, u analytiky tlačítkem výše. Odvolání nemá vliv na to, co proběhlo předtím. Žádosti vyřizujeme do měsíce, zdarma.</p>
+      <p>Když si myslíš, že s údaji zacházíme špatně, můžeš si stěžovat u <a href="https://uoou.gov.cz" rel="noopener">Úřadu pro ochranu osobních údajů</a>, Pplk. Sochora 27, 170 00 Praha 7. Radši ale napiš nejdřív nám, ať to můžeme spravit.</p>
     </section>
     <section class="soukromi-section">
-      <h2 class="soukromi-heading">Dobrovolné příspěvky</h2>
-      <p>Platby za „pivo“, „rum“ nebo „Štamgasta“ zpracovává <a href="https://stripe.com/privacy" rel="noopener">Stripe</a>. Údaje o kartě zadáváš přímo na stránkách Stripe a web je neukládá.</p>
-    </section>
-    <section class="soukromi-section">
-      <h2 class="soukromi-heading">Kontakt</h2>
-      <p>Dotazy k odběru nebo osobním údajům posílej na {% if contact_email %}<a href="mailto:{{ contact_email }}">{{ contact_email }}</a>{% else %}<a href="mailto:svejk@poslusnehlasim.cz">svejk@poslusnehlasim.cz</a>{% endif %}.</p>
+      <h2 class="soukromi-heading">Platnost</h2>
+      <p>Tyto zásady platí od 29. 11. 2026. Když se změní, aktuální znění najdeš vždy tady.</p>
     </section>
   </div>
 </div>

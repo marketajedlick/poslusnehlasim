@@ -213,6 +213,13 @@
     "gloss": "Denní zpravodaj z Poslanecké sněmovny · hlasování poslanců · stenoprotokoly srozumitelně",
     "intro": "Poslušně hlásím je satirický denní zpravodaj z Poslanecké sněmovny. Každé vydání shrnuje jeden jednací den: co poslanci projednávali, jak hlasovali a co z toho vypadlo. Stenoprotokoly a výsledky hlasování převádíme do srozumitelné řeči, bez nutnosti znát jednací řád."
   },
+  "operator": {
+    "name": "Markéta Jedličková",
+    "ico": "74980700",
+    "address": "U Pergamenky 1640/11b, Holešovice, 170 00 Praha 7",
+    "register": "Fyzická osoba podnikající podle živnostenského zákona, zapsaná v živnostenském rejstříku. Příslušný živnostenský úřad: Úřad městské části Praha 7.",
+    "vat": "Neplátce DPH."
+  },
   "pivo_tiers": {
     "velke_name": "Velké pivo",
     "velke_note": "starý osvědčený prostředek proti trudnomyslnosti",
