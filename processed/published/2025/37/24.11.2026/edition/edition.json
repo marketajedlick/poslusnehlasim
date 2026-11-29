@@ -57,7 +57,7 @@
   "snapshot_dir": "published/2025/37/24.11.2026",
   "supersedes": null,
   "approved_hash": "41d1ac7cd40e9863",
-  "published_hash": "4c68bbe83fc91dc4",
+  "published_hash": "2ea674e7d91a3ca6",
   "assets": {
     "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-24/assets/2026-11-24.png",
     "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-24/assets/2026-11-24.png",
@@ -70,7 +70,7 @@
     ],
     "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-24/assets/caption.txt"
   },
-  "republished_at": "2026-11-29T15:32:41.365546+00:00",
+  "republished_at": "2026-11-29T15:37:23.326925+00:00",
   "revisions": [
     {
       "at": "2026-11-29T12:49:09.157140+00:00",
@@ -81,6 +81,11 @@
       "at": "2026-11-29T15:32:41.365686+00:00",
       "reason": "Zkrácení vydání: odstranění vedlejších odboček a opakování, stručnější úvody, hlášení a přehledy programu.",
       "content_hash": "4c68bbe83fc91dc4"
+    },
+    {
+      "at": "2026-11-29T15:37:23.327074+00:00",
+      "reason": "Odstraněn odstavec o Jurečkově slibu a přestávce bez člena vlády (pořad schůze).",
+      "content_hash": "2ea674e7d91a3ca6"
     }
   ]
 }

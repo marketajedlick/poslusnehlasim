@@ -4,7 +4,7 @@
   "schuze": 37,
   "datum_unl": "27.11.2026",
   "iso": "2026-11-27",
-  "state": "published",
+  "state": "draft",
   "topic_slugs": [
     "novela-z-o-danich-z-prijmu",
     "debata-porad-s37-27-listopadu"
@@ -52,11 +52,6 @@
     "topics_built_at": "2026-11-29T07:14:57.565117+00:00",
     "fingerprint": "557199a22171c0eb"
   },
-  "published_at": "2026-11-29T12:47:11.429872+00:00",
-  "snapshot_dir": "published/2025/37/27.11.2026",
-  "supersedes": null,
-  "approved_hash": "5846c869270e3cc2",
-  "published_hash": "32fd144819bbe5a7",
   "assets": {
     "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-27/assets/2026-11-27.png",
     "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-27/assets/2026-11-27.png",
@@ -67,18 +62,5 @@
       "carousel/05-skore.png"
     ],
     "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-27/assets/caption.txt"
-  },
-  "republished_at": "2026-11-29T15:32:45.973659+00:00",
-  "revisions": [
-    {
-      "at": "2026-11-29T12:49:17.515863+00:00",
-      "reason": "Copywriting: kratší úvody a shrnutí, méně opakování, srozumitelnější formulace.",
-      "content_hash": "b5362462c4e0dc26"
-    },
-    {
-      "at": "2026-11-29T15:32:45.973791+00:00",
-      "reason": "Zkrácení vydání: odstranění vedlejších odboček a opakování, stručnější úvody, hlášení a přehledy programu.",
-      "content_hash": "32fd144819bbe5a7"
-    }
-  ]
+  }
 }
