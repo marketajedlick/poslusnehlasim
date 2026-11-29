@@ -38,12 +38,14 @@
     </section>
     <section class="soukromi-section">
       <h2 class="soukromi-heading">Kdo to dělá</h2>
-      <p>Projekt provozuje malý tým nadšenců, kteří chtějí, aby se dění ve Sněmovně dalo sledovat bez politického komentáře a bez nutnosti rozumět jednacímu řádu. Nejsme politická strana, nejsme placení žádnou stranou ani médiem.</p>
-      <p>Deník je zdarma. Provoz hradíme z vlastní kapsy a z dobrovolných příspěvků čtenářů (<a href="{{ pivo_href }}">Kup Švejkovi pivo</a>).</p>
+      <p>Poslušně hlásím dělá a provozuje {{ t.operator.name }}. Chce, aby se dění ve Sněmovně dalo sledovat bez politického komentáře a bez nutnosti rozumět jednacímu řádu. Projekt není politická strana a neplatí ho žádná strana ani médium.</p>
+      <p>Deník je zdarma. Provoz se hradí z vlastní kapsy a z dobrovolných příspěvků čtenářů (<a href="{{ pivo_href }}">Kup Švejkovi pivo</a>).</p>
     </section>
     <section class="soukromi-section">
       <h2 class="soukromi-heading">Kontakt</h2>
       <p>Dotazy, korektury nebo zpětnou vazbu pošlete na {% if contact_email %}<a href="mailto:{{ contact_email }}">{{ contact_email }}</a>{% else %}<a href="mailto:svejk@poslusnehlasim.cz">svejk@poslusnehlasim.cz</a>{% endif %}.</p>
+      <p>Provozovatel:</p>
+      {% include "provozovatel.html" %}
     </section>
   </div>
 </div>
