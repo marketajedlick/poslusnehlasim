@@ -1,0 +1,87 @@
+{
+  "slug": "navrh-na-pus-sil-mo-v-zahranicnich-operacich-v-r",
+  "nazev": "Návrh na půs. sil MO v zahraničních operacích v roce 2028",
+  "datum": "26.11.2026",
+  "verdikt": "odlozeno",
+  "predmet_lidsky": "souhlasu Sněmovny s tím, kde a kolik českých vojáků smí v letech 2027 a 2028 sloužit v zahraničí",
+  "koho": [
+    "Koho se to týká? Českých vojáků v Pobaltí, v Polsku, na Slovensku, v Kosovu nebo na Sinaji a spojeneckých vojsk, která by u nás mohla krátce pobývat."
+  ],
+  "fakty": [
+    {
+      "text": "Zůna: současný mandát končí 31. prosince 2026.",
+      "source": "steno",
+      "steno_id": "2025_37_00627",
+      "citace": "Cílem předkládaného materiálu je zabezpečit kontinuitu ve stávajících zahraničních operacích po 31. prosinci 2026, kdy končí platnost současného mandátu.",
+      "link_phrase": "končí posledním prosincem"
+    },
+    {
+      "text": "Černochová: potřeba 101 hlasů, budou hlasovat poslanci SPD?",
+      "source": "steno",
+      "steno_id": "2025_37_00633",
+      "citace": "Budou, pane ministře, pro tento vládní materiál hlasovat také poslanci SPD, tedy hnutí, které ministra obrany do vlády nominovalo?",
+      "link_phrase": "zvednou ruku i poslanci SPD"
+    },
+    {
+      "text": "Zůna: samozřejmě bych hlasoval pro.",
+      "source": "steno",
+      "steno_id": "2025_37_00639",
+      "citace": "Já chci jenom říct, že samozřejmě bych hlasoval pro ten návrh, protože byl schválen vládou",
+      "link_phrase": "samozřejmě hlasoval pro"
+    },
+    {
+      "text": "Výborný: ministr nemá mandát, ať řekne, jak bude hlasovat klub SPD.",
+      "source": "steno",
+      "steno_id": "2025_37_00645",
+      "citace": "Vy ale nemáte mandát v této Poslanecké sněmovně, ale reprezentujete tady poslanecký klub SPD.",
+      "link_phrase": "poslanecký mandát nemá"
+    },
+    {
+      "text": "Černochová: kdo rozhodl o konci vojenských policistů pro ICC?",
+      "source": "steno",
+      "steno_id": "2025_37_00653",
+      "citace": "Chci vědět, proč se neobnovuje a kdo o tom rozhodl?",
+      "link_phrase": "kdo o tom rozhodl"
+    },
+    {
+      "text": "Fiala: vyříkat si to na mikrofon není to pravé místo.",
+      "source": "steno",
+      "steno_id": "2025_37_00655",
+      "citace": "Ale vidím, že prostě vyříkat si to tady na mikrofon není to pravé místo.",
+      "link_phrase": "vyříkat si to na mikrofon není to pravé místo"
+    },
+    {
+      "text": "Fiala navrhuje přerušení bodu.",
+      "source": "steno",
+      "steno_id": "2025_37_00655",
+      "citace": "Proto mi dovolte, abych požádal o přerušení tohoto bodu",
+      "link_phrase": "Navrhl bod přerušit"
+    },
+    {
+      "text": "Urbanová: přerušení bez načteného termínu.",
+      "source": "steno",
+      "steno_id": "2025_37_00656",
+      "citace": "S přerušením, nebylo načteno, pane předsedo, nebylo načteno do kdy, chcete pouze přerušit tento bod?",
+      "link_phrase": "bez data, kdy se k vojákům vrátí"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 1,
+  "nadpis": "Na mikrofon\nse to neříká",
+  "pocet_hlasovani": 1,
+  "proslo": false,
+  "signaly": {
+    "proti_max": 41,
+    "pritomno_min": 112,
+    "jednomyslne": false,
+    "spor": true,
+    "prazdny_sal": true
+  },
+  "steno_slov": 5492,
+  "lead": "Českým vojákům končí posledním prosincem povolení k zahraničním misím. Ministr obrany Jaromír Zůna přinesl nový mandát na roky 2027 a 2028. Jana Černochová (ODS) se ptala, jestli pro něj zvednou ruku i poslanci SPD, kteří Zůnu do vlády poslali.",
+  "pointa": "Zůna odpověděl, že by samozřejmě hlasoval pro. Marek Výborný (KDU-ČSL) mu připomněl, že poslanecký mandát nemá. Otázka mířila na klub SPD.\n\nČernochová pak chtěla vědět, proč Česko končí s vojenskými policisty vyšetřujícími ruské válečné zločiny a kdo o tom rozhodl. Radim Fiala (SPD) usoudil, že vyříkat si to na mikrofon není to pravé místo. Navrhl bod přerušit. Sněmovna souhlasila, bez data, kdy se k vojákům vrátí.\n\nPoslušně podotýkám, že vojákům povolení vyprší za pět týdnů. Místo, kde si to koalice s opozicí vyříká, zatím nikdo neurčil.",
+  "mean": "Nový mandát potřebuje nejméně sto jedna poslanců. O povolení misí se nehlasovalo, projednávání je přerušené bez termínu.",
+  "citace_text": "Ale vidím, že prostě vyříkat si to tady na mikrofon není to pravé místo.",
+  "citace_autor": "Radim Fiala (SPD)",
+  "steno_id": "2025_37_00655"
+}

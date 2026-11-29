@@ -4,7 +4,7 @@
   "schuze": 37,
   "datum_unl": "26.11.2026",
   "iso": "2026-11-26",
-  "state": "draft",
+  "state": "published",
   "topic_slugs": [
     "navrh-na-pus-sil-mo-v-zahranicnich-operacich-v-r",
     "financni-zavazky-na-dalnici-d35",
@@ -38,17 +38,17 @@
   "brief_path": "editions/2026-11-26/brief.md",
   "feedback": [],
   "metrics": {
-    "state": "draft",
-    "stale": false,
+    "state": "stale",
+    "stale": true,
     "link_phrase_coverage": {
-      "total": 48,
-      "linked": 48,
+      "total": 23,
+      "linked": 23,
       "percent": 100.0,
       "missing": []
     },
     "citace_in_steno": {
-      "checked": 48,
-      "ok": 48,
+      "checked": 23,
+      "ok": 23,
       "percent": 100.0,
       "bad": []
     },
@@ -59,7 +59,7 @@
       "items": []
     },
     "generic_topic_count": 0,
-    "steno_passages": 49,
+    "steno_passages": 24,
     "steno_missing_article_phrase": 0,
     "jazykolam_duplicates": [],
     "shared_topics": {},
@@ -75,8 +75,8 @@
     "fingerprint": "557199a22171c0eb"
   },
   "assets": {
-    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-26/assets/2026-11-26.png",
-    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-26/assets/2026-11-26.png",
+    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/moroni/processed/2025-s37/editions/2026-11-26/assets/2026-11-26.png",
+    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/moroni/processed/2025-s37/editions/2026-11-26/assets/2026-11-26.png",
     "carousel": [
       "01-ucet.png",
       "carousel/02-citace.png",
@@ -84,6 +84,10 @@
       "carousel/04-citace.png",
       "carousel/05-skore.png"
     ],
-    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-26/assets/caption.txt"
-  }
+    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/moroni/processed/2025-s37/editions/2026-11-26/assets/caption.txt"
+  },
+  "approved_hash": "a51c1075d142673b",
+  "published_at": "2026-11-29T20:59:23.073486+00:00",
+  "published_hash": "a51c1075d142673b",
+  "snapshot_dir": "published/2025/37/26.11.2026"
 }
