@@ -1,0 +1,82 @@
+{
+  "slug": "novela-z-energeticky-zakon",
+  "nazev": "Novela z. - energetický zákon",
+  "datum": "24.11.2026",
+  "verdikt": "prvni_cteni",
+  "predmet_lidsky": "jak má stát v energetické krizi vzít výrobcům elektřiny část mimořádných příjmů a použít je na levnější účty",
+  "koho": [
+    "Koho se to týká? Domácností, živnostníků a firem, kterým by stát v další krizi mohl zlevnit elektřinu, a výrobců elektřiny, od kterých by na to peníze vybral. Podle Telekyho hlavně ČEZ."
+  ],
+  "fakty": [
+    {
+      "text": "Havlíček: koeficient K alias Karel.",
+      "source": "steno",
+      "steno_id": "2025_37_00094",
+      "citace": "dáváme tam takzvaný koeficient, koeficient K, někdo říká koeficient Karel, ale nemá se mnou nic společného",
+      "link_phrase": "takzvaným koeficientem K"
+    },
+    {
+      "text": "Havlíček: kolegové obešli opozici.",
+      "source": "steno",
+      "steno_id": "2025_37_00094",
+      "citace": "Já jsem se snažil, respektive moji kolegové, kteří to připravovali, obejít všechny naše politické oponenty, jinými slovy i opozici, vysvětlit jim to.",
+      "link_phrase": "Opozici prý jeho lidé předem obešli"
+    },
+    {
+      "text": "Havlíček: žádá o devadesátku.",
+      "source": "steno",
+      "steno_id": "2025_37_00094",
+      "citace": "zdvořile žádám Sněmovnu, aby nám to takzvaně pustila v prvním čtení, jinými slovy, aby se umožnilo jít devadesátkou",
+      "link_phrase": "takzvanou devadesátkou"
+    },
+    {
+      "text": "Jakob: dobrý zvyk obejít kluby nedodržen.",
+      "source": "steno",
+      "steno_id": "2025_37_00098",
+      "citace": "tak obejde poslanecké kluby, vysvětlí, proč navrhuje ten postup a pak se na tom shoda všech stran může najít.",
+      "link_phrase": "dobrým zvykem je obejít poslanecké kluby"
+    },
+    {
+      "text": "Jakob: veto TOP 09 a ODS.",
+      "source": "steno",
+      "steno_id": "2025_37_00098",
+      "citace": "Takže to jsou důvody, proč jménem poslaneckého klubu TOP 09 a poslaneckého klubu ODS dáváme veto na to zrychlené projednávání podle § 90.",
+      "link_phrase": "Za TOP 09 a ODS proto zrychlenou cestu zatrhl"
+    },
+    {
+      "text": "Teleky: dnes se nic nezastropuje.",
+      "source": "steno",
+      "steno_id": "2025_37_00100",
+      "citace": "Vždyť dnes žádné konkrétní zastropování cen energií neschvalujeme.",
+      "link_phrase": "žádné zastropování cen se ten den neschvaluje"
+    },
+    {
+      "text": "Adamec: s náměstkem ve 14.30 téhož dne.",
+      "source": "steno",
+      "steno_id": "2025_37_00106",
+      "citace": "14.30 dnešní den, běžela Sněmovna a my jsme probírali tento návrh zákona s panem náměstkem Nedělou.",
+      "link_phrase": "v půl třetí odpoledne, kdy už Sněmovna jednala"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 1,
+  "nadpis": "Koeficient Karel",
+  "pocet_hlasovani": 2,
+  "proslo": true,
+  "signaly": {
+    "proti_max": 0,
+    "pritomno_min": 172,
+    "jednomyslne": true,
+    "spor": false,
+    "prazdny_sal": false
+  },
+  "steno_slov": 13088,
+  "lead": "Vláda chce mít zákon pro případ, že ceny elektřiny zase vyletí. Stát by pak výrobcům elektřiny vzal část mimořádných příjmů a z nich zlevnil účty domácnostem a firmám. Kolik komu vezme, by nastavovala sama, takzvaným koeficientem K. Ministr průmyslu Karel Havlíček (ANO) k tomu jen upřesnil jednu věc.",
+  "pointa": "Havlíček chtěl zákon schválit hned v prvním kole, takzvanou devadesátkou. Opozici prý jeho lidé předem obešli. Jan Jakob (TOP 09) odpověděl, že dobrým zvykem je obejít poslanecké kluby, a to se nestalo. Za TOP 09 a ODS proto zrychlenou cestu zatrhl. Róbert Teleky (KDU-ČSL) připomněl, že žádné zastropování cen se ten den neschvaluje, jen nástroj pro vládu. Zákon nakonec bez hlasu proti přežil první kolo a jde do výboru.\n\nPoslušně podotýkám, že ministerstvo opozici obcházelo tak důkladně, že ji podle Ivana Adamce (ODS) zastihlo v půl třetí odpoledne, kdy už Sněmovna jednala.",
+  "pointa_tail": "",
+  "pointa_end": "",
+  "mean": "Zákon má vládě dát nástroj, jak v energetické krizi vzít výrobcům elektřiny část mimořádných příjmů a zlevnit z nich účty. Zrychlené schválení zablokovaly TOP 09 a ODS, návrh teď jde do výboru.",
+  "citace_text": "dáváme tam takzvaný koeficient, koeficient K, někdo říká koeficient Karel, ale nemá se mnou nic společného",
+  "citace_autor": "Karel Havlíček (ANO)",
+  "steno_id": "2025_37_00094"
+}

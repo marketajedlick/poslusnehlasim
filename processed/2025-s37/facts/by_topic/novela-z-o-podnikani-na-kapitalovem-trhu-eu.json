@@ -1,0 +1,115 @@
+{
+  "slug": "novela-z-o-podnikani-na-kapitalovem-trhu-eu",
+  "nazev": "Novela z. o podnikání na kapitálovém trhu - EU",
+  "datum": "25.11.2026",
+  "verdikt": "schvaleno",
+  "predmet_lidsky": "zastoupení žen a mužů ve vedení velkých firem obchodovaných na burze podle evropské směrnice",
+  "koho": [
+    "Koho se to týká? Několika málo největších firem na české burze a lidí, kteří se ucházejí o místo v jejich vedení."
+  ],
+  "fakty": [
+    {
+      "text": "Tejc: cíl 40 % v dozorčí radě, nebo 33 % ve vedení.",
+      "source": "steno",
+      "steno_id": "2025_37_00262",
+      "citace": "buď tedy dosažení nejméně 40 procent zastoupení méně zastoupeného pohlaví mezi členy dozorčí rady, alternativně pak dosažení nejméně 33 procent zastoupení méně zastoupeného pohlaví mezi všemi členy vedoucích orgánů",
+      "link_phrase": "aspoň čtyřicet procent méně zastoupeného pohlaví"
+    },
+    {
+      "text": "Tejc: lhůta uplynula 28. 12. 2024.",
+      "source": "steno",
+      "steno_id": "2025_37_00264",
+      "citace": "Za důležité považuji připomenout, že transpoziční lhůta směrnice uplynula již 28. prosince 2024",
+      "link_phrase": "uplynula už v prosinci 2024"
+    },
+    {
+      "text": "Tejc: minimální transpozice, kompromisní znění.",
+      "source": "steno",
+      "steno_id": "2025_37_00264",
+      "citace": "A současně tedy musím říct, že skutečně se jedná o transpozici minimální, jsem si vědom kontroverznosti toho tématu",
+      "link_phrase": "v co nejužší podobě"
+    },
+    {
+      "text": "Šťastný: kvalifikace podle toho, co má člověk v hlavě.",
+      "source": "steno",
+      "steno_id": "2025_37_00268",
+      "citace": "kvalifikace pro členství v orgánech obchodních společností se posuzuje podle toho, co má člověk v hlavě a nebo jaké má zkušenosti, jaké má předpoklady.",
+      "link_phrase": "co má člověk v hlavě"
+    },
+    {
+      "text": "Šťastný: pravou, levou, ruce do kapes, nebo do Bruselu.",
+      "source": "steno",
+      "steno_id": "2025_37_00268",
+      "citace": "A tak já dnes přemýšlím, jestli mám hlasovat o tomto zákonu pravou rukou, levou rukou, nebo si obě ruce strčit do kapes, nebo je rovnou poslat do Bruselu, samozřejmě v nějakém genderově vyváženém poměru.",
+      "link_phrase": "strčit obě ruce do kapes"
+    },
+    {
+      "text": "Munzar: kontroverzi potvrdilo ANO i předsedající.",
+      "source": "steno",
+      "steno_id": "2025_37_00266",
+      "citace": "To, že to je kontroverzní, jste potvrdili vy, dnešní vládní koalice, to se týká to zejména hnutí ANO i pana předsedajícího, který tady minule, v minulém období velmi proti tomu vystupoval.",
+      "link_phrase": "proti němu vystupovalo hlavně ANO"
+    },
+    {
+      "text": "Hendrych: hlavní záměr je vyhnout se pokutě.",
+      "source": "steno",
+      "steno_id": "2025_37_00270",
+      "citace": "budu rád stejně jako většina z vás, když tenhleten zákon schválíme, aby nedostala Česká republika pokutu. To si myslím, že je ten hlavní záměr dneska",
+      "link_phrase": "aby Česko nedostalo pokutu"
+    },
+    {
+      "text": "Tejc: opožděný zákon o lobbingu stál 70 mil. penále.",
+      "source": "steno",
+      "steno_id": "2025_37_00264",
+      "citace": "Připomínám, že zákon o lobbingu, který tady byl schvalován v minulém období a který byl schválen opožděně, nás jako daňové poplatníky stál 70 milionů korun na penále",
+      "link_phrase": "sedmdesát milionů na penále"
+    },
+    {
+      "text": "Tejc proti Doležalovým návrhům kvůli směrnici.",
+      "source": "steno",
+      "steno_id": "2025_37_00264",
+      "citace": "nemůžu vyhovět, nemohu je podpořit, protože by se jednalo o porušení směrnice a tím pádem bychom se vystavili sankci.",
+      "link_phrase": "protože by porušily směrnici"
+    },
+    {
+      "text": "Hlasování 129: zákon schválen.",
+      "source": "steno",
+      "steno_id": "2025_37_00283",
+      "citace": "Konstatuji, že v hlasování číslo 129 bylo přihlášeno 131 poslanců, pro bylo 90, proti 13. Návrh zákona byl schválen, vyslovili jsme s ním souhlas.",
+      "link_phrase": "Zákon prošel"
+    },
+    {
+      "text": "Tejc: po roce první schválený zákon.",
+      "source": "steno",
+      "steno_id": "2025_37_00284",
+      "citace": "Zítra to bude přesně rok, co bylo oznámeno, že se stanu ministrem a po tom roce je to první zákon, který z těch mnoha předložených byl schválen.",
+      "link_phrase": "první z jeho mnoha zákonů"
+    },
+    {
+      "text": "Šebelová: prošlo jen díky opozici.",
+      "source": "steno",
+      "steno_id": "2025_37_00286",
+      "citace": "Myslím, že je to taky první zákon, který tady byl ale prohlasován díky hlasu opozice, protože kdybychom pouze počítali hlasy vládní koalice, tak by tento zákon neprošel.",
+      "link_phrase": "jen s hlasy koalice neprošel"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 3,
+  "nadpis": "Ruce do kapes\nnebo do Bruselu",
+  "pocet_hlasovani": 5,
+  "proslo": true,
+  "signaly": {
+    "proti_max": 43,
+    "pritomno_min": 118,
+    "jednomyslne": false,
+    "spor": true,
+    "prazdny_sal": true
+  },
+  "steno_slov": 2665,
+  "lead": "Pár velkých firem, jejichž akcie se obchodují na burze, si bude muset vybrat cíl: aspoň čtyřicet procent méně zastoupeného pohlaví v dozorčí radě, nebo aspoň třiatřicet procent v celém vedení. Když cíl nesplní, musí kandidáty vybírat podle jasných a neutrálních pravidel. Nařizuje to evropská směrnice a lhůta na její převzetí do českého zákona uplynula už v prosinci 2024. Ministr spravedlnosti Jeroným Tejc ji proto předložil v co nejužší podobě a varoval před pokutami.",
+  "pointa": "Proti zákonu vlastní vlády se postavil ministr pro sport Boris Šťastný (Motoristé). Kvalifikace se podle něj posuzuje podle toho, co má člověk v hlavě. Nahlas pak přemýšlel, jestli hlasovat pravou rukou, levou rukou, strčit obě ruce do kapes, nebo je poslat do Bruselu, samozřejmě v genderově vyváženém poměru.\n\nMunzar (ODS) zákon taky nepodpořil a připomněl, že v minulém období proti němu vystupovalo hlavně ANO, včetně Patrika Nachera, který zrovna řídil schůzi. Igor Hendrych (ANO) přiznal, že hlavní záměr dne je, aby Česko nedostalo pokutu. Tejc dodal, že opožděný zákon o lobbingu stál daňové poplatníky sedmdesát milionů na penále. Dva pozměňovací návrhy koaličního Tomáše Doležala (SPD) ministr odmítl, protože by porušily směrnici, a neprošly.\n\nZákon prošel a Tejc poděkoval: zítra bude rok, co se ví, že bude ministrem, a tohle je první z jeho mnoha zákonů, který Sněmovna schválila. Michaela Šebelová (STAN) dodala, že je to taky první zákon, který by jen s hlasy koalice neprošel. Sál zatleskal.\n\nPoslušně podotýkám, že ministr slavil první zákon za rok a jeho kolega z vlády mezitím řešil, do které kapsy strčit ruce.",
+  "mean": "Několik největších firem na české burze musí hlídat zastoupení žen a mužů ve vedení a kandidáty vybírat podle předem daných pravidel. Sněmovna zákon schválila v závěrečném hlasování, oba pozměňovací návrhy neprošly. Zákon míří do Senátu.",
+  "citace_text": "A tak já dnes přemýšlím, jestli mám hlasovat o tomto zákonu pravou rukou, levou rukou, nebo si obě ruce strčit do kapes, nebo je rovnou poslat do Bruselu, samozřejmě v nějakém genderově vyváženém poměru.",
+  "citace_autor": "Boris Šťastný (Motoristé)",
+  "steno_id": "2025_37_00268"
+}

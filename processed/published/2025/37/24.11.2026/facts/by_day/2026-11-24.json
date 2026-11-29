@@ -1,0 +1,40 @@
+{
+  "datum": "24.11.2026",
+  "den": "úterý",
+  "topic_slugs": [
+    "macinka-polsko-24-listopadu",
+    "debata-porad-s37-24-listopadu",
+    "novela-z-energeticky-zakon"
+  ],
+  "stats": {
+    "pocet_hlas": 1,
+    "minuty": 536,
+    "end_cas": "22:58",
+    "proslo": 1,
+    "zamitnuto": 0,
+    "spor_o_porad": true,
+    "dlouha_debata": true
+  },
+  "steno_zdroje": true,
+  "nwl_predmet": "Polsko bez usnesení, energie s koeficientem Karel",
+  "dnesni_ucet": "Ministr zahraničí vyjmenoval ruské útoky v Evropě a usnesení k Polsku nechtěl.\nZákon na drahé energie s koeficientem Karel přežil první kolo, jen ne zkratkou.",
+  "zaver": "že ministr zahraničí poslancům dlouze vyjmenoval ruské útoky po Evropě, usnesení na podporu Polska ale za nezbytné nepovažoval, a zákon, podle kterého má stát v krizi vzít výrobcům elektřiny mimořádné příjmy na levnější účty, přežil první kolo bez jediného hlasu proti, jen ne tou nejrychlejší cestou.",
+  "vysledek": [
+    "* zákon proti drahým energiím (koeficient Karel): přežil první kolo bez hlasu proti, schválení naráz zablokovaly TOP 09 a ODS",
+    "* ruské střely v Polsku: ministr zahraničí podal informaci, Sněmovna žádné usnesení nepřijala"
+  ],
+  "board_left_label": "prošlo",
+  "board_right_label": "padlo",
+  "jazykolam": {
+    "text": "Tak víte, jaký je rozdíl mezi pesimistou a optimistou? Pesimista říká, že už to horší být nemůže a optimista říká, ale může.",
+    "autor": "Ivan Adamec (ODS)",
+    "steno_id": "2025_37_00106"
+  },
+  "slovnicek": [
+    "První čtení",
+    "Zkrácení lhůty",
+    "Usnesení",
+    "Procedurální návrh",
+    "Opozice"
+  ]
+}

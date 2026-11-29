@@ -1,0 +1,58 @@
+{
+  "key": "2025/37/24.11.2026",
+  "obdobi": 2025,
+  "schuze": 37,
+  "datum_unl": "24.11.2026",
+  "iso": "2026-11-24",
+  "state": "approved",
+  "topic_slugs": [
+    "novela-z-energeticky-zakon"
+  ],
+  "recommended_slugs": [
+    "novela-z-energeticky-zakon"
+  ],
+  "rejected_slugs": [],
+  "brief_path": "editions/2026-11-24/brief.md",
+  "feedback": [],
+  "metrics": {
+    "state": "draft",
+    "stale": false,
+    "link_phrase_coverage": {
+      "total": 37,
+      "linked": 37,
+      "percent": 100.0,
+      "missing": []
+    },
+    "citace_in_steno": {
+      "checked": 37,
+      "ok": 37,
+      "percent": 100.0,
+      "bad": []
+    },
+    "party_labels": {
+      "errors": 0,
+      "warns": 0,
+      "by_code": {},
+      "items": []
+    },
+    "generic_topic_count": 0,
+    "steno_passages": 38,
+    "steno_missing_article_phrase": 0,
+    "jazykolam_duplicates": [],
+    "shared_topics": {},
+    "ok": true,
+    "errors": []
+  },
+  "inputs": {
+    "votes_count": 209,
+    "votes_max_cislo": 209,
+    "steno_count": 992,
+    "steno_last_poradi": 992,
+    "topics_built_at": "2026-11-29T07:14:57.565117+00:00",
+    "fingerprint": "557199a22171c0eb"
+  },
+  "published_at": null,
+  "snapshot_dir": null,
+  "supersedes": null,
+  "approved_hash": "41d1ac7cd40e9863"
+}

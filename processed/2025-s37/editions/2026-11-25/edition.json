@@ -1,0 +1,75 @@
+{
+  "key": "2025/37/25.11.2026",
+  "obdobi": 2025,
+  "schuze": 37,
+  "datum_unl": "25.11.2026",
+  "iso": "2026-11-25",
+  "state": "published",
+  "topic_slugs": [
+    "novela-z-o-podnikani-na-kapitalovem-trhu-eu",
+    "novela-z-o-rostlinolekarske-peci-eu",
+    "navrh-statniho-zaverecneho-uctu-ceske-republiky-"
+  ],
+  "recommended_slugs": [
+    "novela-z-o-podnikani-na-kapitalovem-trhu-eu",
+    "novela-z-o-rostlinolekarske-peci-eu",
+    "navrh-statniho-zaverecneho-uctu-ceske-republiky-"
+  ],
+  "rejected_slugs": [],
+  "brief_path": "editions/2026-11-25/brief.md",
+  "feedback": [],
+  "metrics": {
+    "state": "draft",
+    "stale": false,
+    "link_phrase_coverage": {
+      "total": 50,
+      "linked": 50,
+      "percent": 100.0,
+      "missing": []
+    },
+    "citace_in_steno": {
+      "checked": 50,
+      "ok": 50,
+      "percent": 100.0,
+      "bad": []
+    },
+    "party_labels": {
+      "errors": 0,
+      "warns": 0,
+      "by_code": {},
+      "items": []
+    },
+    "generic_topic_count": 0,
+    "steno_passages": 51,
+    "steno_missing_article_phrase": 0,
+    "jazykolam_duplicates": [],
+    "shared_topics": {},
+    "ok": true,
+    "errors": []
+  },
+  "inputs": {
+    "votes_count": 209,
+    "votes_max_cislo": 209,
+    "steno_count": 992,
+    "steno_last_poradi": 992,
+    "topics_built_at": "2026-11-29T07:14:57.565117+00:00",
+    "fingerprint": "557199a22171c0eb"
+  },
+  "published_at": "2026-11-29T12:47:07.347730+00:00",
+  "snapshot_dir": "published/2025/37/25.11.2026",
+  "supersedes": null,
+  "approved_hash": "92940638176c4455",
+  "published_hash": "92940638176c4455",
+  "assets": {
+    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-25/assets/2026-11-25.png",
+    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-25/assets/2026-11-25.png",
+    "carousel": [
+      "01-ucet.png",
+      "carousel/02-citace.png",
+      "carousel/03-citace.png",
+      "carousel/04-citace.png",
+      "carousel/05-skore.png"
+    ],
+    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-25/assets/caption.txt"
+  }
+}

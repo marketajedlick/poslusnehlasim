@@ -1,0 +1,48 @@
+{
+  "slug": "navrh-statniho-zaverecneho-uctu-ceske-republiky-",
+  "nazev": "Návrh státního závěrečného účtu České republiky za rok 2025",
+  "datum": "25.11.2026",
+  "verdikt": "schvaleno",
+  "predmet_lidsky": "zpětnému přehledu, jak stát hospodařil v roce 2025",
+  "koho": [],
+  "fakty": [
+    {
+      "text": "Ministryně přichází.",
+      "source": "steno",
+      "kind": "scene",
+      "steno_id": "2025_37_00288",
+      "citace": "(Ministryně přichází.)"
+    },
+    {
+      "text": "181.Návrh státního závěrečného účtu České republiky za rok 2025/sněmovní tisk 179/ Stanovisko Nejvyššího kontrolního úřadu bylo doručeno jako sněmovní tisk 179/2.",
+      "source": "steno",
+      "steno_id": "2025_37_00288",
+      "citace": "181.Návrh státního závěrečného účtu České republiky za rok 2025/sněmovní tisk 179/ Stanovisko Nejvyššího kontrolního úřadu bylo doručeno jako sněmovní tisk 179/2."
+    },
+    {
+      "text": "Stanovisko Nejvyššího kontrolního úřadu projednal kontrolní výbor a přijal usnesení, které vám bylo rozdáno jako sněmovní tisk 179/3.",
+      "source": "steno",
+      "steno_id": "2025_37_00288",
+      "citace": "Stanovisko Nejvyššího kontrolního úřadu projednal kontrolní výbor a přijal usnesení, které vám bylo rozdáno jako sněmovní tisk 179/3."
+    },
+    {
+      "text": "Současně ale musíme říct, že stát hospodařil se schodkem téměř 291 miliard korun, což bylo o bezmála 50 miliard korun vyšší, než původně schválila Poslanecká sněmovna.",
+      "source": "steno",
+      "steno_id": "2025_37_00299",
+      "citace": "Současně ale musíme říct, že stát hospodařil se schodkem téměř 291 miliard korun, což bylo o bezmála 50 miliard korun vyšší, než původně schválila Poslanecká sněmovna."
+    }
+  ],
+  "publikovat": false,
+  "priorita": 3,
+  "nadpis": "Prošlo to",
+  "pocet_hlasovani": 1,
+  "proslo": true,
+  "signaly": {
+    "proti_max": 0,
+    "pritomno_min": 131,
+    "jednomyslne": true,
+    "spor": false,
+    "prazdny_sal": true
+  },
+  "steno_slov": 5155
+}
