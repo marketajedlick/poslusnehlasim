@@ -4,7 +4,7 @@
   "schuze": 37,
   "datum_unl": "27.11.2026",
   "iso": "2026-11-27",
-  "state": "draft",
+  "state": "published",
   "topic_slugs": [
     "novela-z-o-danich-z-prijmu",
     "debata-porad-s37-27-listopadu"
@@ -16,17 +16,17 @@
   "brief_path": "editions/2026-11-27/brief.md",
   "feedback": [],
   "metrics": {
-    "state": "draft",
-    "stale": false,
+    "state": "stale",
+    "stale": true,
     "link_phrase_coverage": {
-      "total": 41,
-      "linked": 41,
+      "total": 20,
+      "linked": 20,
       "percent": 100.0,
       "missing": []
     },
     "citace_in_steno": {
-      "checked": 41,
-      "ok": 41,
+      "checked": 20,
+      "ok": 20,
       "percent": 100.0,
       "bad": []
     },
@@ -37,8 +37,8 @@
       "items": []
     },
     "generic_topic_count": 0,
-    "steno_passages": 42,
-    "steno_missing_article_phrase": 0,
+    "steno_passages": 22,
+    "steno_missing_article_phrase": 1,
     "jazykolam_duplicates": [],
     "shared_topics": {},
     "ok": true,
@@ -53,14 +53,18 @@
     "fingerprint": "557199a22171c0eb"
   },
   "assets": {
-    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-27/assets/2026-11-27.png",
-    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-27/assets/2026-11-27.png",
+    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/porto/processed/2025-s37/editions/2026-11-27/assets/2026-11-27.png",
+    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/porto/processed/2025-s37/editions/2026-11-27/assets/2026-11-27.png",
     "carousel": [
       "01-ucet.png",
       "carousel/02-citace.png",
       "carousel/03-citace.png",
       "carousel/05-skore.png"
     ],
-    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-27/assets/caption.txt"
-  }
+    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/porto/processed/2025-s37/editions/2026-11-27/assets/caption.txt"
+  },
+  "approved_hash": "41e5f58c00032262",
+  "published_at": "2026-11-29T21:05:42.844937+00:00",
+  "published_hash": "41e5f58c00032262",
+  "snapshot_dir": "published/2025/37/27.11.2026"
 }
