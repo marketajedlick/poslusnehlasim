@@ -1,0 +1,71 @@
+{
+  "key": "2025/37/25.11.2026",
+  "obdobi": 2025,
+  "schuze": 37,
+  "datum_unl": "25.11.2026",
+  "iso": "2026-11-25",
+  "state": "approved",
+  "topic_slugs": [
+    "novela-z-o-rostlinolekarske-peci-eu",
+    "rozpocet-2027-druhe-kolo-25-listopadu",
+    "novela-z-o-podnikani-na-kapitalovem-trhu-eu"
+  ],
+  "recommended_slugs": [
+    "novela-z-o-podnikani-na-kapitalovem-trhu-eu",
+    "novela-z-o-rostlinolekarske-peci-eu",
+    "navrh-statniho-zaverecneho-uctu-ceske-republiky-"
+  ],
+  "rejected_slugs": [],
+  "brief_path": "editions/2026-11-25/brief.md",
+  "feedback": [],
+  "metrics": {
+    "state": "stale",
+    "stale": true,
+    "link_phrase_coverage": {
+      "total": 27,
+      "linked": 27,
+      "percent": 100.0,
+      "missing": []
+    },
+    "citace_in_steno": {
+      "checked": 27,
+      "ok": 27,
+      "percent": 100.0,
+      "bad": []
+    },
+    "party_labels": {
+      "errors": 0,
+      "warns": 0,
+      "by_code": {},
+      "items": []
+    },
+    "generic_topic_count": 0,
+    "steno_passages": 30,
+    "steno_missing_article_phrase": 2,
+    "jazykolam_duplicates": [],
+    "shared_topics": {},
+    "ok": true,
+    "errors": []
+  },
+  "inputs": {
+    "votes_count": 209,
+    "votes_max_cislo": 209,
+    "steno_count": 992,
+    "steno_last_poradi": 992,
+    "topics_built_at": "2026-11-29T07:14:57.565117+00:00",
+    "fingerprint": "557199a22171c0eb"
+  },
+  "assets": {
+    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-25/assets/2026-11-25.png",
+    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-25/assets/2026-11-25.png",
+    "carousel": [
+      "01-ucet.png",
+      "carousel/02-citace.png",
+      "carousel/03-citace.png",
+      "carousel/04-citace.png",
+      "carousel/05-skore.png"
+    ],
+    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-25/assets/caption.txt"
+  },
+  "approved_hash": "2db40d1eae8f4d5f"
+}

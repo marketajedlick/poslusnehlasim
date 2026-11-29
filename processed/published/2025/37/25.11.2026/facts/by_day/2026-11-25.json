@@ -1,0 +1,41 @@
+{
+  "datum": "25.11.2026",
+  "den": "středa",
+  "topic_slugs": [
+    "novela-z-o-rostlinolekarske-peci-eu",
+    "rozpocet-2027-druhe-kolo-25-listopadu",
+    "novela-z-o-podnikani-na-kapitalovem-trhu-eu"
+  ],
+  "stats": {
+    "pocet_hlas": 2,
+    "minuty": 215,
+    "end_cas": "12:41",
+    "proslo": 2,
+    "zamitnuto": 0,
+    "spor_o_porad": true,
+    "dlouha_debata": true
+  },
+  "steno_zdroje": true,
+  "nwl_predmet": "K postřikům dražší voda. Rozpočet do půlnoci",
+  "dnesni_ucet": "Zákon o postřicích k sobě přibalil dražší podzemní vodu a firmy na burze dostaly kvóty do vedení.\nRozpočet s dírou tři sta osmdesát šest miliard se do půlnoci plnil návrhy, komu přidat a komu ubrat.",
+  "zaver": "že k postřikům poslanci přibalili dražší vodu, firmám na burze schválili kvóty do vedení a u rozpočtu zatím jen navrhovali, komu přidat a komu ubrat.",
+  "vysledek": [
+    "* zákon o rostlinolékařské péči: schváleno i se zvýšením poplatku za podzemní vodu ze dvou na sedm korun za kubík, míří do Senátu",
+    "* kvóty pro vedení firem na burze: schváleno, pozměňovací návrhy neprošly, míří do Senátu",
+    "* rozpočet na rok 2027: druhé kolo skončilo po půlnoci, o pozměňovacích návrzích se hlasuje ve třetím kole"
+  ],
+  "board_left_label": "prošlo",
+  "board_right_label": "padlo",
+  "jazykolam": {
+    "text": "Drahá, nejdražší a nejvíce zadlužující paní ministryně České republiky",
+    "autor": "Marian Jurečka (KDU-ČSL)",
+    "steno_id": "2025_37_00364"
+  },
+  "slovnicek": [
+    "Schodek",
+    "Druhé čtení",
+    "Třetí čtení",
+    "Pozměňovací návrh",
+    "Harmonizace s EU"
+  ]
+}
