@@ -1,0 +1,683 @@
+{
+  "slug": "dan-z-rafinerske-marze",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 311,
+  "eyebrow": "Sněmovní tisk 311 · vládní návrh",
+  "nazev": "Mimořádná daň z nárůstu rafinérské marže",
+  "nazev_kratky": "Daň z rafinérské marže",
+  "perex": "Vláda chce, aby rafinérie odvedly státu polovinu toho, o co jim letos a příští rok narostla marže proti roku 2025. Daň dopadne prakticky na jedinou firmu, ORLEN Unipetrol, a to i zpětně za celý rok 2026. Sněmovna ji schválila 27. listopadu, teď míří do Senátu.",
+  "meta": "Mimořádná daň z rafinérské marže (tisk 311): sazba 50 %, zpětně za rok 2026, hlasování ze všech čtení a citace vlády i opozice ze stenozáznamů.",
+  "seo_title": "Daň z rafinérské marže (lex ORLEN): cesta zákona a hlasování",
+  "nazev_oficialni": "Vládní návrh zákona, kterým se mění zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů",
+  "typ_predpisu": "vládní návrh zákona",
+  "meni_predpisy": [
+    "Zákon č. 586/1992 Sb., o daních z příjmů"
+  ],
+  "klicova_slova": [
+    "rafinérská daň",
+    "mimořádná sektorová daň",
+    "rafinérská marže",
+    "windfall tax",
+    "ORLEN Unipetrol",
+    "lex ORLEN",
+    "retroaktivita",
+    "ceny pohonných hmot",
+    "sněmovní tisk 311",
+    "Alena Schillerová"
+  ],
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "novela-z-o-danich-z-prijmu",
+    "rafinerska-dan-druhe-kolo-13-listopadu"
+  ],
+  "stav": "Sněmovna zákon schválila ve třetím čtení 27. 11. 2026 (89 pro, 41 proti). Žádný pozměňovací návrh neprošel. Další na řadě je Senát.",
+  "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
+  "zpravodaj": "Patrik Pařil (ANO)",
+  "garancni_vybor": "rozpočtový výbor",
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Vládní návrh, změnila se jen formulace",
+    "text": "Vláda se inspirovala Polskem, které zavedlo šedesátiprocentní daň z mimořádné rafinérské marže. Výnos má státu částečně vrátit peníze za levnější naftu a strop na ceny pohonných hmot.",
+    "body": [
+      "Daň platí firma ze skupiny s obratem nad 2 miliardy korun ročně, která má z rafinérské činnosti aspoň 50 milionů ročně. V Česku to je prakticky jen ORLEN Unipetrol, který provozuje rafinérie v Litvínově a Kralupech nad Vltavou.",
+      "Základem je nárůst hrubé marže proti roku 2025. Hrubá marže je rozdíl mezi tím, za kolik firma prodá výrobky z ropy, a tím, kolik ji stála ropa.",
+      "Sazba je 50 procent z nárůstu. Druhá polovina nárůstu firmě zůstává.",
+      "Daň je dočasná, za zdaňovací období započatá v letech 2026 a 2027. Za rok 2026 se platí i zpětně, i když zákon přijde až na jeho konci.",
+      "Ministerstvo počítá s výnosem zhruba 5,5 miliardy korun za rok 2026, samo ho označuje za odhad.",
+      "Výnos jde celý státu, obce a kraje se o něj nedělí. Firma si daň může odečíst jako náklad u běžné daně z příjmů."
+    ],
+    "zmeny": "Prošla jen legislativně technická úprava přechodného ustanovení: místo „použije již za zdaňovací období započaté“ stojí „použijí od zdaňovacího období započatého“. Všech 29 pozměňovacích návrhů z druhého čtení Sněmovna odmítla, včetně nižší sazby, rozšíření na uhelné elektrárny a trvalé daně z nadměrných zisků. Den účinnosti ve Sněmovně konkrétně nezazněl, ministryně chtěla, aby zákon platil ještě před koncem roku 2026."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Vláda poslala návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "22. 9. 2026",
+      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně novelu zákona o daních z příjmů 22. září 2026. Předkládá ministryně financí Alena Schillerová (ANO). Zdůvodnila ji tím, že po konfliktu na Blízkém východě ceny ropy klesaly rychleji než ceny paliv a rafinériím rekordně narostly marže. Organizační výbor návrh 1. října doporučil k prvnímu čtení.",
+      "slovnicek": "rafinerska-marze",
+      "slovnicek_label": "Co je rafinérská marže? →"
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "13. 10. 2026",
+      "schuze": 34,
+      "text": "Debata trvala jeden večer. ODS a TOP 09 daň odmítly v principu jako lex ORLEN a zpětné zdanění. STAN princip podpořil a chtěl ladit detaily. Piráti chtěli nižší sazbu a víc poplatníků.",
+      "vysledek": "Prošlo. Vrácení i zamítnutí padlo, zákon jde do rozpočtového výboru se zkrácenou lhůtou 30 dní.",
+      "kroky": [
+        {
+          "text": "Schillerová návrh uvedla. Jen snížení daně na naftu podle ní stálo rozpočet kolem čtyř miliard. Požádala o zkrácení lhůty, protože daň se má týkat už roku 2026.",
+          "steno_id": "2025_34_00081"
+        },
+        {
+          "text": "Jan Jakob (TOP 09) navrhl vrátit zákon k dopracování. Spočítal, že kvůli odpočtu daně jako nákladu můžou obce a kraje přijít zhruba o 418 milionů korun.",
+          "steno_id": "2025_34_00089"
+        },
+        {
+          "text": "Vojtěch Munzar (ODS) zákon nazval lex ORLEN a zpětné zdanění označil za nepřípustnou retroaktivitu. Jan Papajanovský (STAN) naopak řekl, že mimořádný zisk nemá zůstat jen tomu, kdo měl štěstí.",
+          "steno_id": "2025_34_00095"
+        },
+        {
+          "text": "Vendula Svobodová (Piráti) se ptala, proč daň míří jen na jednu firmu, když z krize vydělaly i jiné, a jestli nehraje roli spor Agrofertu s ORLENem. Schillerová to označila za hloupé poznámky.",
+          "steno_id": "2025_34_00115"
+        },
+        {
+          "cas": "19:55",
+          "text": "Návrh vrátit zákon vládě k dopracování neprošel.",
+          "steno_id": "2025_34_00122",
+          "hlasovani": {
+            "cislo": 71,
+            "co": "Vrátit návrh k dopracování.",
+            "kdo_navrhl": "Jan Jakob (TOP 09), Jan Skopeček (ODS)"
+          },
+          "dulezite": true
+        },
+        {
+          "cas": "19:56",
+          "text": "Zamítnutí podpořilo jen 26 poslanců. První pokus byl zmatečný, ministrovi zdravotnictví se rozbilo hlasovací zařízení.",
+          "steno_id": "2025_34_00122",
+          "hlasovani": {
+            "cislo": 73,
+            "co": "Zamítnout návrh v prvním čtení.",
+            "kdo_navrhl": "Vojtěch Munzar (ODS), Jan Skopeček (ODS)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 72,
+              "co": "Zamítnutí, zmatečné hlasování."
+            }
+          ],
+          "skupina_label": "První pokus"
+        },
+        {
+          "cas": "19:57",
+          "text": "Zákon dostal rozpočtový výbor. Další výbory opozice nedostala: hospodářský navrhl Lukáš Vlček (STAN), zahraniční Marek Benda (ODS), protože daň míří na firmu ve vlastnictví cizího státu.",
+          "steno_id": "2025_34_00126",
+          "hlasovani": {
+            "cislo": 74,
+            "co": "Přikázat návrh rozpočtovému výboru."
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 75,
+              "co": "Přikázat i hospodářskému výboru.",
+              "kdo_navrhl": "Lukáš Vlček (STAN)"
+            },
+            {
+              "cislo": 76,
+              "co": "Přikázat i zahraničnímu výboru.",
+              "kdo_navrhl": "Marek Benda (ODS)"
+            }
+          ],
+          "skupina_label": "Další výbory"
+        },
+        {
+          "cas": "20:00",
+          "text": "Lhůta pro výbor se zkrátila o 30 dní na 30 dní.",
+          "steno_id": "2025_34_00126",
+          "hlasovani": {
+            "cislo": 77,
+            "co": "Zkrátit lhůtu pro výbor o 30 dní.",
+            "kdo_navrhl": "Alena Schillerová (ANO)"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 34,
+          "datum_unl": "13.10.2026",
+          "slug": "novela-z-o-danich-z-prijmu",
+          "label": "Daň na jednu firmu (13. 10.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Rozpočtový výbor",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "říjen a 11. 11. 2026",
+      "text": "Rozpočtový výbor zákon koncem října projednal a přerušil, dokončil ho 11. listopadu. Vystoupil i zástupce Svazu průmyslu a dopravy. Dva pozměňovací návrhy ve výboru neprošly a výbor doporučil zákon schválit beze změn.",
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "13. 11. 2026",
+      "schuze": 36,
+      "text": "Druhé čtení proběhlo v pátek na mimořádné schůzi. Padlo 29 pozměňovacích návrhů. Část se týkala rafinérské daně, část opozice využila na vlastní daňové nápady, třeba „chytrou reformu“ STAN nebo zemědělské úlevy KDU-ČSL.",
+      "vysledek": "Hotovo. Lhůta pro třetí čtení se zkrátila na sedm dní.",
+      "kroky": [
+        {
+          "text": "Martin Kupka (ODS) na začátku schůze řekl, že nejde o obecný zákon, ale o vymáhací dopis s jedním adresátem.",
+          "steno_id": "2025_36_00018"
+        },
+        {
+          "text": "Schillerová zopakovala sazbu 50 procent a výnos 5,5 miliardy. Podle ní se ceny nafty díky vládním opatřením drží mezi nejnižšími v EU.",
+          "steno_id": "2025_36_00029"
+        },
+        {
+          "text": "Svobodová (Piráti) navrhla sazbu 25 procent a rozšířit daň i na uhelné elektrárny. Gabriela Svárovská (Zelení) navrhla od roku 2028 trvalou daň z nadměrných zisků velkých skupin.",
+          "steno_id": "2025_36_00035"
+        },
+        {
+          "text": "Schillerová v rozpravě řekla, že zákon je napsán obecně a že na něj teď připadá jeden subjekt kvůli uspořádání trhu.",
+          "steno_id": "2025_36_00050"
+        },
+        {
+          "cas": "13:17",
+          "text": "Lhůta pro třetí čtení se zkrátila na sedm dní.",
+          "steno_id": "2025_36_00069",
+          "hlasovani": {
+            "cislo": 3,
+            "co": "Zkrátit lhůtu pro třetí čtení na sedm dní.",
+            "kdo_navrhl": "Alena Schillerová (ANO)"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 36,
+          "datum_unl": "13.11.2026",
+          "slug": "rafinerska-dan-druhe-kolo-13-listopadu",
+          "label": "Dopis s jedním adresátem (13. 11.)"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "27. 11. 2026",
+      "schuze": 37,
+      "text": "Opozice zopakovala výhrady: daň na jednu firmu, zpětné zdanění a výpadek pro obce a kraje. Hlasovalo se 35krát za necelou půlhodinu. Aby se stihlo dohlasovat, koalice prosadila jednání i po 14. hodině.",
+      "vysledek": "Schváleno 89 hlasy proti 41. Neprošel žádný pozměňovací návrh.",
+      "kroky": [
+        {
+          "text": "Schillerová řekla, že opatření proti drahým palivům stojí stát zhruba 1,1 miliardy měsíčně a do konce roku necelých 7 miliard. Daň je má částečně pokrýt.",
+          "steno_id": "2025_37_00882"
+        },
+        {
+          "text": "Jakob (TOP 09) navrhl zrušit odpočet daně jako nákladu a snížit sazbu na 39,5 procenta, aby obce a kraje nepřišly o peníze.",
+          "steno_id": "2025_37_00884"
+        },
+        {
+          "text": "Michal Kučera (TOP 09) připomněl, že skupina za roky 2024 a 2025 vykázala ztrátu téměř 15 miliard korun a že vyšší hrubá marže neznamená stejně vyšší zisk.",
+          "steno_id": "2025_37_00896"
+        },
+        {
+          "text": "Zpravodaj Patrik Pařil (ANO) načetl legislativně technickou úpravu přechodného ustanovení. Byla to jediná změna, která prošla.",
+          "steno_id": "2025_37_00908"
+        },
+        {
+          "cas": "13:42",
+          "text": "Prošla legislativně technická úprava.",
+          "steno_id": "2025_37_00915",
+          "hlasovani": {
+            "cislo": 176,
+            "co": "Legislativně technická úprava přechodného ustanovení.",
+            "kdo_navrhl": "Patrik Pařil (ANO)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 175,
+              "co": "Procedura hlasování."
+            }
+          ],
+          "skupina_label": "Předtím"
+        },
+        {
+          "cas": "13:44",
+          "text": "Padly návrhy, které měnily samotnou rafinérskou daň: nižší sazba, širší okruh poplatníků, delší srovnávací období, započtení nákladů a investic.",
+          "steno_id": "2025_37_00919",
+          "hlasovani": {
+            "cislo": 178,
+            "co": "F1: sazba 39,5 procenta a daň nepůjde odečíst jako náklad.",
+            "kdo_navrhl": "Jan Jakob (TOP 09)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 177,
+              "co": "B1: sazba 25 procent a daň i pro uhelné elektrárny.",
+              "kdo_navrhl": "Vendula Svobodová (Piráti)"
+            },
+            {
+              "cislo": 179,
+              "co": "A1: daň i na dovoz minerálních paliv.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 180,
+              "co": "G4: nezdanitelné pásmo 20 procent srovnávacího základu.",
+              "kdo_navrhl": "Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 181,
+              "co": "F2 a G2: srovnávací období 2021 až 2025.",
+              "kdo_navrhl": "Jan Jakob (TOP 09), Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 182,
+              "co": "A8: srovnávací období 2023 až 2025.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 183,
+              "co": "F3: kód NACE ve vymezení hrubé marže.",
+              "kdo_navrhl": "Jan Jakob (TOP 09)"
+            },
+            {
+              "cislo": 184,
+              "co": "G3: skutečné náklady ve výpočtu hrubé marže.",
+              "kdo_navrhl": "Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 185,
+              "co": "G1: derivátové operace ve výpočtu hrubé marže.",
+              "kdo_navrhl": "Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 186,
+              "co": "A10: odečet investic od základu daně.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 187,
+              "co": "C: odečet investic od základu daně.",
+              "kdo_navrhl": "Jiří Vojáček (KDU-ČSL)"
+            }
+          ],
+          "skupina_label": "Všechna hlasování k rafinérské dani"
+        },
+        {
+          "cas": "13:51",
+          "text": "Trvalou daň z nadměrných zisků podpořili napoprvé tři poslanci. Jan Bartošek (KDU-ČSL) hlasování zpochybnil, že měl na sjetině pro. Napodruhé byli pro dva.",
+          "steno_id": "2025_37_00946",
+          "hlasovani": {
+            "cislo": 190,
+            "co": "D: trvalá daň z nadměrných zisků (opakované hlasování).",
+            "kdo_navrhl": "Gabriela Svárovská (Zelení)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 188,
+              "co": "D: trvalá daň z nadměrných zisků (první pokus)."
+            },
+            {
+              "cislo": 189,
+              "co": "Námitka proti hlasování 188. Prošla.",
+              "kdo_navrhl": "Jan Bartošek (KDU-ČSL)"
+            }
+          ],
+          "skupina_label": "Jak to šlo"
+        },
+        {
+          "cas": "14:04",
+          "text": "Padly i návrhy, které s rafinériemi nesouvisely: valorizace slevy na poplatníka, „chytrá reforma“ STAN a zemědělské odpisy a odpočty KDU-ČSL. Mezitím Taťána Malá (ANO) prosadila jednání i po 14. hodině.",
+          "steno_id": "2025_37_00966",
+          "hlasovani_skupina": [
+            {
+              "cislo": 191,
+              "co": "B2: automatická valorizace slevy na poplatníka.",
+              "kdo_navrhl": "Vendula Svobodová (Piráti)"
+            },
+            {
+              "cislo": 192,
+              "co": "A4: daňový bonus u slevy na poplatníka.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 193,
+              "co": "E9: daňový bonus u slevy za umístění dítěte, limit trojnásobku minimální mzdy.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 194,
+              "co": "E8: daňový bonus u slevy za umístění dítěte, limit šestinásobku minimální mzdy.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 195,
+              "co": "A2: daňová podpora rodin s dětmi.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 196,
+              "co": "A3: okamžitý odpis majetku a sazba daně firem 22,5 procenta.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 197,
+              "co": "A5: limit 40 milionů pro osvobození prodeje cenných papírů a kryptoaktiv.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 198,
+              "co": "Jednat i po 14. hodině do odhlasování tisku 311. Prošlo.",
+              "kdo_navrhl": "Taťána Malá (ANO)"
+            },
+            {
+              "cislo": 199,
+              "co": "A6: benefit v podobě jízdného ve veřejné dopravě.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 200,
+              "co": "A7: osvobození služebního bytu.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 201,
+              "co": "A9: omezení osvobození prodeje investičních nemovitostí.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            },
+            {
+              "cislo": 202,
+              "co": "E1: zvláštní odpisování zemědělského majetku.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 203,
+              "co": "E2: modernizační odpisování zemědělských investic.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 204,
+              "co": "E3: zemědělský stabilizační odpočet.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 205,
+              "co": "E4: nižší zálohy podle aktuálního zemědělského hospodaření.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 206,
+              "co": "E5: předběžný zemědělský investiční odpočet.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 207,
+              "co": "E6: zemědělský modernizační a ekologický odpočet.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 208,
+              "co": "E7: daňové vyrovnání u zemědělců.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            }
+          ],
+          "skupina_label": "Všechna hlasování"
+        },
+        {
+          "cas": "14:05",
+          "text": "Sněmovna zákon schválila.",
+          "steno_id": "2025_37_00992",
+          "hlasovani": {
+            "cislo": 209,
+            "co": "Zákon jako celek."
+          },
+          "dulezite": true
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "probiha",
+      "text": "Senát má 30 dní. Může zákon schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "ceka",
+      "text": "Prezident má 15 dní. Zákon podepíše, nebo ho vrátí. Veto může Sněmovna přehlasovat 101 hlasy.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "ceka",
+      "text": "Zákon nabude platnosti vyhlášením ve Sbírce zákonů a účinnosti dnem, který v něm stojí. Daň se má platit už za rok 2026, proto ministryně chtěla, aby zákon začal platit ještě před koncem roku. Podle opozice ORLEN avizoval, že se obrátí na Ústavní soud."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti",
+      "Zelení"
+    ],
+    "shrnuti": "Opozice nebyla jednotná. ODS a TOP 09 daň odmítly v principu: je ušitá na jednu firmu, mění pravidla zpětně za rok, který už skoro skončil, a podle nich poškodí důvěru investorů. STAN princip mimořádného zdanění podpořil, mimořádný zisk podle něj nemá zůstat jen firmě, a chtěl opravit detaily. Piráti chtěli nižší sazbu a víc poplatníků, třeba uhelné elektrárny, Zelení trvalou daň z nadměrných zisků. Zamítnutí v prvním čtení podpořilo jen 26 poslanců.",
+    "argumenty": [
+      {
+        "titulek": "Lex ORLEN",
+        "text": "Obě české rafinérie provozuje ORLEN Unipetrol, takže obecně napsaný zákon míří na jedinou firmu. Martin Kupka (ODS) mluvil o vymáhacím dopisu s jedním adresátem."
+      },
+      {
+        "titulek": "Zpětné zdanění",
+        "text": "Daň se má platit i za rok 2026, o kterém se rozhoduje až na jeho konci. ODS to označila za nepřípustnou retroaktivitu. Připomínala, že kvůli podobným pochybnostem minulá vláda u windfall tax zpětně nezdaňovala."
+      },
+      {
+        "titulek": "Marže není zisk",
+        "text": "V hrubé marži jsou i mzdy, provoz a odpisy. Firma podle Munzara investovala přes 13 miliard v roce 2024 a přes 10 miliard v roce 2025 a podle Kučery měla za ty roky ztrátu téměř 15 miliard."
+      },
+      {
+        "titulek": "Zaplatí i obce a kraje",
+        "text": "Výnos jde jen státu, ale firma si daň odečte jako náklad u běžné daně z příjmů, o kterou se dělí se samosprávami. Jakob spočítal výpadek až 418 milionů korun."
+      },
+      {
+        "titulek": "Proč jen rafinérie",
+        "text": "Piráti upozorňovali, že na krizi vydělaly i uhelné elektrárny. Ptali se i, jestli v pozadí není dlouholetý spor Agrofertu s ORLENem, což ministryně odmítla."
+      },
+      {
+        "titulek": "Kdo bude příště",
+        "text": "Podle ODS a TOP 09 je zvláštní daň pro vybrané odvětví signál pro všechny investory, že stát může kdykoli sáhnout na kohokoli, koho označí za viníka drahoty."
+      }
+    ],
+    "navrhy": [
+      "vrátit zákon k dopracování (Jan Jakob, Jan Skopeček) a zamítnout ho (Vojtěch Munzar, Jan Skopeček); neprošlo",
+      "snížit sazbu na 39,5 procenta a zakázat odpočet daně jako nákladu (Jan Jakob); neprošlo",
+      "sazba 25 procent a daň i pro uhelné elektrárny (Vendula Svobodová); neprošlo",
+      "daň i na dovoz paliv, delší srovnávací období, odečet investic (Lucie Sedmihradská, Jiří Vojáček); neprošlo",
+      "započítat do marže skutečné náklady a deriváty, nezdanitelné pásmo 20 procent (Benjamin Činčila); neprošlo",
+      "trvalá daň z nadměrných zisků velkých skupin od roku 2028 (Gabriela Svárovská); neprošlo, pro byli dva poslanci",
+      "projednat zákon i v hospodářském (Lukáš Vlček) a zahraničním výboru (Marek Benda); neprošlo"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_36_00018",
+        "jmeno": "Martin Kupka",
+        "strana": "ODS",
+        "citace": "Takže tu máme reálně zákon, který vzniká ne jako obecný zákon, ale máme tu vlastně takový vymáhací dopis s jedním adresátem.",
+        "kontext": "Na mimořádné schůzi před druhým čtením."
+      },
+      {
+        "steno_id": "2025_34_00095",
+        "jmeno": "Vojtěch Munzar",
+        "strana": "ODS",
+        "citace": "je to daň, která se týká jedné firmy, takže se dá nazvat tento zákon Lex Orlen.",
+        "kontext": "Stanovisko klubu ODS v prvním čtení."
+      },
+      {
+        "steno_id": "2025_34_00093",
+        "jmeno": "Vojtěch Munzar",
+        "strana": "ODS",
+        "citace": "Nejhorší ekonomická opatření v ekonomice vznikají tehdy, když politici a vláda přestanou myslet ekonomicky a začnou se hledat viníci a ukazovat prstem.",
+        "kontext": "O tom, proč ODS odmítá daň v principu."
+      },
+      {
+        "steno_id": "2025_34_00110",
+        "jmeno": "Jan Skopeček",
+        "strana": "ODS",
+        "citace": "Čili abych to shrnul, sektorové daně jsou špatně, vždycky je nepřijatelné, aby jakákoliv daň byla uvalována s retroaktivitou.",
+        "kontext": "V prvním čtení, po kterém navrhl zákon zamítnout."
+      },
+      {
+        "steno_id": "2025_34_00085",
+        "jmeno": "Jan Jakob",
+        "strana": "TOP 09",
+        "citace": "Zato v něm najdeme mimořádné zdanění, které má fakticky zaplatit jediná společnost, změnu pravidel pro již probíhající rok a možnost, že část nákladů tohoto opatření ponesou také obce a kraje.",
+        "kontext": "Odůvodnění návrhu vrátit zákon k dopracování."
+      },
+      {
+        "steno_id": "2025_37_00896",
+        "jmeno": "Michal Kučera",
+        "strana": "TOP 09",
+        "citace": "A za roky 2024 a 2025 vykázali souhrnnou čistou ztrátu téměř 15 miliard korun.",
+        "kontext": "O skupině ORLEN Unipetrol ve třetím čtení."
+      },
+      {
+        "steno_id": "2025_34_00091",
+        "jmeno": "Jan Papajanovský",
+        "strana": "STAN",
+        "citace": "No a není přece možné, aby ty mimořádné náklady na sebe vzal stát, jaksi celá společnost třeba v podobě právě těch spotřebitelů, a ten mimořádný zisk zůstal jenom těm, kdo zrovna mají to štěstí, že se ocitli ve správný čas na správném místě.",
+        "kontext": "STAN princip daně podpořil, výhrady měl k detailům."
+      },
+      {
+        "steno_id": "2025_34_00097",
+        "jmeno": "Vendula Svobodová",
+        "strana": "Piráti",
+        "citace": "Proč se tady tedy soustředíme na jednu firmu, když zde prokazatelně existují i další společnosti, které z té krize vydělaly?",
+        "kontext": "Piráti chtěli daň rozšířit i na uhelné elektrárny."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) říkala, že rafinériím zisky po ropné krizi spadly do klína a nejsou výsledkem inovací ani lepší práce. Stát mezitím platí miliardy za levnější naftu a strop na ceny paliv, tak ať se na to aspoň zčásti složí ten, kdo na krizi vydělal. Inspirací bylo Polsko a podobné řešení podle ní chystají i další země EU. Zákon je podle ministryně napsaný obecně pro rafinérie a to, že na něj teď připadá jedna firma, je dané trhem. Výtky, že jde o pomstu premiéra, odmítla jako hloupé.",
+    "argumenty": [
+      {
+        "titulek": "Zisk bez zásluhy",
+        "text": "Ropa po krizi zlevňovala rychleji než hotová paliva a marže rafinérií vystoupaly na rekord. Podle vlády to není výsledek efektivity, ale okolností, se kterými firma nemohla počítat."
+      },
+      {
+        "titulek": "Stát platí účet za drahá paliva",
+        "text": "Snížení daně u nafty a strop na ceny stojí podle Schillerové zhruba 1,1 miliardy měsíčně, do konce roku necelých 7 miliard. Daň má vynést asi 5,5 miliardy."
+      },
+      {
+        "titulek": "Firmě zůstane polovina",
+        "text": "Zdaňuje se jen nárůst marže proti roku 2025 a jen polovinou. Daň je dočasná na dva roky a firma si ji odečte u běžné daně."
+      },
+      {
+        "titulek": "Nejsme ostrov",
+        "text": "Polsko zavedlo šedesátiprocentní daň, Německo, Itálie, Španělsko a další žádaly řešení v EU. Ministerstvo podle zpravodaje tvrdí, že nejde o nepřípustnou pravou retroaktivitu, protože povinnost vznikne až po účinnosti zákona."
+      },
+      {
+        "titulek": "Ceny paliv neporostou",
+        "text": "Podle vlády domácí výrobce drží v šachu evropský trh a dovoz, který v roce 2025 pokryl asi 42 procent spotřeby nafty."
+      }
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_34_00079",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Nejde o výnosy plynoucí primárně z inovací, vyšší efektivity nebo poskytování kvalitnějších služeb zákazníkům, nýbrž jde o výnosy mimořádné",
+        "kontext": "Úvodní slovo v prvním čtení."
+      },
+      {
+        "steno_id": "2025_37_00882",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Proto jsme s tím přišli, protože přece jenom rafinériím ty zisky spadly tak nějak do klína",
+        "kontext": "Ve třetím čtení."
+      },
+      {
+        "steno_id": "2025_34_00081",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Jen snížení daně na naftu již stálo rozpočet kolem čtyř miliard korun a další výdaje plynou ze sociální dávek a tak dále.",
+        "kontext": "Proč má daň jít celá do státního rozpočtu."
+      },
+      {
+        "steno_id": "2025_34_00115",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Vy jste to nazvali Lex Orlen. Já ne. Ten zákon je pro rafinérie.",
+        "kontext": "Odpověď opozici na konci rozpravy v prvním čtení."
+      },
+      {
+        "steno_id": "2025_34_00115",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "toho typu, jestli se pan premiér někomu mstí nebo nemstí. To je tak hloupé.",
+        "kontext": "Na otázku Pirátů, jestli nehraje roli spor Agrofertu s ORLENem."
+      },
+      {
+        "steno_id": "2025_34_00083",
+        "jmeno": "Patrik Pařil",
+        "strana": "ANO",
+        "funkce": "zpravodaj",
+        "citace": "Sazba činí 50 procent, takže běžná marže i polovina jejího mimořádného nárůstu zůstávají poplatníkovi.",
+        "kontext": "Zpravodajská zpráva v prvním čtení."
+      },
+      {
+        "steno_id": "2025_37_00910",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Chci poděkovat za tu konstruktivní debatu. Skutečně to bylo k věci, děkuji i za tu stručnost, která prostě znamená, že to zvládneme.",
+        "kontext": "Na konci rozpravy ve třetím čtení. Na otázky opozice slíbila odpovědět písemně."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

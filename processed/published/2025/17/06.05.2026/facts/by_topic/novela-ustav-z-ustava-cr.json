@@ -2,41 +2,44 @@
   "slug": "novela-ustav-z-ustava-cr",
   "nazev": "Novela ústav. z. - Ústava ČR",
   "datum": "06.05.2026",
-  "verdikt": "schvaleno",
+  "verdikt": "debata",
   "predmet_lidsky": "novela ústav. z. - Ústava ČR",
   "koho": [
     "Koho se to týká? Každého, kdo platí koncesionářské poplatky. NKÚ by mohl kontrolovat, jak veřejnoprávní média utrácí miliardy z poplatků."
   ],
   "fakty": [
     {
-      "text": "Kordová Marvanová představila senátní návrh na kontrolu hospodaření ČT a ČRo.",
+      "text": "Malá: přerušit schůzi nejpozději v 17.55 do 13. 5.",
       "source": "steno",
-      "steno_id": "2025_17_00041",
-      "citace": "Vážený pane předsedající, vážená vládo, vážené poslankyně, vážení poslanci.",
-      "link_phrase": "Marvanová hájila kontrolu poplatků"
+      "steno_id": "2025_17_00049",
+      "citace": "navrhuji, aby tato 17. schůze byla dnes přerušena 6. 5. nejpozději v 17.55 do středy 13. 5. do 9 hodin ráno.",
+      "link_phrase": "Taťána Malá (ANO) prosadila"
     },
     {
-      "text": "Jakob mluvil o médiích místo ústavy, Babka ho pokáral za obstrukci.",
-      "link_phrase": "Jakob mluvil o médiích místo ústavy, Babka ho pokáral za"
+      "text": "Babka Jakobovi: ukázková obstrukce.",
+      "source": "steno",
+      "steno_id": "2025_17_00071",
+      "citace": "A místo nějaké věcné debaty ve druhém čtení, tedy o tom návrhu, tak jste předvedl ukázkovou obstrukci.",
+      "link_phrase": "ukázkovou obstrukci"
     },
     {
       "text": "Benda varoval před pozměňovacím návrhem Malé, Okamury a Šťastného.",
       "citace": "Jsme si vědomi, co toto znamená?",
       "steno_id": "2025_17_00081",
       "source": "steno",
-      "link_phrase": "Benda"
+      "link_phrase": "Marek Benda (ODS) varoval"
     },
     {
-      "text": "Hlasování číslo 5 v 16:12, sedmdesát jedna hlasů pro, šestnáct proti.",
+      "text": "Hlasování číslo 5 v 16:12: sedmdesát jedna pro, šestnáct proti. Přerušení schůze do 13. 5., ne hlasování o novele.",
       "source": "votes",
-      "link_phrase": "sedmdesát jedna hlasů"
+      "link_phrase": "sedmdesát jedna hlasů proti šestnácti"
     }
   ],
   "publikovat": true,
   "priorita": 3,
-  "nadpis": "NKÚ může kontrolovat ČT",
+  "nadpis": "NKÚ a ČT: do příště",
   "pocet_hlasovani": 1,
-  "proslo": true,
+  "proslo": false,
   "signaly": {
     "proti_max": 16,
     "pritomno_min": 118,
@@ -45,7 +48,7 @@
     "prazdny_sal": true
   },
   "steno_slov": 193,
-  "lead": "Ve středu odpoledne Sněmovna schválila návrh ze Senátu ústavy, která rozšiřuje pravomoci Nejvyššího kontrolního úřadu nad hospodařením České televize a Českého rozhlasu, sedmdesát jedna hlasů proti šestnácti.",
-  "pointa": "Kordová Marvanová hájila kontrolu poplatků, Jakob spojil ústavu s obavami o média, Benda kritizoval koaliční pozměňovací návrh. Opozice celé dopoledne bránila pořadu kvůli rozpočtovým zákonům. Jakob mluvil o médiích místo ústavy, Babka ho pokáral za.",
+  "lead": "Ve středu odpoledne začalo druhé čtení senátní změny Ústavy, která má Nejvyššímu kontrolnímu úřadu dovolit kontrolovat hospodaření České televize a Českého rozhlasu. Hned na začátku Taťána Malá (ANO) prosadila, že se schůze v 17.55 přeruší do 13. května, sedmdesát jedna hlasů proti šestnácti. O novele samotné se nehlasovalo.",
+  "pointa": "Jan Jakob (TOP 09) hodinu mluvil o vládních plánech s ČT a ČRo a Ondřej Babka (ANO) mu vyčetl ukázkovou obstrukci. Marek Benda (ODS) varoval před koaličním pozměňovacím návrhem Malé, Okamury a Šťastného, podle kterého by ČT a ČRo nemusely být zřízené zákonem. Nedomluvil, v 17.55 se schůze přerušila.",
   "mean": "Ústava by umožnila NKÚ hlouběji zkoumat smlouvy a výdaje veřejnoprávních médií. Navazuje na dubnovou mimořádnou schůzi opozice o poplatcích ČT a předjímá červnovou volbu rady televize."
 }

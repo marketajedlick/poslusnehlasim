@@ -1,0 +1,956 @@
+{
+  "slug": "statni-zamestnanci",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 76,
+  "eyebrow": "Sněmovní tisky 76 a 77 · poslanecký návrh",
+  "nazev": "Konec služebního zákona: státní úředníci přecházejí pod zákoník práce",
+  "nazev_kratky": "Zákon o státních zaměstnancích",
+  "perex": "Zákon o státní službě skončil. Úředníci na ministerstvech a dalších správních úřadech mají místo služebního poměru pracovní poměr podle zákoníku práce se zvláštními pravidly. Koalice to prosadila poslaneckým návrhem přes zamítnutí v Senátu i veto prezidenta.",
+  "meta": "Zákon o státních zaměstnancích (tisky 76 a 77) krok po kroku: hlasování, přehlasovaný Senát i veto prezidenta a citace koalice a opozice ze stenozáznamů.",
+  "seo_title": "Zákon o státních zaměstnancích: cesta zákona a hlasování",
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "navrh-zakona-o-statnich-zamestnancich",
+    "s24:navrh-zakona-o-statnich-zamestnancich-souvisejic",
+    "s34:navrh-zakona-o-statnich-zamestnancich-souvisejic",
+    "s35:navrh-zakona-o-statnich-zamestnancich-souvisejic"
+  ],
+  "stav": "Platí od 1. 11. 2026 jako zákon č. 195/2026 Sb., doprovodný změnový zákon (tisk 77) vyšel jako č. 197/2026 Sb. Sněmovna u obou přehlasovala nejdřív zamítnutí v Senátu (8. 9.) a pak veto prezidenta (14. 10.).",
+  "predkladatel": "poslanci Radek Vondráček (ANO), Renata Vesecká (Motoristé), Libor Vondráček (SPD) a Zuzana Ožanová (ANO)",
+  "zpravodaj": "Karel Haas (ODS)",
+  "garancni_vybor": "ústavně-právní výbor",
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Pracovní smlouva místo služebního poměru",
+    "text": "Jde o dva zákony, které spolu stojí a padají. Tisk 76 je samotný zákon o státních zaměstnancích, tisk 77 k němu upravuje navazující zákony. Body níže shrnují, jak návrh popsali předkladatelé a zpravodaj ve Sněmovně.",
+    "body": [
+      "Zákon o státní službě (č. 234/2014 Sb.) se ruší. Úředníci na ministerstvech a dalších správních úřadech už nejsou ve služebním poměru, ale v pracovním poměru. Kde zákon o státních zaměstnancích nic zvláštního neříká, platí zákoník práce.",
+      "Místo správních rozhodnutí je pracovní smlouva. O personálních věcech se už nevede správní řízení s odvoláním, úředník se proti nezákonnému postupu brání žalobou u obecného soudu.",
+      "Pracovní poměr končí výpovědí, dohodou, okamžitým zrušením nebo ve zkušební době. Důvodů pro okamžité zrušení přibylo. Zařazení mimo výkon služby zaniká.",
+      "Vedoucího úředníka lze odvolat jen z důvodů, které vyjmenovává zákon. Kdo má vynikající nebo velmi dobré hodnocení, může dostat jiné místo i bez výběrového řízení.",
+      "Podle Senátu a opozice zákon ruší nejvyššího státního tajemníka, ze služební komise dělá jen poradní orgán, zkracuje lhůtu pro opakované hodnocení a ruší povinnost hledat úředníkovi náhradní místo.",
+      "Podle spolupředkladatelky Zuzany Ožanové (ANO) má nový zákon 89 paragrafů místo 207.",
+      "Doprovodný tisk 77 původně měnil 24 zákonů, hlavně zákon o zahraniční službě. Podle Senátu během projednávání narostl na 82 částí."
+    ],
+    "zmeny": "Účinnost se posunula na 1. 11. 2026 (původně 1. 7. 2026). Pozměňovací návrhy přidaly mimo jiné delší lhůtu pro opakované pracovní hodnocení (30 dní místo 20), výjimku z požadavku na vzdělání i pro vedoucí úředníky, prodloužení funkčního období vedoucího bez výběrového řízení a bez zapojení ministra a pořadí náměstků ministra. Z opozice prošel jen návrh Karla Dvořáka (STAN), že člen vlády může posílit roli státního tajemníka. Do tisku 77 přibylo pětileté funkční období tajemníků obecních úřadů a ředitelů krajských úřadů, zrušení dozorčí komise Národní sportovní agentury, změny zákona o podpoře sportu, obrácené důkazní břemeno ve sporech vedoucích úředníků a úprava, kdo jmenuje vedoucí stálých misí u mezinárodních organizací. Právě tu prezident považoval za protiústavní."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Poslanci předložili návrh",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "29. 12. 2025",
+      "text": "Čtyři koaliční poslanci v čele s Radkem Vondráčkem (ANO) předložili dva provázané návrhy: zákon o státních zaměstnancích (tisk 76) a změnový zákon k němu (tisk 77). Vláda Andreje Babiše (ANO, SPD, Motoristé) k oběma 5. 1. 2026 přijala souhlasné stanovisko bez připomínek. Organizační výbor 14. 1. navrhl jako garanční ústavně-právní výbor a zpravodajem určil Karla Haase (ODS). Protože šlo o poslanecký návrh, neprošel mezirezortním připomínkovým řízením ani posouzením dopadů (RIA). To opozice i Senát vyčítaly celou dobu."
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "29. 1. 2026",
+      "schuze": 6,
+      "text": "Koalice dala oba tisky na mimořádnou schůzi vloženou do řádné. Podle Vondráčka by jinak nestihla desetidenní lhůtu a plán projednávání. O obou tiscích se debatovalo společně až do odpoledne.",
+      "vysledek": "Prošlo. Zamítnutí neprošlo (49 pro, 96 proti), oba tisky jdou do ústavně-právního výboru.",
+      "kroky": [
+        {
+          "datum": "29. 1.",
+          "cas": "",
+          "text": "Radek Vondráček (ANO) návrh uvedl. Zákon o státní službě podle něj po deseti letech nefunguje a odvolal se na analýzy KPMG z roku 2018, Univerzity Karlovy z roku 2022 a zprávy Evropské komise. Úředníci se tím podle něj v podstatě vracejí do režimu zákoníku práce.",
+          "steno_id": "2025_6_00045"
+        },
+        {
+          "datum": "",
+          "cas": "12:27",
+          "text": "Zpravodaj Karel Haas (ODS) citoval stanovisko Parlamentního institutu: zákon přímo neupravuje evropské právo, ale hrozí možné kolize s obecnějšími principy EU, třeba kvůli depolitizaci a ochraně úředníků. Na jeho návrh Sněmovna spojila rozpravu k tiskům 76 a 77.",
+          "steno_id": "2025_6_00047",
+          "hlasovani": {
+            "cislo": 3,
+            "co": "Sloučit rozpravu k tiskům 76 a 77.",
+            "kdo_navrhl": "Karel Haas (ODS), zpravodaj"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Opozice se opakovaně ptala, kdo zákon napsal, protože důvodová zpráva neuvádí lobbistickou stopu. Libor Vondráček (SPD) odpověděl, že ho sepsali úředníci z okolí náměstka a předsedy Legislativní rady vlády, nikoli registrovaní lobbisté.",
+          "steno_id": "2025_6_00113"
+        },
+        {
+          "datum": "",
+          "cas": "16:43",
+          "text": "Opozice chtěla tisk 76 zamítnout. Neprošlo, stejně jako vrácení předkladatelům k dopracování. Tím zákon prvním čtením prošel.",
+          "steno_id": "2025_6_00179",
+          "hlasovani": {
+            "cislo": 4,
+            "co": "Zamítnout tisk 76 v prvním čtení.",
+            "kdo_navrhl": "Vít Rakušan (STAN), Jiří Pospíšil (TOP 09), Michal Kučera (TOP 09), Jan Papajanovský (STAN), Václav Pláteník (KDU-ČSL), Karel Dvořák (STAN), Gabriela Svárovská (Zelení), Lucie Sedmihradská (STAN)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 5,
+              "co": "Vrátit tisk 76 předkladatelům k dopracování.",
+              "kdo_navrhl": "Karel Dvořák (STAN), Helena Langšádlová (TOP 09)"
+            }
+          ],
+          "skupina_label": "Vrácení"
+        },
+        {
+          "datum": "",
+          "cas": "16:44",
+          "text": "Tisk 76 dostal ústavně-právní výbor, jednomyslně. Návrh poslat ho i výboru pro veřejnou správu neprošel, protože koalice se zdržela a k přijetí chyběla většina přítomných. Prodloužit výboru lhůtu o 20 dní koalice také odmítla.",
+          "steno_id": "2025_6_00181",
+          "hlasovani": {
+            "cislo": 6,
+            "co": "Přikázat tisk 76 ústavně-právnímu výboru."
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 7,
+              "co": "Přikázat tisk 76 i výboru pro veřejnou správu a regionální rozvoj.",
+              "kdo_navrhl": "Jan Papajanovský (STAN)"
+            },
+            {
+              "cislo": 8,
+              "co": "Prodloužit lhůtu pro výbory o 20 dní.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            }
+          ],
+          "skupina_label": "Další výbor a lhůta"
+        },
+        {
+          "datum": "",
+          "cas": "16:48",
+          "text": "U doprovodného tisku 77 se hlasovalo stejně a stejně to dopadlo. Zamítnutí ani vrácení neprošlo, tisk dostal ústavně-právní výbor.",
+          "steno_id": "2025_6_00182",
+          "hlasovani_skupina": [
+            {
+              "cislo": 9,
+              "co": "Zamítnout tisk 77."
+            },
+            {
+              "cislo": 10,
+              "co": "Vrátit tisk 77 k dopracování."
+            },
+            {
+              "cislo": 11,
+              "co": "Přikázat tisk 77 ústavně-právnímu výboru."
+            },
+            {
+              "cislo": 12,
+              "co": "Přikázat tisk 77 i výboru pro veřejnou správu."
+            },
+            {
+              "cislo": 13,
+              "co": "Prodloužit lhůtu o 20 dní.",
+              "kdo_navrhl": "Lucie Sedmihradská (STAN)"
+            }
+          ],
+          "skupina_label": "Hlasování k tisku 77"
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 6,
+          "datum_unl": "29.01.2026",
+          "slug": "navrh-zakona-o-statnich-zamestnancich",
+          "label": "Úředníci jdou do výboru (29. 1.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Ústavně-právní výbor",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "29. 1. až 29. 4. 2026",
+      "text": "Výbor oba tisky projednal 18. 3. 2026 a doporučil je schválit s rozsáhlými pozměňovacími návrhy (tisk 76/3). Po druhém čtení se 29. 4. znovu sešel a určil stanoviska ke všem podaným návrhům pro třetí čtení.",
+      "kroky": [
+        {
+          "datum": "18. 3. 2026",
+          "text": "Výbor doporučil zákon schválit a přijal vlastní pozměňovací návrhy. Zpravodaj Haas je ve Sněmovně nečetl, protože by to podle něj hraničilo s obstrukcí.",
+          "steno_id": "2025_14_00622"
+        },
+        {
+          "datum": "29. 4. 2026",
+          "text": "Usnesení výboru se stanovisky k pozměňovacím návrhům (tisk 76/5) bylo podkladem pro hlasovací proceduru ve třetím čtení.",
+          "steno_id": "2025_24_00824"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "17. 4. 2026",
+      "schuze": 14,
+      "text": "Druhé čtení obou tisků proběhlo společně za jeden den. Jen k tisku 76 bylo v systému 18 pozměňovacích návrhů, další přibyly k tisku 77. Ve druhém čtení se o návrzích nehlasuje, jen se podávají.",
+      "vysledek": "Podány pozměňovací návrhy koalice i opozice a znovu návrh na zamítnutí.",
+      "kroky": [
+        {
+          "datum": "17. 4.",
+          "cas": "10:30",
+          "text": "Vondráček krátce zopakoval, že současný zákon o státní službě dosáhl svých limitů a nový má do úřadů přilákat špičkové odborníky.",
+          "steno_id": "2025_14_00620"
+        },
+        {
+          "datum": "",
+          "cas": "10:38",
+          "text": "Na návrh ministra Borise Šťastného (Motoristé) Sněmovna znovu spojila rozpravu k oběma tiskům. Šťastný pak představil své pozměňovací návrhy k tisku 77, které se týkají zákona o podpoře sportu, třeba statusu zasloužilých olympioniků.",
+          "steno_id": "2025_14_00632",
+          "hlasovani": {
+            "cislo": 78,
+            "co": "Sloučit rozpravu k tiskům 76 a 77.",
+            "kdo_navrhl": "Boris Šťastný (Motoristé)"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Spolupředkladatelka Zuzana Ožanová (ANO) načetla osm pozměňovacích návrhů k tisku 76, mimo jiné delší lhůtu pro pracovní hodnocení (30 dní místo 20).",
+          "steno_id": "2025_14_00656"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Miroslav Žbánek (ANO) podal k tisku 77 návrh na pětileté funkční období tajemníků obecních úřadů a ředitelů krajských úřadů.",
+          "steno_id": "2025_14_00668"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Vít Rakušan (STAN) navrhl zákon zamítnout. Karel Dvořák (STAN) a Kateřina Stojanová (Piráti) se k návrhu přidali a přihlásili se k vlastním pozměňovacím návrhům, třeba proti účelovým reorganizacím nebo pro silnější poradní komisi.",
+          "steno_id": "2025_14_00703"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "26. 5. až 1. 7. 2026",
+      "schuze": 24,
+      "text": "Třetí čtení tisku 76 začalo na 20. schůzi koncem května a rozprava se táhla do června. Koalice ji 26. 6. ukončila pevným časem hlasování. Tisk 77 se dohlasoval 1. 7.",
+      "vysledek": "Schváleno. Tisk 76 prošel 84 hlasy proti 56, tisk 77 napodruhé 99 proti 75.",
+      "kroky": [
+        {
+          "datum": "26. a 27. 5.",
+          "text": "Třetí čtení začalo pozdě večer 26. 5. na 20. schůzi. Opozice vystupovala dlouze, Karel Haas (ODS) tentokrát mluvil jako poslanec, ne jako zpravodaj. Vít Rakušan (STAN) navrhl opakovat druhé čtení. Rozprava se 27. 5. přerušila.",
+          "steno_id": "2025_20_00306",
+          "schuze": 20
+        },
+        {
+          "datum": "24. 6.",
+          "text": "Rozprava pokračovala na 24. schůzi. Zuzana Ožanová (ANO) navrhla posunout účinnost na 1. 11. 2026, protože se projednávání protáhlo. Ve 14 hodin se jednání přerušilo kvůli volebním bodům a k hlasování se nedošlo.",
+          "steno_id": "2025_24_00175"
+        },
+        {
+          "datum": "26. 6.",
+          "cas": "13:02",
+          "text": "Ministr Boris Šťastný (Motoristé) navrhl hlasovat pevně ještě týž den ve 13.15. Prošlo. Protinávrhy Pirátů hlasovat až ve středu 1. 7. padly. Zdeněk Hřib (Piráti) mluvil o nehorázném ukončování rozpravy.",
+          "steno_id": "2025_24_00807",
+          "hlasovani": {
+            "cislo": 91,
+            "co": "Pevné hlasování dnes ve 13.15.",
+            "kdo_navrhl": "Boris Šťastný (Motoristé)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 89,
+              "co": "Pevné hlasování ve středu 1. 7. ve 13.30.",
+              "kdo_navrhl": "Olga Richterová (Piráti)"
+            },
+            {
+              "cislo": 90,
+              "co": "Pevné hlasování ve středu 1. 7. ve 13.00.",
+              "kdo_navrhl": "Zdeněk Hřib (Piráti)"
+            }
+          ],
+          "skupina_label": "Protinávrhy"
+        },
+        {
+          "datum": "",
+          "cas": "13:16",
+          "text": "Ve 13.15 předsedající přerušil Olgu Richterovou (Piráti) uprostřed projevu a Sněmovna ukončila rozpravu.",
+          "steno_id": "2025_24_00817",
+          "hlasovani": {
+            "cislo": 92,
+            "co": "Ukončit rozpravu."
+          }
+        },
+        {
+          "datum": "",
+          "cas": "13:20",
+          "text": "Opakování druhého čtení ani zamítnutí zákona neprošlo.",
+          "steno_id": "2025_24_00825",
+          "hlasovani": {
+            "cislo": 95,
+            "co": "Zamítnout návrh zákona."
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 93,
+              "co": "Schválit hlasovací proceduru.",
+              "kdo_navrhl": "Karel Haas (ODS), zpravodaj"
+            },
+            {
+              "cislo": 94,
+              "co": "Opakovat druhé čtení.",
+              "kdo_navrhl": "Vít Rakušan (STAN)"
+            }
+          ],
+          "skupina_label": "Předtím"
+        },
+        {
+          "datum": "",
+          "cas": "13:22",
+          "text": "Účinnost od 1. 1. 2027 neprošla, prošla účinnost od 1. 11. 2026.",
+          "steno_id": "2025_24_00825",
+          "hlasovani": {
+            "cislo": 97,
+            "co": "Účinnost od 1. 11. 2026.",
+            "kdo_navrhl": "Zuzana Ožanová (ANO)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 96,
+              "co": "Účinnost od 1. 1. 2027."
+            }
+          ],
+          "skupina_label": "Druhý návrh"
+        },
+        {
+          "datum": "",
+          "cas": "13:24",
+          "text": "Prošly pozměňovací návrhy výboru a koaličních poslanců. Z opozice prošel jediný: Karel Dvořák (STAN) navrhl, aby člen vlády mohl posílit roli státního tajemníka, a ten dostal 143 hlasů. Petr Hladík (KDU-ČSL) pak upozornil, že návrh Marie Pošarové (SPD) na výjimky ze vzdělání podle něj otevírá ministerstva lidem jen se základní školou.",
+          "steno_id": "2025_24_00826",
+          "hlasovani_skupina": [
+            {
+              "cislo": 99,
+              "co": "E7: působnost Úřadu vlády a informační systémy.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 100,
+              "co": "G: výjimka z požadavku na vzdělání i pro vedoucí úředníky.",
+              "kdo_navrhl": "Marie Pošarová (SPD)"
+            },
+            {
+              "cislo": 101,
+              "co": "E8: systemizace, silnější role ministerstva financí a Úřadu vlády.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 102,
+              "co": "B1: překážka v práci na straně zaměstnavatele.",
+              "kdo_navrhl": "Aleš Juchelka (ANO)"
+            },
+            {
+              "cislo": 103,
+              "co": "B2: vypustit zvláštní platový tarif státního tajemníka.",
+              "kdo_navrhl": "Aleš Juchelka (ANO)"
+            },
+            {
+              "cislo": 104,
+              "co": "E5: vymezení druhu práce.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 106,
+              "co": "A: pozměňovací návrhy ústavně-právního výboru."
+            },
+            {
+              "cislo": 107,
+              "co": "E1: delší lhůta pro pracovní hodnocení.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 108,
+              "co": "E2: úředník hlásí zahájení i ukončení trestního stíhání.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 109,
+              "co": "E3: správa pracovněprávních vztahů v malých úřadech.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 110,
+              "co": "E6: prodloužení funkčního období vedoucího bez výběrového řízení a bez ministra.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 112,
+              "co": "D2: člen vlády může posílit roli státního tajemníka.",
+              "kdo_navrhl": "Karel Dvořák (STAN)"
+            },
+            {
+              "cislo": 116,
+              "co": "H: náměstek ministra a pořadí náměstků.",
+              "kdo_navrhl": "Radek Vondráček (ANO)"
+            }
+          ],
+          "skupina_label": "Přijaté návrhy"
+        },
+        {
+          "datum": "",
+          "cas": "13:29",
+          "text": "Ostatní opoziční návrhy padly, třeba silnější poradní komise, závazné stanovisko komise proti účelovým reorganizacím nebo omezení toho, kdy si člen vlády může vzít rozhodování za státního tajemníka.",
+          "steno_id": "2025_24_00838",
+          "hlasovani_skupina": [
+            {
+              "cislo": 105,
+              "co": "D6: silnější postavení poradní komise.",
+              "kdo_navrhl": "Vít Rakušan (STAN)"
+            },
+            {
+              "cislo": 111,
+              "co": "C: uznávání vzdělání ze škol mimo vyjmenované státy.",
+              "kdo_navrhl": "Jan Berki (STAN)"
+            },
+            {
+              "cislo": 113,
+              "co": "D5: zabránit účelovým reorganizacím, závazné stanovisko komise.",
+              "kdo_navrhl": "Karel Dvořák (STAN)"
+            },
+            {
+              "cislo": 114,
+              "co": "D7: nemanažerská kariérní linka.",
+              "kdo_navrhl": "Vít Rakušan (STAN)"
+            },
+            {
+              "cislo": 115,
+              "co": "F: omezit, kdy si člen vlády vezme pravomoc státního tajemníka.",
+              "kdo_navrhl": "Kateřina Stojanová (Piráti)"
+            }
+          ],
+          "skupina_label": "Zamítnuté návrhy"
+        },
+        {
+          "datum": "",
+          "cas": "13:39",
+          "text": "Sněmovna zákon o státních zaměstnancích schválila.",
+          "steno_id": "2025_24_00863",
+          "hlasovani": {
+            "cislo": 117,
+            "co": "Schválit tisk 76 jako celek."
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "1. 7.",
+          "cas": "12:06",
+          "text": "Na řadu přišel doprovodný tisk 77. Zamítnutí neprošlo. Podle zpravodaje Haase šlo hlasovat jen o účinnosti 1. 11. 2026, protože změnový zákon nemůže platit jindy než hlavní.",
+          "steno_id": "2025_24_01295",
+          "hlasovani": {
+            "cislo": 169,
+            "co": "Zamítnout tisk 77.",
+            "kdo_navrhl": "Vít Rakušan (STAN), Karel Dvořák (STAN), Kateřina Stojanová (Piráti)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 168,
+              "co": "Schválit hlasovací proceduru."
+            },
+            {
+              "cislo": 170,
+              "co": "Legislativně technické úpravy a účinnost od 1. 11. 2026.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            }
+          ],
+          "skupina_label": "Předtím"
+        },
+        {
+          "datum": "",
+          "cas": "12:08",
+          "text": "Prošly i úpravy, které opozice označila za přílepky: funkční období tajemníků obcí krátce před komunálními volbami nebo zrušení dozorčí komise Národní sportovní agentury. Jakub Janda (ODS) nazval ministra Šťastného přílepkovým králem.",
+          "steno_id": "2025_24_01245",
+          "hlasovani_skupina": [
+            {
+              "cislo": 171,
+              "co": "B: posudkoví lékaři mimo režim zákona o státních zaměstnancích.",
+              "kdo_navrhl": "Aleš Juchelka (ANO)"
+            },
+            {
+              "cislo": 172,
+              "co": "C1: Úřad vlády smí čerpat údaje z měsíčního hlášení zaměstnavatelů.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 173,
+              "co": "C2: plat generálního ředitele Úřadu pro zastupování státu ve věcech majetkových.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 174,
+              "co": "C3: výzkum a inovace přechází z Úřadu vlády na ministerstvo průmyslu.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 175,
+              "co": "G1: vysílání veřejných funkcionářů do firem s účastí státu (neprošlo).",
+              "kdo_navrhl": "Kateřina Stojanová (Piráti)"
+            },
+            {
+              "cislo": 176,
+              "co": "A: pozměňovací návrhy výboru, bez bodu o misích."
+            },
+            {
+              "cislo": 178,
+              "co": "C5: obrácené důkazní břemeno u vedoucích úředníků.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            },
+            {
+              "cislo": 179,
+              "co": "D: funkční období tajemníků obecních úřadů a ředitelů krajských úřadů.",
+              "kdo_navrhl": "Miroslav Žbánek (ANO)"
+            },
+            {
+              "cislo": 180,
+              "co": "E1, E2, E4: zákon o podpoře sportu, registry a status olympionika.",
+              "kdo_navrhl": "Boris Šťastný (Motoristé)"
+            },
+            {
+              "cislo": 181,
+              "co": "E3: zrušení dozorčí komise Národní sportovní agentury.",
+              "kdo_navrhl": "Patrik Nacher (ANO)"
+            },
+            {
+              "cislo": 182,
+              "co": "F: platový tarif úředníků obcí a krajů (neprošlo).",
+              "kdo_navrhl": "Jan Berki (STAN)"
+            }
+          ],
+          "skupina_label": "Pozměňovací návrhy k tisku 77"
+        },
+        {
+          "datum": "",
+          "cas": "12:13",
+          "text": "Těsně prošel bod, podle kterého vedoucí stálých misí u mezinárodních organizací už nepověřuje prezident. Výbor k němu stanovisko nepřijal. Právě kvůli němu pak prezident vytýkal tisku 77 rozpor s Ústavou.",
+          "steno_id": "2025_24_01321",
+          "hlasovani": {
+            "cislo": 177,
+            "co": "A7, čl. XXIV bod 9: kdo jmenuje vedoucí stálých misí."
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "12:21",
+          "text": "Tisk 77 prošel. Jedna poslankyně ale napoprvé zpochybnila hlasování, že má na sjetině jiný hlas, a hlasovalo se znovu. Výsledek se nezměnil. Marian Jurečka (KDU-ČSL) koalici „pogratuloval“ k systému, jak úředníky snadněji vyhazovat.",
+          "steno_id": "2025_24_01338",
+          "hlasovani": {
+            "cislo": 185,
+            "co": "Schválit tisk 77 jako celek (opakované hlasování)."
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 183,
+              "co": "Schválit tisk 77 jako celek (první pokus)."
+            },
+            {
+              "cislo": 184,
+              "co": "Námitka proti hlasování 183. Prošla."
+            }
+          ],
+          "skupina_label": "Jak to šlo"
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 24,
+          "datum_unl": "26.06.2026",
+          "slug": "navrh-zakona-o-statnich-zamestnancich",
+          "label": "Horší to nebude (26. 6.)"
+        },
+        {
+          "schuze": 24,
+          "datum_unl": "01.07.2026",
+          "slug": "navrh-zakona-o-statnich-zamestnancich-souvisejic",
+          "label": "Přílepkový král (1. 7.)"
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "19. 8. a 8. 9. 2026",
+      "schuze": 30,
+      "text": "Senát dostal oba zákony 21. 7. a 19. 8. 2026 je zamítl. Sněmovna pak na nich 8. 9. setrvala. K tomu je potřeba 101 hlasů, pro bylo 104 poslanců.",
+      "vysledek": "Senát zamítl, Sněmovna ho přehlasovala (104 pro, 68 proti u tisku 76).",
+      "kroky": [
+        {
+          "datum": "19. 8. 2026",
+          "text": "Senát zamítl oba zákony. Senátorka Adéla Sucharda Šípová pak ve Sněmovně vysvětlila proč: obcházení řádného legislativního procesu, riziko politizace státní správy, u tisku 77 přílepky (narostl z 24 na 82 částí) a protiústavní zásah do pravomoci prezidenta jmenovat vedoucí stálých misí. Ptala se také znovu, kdo zákon skutečně napsal.",
+          "steno_id": "2025_30_00073"
+        },
+        {
+          "datum": "8. 9.",
+          "cas": "19:26",
+          "text": "Vondráček senátní výhrady odmítl. Řekl, že Česko potřebuje pružnější státní správu, a navrhl spojit rozpravu k oběma tiskům.",
+          "steno_id": "2025_30_00069",
+          "hlasovani": {
+            "cislo": 31,
+            "co": "Sloučit rozpravu k tiskům 76 a 77.",
+            "kdo_navrhl": "Radek Vondráček (ANO)"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Opozice vyzvala, ať Sněmovna Senát nepřehlasuje. Kateřina Stojanová (Piráti) řekla, že kdyby zákon prošel, měl by ho posoudit Ústavní soud. Zdeněk Hřib (Piráti) mluvil o armádě kývačů.",
+          "steno_id": "2025_30_00079"
+        },
+        {
+          "datum": "",
+          "cas": "20:26",
+          "text": "Sněmovna setrvala na zákonu o státních zaměstnancích a o dvě minuty později i na doprovodném tisku 77 (104 pro, 69 proti).",
+          "steno_id": "2025_30_00087",
+          "hlasovani": {
+            "cislo": 32,
+            "co": "Setrvat na tisku 76 ve znění Sněmovny (potřeba 101 hlasů)."
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 33,
+              "co": "Setrvat na tisku 77 ve znění Sněmovny (potřeba 101 hlasů)."
+            }
+          ],
+          "skupina_label": "Tisk 77"
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 30,
+          "datum_unl": "08.09.2026",
+          "slug": "navrh-zakona-o-statnich-zamestnancich",
+          "label": "Sněmovna přehlasovala Senát (8. 9.)"
+        }
+      ],
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "hotovo",
+      "datum": "17. 9. a 14. 10. 2026",
+      "schuze": 35,
+      "text": "Prezident Petr Pavel dostal oba zákony 11. 9. a 17. 9. je vrátil Sněmovně nepodepsané. Vytkl jim způsob přípravy a přijetí, riziko politizace státní služby a u tisku 77 rozpor s čl. 63 odst. 1 písm. e) Ústavy kvůli vedoucím stálých misí. Sněmovna veto přehlasovala na mimořádné schůzi 14. 10.",
+      "vysledek": "Vetoval, Sněmovna veto přehlasovala (104 pro, 66 proti u tisku 76).",
+      "kroky": [
+        {
+          "datum": "14. 10.",
+          "cas": "",
+          "text": "Vondráček označil veto za zbytečné a škodlivé. Spor o mise podle něj může rozsoudit Ústavní soud a nemá blokovat celou reformu. Připomněl, že podobný zákon postavený na pracovním právu chystala už vláda Petra Nečase v roce 2013.",
+          "steno_id": "2025_35_00018"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Zpravodaj Haas shrnul tři důvody veta a navrhl spojit rozpravu k oběma tiskům. Za ODS pak řekl, že cíl zrušit státní službu považuje za legitimní, ale kvůli způsobu přijetí a přílepkům klub zákony nepodpoří.",
+          "steno_id": "2025_35_00020",
+          "hlasovani": {
+            "cislo": 3,
+            "co": "Sloučit rozpravu k tiskům 76 a 77.",
+            "kdo_navrhl": "Karel Haas (ODS), zpravodaj"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "14:06",
+          "text": "Sněmovna na zákonu o státních zaměstnancích setrvala. Předsedající Jan Skopeček (ODS) nejdřív spletl čísla, pak výsledek upřesnil. Zákon bude vyhlášen.",
+          "steno_id": "2025_35_00100",
+          "hlasovani": {
+            "cislo": 4,
+            "co": "Setrvat na tisku 76 po vetu prezidenta (potřeba 101 hlasů)."
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "14:08",
+          "text": "Hned potom setrvala i na doprovodném tisku 77.",
+          "steno_id": "2025_35_00101",
+          "hlasovani": {
+            "cislo": 5,
+            "co": "Setrvat na tisku 77 po vetu prezidenta (potřeba 101 hlasů)."
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 34,
+          "datum_unl": "14.10.2026",
+          "slug": "navrh-zakona-o-statnich-zamestnancich",
+          "label": "Veto na úředníky (14. 10.)"
+        }
+      ],
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "hotovo",
+      "datum": "od 1. 11. 2026",
+      "text": "Oba zákony vyšly ve Sbírce zákonů 22. 10. 2026: zákon o státních zaměstnancích jako č. 195/2026 Sb., doprovodný změnový zákon jako č. 197/2026 Sb. Účinnost od 1. 11. 2026 schválila Sněmovna ve třetím čtení. Piráti v září řekli, že by se zákonem měl zabývat Ústavní soud."
+    }
+  ],
+  "poznamka": "Stránka spojuje dva sněmovní tisky, které se projednávaly společně: tisk 76 (zákon o státních zaměstnancích) a tisk 77 (změny souvisejících zákonů). Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti",
+      "Zelení"
+    ],
+    "shrnuti": "Opozice tvrdí, že tak velká změna, která se týká desítek tisíc úředníků, měla přijít jako vládní návrh s připomínkovým řízením a posouzením dopadů, ne jako poslanecký návrh, u kterého není jasné, kdo ho napsal. Podle ní zákon oslabuje pojistky proti politickým zásahům, ministři získají větší vliv na lidi v úřadech a nepohodlné odborníky půjde snáz vyhodit. Varovala i před problémy s evropskými penězi a vadily jí přílepky v doprovodném tisku 77. Nejvstřícnější byla ODS: zpravodaj Karel Haas cíl zrušit státní službu označil za legitimní a odmítl řeči o konci demokracie, klub ale zákony kvůli způsobu přijetí nepodpořil. Z opozičních pozměňovacích návrhů prošel jediný.",
+    "argumenty": [
+      {
+        "titulek": "Zkratka přes poslanecký návrh",
+        "text": "Bez mezirezortního připomínkového řízení, Legislativní rady vlády a analýzy dopadů. Opozice i Senát se opakovaně ptaly, kdo zákon psal. Předkladatelé odpověděli, že úředníci, ne lobbisté, jména ale neřekli."
+      },
+      {
+        "titulek": "Úřady pod vlivem ministrů",
+        "text": "Podle Senátu a opozice zákon ruší nejvyššího státního tajemníka, ze služební komise dělá poradní orgán a ministrům umožňuje vyhradit si personální rozhodnutí. Politizace podle Pirátů nevypadá jako čistka, ale jako reorganizace nebo zrušení místa."
+      },
+      {
+        "titulek": "Snazší vyhazov nepohodlných",
+        "text": "Delší zkušební doby, kratší lhůta pro opakované hodnocení, konec povinnosti hledat náhradní místo a místo rychlé komise jen dlouhé soudy. Podle Karla Dvořáka (STAN) tak půjde snáz propustit i úředníka, který je jen nepohodlný."
+      },
+      {
+        "titulek": "Riziko pro evropské peníze",
+        "text": "Parlamentní institut upozornil na možné kolize s principy EU. Opozice a Senát varovaly, že Evropská komise sleduje depolitizaci státní správy a že je ohrožené čerpání z Národního plánu obnovy. Piráti se obrátili na Evropskou komisi."
+      },
+      {
+        "titulek": "Přílepky a mise",
+        "text": "Tisk 77 narostl podle Senátu z 24 na 82 částí. Přibylo funkční období tajemníků obcí těsně před komunálními volbami a zrušení dozorčí komise Národní sportovní agentury. Odebrání pravomoci prezidenta jmenovat vedoucí stálých misí považuje opozice za protiústavní."
+      },
+      {
+        "titulek": "Bez měřítek a bez peněz",
+        "text": "Opozice chtěla vědět, co bude po reformě fungovat rychleji a kolik bude stát. Rakušan se ptal na náklady nových informačních systémů a školení a odpověď podle něj nedostal. Hladík žádal aspoň zpětné vyhodnocení dopadů po roce."
+      }
+    ],
+    "navrhy": [
+      "zamítnout oba tisky v prvním čtení (Vít Rakušan, Jiří Pospíšil, Michal Kučera, Jan Papajanovský, Václav Pláteník, Karel Dvořák, Gabriela Svárovská, Lucie Sedmihradská)",
+      "vrátit oba tisky k dopracování (Karel Dvořák, Helena Langšádlová)",
+      "poslat tisky i výboru pro veřejnou správu (Jan Papajanovský) a prodloužit výborům lhůtu o 20 dní (Lucie Sedmihradská)",
+      "zamítnout zákon ve třetím čtení (Vít Rakušan, Karel Dvořák, Kateřina Stojanová) a opakovat druhé čtení (Vít Rakušan)",
+      "silnější poradní komise a nemanažerská kariérní linka (Vít Rakušan), závazné stanovisko komise proti účelovým reorganizacím (Karel Dvořák), omezit přebírání pravomocí státního tajemníka členem vlády (Kateřina Stojanová); vše neprošlo",
+      "posílení role státního tajemníka na rozhodnutí člena vlády (Karel Dvořák); prošlo 143 hlasy",
+      "hlasovat o tisku 76 až 1. 7., ne 26. 6. (Olga Richterová, Zdeněk Hřib)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_6_00097",
+        "jmeno": "Jiří Pospíšil",
+        "strana": "TOP 09",
+        "citace": "Jsme přesvědčeni, že tak zásadní změna služebního zákona, která se dotýká desítek tisíc úředníků, má probíhat formou vládního návrhu.",
+        "kontext": "Stanovisko klubu TOP 09 v prvním čtení. Pospíšil dřív vedl Legislativní radu vlády."
+      },
+      {
+        "steno_id": "2025_6_00109",
+        "jmeno": "Kateřina Stojanová",
+        "strana": "Piráti",
+        "citace": "Úředník má být ale profesionál, který slouží občanům a zákonu, ne člověk, který se musí každý den ohlížet, jestli se zrovna ve svém počínání neznelíbil nějakému politikovi.",
+        "kontext": "Stanovisko klubu Pirátů v prvním čtení."
+      },
+      {
+        "steno_id": "2025_6_00141",
+        "jmeno": "Václav Pláteník",
+        "strana": "KDU-ČSL",
+        "citace": "Budu se v první řadě obracet na předkladatele a vládní koalici, protože nepochybuji, že vaše kroky jsou z velké části vedeny snahou oslabit stát, odstranit pojistky, které brání politikům ovlivňovat úředníky tam, kde to není žádoucí a dělat z nich poslušné, nejlépe vystrašené poskoky.",
+        "kontext": "Pláteník pracoval na ministerstvu jako úředník i náměstek."
+      },
+      {
+        "steno_id": "2025_24_00787",
+        "jmeno": "Michaela Moricová",
+        "strana": "Piráti",
+        "citace": "Protože politizace státní správy většinou nevypadá jako dramatická čistka, ale je mnohem uhlazenější. Vypadá jako reorganizace, systemizace, přesun agend, přejmenování odboru, změna hodnocení nebo zrušení místa.",
+        "kontext": "Ve třetím čtení 26. 6."
+      },
+      {
+        "steno_id": "2025_24_00864",
+        "jmeno": "Petr Hladík",
+        "strana": "KDU-ČSL",
+        "citace": "Tedy zpětně vyhodnotili dopad legislativy, protože k tomuto zákonu nebyla zpracována ani RIA, ani dopadové studie.",
+        "kontext": "Hned po schválení tisku 76 žádal předkladatele a ministerstvo, aby dopady vyhodnotili aspoň po roce."
+      },
+      {
+        "steno_id": "2025_35_00024",
+        "jmeno": "Karel Dvořák",
+        "strana": "STAN",
+        "citace": "Ve výsledku tak bude snazší zbavit se nejen úředníka, který svou práci nedělá dobře, ale i toho, kdo je jednoduše řečeno nepohodlný.",
+        "kontext": "Při projednávání veta prezidenta 14. 10."
+      },
+      {
+        "steno_id": "2025_35_00098",
+        "jmeno": "Gabriela Svárovská",
+        "strana": "Zelení",
+        "citace": "Nepůjdou nutně ti nejméně potřební. Velmi snadno půjdou první ti nejméně pohodlní, ti, kteří kladou otázky, ti, kteří píší nepříjemné právní posudky, ti, kteří upozorňují na střet zájmů",
+        "kontext": "O tom, kdo by odešel první, kdyby úřady musely propouštět. Vyzvala, ať Sněmovna veto nepřehlasuje."
+      },
+      {
+        "steno_id": "2025_35_00082",
+        "jmeno": "Karel Haas",
+        "strana": "ODS",
+        "funkce": "zpravodaj ústavně-právního výboru",
+        "citace": "A z uvedených důvodů nemůžeme za ODS sedmdesátšestku a sedmdesátsedmičku podpořit.",
+        "kontext": "Haas za ODS uznal, že cíl zrušit státní službu je legitimní, vadil mu ale postup a přílepky, třeba zrušení dozorčí komise Národní sportovní agentury."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká koalice",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Předkladatelé z ANO, SPD a Motoristů tvrdí, že zákon o státní službě po deseti letech narazil na své limity. Odvolávali se na analýzy KPMG, Univerzity Karlovy a Evropské komise, podle kterých je výběr úředníků pomalý a administrativně náročný a stát špatně láká odborníky. Pracovní smlouva má být pružnější než správní rozhodnutí. Podobně podle koalice už léta fungují úředníci obcí a krajů i zaměstnanci samotné Sněmovny. Ochrana úředníků podle předkladatelů zůstává: výpovědní důvody stanoví zákon, je možné se bránit u soudu a pravidla pro členství v politických stranách jsou přísnější. Výtky k poslaneckému návrhu koalice odmítla s tím, že jde o legitimní cestu a zákon prošel všemi čteními, Senátem i vetem. Veto prezidenta Vondráček označil za zbytečné a škodlivé.",
+    "argumenty": [
+      {
+        "titulek": "Služební zákon narazil na limity",
+        "text": "Podle analýz KPMG (2018), Univerzity Karlovy (2022) a zpráv Evropské komise je výběr úředníků zatížený správním řízením, chybí pružnost a mobilita a státní správa je uzavřená. Proto návrat k zákoníku práce se zvláštními pravidly."
+      },
+      {
+        "titulek": "Odborník nastoupí rychleji",
+        "text": "Podle Libora Vondráčka (SPD) dnes přijetí odborníka přes správní řízení může trvat klidně sto dní, po změně by to mohlo být i deset dní."
+      },
+      {
+        "titulek": "Jako na obcích a krajích",
+        "text": "Úředníci obcí a krajů pracují podle zákoníku práce a zvláštního zákona a nikdo je podle koalice nepovažuje za politicky závislé. Podle Zuzany Ožanové (ANO) se tak řídí i zaměstnanci Sněmovny."
+      },
+      {
+        "titulek": "Ochrana zůstává",
+        "text": "Vedoucího lze odvolat jen ze zákonem vyjmenovaných důvodů, výpovědní důvody stanoví zákon a proti nezákonnému postupu je soud. Pravidla pro členství úředníků v politických stranách jsou podle předkladatelů přísnější než dosud."
+      },
+      {
+        "titulek": "Poslanecký návrh je legitimní",
+        "text": "Zákon ležel ve Sněmovně od prosince do října a prošel všemi čteními, Senátem i vetem. Berenika Peštová (ANO) připomněla, že poslanecké návrhy hojně podávala i minulá vláda. Vondráček dodal, že podobný zákon chystala už Nečasova vláda v roce 2013."
+      },
+      {
+        "titulek": "Spor o mise nemá brzdit reformu",
+        "text": "O tom, jestli prezident musí jmenovat i vedoucí stálých misí u mezinárodních organizací, se podle Vondráčka dá vést odborný spor a rozhodnout ho může Ústavní soud. Celá reforma kvůli tomu podle něj stát nemá."
+      }
+    ],
+    "navrhy": [
+      "účinnost od 1. 11. 2026 (Zuzana Ožanová)",
+      "delší lhůta pro pracovní hodnocení, prodloužení funkčního období vedoucích bez ministra a další úpravy (Zuzana Ožanová)",
+      "výjimka z požadavku na vzdělání i pro vedoucí úředníky (Marie Pošarová)",
+      "pětileté funkční období tajemníků obecních úřadů a ředitelů krajských úřadů (Miroslav Žbánek)",
+      "změny zákona o podpoře sportu (Boris Šťastný) a zrušení dozorčí komise Národní sportovní agentury (Patrik Nacher)",
+      "pevné hlasování ve třetím čtení 26. 6. ve 13.15 (Boris Šťastný)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_6_00045",
+        "jmeno": "Radek Vondráček",
+        "strana": "ANO",
+        "funkce": "předkladatel",
+        "citace": "Pracovní smlouva je pružnější, rychlejší a administrativně méně náročný institut než správní rozhodnutí.",
+        "kontext": "Z úvodního slova v prvním čtení."
+      },
+      {
+        "steno_id": "2025_6_00095",
+        "jmeno": "Libor Vondráček",
+        "strana": "SPD",
+        "funkce": "spolupředkladatel",
+        "citace": "Pokud jsou tady nějaké argumenty, že se jedná o snahu politizovat státní správu, tak je tomu přesně naopak. Tento zákon bude přísnější z hlediska nároků na státní úředníky, pokud jde o jejich členství v politických stranách.",
+        "kontext": "Stanovisko klubu v prvním čtení."
+      },
+      {
+        "steno_id": "2025_24_00113",
+        "jmeno": "Berenika Peštová",
+        "strana": "ANO",
+        "citace": "Takže ono sypat popel by si na hlavu měli všichni.",
+        "kontext": "Na výtky k poslaneckému návrhu odpověděla, že za minulé vlády bylo podáno 229 poslaneckých návrhů, skoro čtvrtina všech."
+      },
+      {
+        "steno_id": "2025_24_00822",
+        "jmeno": "Radek Vondráček",
+        "strana": "ANO",
+        "funkce": "předkladatel",
+        "citace": "Můžu všem slíbit, že horší to nebude, než je to teď ve státní správě.",
+        "kontext": "Celé závěrečné slovo ve třetím čtení, chvíli před hlasováním."
+      },
+      {
+        "steno_id": "2025_30_00069",
+        "jmeno": "Radek Vondráček",
+        "strana": "ANO",
+        "funkce": "předkladatel",
+        "citace": "Já samozřejmě respektuji Senát a jeho výhrady, ale jsem přesvědčen o tom, že Česká republika potřebuje modernější a pružnější státní správu, ne další zakonzervování současného systému.",
+        "kontext": "Před hlasováním o zamítnutí Senátem."
+      },
+      {
+        "steno_id": "2025_35_00050",
+        "jmeno": "Zuzana Ožanová",
+        "strana": "ANO",
+        "funkce": "spolupředkladatelka",
+        "citace": "Sněmovna jede čistě podle zákoníku práce, ne podle služebního zákona, jak by si někteří mohli myslet.",
+        "kontext": "O tom, že tajemníci výborů a sněmovní legislativa mají smlouvy podle zákoníku práce."
+      },
+      {
+        "steno_id": "2025_35_00016",
+        "jmeno": "Radek Vondráček",
+        "strana": "ANO",
+        "funkce": "předkladatel",
+        "citace": "Pokud se prezidentské veto stane jen dalším politickým nesouhlasem s rozhodnutím parlamentní většiny, ztrácí svou mimořádnou váhu a autoritu.",
+        "kontext": "Při projednávání veta 14. 10."
+      },
+      {
+        "steno_id": "2025_35_00028",
+        "jmeno": "Helena Válková",
+        "strana": "ANO",
+        "citace": "Ale ta pravomoc přísluší už teď ve značné míře a rozsahu právě ministru zahraničních věcí.",
+        "kontext": "O sporu s prezidentem, kdo jmenuje vedoucí stálých misí. Odmítla, že by šlo o pomstu prezidentovi."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "nazev_oficialni": "Návrh poslanců Radka Vondráčka, Renaty Vesecké, Libora Vondráčka a Zuzany Ožanové na vydání zákona o právních poměrech státních zaměstnanců v ministerstvech a jiných správních úřadech (zákon o státních zaměstnancích)",
+  "typ_predpisu": "poslanecký návrh zákona",
+  "meni_predpisy": [
+    "Zákon č. 234/2014 Sb., o státní službě (ruší se, nahrazuje ho zákon o státních zaměstnancích)",
+    "Tisk 77, Návrh zákona, kterým se mění některé zákony v souvislosti s přijetím zákona o právních poměrech státních zaměstnanců v ministerstvech a jiných správních úřadech: mimo jiné zákon o zahraniční službě, zákon o úřednících územních samosprávných celků a zákon o podpoře sportu (vyšel jako č. 197/2026 Sb.)"
+  ],
+  "klicova_slova": [
+    "zákon o státních zaměstnancích",
+    "služební zákon",
+    "zákon o státní službě",
+    "státní úředníci",
+    "zákoník práce",
+    "politizace státní správy",
+    "sněmovní tisk 76",
+    "sněmovní tisk 77",
+    "Radek Vondráček",
+    "veto prezidenta"
+  ]
+}

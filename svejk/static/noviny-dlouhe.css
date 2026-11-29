@@ -3091,3 +3091,8 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
 .article-more > summary::before{content:"+ ";color:var(--orange)}
 .article-more[open] > summary::before{content:"− "}
 .article-more > .p{margin-top:10px}
+
+/* rozcestník zákonů: skupiny */
+.zakony-group-title{margin:34px 0 4px;font-family:var(--font-sans);font-size:15px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--char);border-bottom:3px solid var(--char);padding-bottom:6px}
+.zakony-group-title:first-of-type{margin-top:12px}
+.zakony-group-count{display:inline-block;min-width:1.6em;margin-left:6px;padding:1px 6px;font-size:12px;text-align:center;background:var(--yellow);border:2px solid var(--char)}

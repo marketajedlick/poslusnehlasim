@@ -1,0 +1,559 @@
+{
+  "slug": "ustava-nku",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 47,
+  "eyebrow": "Sněmovní tisk 47 · senátní návrh ústavního zákona",
+  "nazev": "NKÚ má smět kontrolovat Českou televizi a Český rozhlas",
+  "nazev_kratky": "NKÚ a veřejnoprávní média",
+  "perex": "Senát navrhl doplnit do Ústavy jednu větu: Nejvyšší kontrolní úřad bude smět kontrolovat hospodaření České televize a Českého rozhlasu. Návrh prošel ve Sněmovně prvním i druhým čtením, ve třetím bude potřebovat 120 hlasů. Opozice podmiňuje podporu pojistkou pro zákony o médiích.",
+  "meta": "Novela Ústavy (tisk 47), která pouští NKÚ do ČT a ČRo, krok po kroku: hlasování, pozměňovací návrhy a citace koalice i opozice ze stenozáznamů.",
+  "seo_title": "NKÚ a kontrola ČT a ČRo: novela Ústavy krok po kroku",
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "novela-ustav-z-ustava-cr"
+  ],
+  "stav": "Po druhém čtení čeká od června 2026 na třetí čtení. Koalice ho několikrát zařadila na program, naposledy na pátek 27. 11., Sněmovna se k němu ale zatím nedostala.",
+  "predkladatel": "Senát, za něj senátorka Hana Kordová Marvanová",
+  "zpravodaj": "Libor Vondráček (SPD)",
+  "garancni_vybor": "ústavně-právní výbor",
+  "nazev_oficialni": "Senátní návrh ústavního zákona, kterým se mění ústavní zákon č. 1/1993 Sb., Ústava České republiky, ve znění pozdějších ústavních zákonů",
+  "typ_predpisu": "senátní návrh ústavního zákona",
+  "meni_predpisy": [
+    "Ústavní zákon č. 1/1993 Sb., Ústava České republiky (čl. 97, Nejvyšší kontrolní úřad)"
+  ],
+  "klicova_slova": [
+    "NKÚ",
+    "Nejvyšší kontrolní úřad",
+    "kontrola České televize",
+    "kontrola Českého rozhlasu",
+    "novela Ústavy",
+    "ústavní zákon",
+    "článek 97 Ústavy",
+    "veřejnoprávní média",
+    "sněmovní tisk 47",
+    "Hana Kordová Marvanová"
+  ],
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Jedna nová věta v článku 97 Ústavy",
+    "text": "Senát poslal záměrně úzký návrh. Mění jen článek 97, který říká, co smí kontrolovat Nejvyšší kontrolní úřad. Výbory doporučily schválit ho beze změn.",
+    "body": [
+      "Do Ústavy přibude věta: „Nejvyšší kontrolní úřad dále vykonává kontrolu hospodaření právnických osob zřízených zákonem poskytujících veřejnou službu v oblasti televizního a rozhlasového vysílání.“",
+      "Prakticky jde o Českou televizi a Český rozhlas. Dnes je NKÚ kontrolovat nemůže, hospodaření hlídají jen jejich rady a dozorčí komise.",
+      "NKÚ by kontroloval, jak média nakládají s penězi. Do obsahu vysílání mluvit nemá.",
+      "Další instituce, třeba státní podniky, obce nebo kraje, návrh nezahrnuje. Širší pokusy o rozšíření pravomocí NKÚ v minulosti neprošly Senátem.",
+      "Vláda k návrhu vydala souhlasné stanovisko.",
+      "Jde o ústavní zákon: ve Sněmovně potřebuje 120 hlasů ze 200 a v Senátu tři pětiny přítomných."
+    ],
+    "zmeny": "Zatím se nic nezměnilo. Ve druhém čtení se poslanci přihlásili k šesti pozměňovacím návrhům, hlasovat se o nich bude ve třetím čtení: opozice chce zákony o ČT a ČRo zařadit mezi ty, které Sněmovna nemůže schválit bez Senátu (návrh 1089), Piráti chtějí pustit NKÚ i do státních podniků a firem ovládaných státem (1041 a 1071), koalice chce kontrolu i zpětně (627), Radek Vondráček (ANO) kontrolu mezinárodních organizací (1049) a Karel Dvořák (STAN) další zákony mezi ty, kde musí souhlasit i Senát (1082)."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Senát poslal návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "1. 12. 2025",
+      "text": "Senát návrh schválil už podruhé. Poprvé ho poslal na konci minulého volebního období, Sněmovna ho ale nestihla projednat. Po volbách ho senátoři schválili znovu ve stejném znění. Za Senát ho ve Sněmovně hájí senátorka Hana Kordová Marvanová. Vláda Andreje Babiše 23. 12. 2025 vydala souhlasné stanovisko.",
+      "kroky": [
+        {
+          "datum": "3. 3. 2026",
+          "text": "Zpravodaj Libor Vondráček (SPD) připomněl, že návrh dostali poslanci 1. 12. 2025 a vláda s ním souhlasí.",
+          "steno_id": "2025_10_00088"
+        },
+        {
+          "datum": "3. 3. 2026",
+          "text": "Souvislost se zrušením poplatků (tisk 231): senátorka Kordová Marvanová citovala stanovisko legislativního odboru NKÚ, podle kterého bude novela Ústavy potřeba, i kdyby se financování ČT a ČRo změnilo. Obě média jsou totiž právnické osoby oddělené od státu.",
+          "steno_id": "2025_10_00134"
+        }
+      ],
+      "slovnicek": "nku",
+      "slovnicek_label": "Co je NKÚ? →"
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "3. 3. 2026",
+      "schuze": 10,
+      "text": "Koalice dala návrh na první místo v bloku prvních čtení. Debata byla většinou věcná. Nikdo nenavrhl návrh zamítnout ani vrátit, takže se hlasovalo jen o tom, které výbory ho dostanou.",
+      "vysledek": "Prošlo bez hlasování o zamítnutí. Návrh dostaly čtyři výbory, nikdo nebyl proti.",
+      "kroky": [
+        {
+          "datum": "3. 3.",
+          "cas": "17:47",
+          "text": "Při schvalování programu Sněmovna na návrh Taťány Malé (ANO) zařadila tisk 47 jako první bod bloku prvních čtení.",
+          "steno_id": "2025_10_00080",
+          "hlasovani": {
+            "cislo": 4,
+            "co": "Tisk 47 jako první bod v bloku prvních čtení.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Senátorka Hana Kordová Marvanová vysvětlila, že ČT a ČRo dnes nekontroluje nikdo zvenčí, jen jejich rady. Návrh prý podporují i obě rady a samotná média.",
+          "steno_id": "2025_10_00086"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Tomio Okamura (SPD) návrh podpořil a označil ho za první krok ke zrušení koncesionářských poplatků.",
+          "steno_id": "2025_10_00090"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Barbora Urbanová (STAN) oznámila, že STAN novelu „v této chvíli“ nepodpoří. Důvod: koalice mluví o zrušení poplatků a vláda nemá jasný plán, jak budou média financovaná.",
+          "steno_id": "2025_10_00092",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Martin Baxa (ODS), bývalý ministr kultury, kontrolu NKÚ podpořil, ale ptal se, proč koalice tak spěchá. Poprvé zmínil nápad zařadit zákony o ČT a ČRo mezi zákony, které nejde schválit bez Senátu.",
+          "steno_id": "2025_10_00096"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Samuel Volpe (Piráti) ohlásil pozměňovací návrh, který by NKÚ pustil i do státních podniků a firem ovládaných státem, bez obcí a krajů. Libor Vondráček (SPD) i senátorka varovali, že širší návrh může v Senátu padnout.",
+          "steno_id": "2025_10_00102"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Ministr kultury Oto Klempíř (Motoristé) návrh za vládu podpořil.",
+          "steno_id": "2025_10_00112"
+        },
+        {
+          "datum": "",
+          "cas": "20:10",
+          "text": "Garančním výborem se stal ústavně-právní výbor. Na návrhy z rozpravy návrh dostal i mediální výbor, kontrolní výbor a stálá komise pro Ústavu.",
+          "steno_id": "2025_10_00135",
+          "hlasovani": {
+            "cislo": 45,
+            "co": "Přikázat návrh ústavně-právnímu výboru jako garančnímu."
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 46,
+              "co": "Přikázat i výboru pro mediální záležitosti.",
+              "kdo_navrhl": "František Talíř (KDU-ČSL)"
+            },
+            {
+              "cislo": 47,
+              "co": "Přikázat i kontrolnímu výboru.",
+              "kdo_navrhl": "Jakub Janda (ODS)"
+            },
+            {
+              "cislo": 48,
+              "co": "Přikázat i stálé komisi pro Ústavu.",
+              "kdo_navrhl": "Libor Vondráček (SPD)"
+            }
+          ],
+          "skupina_label": "Další výbory"
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 10,
+          "datum_unl": "03.03.2026",
+          "slug": "novela-ustav-z-ustava-cr",
+          "label": "NKÚ dostane dohled nad financemi veřejných médií (3. 3.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbory",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "březen až duben 2026",
+      "text": "Všechny výbory, které návrh projednaly, doporučily ho schválit beze změn. Ústavně-právní výbor 30. dubna, kontrolní výbor 29. dubna, souhlas dal i mediální výbor a stálá komise pro Ústavu. Jeden pozměňovací návrh v kontrolním výboru podporu nezískal.",
+      "kroky": [
+        {
+          "datum": "6. 5. 2026",
+          "text": "Zpravodaj ústavně-právního výboru Libor Vondráček (SPD) ohlásil, že výbor doporučil návrh schválit a že jsou načtené čtyři pozměňovací návrhy.",
+          "steno_id": "2025_17_00043"
+        },
+        {
+          "datum": "6. 5. 2026",
+          "text": "Mediální výbor podle zpravodaje Ondřeje Babky (ANO) jednal za účasti prezidenta NKÚ i zástupců ČT a ČRo a doporučil návrh bez změn.",
+          "steno_id": "2025_17_00045"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "6. a 13. 5. 2026",
+      "schuze": 17,
+      "text": "Druhé čtení se táhlo dva dny. Opozice v něm představila podmínku: kontrolu NKÚ podpoří, jen když se do Ústavy zároveň dostane pojistka pro zákony o ČT a ČRo. Koalice ji obvinila z obstrukce. Senátorka Kordová Marvanová opakovaně prosila, ať se na návrh nic nenabaluje.",
+      "vysledek": "Rozprava skončila 13. 5. Poslanci se přihlásili k šesti pozměňovacím návrhům, hlasovat se o nich bude ve třetím čtení.",
+      "kroky": [
+        {
+          "datum": "6. 5.",
+          "cas": "",
+          "text": "Senátorka Kordová Marvanová připomněla, že novela je úzká schválně: širší pokusy v minulosti padly kvůli sporům o jiná témata.",
+          "steno_id": "2025_17_00041"
+        },
+        {
+          "datum": "",
+          "cas": "16:12",
+          "text": "Taťána Malá (ANO) hned na začátku rozpravy prosadila, že se schůze v 17.55 přeruší do 13. 5. O samotném návrhu se nehlasovalo.",
+          "steno_id": "2025_17_00050",
+          "hlasovani": {
+            "cislo": 5,
+            "co": "Přerušit 17. schůzi nejpozději v 17.55 do středy 13. 5.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Jan Jakob (TOP 09) zhruba hodinu mluvil o vládních plánech s ČT a ČRo. Předsedající ho napomínal, ať se drží návrhu. Ondřej Babka (ANO) to nazval ukázkovou obstrukcí.",
+          "steno_id": "2025_17_00071"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Marek Benda (ODS) upozornil na koaliční pozměňovací návrh Taťány Malé, Tomia Okamury a Borise Šťastného. Místo slov „zřízených zákonem“ chce psát „pokud byly zákonem zřízeny“. Podle Bendy to připouští, že ČT a ČRo nemusí být zřízené zákonem.",
+          "steno_id": "2025_17_00081",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Lucie Bartošová (ODS) za opozici představila pozměňovací návrh, podle kterého by zákony o ČT a ČRo nešlo schválit bez souhlasu Senátu. Ústavní většinu by ale nepotřebovaly.",
+          "steno_id": "2025_17_00085",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "17:57",
+          "text": "Marek Benda (ODS) nedomluvil, místopředseda Jan Skopeček (ODS) schůzi přerušil do 13. 5.",
+          "steno_id": "2025_17_00090"
+        },
+        {
+          "datum": "13. 5.",
+          "cas": "",
+          "text": "Benda v přerušeném projevu pokračoval. Pokud by prošla koaliční změna, je podle něj otázka, jestli má zbytek Sněmovny i Senát pro novelu hlasovat.",
+          "steno_id": "2025_17_00178"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Libor Vondráček (SPD) připomněl, že jde o návrh Senátu, ne koalice, a věří, že 120 hlasů se nakonec najde. Barbora Urbanová (STAN) odpověděla, že opozice chce o věci jednat.",
+          "steno_id": "2025_17_00219"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Michaela Šebelová (STAN) řekla, že pokud neprojdou opoziční pozměňovací návrhy, STAN novelu nepodpoří.",
+          "steno_id": "2025_17_00269",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "V podrobné rozpravě se poslanci přihlásili k pozměňovacím návrhům: Samuel Volpe (Piráti) k 1041 a 1071, Tomio Okamura (SPD) ke koaličnímu 627 (kontrola i zpětně), Radek Vondráček (ANO) k 1049, Karel Dvořák (STAN) k 1082 a Martin Baxa (ODS) k opozičnímu 1089.",
+          "steno_id": "2025_17_00336"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Předsedající Jiří Barták (Motoristé) druhé čtení ukončil. Nikdo nenavrhl návrh zamítnout ani zkrátit lhůty.",
+          "steno_id": "2025_17_00343"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "probiha",
+      "text": "Ústavně-právní výbor projednávání ukončil 12. 6. 2026 a návrh je od té doby připravený na třetí čtení. Nejdřív se hlasuje o pozměňovacích návrzích, pak o celé novele. Na ústavní zákon je potřeba souhlas tří pětin všech poslanců, tedy 120 hlasů, bez ohledu na to, kolik jich je v sále. Koalice ho na program zařadila několikrát, ale Sněmovna se k němu zatím nedostala.",
+      "kroky": [
+        {
+          "datum": "26. 5. 2026",
+          "text": "Grémium navrhlo třetí čtení tisku 47 vyřadit z programu 20. schůze.",
+          "steno_id": "2025_20_00002"
+        },
+        {
+          "datum": "23. 6. 2026",
+          "cas": "22:18",
+          "text": "Na návrh Taťány Malé (ANO) Sněmovna zařadila třetí čtení na středu 24. 6. jako čtvrtý bod. Ten den se k němu nedostala.",
+          "steno_id": "2025_24_00085",
+          "schuze": 24,
+          "hlasovani": {
+            "cislo": 10,
+            "co": "Třetí čtení tisku 47 na středu 24. 6. jako čtvrtý bod.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          }
+        },
+        {
+          "datum": "3. 11. 2026",
+          "cas": "17:20",
+          "text": "Sněmovna zařadila třetí čtení na pátek 6. 11. jako první bod. Ani tehdy se na něj nedostalo.",
+          "steno_id": "2025_34_02739",
+          "schuze": 34,
+          "hlasovani": {
+            "cislo": 322,
+            "co": "Třetí čtení tisku 47 na pátek 6. 11. jako první bod.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          }
+        },
+        {
+          "datum": "24. 11. 2026",
+          "cas": "19:18",
+          "text": "Naposledy ho Sněmovna zařadila na pátek 27. 11. jako pátý bod. V pátek se hlasovalo o jiných zákonech a na tisk 47 nedošlo.",
+          "steno_id": "2025_37_00088",
+          "schuze": 37,
+          "hlasovani": {
+            "cislo": 44,
+            "co": "Třetí čtení tisku 47 v pátek jako pátý bod.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          }
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "ceka",
+      "text": "Ústavní zákon musí Senát výslovně schválit, a to třemi pětinami přítomných senátorů. Nechat lhůtu uplynout nemůže, tím by zákon neprošel. Sněmovna ho přehlasovat nemůže. Senát hlasuje o znění, které schválí Sněmovna, i s případnými změnami.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "ceka",
+      "text": "Ústavní zákon prezident vetovat nemůže. Právo vrátit zákon Sněmovně se na ústavní zákony nevztahuje."
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "ceka",
+      "text": "Novela začne platit vyhlášením ve Sbírce zákonů. Den účinnosti stanoví sama, ve Sněmovně nezazněl."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Pozměňovací návrhy uvádíme podle toho, jak je poslanci popsali v sále.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Kontrolu ČT a ČRo Nejvyšším kontrolním úřadem opozice v zásadě chce, měla ji i v programu Fialovy vlády. V Senátu, kde má většinu, návrh podpořila. Teď ale tvrdí, že se situace změnila: koalice chce zrušit poplatky a podle opozice média oslabit. Všechny opoziční kluby proto podepsaly pozměňovací návrh, podle kterého by zákony o ČT a ČRo nešlo změnit bez souhlasu Senátu. STAN řekl, že bez něj novelu nepodpoří. ODS je připravená novelu podpořit, pokud se najde rozumná shoda. Piráti novelu podporují a chtějí ji rozšířit i na státní podniky.",
+    "argumenty": [
+      {
+        "titulek": "Kontrola ano, ale ne teď",
+        "text": "STAN měl kontrolu NKÚ v programu. Podle Barbory Urbanové ale nejde měnit Ústavu, dokud vláda neřekne, jak bude média financovat a jak ochrání jejich nezávislost."
+      },
+      {
+        "titulek": "Pojistka pro zákony o médiích",
+        "text": "Opoziční návrh 1089 zařazuje zákony o ČT a ČRo do článku 40 Ústavy, mezi zákony, které Sněmovna nemůže schválit proti vůli Senátu. Stačila by prostá většina v obou komorách, stejně jako u volebních zákonů."
+      },
+      {
+        "titulek": "Koaliční změna otevírá dveře",
+        "text": "Marek Benda varoval, že koaliční formulace „pokud byly zákonem zřízeny“ připouští, že ČT a ČRo už nemusí existovat ze zákona."
+      },
+      {
+        "titulek": "Kontrola nesmí být záminka",
+        "text": "Lucie Bartošová a Petr Hladík upozorňovali, že zprávy NKÚ se dají vytrhnout z kontextu a použít jako argument pro škrty v médiích."
+      },
+      {
+        "titulek": "Když už měnit Ústavu, tak pořádně",
+        "text": "Piráti chtějí, aby NKÚ mohl kontrolovat i státní podniky a firmy ovládané státem, třeba Čepro nebo MERO. Obce a kraje schválně vynechali, aby návrh prošel Senátem."
+      }
+    ],
+    "navrhy": [
+      "zařadit zákony o ČT a ČRo mezi zákony, které nejde schválit bez Senátu (návrh 1089 všech opozičních klubů, v rozpravě Marek Benda a Martin Baxa)",
+      "rozšířit pravomoc NKÚ na právnické osoby zřízené zákonem a firmy ovládané státem a zařadit zákon o NKÚ do článku 40 (návrhy 1041 a 1071, Samuel Volpe a Olga Richterová)",
+      "doplnit do článku 40 další zákony (návrh 1082, Karel Dvořák)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_10_00092",
+        "jmeno": "Barbora Urbanová",
+        "strana": "STAN",
+        "citace": "Hnutí STAN předmětnou ústavní novelu v této chvíli, a to podtrhuji, v této chvíli, nepodpoří.",
+        "kontext": "Stanovisko klubu v prvním čtení. STAN přitom měl kontrolu NKÚ ve volebním programu."
+      },
+      {
+        "steno_id": "2025_10_00096",
+        "jmeno": "Martin Baxa",
+        "strana": "ODS",
+        "funkce": "bývalý ministr kultury",
+        "citace": "Takže na straně jedné se tady ostře tlačí na zavedení kontroly NKÚ, já to podporuji. Na straně druhé ale ta hlavní část, to znamená zrušení koncesionářských poplatků a všechno to, co s tím souvisí, vlastně je úplně neznámé.",
+        "kontext": "Baxa přiznal, že Fialova vláda kontrolu NKÚ slíbila a nesplnila."
+      },
+      {
+        "steno_id": "2025_17_00081",
+        "jmeno": "Marek Benda",
+        "strana": "ODS",
+        "citace": "Tak se netvařte, že se tady bavíme o něčem úplně éterickém, když vy sami přicházíte s tím, že Český rozhlas a Česká televize nemusí být zákonem zřízeny.",
+        "kontext": "O koaličním pozměňovacím návrhu Malé, Okamury a Šťastného."
+      },
+      {
+        "steno_id": "2025_17_00085",
+        "jmeno": "Lucie Bartošová",
+        "strana": "ODS",
+        "citace": "Kontrola hospodaření je správná, dokud zůstane kontrolou hospodaření. Jakmile se ze zprávy od NKÚ udělá politická páka pro plošnou přestavbu veřejnoprávních médií, tak už nejde o transparentnost. Jde o záminku.",
+        "kontext": "Představovala opoziční návrh, aby zákony o ČT a ČRo nešly schválit bez Senátu."
+      },
+      {
+        "steno_id": "2025_17_00269",
+        "jmeno": "Michaela Šebelová",
+        "strana": "STAN",
+        "funkce": "předsedkyně klubu",
+        "citace": "A pokud nebudou přijaty naše pozměňovací návrhy, tak nebudeme moci výslednou novelu jako Starostové podpořit.",
+        "kontext": "STAN se k opozičnímu návrhu Marka Bendy připodepsal."
+      },
+      {
+        "steno_id": "2025_17_00261",
+        "jmeno": "Jakub Krainer",
+        "strana": "STAN",
+        "citace": "Problém je ztráta důvěry v motivaci těch, kteří tento návrh prosazují právě teď.",
+        "kontext": "Podle Krainera samotný NKÚ problémem není."
+      },
+      {
+        "steno_id": "2025_10_00116",
+        "jmeno": "Petr Hladík",
+        "strana": "KDU-ČSL",
+        "citace": "Zprávy NKÚ je potřeba číst poctivě, číst přesně a nevytrhovat z kontextu jenom mediální sdělení, která se občas ze zpráv NKÚ dají vytáhnout a také dezinterpretovat.",
+        "kontext": "KDU-ČSL kontrolu NKÚ v prvním čtení podpořila."
+      },
+      {
+        "steno_id": "2025_10_00102",
+        "jmeno": "Samuel Volpe",
+        "strana": "Piráti",
+        "citace": "Rozšíření působnosti NKÚ proto považuji za jeden z nejdůležitějších protikorupčních návrhů, protože posiluje prevenci, zvyšuje pravděpodobnost odhalení systémových chyb a především dává veřejnosti a zákonodárci tvrdá data, ne pouze dojmy.",
+        "kontext": "Piráti novelu podporují a chtějí ji rozšířit na státní podniky."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Návrh nepřišel od koalice, ale ze Senátu. Koalice ho podporuje, vláda k němu dala souhlasné stanovisko a ministr kultury Oto Klempíř ho v sále podpořil. ČT a ČRo podle koalice hospodaří s miliardami z poplatků a jejich rady nemají na skutečnou kontrolu síly. Opozici koaliční poslanci vyčítají, že kontrolu NKÚ měla Fialova vláda v programu a nesplnila ji a že teď hledá záminky a obstruuje. Tomio Okamura (SPD) novelu označil za první krok ke zrušení poplatků. Koalice má vlastní pozměňovací návrhy, mimo jiné aby NKÚ mohl kontrolovat i zpětně.",
+    "argumenty": [
+      {
+        "titulek": "Veřejné peníze pod veřejnou kontrolou",
+        "text": "ČT a ČRo dostávají peníze od všech, kdo platí poplatky. Kontrola NKÚ se má týkat jen hospodaření, ne obsahu vysílání."
+      },
+      {
+        "titulek": "Rady ČT a ČRo nestačí",
+        "text": "Rady a dozorčí komise podle Ondřeje Babky nemají pravomoci ani odborníky. Libor Vondráček opakovaně připomínal začerněné smlouvy ČT za 9,3 milionu korun, které NKÚ nemůže zkontrolovat."
+      },
+      {
+        "titulek": "Vyšší důvěra v média",
+        "text": "Nezávislá kontrola podle koalice zvýší důvěryhodnost ČT a ČRo. Média i jejich rady kontrolu samy chtějí."
+      },
+      {
+        "titulek": "Slib, který splní až tahle vláda",
+        "text": "Ondřej Babka citoval programové prohlášení Fialovy vlády z ledna 2022, které kontrolu NKÚ slibovalo. Podle koalice ji zavede až vláda Andreje Babiše."
+      },
+      {
+        "titulek": "Opozice obstruuje vlastní slib",
+        "text": "Koaliční poslanci vyčítali Janu Jakobovi (TOP 09) hodinový projev o jiných tématech a opozici podmiňování podpory návrhem, který podle nich do novely nepatří."
+      }
+    ],
+    "navrhy": [
+      "kontrola hospodaření ČT a ČRo i zpětně (návrh 627, Tomio Okamura; podle něj jde o tři změny)",
+      "nahradit slova „zřízených zákonem“ slovy „pokud byly zákonem zřízeny“ (Taťána Malá, Tomio Okamura, Boris Šťastný, podle popisu Marka Bendy)",
+      "umožnit NKÚ kontrolovat mezinárodní organizace, jichž je Česko členem (návrh 1049, Radek Vondráček, na žádost ministra Roberta Plagy)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_10_00090",
+        "jmeno": "Tomio Okamura",
+        "strana": "SPD",
+        "funkce": "předseda Sněmovny",
+        "citace": "Vím, že někteří lidé kolem České televize jsou na slovo kontrola hákliví, jenomže kontrola není sprosté slovo.",
+        "kontext": "První řečník rozpravy v prvním čtení."
+      },
+      {
+        "steno_id": "2025_10_00090",
+        "jmeno": "Tomio Okamura",
+        "strana": "SPD",
+        "funkce": "předseda Sněmovny",
+        "citace": "Doufám tedy, že tento návrh celá Sněmovna podpoří a že to je první krok k tomu, abychom, jak už jsem říkal, zrušili koncesionářské poplatky.",
+        "kontext": "Tuhle souvislost pak opozice uváděla jako důvod k opatrnosti."
+      },
+      {
+        "steno_id": "2025_10_00112",
+        "jmeno": "Oto Klempíř",
+        "strana": "Motoristé",
+        "funkce": "ministr kultury",
+        "citace": "Chtěl bych podpořit návrh, který umožní NKÚ kontrolovat hospodaření médií veřejné služby. Je to podle mého absolutně logické a správné.",
+        "kontext": "Za vládu v prvním čtení."
+      },
+      {
+        "steno_id": "2025_10_00094",
+        "jmeno": "Ondřej Babka",
+        "strana": "ANO",
+        "citace": "NKÚ nemá, ani nemůže mít žádnou pravomoc zasahovat právě do obsahu vysílání, do zpravodajství, dramaturgie nebo do nějaké redakční práce, kontrola NKÚ se bude týkat výhradně nakládání s prostředky",
+        "kontext": "Babka je zpravodajem mediálního výboru."
+      },
+      {
+        "steno_id": "2025_10_00094",
+        "jmeno": "Ondřej Babka",
+        "strana": "ANO",
+        "citace": "A vážení kolegové, necitoval jsem z programového prohlášení vlády Andreje Babiše, citoval jsem z programového prohlášení vlády Petra Fialy schváleného 6. ledna 2022.",
+        "kontext": "Předtím přečetl větu o tom, že hospodaření veřejnoprávních médií podrobí vláda kontrole NKÚ."
+      },
+      {
+        "steno_id": "2025_10_00126",
+        "jmeno": "Libor Vondráček",
+        "strana": "SPD",
+        "funkce": "zpravodaj",
+        "citace": "Tak je to možná poprvé v historii české Poslanecké sněmovny, kdy nějaká instituce touží po tom být kontrolována a poslanci by jí chtěli upřít, aby se ta tužba této instituce, že bude kontrolována, tedy nenaplnila.",
+        "kontext": "Reakce na to, že STAN novelu teď nepodpoří."
+      },
+      {
+        "steno_id": "2025_17_00332",
+        "jmeno": "Libor Vondráček",
+        "strana": "SPD",
+        "funkce": "zpravodaj",
+        "citace": "Podle nás se totiž nijak nemění to, že není v pořádku, že například smlouvy za 9,3 milionu korun jsou začerněné a Nejvyšší kontrolní úřad je nemůže kontrolovat.",
+        "kontext": "Stanovisko klubu SPD na konci obecné rozpravy 13. 5."
+      },
+      {
+        "steno_id": "2025_10_00104",
+        "jmeno": "Patrik Nacher",
+        "strana": "ANO",
+        "funkce": "místopředseda Sněmovny",
+        "citace": "Buď chceme, aby NKÚ kontroloval veřejnoprávní média, anebo ne. Anebo pak jenom hledáme důvody, proč to nepodporovat.",
+        "kontext": "Odpověď STAN, podle kterého novela souvisí s vládními plány s médii."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

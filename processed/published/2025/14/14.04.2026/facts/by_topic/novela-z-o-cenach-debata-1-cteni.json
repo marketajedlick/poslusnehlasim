@@ -9,31 +9,30 @@
   ],
   "fakty": [
     {
-      "text": "Schillerová obhajovala legislativní nouzi kvůli regulaci cen pohonných hmot.",
+      "text": "Jakob: chaos a socialistické experimenty vlády.",
       "source": "steno",
-      "steno_id": "2025_14_00005",
-      "citace": "Děkuji za slovo, pane předsedo.",
-      "link_phrase": "Schillerová hájila zrychlené projednávání kvůli cenám na čerpacích stanicích"
+      "steno_id": "2025_14_00121",
+      "citace": "Bohužel ten chaos a socialistické experimenty vlády to vyžadují.",
+      "link_phrase": "chaos a socialistické experimenty vlády"
     },
     {
-      "text": "Hřib vládu obvinil ze socialistického experimentu a právních vad návrhu.",
-      "link_phrase": "Hřib vládu obvinil ze socialistického experimentu a právních vad návrhu"
+      "text": "Hřib: technicky chybné zásahy zhoršují dostupnost.",
+      "source": "steno",
+      "steno_id": "2025_14_00131",
+      "citace": "tak i z toho důvodu, že je děláte technicky chybně, tak prostě dochází k tomu, že ta dostupnost těch pohonných hmot se reálně zhoršuje.",
+      "link_phrase": "technicky chybným zásahům"
     },
     {
-      "text": "Jakob označil návrh za socialistické experimenty bez splnění podmínek nouze.",
-      "link_phrase": "Jakob označil návrh za socialistické experimenty bez splnění podmínek nouze"
-    },
-    {
-      "text": "První čtení schváleno 160:0, druhé čtení v noci padlo 64:89.",
+      "text": "Hlasování 50 ve 23:22: znovu otevřít rozpravu, 64 pro, 89 proti.",
       "source": "votes",
-      "link_phrase": "První čtení schváleno 160:0, druhé čtení v noci padlo 64:89"
+      "link_phrase": "šedesát čtyři hlasů proti osmdesáti devíti"
     }
   ],
   "publikovat": true,
   "priorita": 3,
   "nadpis": "Noc o cenách benzínu",
-  "lead": "Úterý večer navazovalo na první kolo (100:0) a pokračovalo maratonem o regulaci cen pohonných hmot. Vláda tlačila na zrychlené projednávání, opozice mluvila o socialistických experimentech, desítky hlasování trvaly až do půlnoci.",
-  "pointa": "Schillerová hájila zrychlené projednávání kvůli cenám na čerpacích stanicích, Hřib a Jakob útočili na právní vady. Po úterním prvním kole (100:0) následovalo noční závěrečné hlasování 160:0, druhé kolo v noci koalice nenatáhla (64:89). Hřib vládu obvinil ze socialistického experimentu a právních vad návrhu. Jakob označil návrh za socialistické experimenty bez splnění podmínek nouze. První čtení schváleno 160:0, druhé čtení v noci padlo 64:89.",
+  "lead": "Úterní večer patřil debatě o regulaci cen pohonných hmot. Kvůli legislativní nouzi se jednalo bez prvního čtení a bez běžných lhůt. Opozice mluvila o socialistických experimentech, koalice o krizi na Blízkém východě.",
+  "pointa": "Jan Jakob (TOP 09) přišel k pultíku potřetí za den a začal tím, že to vyžadují chaos a socialistické experimenty vlády. Zdeněk Hřib (Piráti) tvrdil, že kvůli technicky chybným zásahům se pohonné hmoty stávají hůř dostupnými. Po jedenácté večer chtěl rozpravu znovu otevřít, aby ministryně odpověděla na otázky. Neprošlo to, šedesát čtyři hlasů proti osmdesáti devíti.",
   "mean": "Zákon má vládě dát nástroj na regulaci cen benzínu a nafty. Ve zkrácené debatě bez standardní lhůty jde o rychlou cestu, kterou opozice považuje za obcházení parlamentu.",
   "pocet_hlasovani": 0,
   "proslo": false

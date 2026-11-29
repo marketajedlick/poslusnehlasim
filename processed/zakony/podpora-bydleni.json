@@ -1,0 +1,678 @@
+{
+  "slug": "podpora-bydleni",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 82,
+  "eyebrow": "Sněmovní tisk 82 · vládní návrh",
+  "nazev": "Podporu bydlení dostanou na starost úřady práce",
+  "nazev_kratky": "Podpora bydlení",
+  "perex": "Vláda přepsala zákon o podpoře bydlení, který přijala minulá Sněmovna. Část agendy přechází z obcí na úřady práce a kontaktní místa pro bydlení budou ve všech obcích s rozšířenou působností. Opozice varovala, že stát rezignuje na prevenci, ale několik jejích návrhů nakonec prošlo.",
+  "meta": "Novela zákona o podpoře bydlení (tisk 82) krok po kroku: hlasování o pozměňovacích návrzích, Senát, prezident a citace vlády i opozice ze stena.",
+  "seo_title": "Novela zákona o podpoře bydlení: cesta zákona a hlasování",
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "s12:novela-z-o-podpore-bydleni",
+    "s17:novela-z-o-podpore-bydleni"
+  ],
+  "stav": "Zákon prošel celou cestou. Sněmovna ho schválila 3. 6. 2026, Senát 9. 7., prezident podepsal 16. 7. a vyšel ve Sbírce zákonů jako č. 129/2026 Sb.",
+  "predkladatel": "vláda, ministryně pro místní rozvoj Zuzana Mrázová (ANO)",
+  "zpravodaj": "Eva Fialová (ANO)",
+  "garancni_vybor": "výbor pro veřejnou správu a regionální rozvoj",
+  "nazev_oficialni": "Vládní návrh zákona, kterým se mění zákon č. 175/2025 Sb., o poskytování některých opatření v podpoře bydlení (zákon o podpoře bydlení)",
+  "typ_predpisu": "vládní návrh zákona",
+  "meni_predpisy": [
+    "Zákon č. 175/2025 Sb., o poskytování některých opatření v podpoře bydlení (zákon o podpoře bydlení)"
+  ],
+  "klicova_slova": [
+    "zákon o podpoře bydlení",
+    "novela zákona o podpoře bydlení",
+    "kontaktní místa pro bydlení",
+    "bytová nouze",
+    "úřad práce",
+    "poradenství v bydlení",
+    "asistence v bydlení",
+    "Národní plán obnovy",
+    "sněmovní tisk 82",
+    "Zuzana Mrázová"
+  ],
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Schválené znění",
+    "text": "Vládní návrh byl původně krátký: měl hlavně zúžit, komu kontaktní místa pro bydlení musí radit. Velkou část změn přinesl až pozměňovací návrh zpravodajky Evy Fialové (ANO). Prošlo i několik návrhů opozice, s nimiž ministryně souhlasila.",
+    "body": [
+      "Část agendy přechází z kontaktních míst pro bydlení na úřady práce. Podle ministryně má být jedno řízení, jedno rozhodnutí a jedno odpovědné místo.",
+      "Kontaktní místa pro bydlení vzniknou na úřadech všech obcí s rozšířenou působností, ne jen na některých.",
+      "Informační systém podpory bydlení přechází z ministerstva pro místní rozvoj na ministerstvo práce a sociálních věcí.",
+      "Mění se výpočet příjmového stropu, přibývá možnost individuálního posouzení a seznam lidí, ke kterým se přihlíží zvlášť (například lidé se zdravotním postižením nebo v rozvodovém řízení).",
+      "Obecný příjmový limit je dvojnásobek životního minima místo navržených 1,6násobku. Spodní hranice pro takzvanou uplatnitelnost bytu klesla z 1,0 na 0,5 životního minima.",
+      "Poskytovatelem podpůrných opatření se mohou stát i městské části a městské obvody, podle stena od 1. 1. 2027.",
+      "Žadatelé o pověření dokládají bezúhonnost novým způsobem (návrh výboru)."
+    ],
+    "zmeny": "Proti vládnímu návrhu se změnilo hodně. Prošel návrh Evy Fialové (ANO) s přesunem agendy na úřady práce. Prošel také návrh Elišky Olšákové (STAN), který podle ministryně zachovává původní okruh lidí, kterým kontaktní místa radí, tedy právě to, co chtěl vládní návrh původně zúžit. Prošly i návrhy Veroniky Kovářové (Piráti) na mírnější příjmové limity a zapojení městských částí, návrh Zdeňky Blišťanové (TOP 09) o psychoterapeutech a návrh Mariana Jurečky (KDU-ČSL), který dává úřadům práce přednostní prostor u zvlášť naléhavých případů."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Vláda poslala návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "13. 1. 2026",
+      "text": "Zákon o podpoře bydlení přijala minulá Sněmovna v roce 2025. Vláda Andreje Babiše (ANO, SPD, Motoristé) uložila ministryni pro místní rozvoj Zuzaně Mrázové (ANO) ho upravit a novelu schválila v lednu. Sněmovna ji vede jako tisk 82. Na zákon je navázané čerpání peněz z Národního plánu obnovy."
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "13. 3. 2026",
+      "schuze": 12,
+      "text": "Ministryně řekla, že poradenství na kontaktních místech má dostat jen ten, kdo si bydlení neumí zajistit sám a má vazbu k danému místu. Opozice tvrdila, že tím stát škrtá prevenci a ohrožuje evropské peníze.",
+      "vysledek": "Prošlo. Zamítnutí (27 pro, 86 proti) ani vrácení vládě (29 pro, 81 proti) neprošlo.",
+      "kroky": [
+        {
+          "datum": "13. 3.",
+          "cas": "",
+          "text": "Zuzana Mrázová (ANO) návrh uvedla. Kontaktní místa mají radit lidem s vazbou k danému obvodu, kteří si bydlení nemohou sehnat sami nebo o něj brzy přijdou. Nemají podle ní nahrazovat realitní a advokátní kanceláře. Navrhla, aby zákon platil co nejdřív, dnem po vyhlášení.",
+          "steno_id": "2025_12_00025"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Olga Richterová (Piráti) připomněla, že dopady bytové nouze stojí podle odborníků 4,1 miliardy ročně a na ubytovnách žije až 60 000 dětí. Eliška Olšáková (STAN) varovala před ohrožením více než 9 miliard z evropských fondů.",
+          "steno_id": "2025_12_00049"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Za SPD Tomáš Doležal oznámil podporu. Původní zákon podle něj zatěžoval obce a poradenství komukoli, kdo půjde kolem, není ve veřejném zájmu.",
+          "steno_id": "2025_12_00061"
+        },
+        {
+          "datum": "",
+          "cas": "13:50",
+          "text": "Návrh na zamítnutí od Veroniky Kovářové (Piráti) a Elišky Olšákové (STAN) neprošel.",
+          "steno_id": "2025_12_00112",
+          "hlasovani": {
+            "cislo": 3,
+            "co": "Zamítnout návrh v prvním čtení.",
+            "kdo_navrhl": "Veronika Kovářová (Piráti), Eliška Olšáková (STAN)"
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "13:51",
+          "text": "Vrátit zákon vládě k dopracování také neprošlo.",
+          "steno_id": "2025_12_00112",
+          "hlasovani": {
+            "cislo": 4,
+            "co": "Vrátit návrh vládě k dopracování.",
+            "kdo_navrhl": "Veronika Kovářová (Piráti)"
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "13:52",
+          "text": "Zákon dostal výbor pro veřejnou správu a regionální rozvoj. Přikázání i sociálnímu výboru neprošlo, 52 poslanců se zdrželo. Lhůta pro výbor se zkrátila na 30 dní.",
+          "steno_id": "2025_12_00114",
+          "hlasovani": {
+            "cislo": 5,
+            "co": "Přikázat návrh výboru pro veřejnou správu a regionální rozvoj."
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 6,
+              "co": "Přikázat i sociálnímu výboru.",
+              "kdo_navrhl": "Eliška Olšáková (STAN)"
+            },
+            {
+              "cislo": 7,
+              "co": "Zkrátit lhůtu pro výbor na 30 dní.",
+              "kdo_navrhl": "Eva Fialová (ANO)"
+            }
+          ],
+          "skupina_label": "Další výbor a lhůta"
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 12,
+          "datum_unl": "13.03.2026",
+          "slug": "novela-z-o-podpore-bydleni",
+          "label": "Bydlení na první pokus (13. 3.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbor pro veřejnou správu a regionální rozvoj",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "duben 2026",
+      "text": "Výbor zákon projednal v dubnu před druhým čtením a znovu po něm. Před druhým čtením dostal 11 pozměňovacích návrhů a přijal jeden, o tom, jak žadatel o pověření dokládá bezúhonnost. Doporučil zákon schválit.",
+      "kroky": [
+        {
+          "datum": "duben 2026",
+          "text": "Zpravodajka Eva Fialová (ANO) shrnula, že návrhy se týkaly hlavně příjmového stropu, kontaktních míst ve všech obcích s rozšířenou působností, městských částí a asistence. Výbor přijal jen návrh o bezúhonnosti.",
+          "steno_id": "2025_14_00302"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "15. 4. 2026",
+      "schuze": 14,
+      "text": "Ve druhém čtení se nehlasovalo, jen se podávaly pozměňovací návrhy. Zpravodajka Fialová přišla s velkým návrhem, který přesouvá část agendy na úřady práce. Opozice podala vlastní návrhy a dlouho se přela o Agenturu pro sociální začleňování.",
+      "vysledek": "Hotovo. Padly pozměňovací návrhy koalice i opozice.",
+      "kroky": [
+        {
+          "datum": "15. 4.",
+          "cas": "",
+          "text": "Mrázová řekla, že zákon zdědili složitý a drahý. Novela má podle ní dát jedno řízení, jedno rozhodnutí a jedno odpovědné místo, úřad práce, a kontaktní místa ve všech obcích s rozšířenou působností.",
+          "steno_id": "2025_14_00300"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Eva Fialová (ANO) vysvětlila svůj pozměňovací návrh. Původní systém podle ní vytvářel státní realitku a drahý úřad. Úřady práce už o lidech vědí, kde bydlí, kolik mají dětí a jaké dávky berou.",
+          "steno_id": "2025_14_00316"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Ministr práce Aleš Juchelka (ANO) četl ze stanoviska Legislativní rady vlády z minulého období, podle kterého se původní zákon posuzoval ve velmi krátkých termínech.",
+          "steno_id": "2025_14_00340"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "V podrobné rozpravě podali pozměňovací návrhy zpravodajka za ANO a poslanci STAN, Pirátů, KDU-ČSL a TOP 09.",
+          "steno_id": "2025_14_00390"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "29. 5. a 3. 6. 2026",
+      "schuze": 17,
+      "text": "Třetí čtení začalo v pátek 29. května a skončilo až o pět dní později. První den se debata zvrhla v osobní přestřelku mezi Piráty a poslanci ANO. Ve středu 3. června se hlasovalo o pozměňovacích návrzích a o zákonu jako celku.",
+      "vysledek": "Schváleno: 118 pro, 23 proti. Pro hlasovala i část opozice.",
+      "kroky": [
+        {
+          "datum": "29. 5.",
+          "cas": "09:12",
+          "text": "Zdeněk Hřib (Piráti) mluvil o legislativním chaosu a navrhl odložit projednání o rok. Poslankyně ANO a SPD proti tomu navrhly přestávky na pár minut. Neprošlo nic.",
+          "steno_id": "2025_17_00551",
+          "hlasovani": {
+            "cislo": 49,
+            "co": "Přerušit projednávání na rok.",
+            "kdo_navrhl": "Zdeněk Hřib (Piráti)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 46,
+              "co": "Přerušit do 9.59.",
+              "kdo_navrhl": "Jana Murová (ANO)"
+            },
+            {
+              "cislo": 47,
+              "co": "Přerušit do 9.15.",
+              "kdo_navrhl": "Lucie Šafránková (SPD)"
+            },
+            {
+              "cislo": 48,
+              "co": "Přerušit do 9.20.",
+              "kdo_navrhl": "Zuzana Ožanová (ANO)"
+            }
+          ],
+          "skupina_label": "Protinávrhy"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Hřib kritizoval, že ze zákona má zmizet definice dostupného bydlení. Martin Kupka (ODS) představoval modely, jak podpořit výstavbu. Pak následovaly desítky faktických poznámek, kde padala slova jako udavači nebo štěnice.",
+          "steno_id": "2025_17_00554"
+        },
+        {
+          "datum": "",
+          "cas": "14:11",
+          "text": "Ve 14 hodin předsedající Jan Skopeček (ODS) bod přerušil, i když na tabuli visely faktické poznámky. Opozice protestovala. Na návrh Taťány Malé (ANO) se schůze přerušila do středy 3. června.",
+          "steno_id": "2025_17_00668",
+          "hlasovani": {
+            "cislo": 50,
+            "co": "Přerušit 17. schůzi do 3. 6. do 9 hodin.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          }
+        },
+        {
+          "datum": "3. 6.",
+          "cas": "",
+          "text": "Věra Kovářová (STAN) četla dopis starosty Rumburku, který se bojí přesunu agendy na úřady práce a obchodníků s chudobou. Starosta byl podle ní zvolen za ANO.",
+          "steno_id": "2025_17_00673"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Mrázová před hlasováním řekla, že po dohodě s ministerstvem práce, Evropskou komisí a opozičními kluby podporuje i opoziční návrhy G5, G6 a D2.",
+          "steno_id": "2025_17_00566"
+        },
+        {
+          "datum": "",
+          "cas": "12:41",
+          "text": "Olga Richterová (Piráti) chtěla vrátit zákon do druhého čtení. Neprošlo.",
+          "steno_id": "2025_17_00794",
+          "hlasovani": {
+            "cislo": 51,
+            "co": "Vrátit návrh do druhého čtení.",
+            "kdo_navrhl": "Olga Richterová (Piráti)"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "12:50",
+          "text": "Prošel hlavní návrh zpravodajky: přesun části agendy na úřady práce, kontaktní místa ve všech obcích s rozšířenou působností, nový příjmový strop a individuální posouzení. Proti bylo 52 poslanců.",
+          "steno_id": "2025_17_00807",
+          "hlasovani": {
+            "cislo": 56,
+            "co": "Pozměňovací návrh B (kromě B1.5).",
+            "kdo_navrhl": "Eva Fialová (ANO)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 52,
+              "co": "Postup hlasování."
+            },
+            {
+              "cislo": 53,
+              "co": "Legislativně technická úprava účinnosti k návrhu F2.",
+              "kdo_navrhl": "Eva Fialová (ANO)"
+            },
+            {
+              "cislo": 54,
+              "co": "Legislativně technická úprava: městské části od 1. 1. 2027.",
+              "kdo_navrhl": "Eva Fialová (ANO)"
+            },
+            {
+              "cislo": 55,
+              "co": "Návrh A výboru: dokládání bezúhonnosti.",
+              "kdo_navrhl": "výbor pro veřejnou správu a regionální rozvoj"
+            }
+          ],
+          "skupina_label": "Předtím"
+        },
+        {
+          "datum": "",
+          "cas": "12:51",
+          "text": "Z návrhů Mariana Jurečky (KDU-ČSL) prošel jen ten o přednostním prostoru pro úřady práce u zvlášť naléhavých případů. Ostatní padly, dva z nich proto, že se přes 50 poslanců zdrželo a pro nebyla většina přítomných.",
+          "steno_id": "2025_17_00809",
+          "hlasovani": {
+            "cislo": 57,
+            "co": "Pozměňovací návrh E3: přednost u zvlášť naléhavých případů.",
+            "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 58,
+              "co": "E1: motivace poskytovat byty nejzranitelnějším.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 59,
+              "co": "E2.1: včasné nasazení asistence a poučení.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 60,
+              "co": "E2.2 až E2.5: stabilizace asistence, prodlužování smluv.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 61,
+              "co": "E4: odvolání proti nezápisu do evidence.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            }
+          ],
+          "skupina_label": "Návrhy KDU-ČSL"
+        },
+        {
+          "datum": "",
+          "cas": "12:54",
+          "text": "Prošel mírnější příjmový limit: dvojnásobek životního minima místo 1,6násobku. Pro bylo 169 poslanců, nikdo proti, ministryně souhlasila.",
+          "steno_id": "2025_17_00819",
+          "hlasovani": {
+            "cislo": 62,
+            "co": "Pozměňovací návrh G5: příjmový limit 2,0 životního minima.",
+            "kdo_navrhl": "Veronika Kovářová (Piráti)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 63,
+              "co": "G7: zrušit kritérium uplatnitelnosti bytu.",
+              "kdo_navrhl": "Veronika Kovářová (Piráti)"
+            }
+          ],
+          "skupina_label": "Neprošlo"
+        },
+        {
+          "datum": "",
+          "cas": "12:56",
+          "text": "Prošel návrh STAN, který podle ministryně zachovává původní okruh lidí, kterým kontaktní místa radí. Ministryně souhlasila.",
+          "steno_id": "2025_17_00823",
+          "hlasovani": {
+            "cislo": 64,
+            "co": "Pozměňovací návrh D2: zachovat cílovou skupinu poradenství.",
+            "kdo_navrhl": "Eliška Olšáková (STAN)"
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "13:00",
+          "text": "Prošly ještě návrhy na zapojení městských částí, delší lhůtu pro psychoterapeuty a nižší spodní hranici uplatnitelnosti bytu. Delší asistence a školení úředníků kontaktních míst neprošly.",
+          "steno_id": "2025_17_00833",
+          "hlasovani": {
+            "cislo": 69,
+            "co": "G6: spodní limit uplatnitelnosti bytu 0,5 místo 1,0 životního minima.",
+            "kdo_navrhl": "Veronika Kovářová (Piráti)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 67,
+              "co": "G2: městské části a obvody jako poskytovatelé (prošlo).",
+              "kdo_navrhl": "Veronika Kovářová (Piráti)"
+            },
+            {
+              "cislo": 68,
+              "co": "F2: delší lhůta pro psychoterapeuty na doplnění vzdělání (prošlo).",
+              "kdo_navrhl": "Zdeňka Blišťanová (TOP 09)"
+            },
+            {
+              "cislo": 65,
+              "co": "H: asistence ve výjimečných případech až tři roky (neprošlo).",
+              "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)"
+            },
+            {
+              "cislo": 66,
+              "co": "G3: kvalifikace úředníků kontaktních míst (neprošlo).",
+              "kdo_navrhl": "Veronika Kovářová (Piráti)"
+            }
+          ],
+          "skupina_label": "Další návrhy"
+        },
+        {
+          "datum": "",
+          "cas": "13:01",
+          "text": "Sněmovna zákon schválila. Koalice má 107 poslanců, pro bylo 118, takže zákon podpořila i část opozice.",
+          "steno_id": "2025_17_00836",
+          "hlasovani": {
+            "cislo": 70,
+            "co": "Návrh zákona jako celek."
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 17,
+          "datum_unl": "03.06.2026",
+          "slug": "novela-z-o-podpore-bydleni",
+          "label": "Podpora bydlení prošla (3. 6.)"
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "9. 7. 2026",
+      "text": "Senát dostal zákon 11. června a 9. července ho schválil beze změn (usnesení č. 485).",
+      "vysledek": "Schválil.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "hotovo",
+      "datum": "16. 7. 2026",
+      "text": "Prezident dostal zákon 13. července a 16. července ho podepsal.",
+      "vysledek": "Podepsal.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "hotovo",
+      "datum": "Sbírka zákonů 23. 7. 2026",
+      "text": "Zákon vyšel ve Sbírce zákonů 23. 7. 2026 jako č. 129/2026 Sb. Vláda navrhovala účinnost dnem po vyhlášení. Městské části se mají jako poskytovatelé zapojit od 1. 1. 2027. Přesné dny účinnosti jednotlivých částí stanoví zákon."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Údaje o Senátu, prezidentovi a Sbírce zákonů jsou z historie tisku na psp.cz. Počet poslanců koalice je podle klubů ke dni aktualizace.",
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministryně Zuzana Mrázová (ANO) říká, že vláda zdědila zákon složitý, drahý a plný duplicit, ve kterém se ztrácejí lidé, obce i stát. Cíle ani stavbu zákona prý nemění a závazky vůči Národnímu plánu obnovy dodrží. Pomoc má podle koalice jít těm nejzranitelnějším, ne komukoli. Úřady práce mají o lidech potřebné údaje, a proto na ně přechází část agendy. SPD původní zákon nepodpořila a novelu ano. Ministryně nakonec souhlasila s několika opozičními návrhy, mimo jiné s mírnějším příjmovým limitem a se zachováním původního okruhu lidí pro poradenství.",
+    "argumenty": [
+      {
+        "titulek": "Opravit, ne zrušit",
+        "text": "Zákon má zůstat, jen jednodušší. Ministryně slibovala méně papírů, méně čekání a jedno odpovědné místo místo obíhání několika úřadů."
+      },
+      {
+        "titulek": "Pomoc pro ty, kdo ji potřebují",
+        "text": "Kontaktní místa nemají nahrazovat realitní kanceláře. Pomoc má dostat ten, kdo si bydlení nezajistí sám nebo o něj brzy přijde."
+      },
+      {
+        "titulek": "Úřady práce už lidi znají",
+        "text": "Úřad práce vyplácí dávky a ví, kde člověk bydlí, kolik má dětí a jaké má příjmy. Podle Fialové je zbytečné učit totéž nové úředníky na obcích."
+      },
+      {
+        "titulek": "Méně zátěže pro obce",
+        "text": "Původní zákon podle SPD zatěžoval obce finančně i administrativně. Kontaktní místa ale nově budou ve všech obcích s rozšířenou působností."
+      },
+      {
+        "titulek": "Evropské peníze nejsou ohrožené",
+        "text": "Milníky Národního plánu obnovy podle ministryně zůstávají splněné: poradenství, garance za volné byty i asistence nájemníkům. Pozměňovací návrhy se konzultovaly s Evropskou komisí."
+      }
+    ],
+    "navrhy": [
+      "přesun části agendy na úřady práce, kontaktní místa ve všech obcích s rozšířenou působností, převod informačního systému na ministerstvo práce, nový příjmový strop a individuální posouzení (Eva Fialová, návrh B, prošel 117:52)",
+      "zkrátit lhůtu pro výbor na 30 dní (Eva Fialová)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_12_00025",
+        "jmeno": "Zuzana Mrázová",
+        "strana": "ANO",
+        "funkce": "ministryně pro místní rozvoj",
+        "citace": "Nechceme reformy oslabit, ale chceme je zjednodušit a zefektivnit. Nechceme revoluci, ale evoluci.",
+        "kontext": "Úvodní slovo v prvním čtení."
+      },
+      {
+        "steno_id": "2025_12_00107",
+        "jmeno": "Zuzana Mrázová",
+        "strana": "ANO",
+        "funkce": "ministryně pro místní rozvoj",
+        "citace": "Obce však nemají nahrazovat komerční činnost realitních kanceláří. Jejich pomoc má být zacílena těm, kteří ji opravdu potřebují.",
+        "kontext": "Závěrečné slovo v prvním čtení."
+      },
+      {
+        "steno_id": "2025_14_00300",
+        "jmeno": "Zuzana Mrázová",
+        "strana": "ANO",
+        "funkce": "ministryně pro místní rozvoj",
+        "citace": "Novela zavádí jedno řízení, jedno rozhodnutí, jedno odpovědné místo, kterým bude nově Úřad práce, což přinese méně papírů, méně čekání a více rychlejších výsledků.",
+        "kontext": "Úvod ve druhém čtení."
+      },
+      {
+        "steno_id": "2025_14_00300",
+        "jmeno": "Zuzana Mrázová",
+        "strana": "ANO",
+        "funkce": "ministryně pro místní rozvoj",
+        "citace": "Stát má pomáhat lidem, a ne vytvářet sám systém pro sebe.",
+        "kontext": "Závěr úvodu ve druhém čtení."
+      },
+      {
+        "steno_id": "2025_14_00316",
+        "jmeno": "Eva Fialová",
+        "strana": "ANO",
+        "funkce": "zpravodajka",
+        "citace": "Stát tu má být od toho, co nás k tomu vedlo, aby pomáhal těm nejzranitelnějším, kteří si nejsou schopni pomoci sami.",
+        "kontext": "Vysvětlovala svůj pozměňovací návrh."
+      },
+      {
+        "steno_id": "2025_12_00061",
+        "jmeno": "Tomáš Doležal",
+        "strana": "SPD",
+        "citace": "Naopak za věc, která ve veřejném zájmu není, nepovažujeme bezbřeze otevřené poradenství komukoliv, jak řekl jeden z mých předřečníků, kdo půjde kolem, protože to samozřejmě zdržuje obce od cílené sociální práce.",
+        "kontext": "Stanovisko klubu SPD v prvním čtení."
+      },
+      {
+        "steno_id": "2025_14_00340",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "Konstrukce cílí na podporu takzvaných poskytovatelů působících na trhu s bydlením namísto zajištění odpovídajícího bydlení konkrétně potřebným osobám.",
+        "kontext": "O tom, co bylo podle vlády špatně na původním zákoně."
+      },
+      {
+        "steno_id": "2025_17_00701",
+        "jmeno": "Eva Fialová",
+        "strana": "ANO",
+        "funkce": "zpravodajka",
+        "citace": "Právě ta obec, která toho poskytovatele zná, má s ním zkušenosti, nějakým způsobem ho vyhodnotí a ten poskytovatel přece když bude v pořádku, tak nebude nabírat byty, které jsou v hrozném stavu a nebudou odpovídat kolaudačnímu rozhodnutí",
+        "kontext": "Odpověď Olze Richterové (Piráti) na obavy z obchodníků s chudobou."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Zákon o podpoře bydlení připravila minulá vláda a nejhlasitěji ho hájili Piráti a STAN. Podle nich novela škrtá prevenci: poradenství má dostat až ten, komu hrozí ztráta bydlení, a ne každý, kdo se dostane do prvních potíží. Upozorňovali, že bytová nouze stojí veřejné rozpočty asi 4,1 miliardy ročně a že úřady práce jsou přetížené a sociální práci nedělají. Varovali před ohrožením evropských peněz a před obchodníky s chudobou. Ke konci se ale část opozice s koalicí dohodla: návrhy STAN, Pirátů, TOP 09 a jeden návrh KDU-ČSL prošly a zákon nakonec podpořilo víc poslanců, než má koalice.",
+    "argumenty": [
+      {
+        "titulek": "Konec prevence",
+        "text": "Když se poradenství omezí na lidi těsně před ztrátou bydlení, stát podle opozice počká, až spadnou na dno. Pak se platí hospitalizace, výjezdy záchranek a kriminalita ve vyloučených lokalitách."
+      },
+      {
+        "titulek": "Bytová nouze je drahá",
+        "text": "Podle odborníků citovaných Piráty stojí dopady bytové nouze 4,1 miliardy korun ročně. Na ubytovnách žije až 60 000 dětí."
+      },
+      {
+        "titulek": "Úřady práce na to nejsou",
+        "text": "Úřad práce posuzuje příjmy a majetek, ne to, jak lidé bydlí. Podle opozice a starostů jsou úřady přetížené a nemají sociální pracovníky v terénu."
+      },
+      {
+        "titulek": "Ohrožené evropské peníze",
+        "text": "Na zákon je navázaný Národní plán obnovy. Olšáková varovala, že zrušení nebo odklad by ohrozily více než 9 miliard z evropských fondů na dostupné bydlení."
+      },
+      {
+        "titulek": "Narychlo a bez dopadů",
+        "text": "Novela podle Gabriely Svárovské (Zelení) neobsahuje skutečné hodnocení dopadů, na rozdíl od původního zákona. Hřib kritizoval i vyškrtnutí definice dostupného bydlení."
+      },
+      {
+        "titulek": "Co opozice prosadila",
+        "text": "Prošly návrhy na zachování okruhu lidí pro poradenství (Olšáková), mírnější příjmové limity a zapojení městských částí (Kovářová), delší lhůtu pro psychoterapeuty (Blišťanová) a přednost u naléhavých případů (Jurečka)."
+      }
+    ],
+    "navrhy": [
+      "zamítnout zákon v prvním čtení (Veronika Kovářová, Eliška Olšáková)",
+      "vrátit zákon vládě k dopracování (Veronika Kovářová)",
+      "přikázat zákon i sociálnímu výboru (Eliška Olšáková); neprošlo, 53 pro a 52 se zdrželo",
+      "přerušit projednávání na rok (Zdeněk Hřib) a vrátit zákon do druhého čtení (Olga Richterová)",
+      "zachovat původní okruh lidí pro poradenství (Eliška Olšáková, D2); prošlo 169:1",
+      "příjmový limit 2,0 místo 1,6 životního minima a spodní limit uplatnitelnosti bytu 0,5 (Veronika Kovářová, G5 a G6); prošlo",
+      "městské části a obvody jako poskytovatelé (Veronika Kovářová, G2); prošlo",
+      "návrhy Mariana Jurečky (KDU-ČSL) na asistenci a odvolání; prošel jen E3"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_12_00069",
+        "jmeno": "Adriana Chochelová",
+        "strana": "STAN",
+        "citace": "Místo toho, abychom pomohli lidem v momentě, kdy se dostanou do prvních problémů, tak budeme vyčkávat, až spadnou na úplné dno, skončí na ulici, a jelikož jako nejsou pro nás v tu chvíli ještě dostatečně chudí? To je absurdní!",
+        "kontext": "Novelu nazvala systematickou destrukcí prevence."
+      },
+      {
+        "steno_id": "2025_12_00049",
+        "jmeno": "Olga Richterová",
+        "strana": "Piráti",
+        "citace": "A právě proto odborníci spočítali, že dopady bytové nouze jsou 4,1 miliardy ročně.",
+        "kontext": "První čtení. Připomínala, že na ubytovnách žije až 60 000 dětí."
+      },
+      {
+        "steno_id": "2025_12_00059",
+        "jmeno": "Eliška Olšáková",
+        "strana": "STAN",
+        "citace": "Zrušením nebo odložením zákona by vláda přímo ohrozila více než 9 miliard korun z fondu Evropské unie, které se podařilo předchozí vládě získat na výstavbu dostupného bydlení z evropských prostředků.",
+        "kontext": "Olšáková v prvním čtení navrhla zákon zamítnout."
+      },
+      {
+        "steno_id": "2025_12_00095",
+        "jmeno": "Gabriela Svárovská",
+        "strana": "Zelení, klub Pirátů",
+        "citace": "Novela neobsahuje žádné skutečné hodnocení dopadů regulace.",
+        "kontext": "Stanovisko v prvním čtení."
+      },
+      {
+        "steno_id": "2025_17_00554",
+        "jmeno": "Zdeněk Hřib",
+        "strana": "Piráti",
+        "citace": "A je naprosto nepřijatelné, že z legislativy má být dokonce vyškrtnuta definice dostupného bydlení.",
+        "kontext": "Třetí čtení, po neúspěšném návrhu odložit projednání o rok."
+      },
+      {
+        "steno_id": "2025_17_00673",
+        "jmeno": "Věra Kovářová",
+        "strana": "STAN",
+        "citace": "Stejně tak každý starosta ví, že když stát nefunguje včas, dopady nakonec stejně dopadnou na obce.",
+        "kontext": "Než přečetla dopis starosty Rumburku premiérovi."
+      },
+      {
+        "steno_id": "2025_17_00673",
+        "jmeno": "Věra Kovářová",
+        "strana": "STAN",
+        "citace": "Riziko zneužití systému obchodníky s chudobou je reálné a negativní důsledky ponesou opět primárně obce a jejich obyvatelé.",
+        "kontext": "Z dopisu starosty Rumburku, kterého podle Kovářové zvolili za ANO."
+      },
+      {
+        "steno_id": "2025_17_00705",
+        "jmeno": "Barbora Urbanová",
+        "strana": "STAN",
+        "citace": "Ale musím tedy férově říct, že moje kolegyně Eliška Olšáková tady s paní zpravodajkou Evou Fialovou spolu vyjednávaly a vypadá to docela dobře, že při tom závěrečném hlasování u některých pozměňovacích návrhů se na něčem shodneme",
+        "kontext": "Urbanová původní zákon podporovala od začátku."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

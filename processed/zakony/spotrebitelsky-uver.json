@@ -1,0 +1,624 @@
+{
+ "slug": "spotrebitelsky-uver",
+ "publikovat": true,
+ "obdobi": 2025,
+ "tisk": 145,
+ "eyebrow": "Sněmovní tisk 145 · vládní návrh",
+ "nazev": "Strop na cenu půjček a přísnější pravidla pro úvěry",
+ "nazev_kratky": "Spotřebitelský úvěr",
+ "perex": "Novela převádí do českého práva novou evropskou směrnici o spotřebitelských úvěrech. Zavádí strop na to, kolik smí půjčka stát, a míří i na nákupy na splátky zdarma. Sněmovna ji schválila bez jediného hlasu proti a od 1. února 2027 platí jako zákon č. 217/2026 Sb.",
+ "meta": "Novela zákona o spotřebitelském úvěru (tisk 145): strop 48 % RPSN, hlasování ze všech čtení, pozměňovací návrhy a citace vlády i opozice ze stena.",
+ "seo_title": "Strop na půjčky, novela o spotřebitelském úvěru: cesta zákona",
+ "nazev_oficialni": "Vládní návrh zákona, kterým se mění zákon č. 257/2016 Sb., o spotřebitelském úvěru, ve znění pozdějších předpisů, a další související zákony",
+ "typ_predpisu": "vládní návrh zákona",
+ "meni_predpisy": [
+  "Zákon č. 257/2016 Sb., o spotřebitelském úvěru",
+  "další související zákony"
+ ],
+ "klicova_slova": [
+  "spotřebitelský úvěr",
+  "strop na půjčky",
+  "RPSN",
+  "lichva",
+  "nebankovní půjčky",
+  "úvěruschopnost",
+  "nákup na splátky",
+  "právo být zapomenut",
+  "sněmovní tisk 145",
+  "Alena Schillerová"
+ ],
+ "aktualizovano": "29.11.2026",
+ "aktualizovano_iso": "2026-11-29",
+ "publikovano": "29.11.2026",
+ "temata": [
+  "novela-z-o-spotrebitelskem-uveru"
+ ],
+ "stav": "Hotovo. Sněmovna novelu schválila 11. 9. 2026 (134 pro, nikdo proti), Senát ji schválil 22. 10. a prezident podepsal 4. 11. Vyšla ve Sbírce jako zákon č. 217/2026 Sb. a účinnost má od 1. 2. 2027.",
+ "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
+ "zpravodaj": "Vladimír Pikora (Motoristé)",
+ "garancni_vybor": "rozpočtový výbor",
+ "zneni": {
+  "eyebrow": "Znění na stole",
+  "nadpis": "Co zákon mění",
+  "text": "Hlavním důvodem je nová evropská směrnice o spotřebitelských úvěrech. Její pravidla se mají používat od 20. listopadu 2026 a lhůta pro převzetí do českého zákona podle ministryně v září už uplynula. Sněmovna přidala několik změn, hlavně kolem posuzování, jestli člověk na půjčku má, a kolem nákupů na splátky.",
+  "body": [
+   "Strop na cenu úvěru. Roční procentní sazba nákladů (RPSN) nesmí přesáhnout čtyřnásobek zákonného úroku z prodlení, v nejnižší variantě je to 48 procent ročně. Ministerstvo říká, že strop kopíruje to, co soudy už dnes považují za hranici dobrých mravů.",
+   "U malých krátkých půjček (do 20 000 Kč se splatností do jednoho roku) zákon místo RPSN určuje, kolik může člověk nejvýš přeplatit.",
+   "Kdo si během 12 měsíců vezme u stejného poskytovatele víc takových malých půjček, nemá za druhou a další platit znovu paušální poplatek.",
+   "Poskytovatel musí před každou půjčkou prověřit, jestli ji člověk zvládne splácet. Za porušení hrozí od ČNB pokuta do 20 milionů nebo ztráta licence.",
+   "Zákon nově platí i pro úvěry zdarma, typicky mobil na splátky bez navýšení.",
+   "Zpřísňuje se reklama na půjčky. Při automatickém rozhodování o úvěru se nesmí používat citlivé údaje ani informace ze sociálních sítí a člověk má právo na vysvětlení.",
+   "Než poskytovatel začne dluh vymáhat, má ve vhodných případech nabídnout odklad nebo jinou úpravu splátek a odkázat na dluhové poradenství."
+  ],
+  "zmeny": "Pozměňovacími návrhy ve třetím čtení prošlo: kompromis k § 87, podle kterého se u úplně splaceného úvěru (kromě malých krátkých půjček) a u hypotéky splácené aspoň 18 měsíců předpokládá, že člověk na úvěr měl. Dál zjednodušené prověřování u nákupu na splátky zdarma, pravidla pro úvěry zdarma až od 1. 2. 2027, kratší lhůta práva být zapomenut po onkologické nemoci (7 let místo 15), konec požadavku odborné způsobilosti u kontokorentů a posun účinnosti celého zákona na 1. 2. 2027. Vyšší strop navržený ODS neprošel."
+ },
+ "faze": [
+  {
+   "id": "navrh",
+   "nazev": "Vláda poslala návrh do Sněmovny",
+   "kratce": "Návrh",
+   "stav": "hotovo",
+   "datum": "25. 3. 2026",
+   "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně novelu zákona o spotřebitelském úvěru 25. března 2026. Předkládá ministryně financí Alena Schillerová (ANO). Podle ní návrh vznikal dva roky, začalo na něm pracovat ministerstvo ještě za minulé vlády. Organizační výbor ho 2. dubna doporučil k prvnímu čtení."
+  },
+  {
+   "id": "1-cteni",
+   "nazev": "První čtení",
+   "kratce": "1. čtení",
+   "stav": "hotovo",
+   "datum": "22. a 23. 4. 2026",
+   "schuze": 14,
+   "text": "Debata byla věcná a nedělila se na koalici a opozici. Spor byl hlavně o to, jak vysoko dát strop, a o to, co se stane se smlouvou, když poskytovatel neprověří, jestli na půjčku člověk má.",
+   "vysledek": "Prošlo. Zamítnutí ani vrácení nikdo nenavrhl. Zákon jde do rozpočtového výboru se zkrácenou lhůtou 30 dní.",
+   "kroky": [
+    {
+     "datum": "22. 4.",
+     "text": "Ministryně Schillerová (ANO) návrh uvedla. Strop podle ní vychází z judikatury, podle které je úrok do trojnásobku běžných sazeb ještě v souladu s dobrými mravy. Chtěla, aby zákon nabyl účinnosti 20. 11. 2026, v termínu podle směrnice.",
+     "steno_id": "2025_14_01166"
+    },
+    {
+     "datum": "22. 4.",
+     "text": "Schillerová navrhla zkrátit lhůtu pro výbor z 60 na 30 dní. Olga Richterová (Piráti) byla proti: novela podle ní ruší neplatnost smlouvy, když poskytovatel neprověří, jestli člověk může splácet, a to je v neprospěch lidí.",
+     "steno_id": "2025_14_01174"
+    },
+    {
+     "datum": "22. 4.",
+     "cas": "19:00",
+     "text": "Patrik Nacher (ANO) řekl, že na stropu 48 procent je základní shoda. Vojtěch Munzar (ODS) stihl jen faktickou poznámku a v sedm večer Tomio Okamura (SPD) schůzi přerušil.",
+     "steno_id": "2025_14_01178"
+    },
+    {
+     "datum": "23. 4.",
+     "cas": "11:10",
+     "text": "Boris Šťastný (Motoristé) navrhl tisk 145 jako první bod dne. Prošlo to, ale Okamura zpochybnil hlasování, protože za něj omylem hlasoval předsedající Jan Skopeček (ODS). Hlasovalo se znovu a prošlo to znovu.",
+     "steno_id": "2025_14_01245",
+     "hlasovani": {
+      "cislo": 156,
+      "co": "Tisk 145 jako první bod dne (opakované hlasování).",
+      "kdo_navrhl": "Boris Šťastný (Motoristé)"
+     },
+     "hlasovani_skupina": [
+      {
+       "cislo": 153,
+       "co": "Tisk 145 jako první bod dne (první pokus).",
+       "kdo_navrhl": "Boris Šťastný (Motoristé)"
+      },
+      {
+       "cislo": 155,
+       "co": "Námitka proti hlasování. Prošla.",
+       "kdo_navrhl": "Tomio Okamura (SPD)"
+      }
+     ],
+     "skupina_label": "Jak to šlo"
+    },
+    {
+     "datum": "23. 4.",
+     "text": "Munzar varoval, že příliš nízký strop vyžene lidi z legálního trhu k lichvářům, a uváděl Slovensko. Jiří Horák (KDU-ČSL) oponoval, že třetina poskytovatelů na internetu už dnes půjčuje za lichvářské úroky.",
+     "steno_id": "2025_14_01249"
+    },
+    {
+     "datum": "23. 4.",
+     "text": "Karel Dvořák (STAN) chtěl vědět, proč vláda mění pravidlo o neplatnosti smlouvy (§ 87). Schillerová odpověděla, že podle Nejvyššího soudu samotné neprověření k neplatnosti nestačí, a slíbila kompromisní návrh.",
+     "steno_id": "2025_14_01263"
+    },
+    {
+     "datum": "23. 4.",
+     "cas": "12:10",
+     "text": "Zákon dostal rozpočtový výbor. Všichni přítomní byli pro.",
+     "steno_id": "2025_14_01270",
+     "hlasovani": {
+      "cislo": 162,
+      "co": "Přikázat návrh rozpočtovému výboru."
+     },
+     "dulezite": true
+    },
+    {
+     "datum": "23. 4.",
+     "cas": "12:11",
+     "text": "Lhůta pro výbor se zkrátila o 30 dní na 30 dní.",
+     "steno_id": "2025_14_01270",
+     "hlasovani": {
+      "cislo": 163,
+      "co": "Zkrátit lhůtu pro výbor o 30 dní.",
+      "kdo_navrhl": "Alena Schillerová (ANO)"
+     }
+    }
+   ],
+   "vydani": [
+    {
+     "schuze": 14,
+     "datum_unl": "23.04.2026",
+     "slug": "novela-z-o-spotrebitelskem-uveru",
+     "label": "Úvěry pod novými pravidly (23. 4.)"
+    }
+   ],
+   "slovnicek": "prvni-cteni"
+  },
+  {
+   "id": "vybor",
+   "nazev": "Rozpočtový výbor",
+   "kratce": "Výbor",
+   "stav": "hotovo",
+   "datum": "30. 4. a 20. 5. 2026",
+   "text": "Rozpočtový výbor zákon projednal 30. dubna, přerušil ho a dokončil 20. května. Doporučil ho schválit se dvěma pozměňovacími návrhy. O podrobnostech jednaly i podvýbor pro ochranu spotřebitele a podvýbor pro bankovnictví.",
+   "slovnicek": "garancni-vybor"
+  },
+  {
+   "id": "2-cteni",
+   "nazev": "Druhé čtení",
+   "kratce": "2. čtení",
+   "stav": "hotovo",
+   "datum": "25. 6. 2026",
+   "schuze": 24,
+   "text": "Poslanci podali celkem 17 pozměňovacích návrhů. Většina se týkala tří věcí: nákupu na splátky zdarma, neplatnosti smlouvy při špatném prověření a práva být zapomenut po onkologické nemoci.",
+   "vysledek": "Hotovo. Lhůta pro třetí čtení se zkrátila na sedm dní.",
+   "kroky": [
+    {
+     "text": "Schillerová začala představovat návrh a uprostřed se obrátila na předsedajícího kvůli hluku v sále: „To je fakt peklo dneska.“ Pak oznámila kompromis k § 87.",
+     "steno_id": "2025_24_00507"
+    },
+    {
+     "text": "Nacher (ANO) představil dva návrhy: mírnější prověřování u mobilů na splátky zdarma a kompromis k § 87, podle něj dvaačtyřicátou verzi paragrafu. Patrik Pařil (ANO) navrhl, aby pravidla pro úvěry zdarma platila až od 1. 2. 2027.",
+     "steno_id": "2025_24_00513"
+    },
+    {
+     "text": "Zdenka Němečková Crkvenjaš (ODS) navrhla zkrátit právo být zapomenut z 15 na 6 let, Milan Brázdil (ANO) na 7 let.",
+     "steno_id": "2025_24_00517"
+    },
+    {
+     "text": "Karel Haas (ODS) navrhl mimo jiné zvednout strop ze čtyřnásobku na pětinásobek. Marian Jurečka (KDU-ČSL) přidal pět návrhů, mimo jiné proti řetězení rychlých půjček přes sesterské firmy.",
+     "steno_id": "2025_24_00523"
+    },
+    {
+     "cas": "12:56",
+     "text": "Lhůta pro třetí čtení se zkrátila na sedm dní.",
+     "steno_id": "2025_24_00542",
+     "hlasovani": {
+      "cislo": 77,
+      "co": "Zkrátit lhůtu pro třetí čtení na sedm dní.",
+      "kdo_navrhl": "Alena Schillerová (ANO)"
+     }
+    }
+   ],
+   "vydani": [
+    {
+     "schuze": 24,
+     "datum_unl": "25.06.2026",
+     "slug": "novela-z-o-spotrebitelskem-uveru",
+     "label": "To je fakt peklo dneska (25. 6.)"
+    }
+   ],
+   "slovnicek": "druhe-cteni"
+  },
+  {
+   "id": "3-cteni",
+   "nazev": "Třetí čtení",
+   "kratce": "3. čtení",
+   "stav": "hotovo",
+   "datum": "11. 9. 2026",
+   "schuze": 29,
+   "text": "Řečníci z koalice i opozice chválili, jak se o zákonu jednalo. Spor zůstal o výšku stropu a o § 87. Hlasovalo se devatenáctkrát za šestnáct minut.",
+   "vysledek": "Schváleno 134 hlasy, nikdo nebyl proti.",
+   "kroky": [
+    {
+     "text": "Schillerová trvala na stropu 48 procent RPSN, na kterém je podle ní shoda většiny trhu i neziskových organizací. Navrhla posunout účinnost na 1. 1. 2027.",
+     "steno_id": "2025_29_00307"
+    },
+    {
+     "text": "Haas (ODS) chtěl vrátit původní vládní znění § 87. Uvedl, že u finančního arbitra bylo v roce 2025 zahájeno 11 386 sporů o spotřebitelské úvěry, v roce 2023 jich bylo 2 097. U stropu řekl, že ODS dokáže žít i s vládním kompromisem, a varoval před jeho snižováním.",
+     "steno_id": "2025_29_00311"
+    },
+    {
+     "text": "Munzar (ODS) navrhl účinnost od 1. 2. 2027, aby nebyla dělená. Schillerová to přijala jako kompromis. Úvěry pro živnostníky, kterými se obchází ochrana spotřebitele, slíbila v samostatném zákoně.",
+     "steno_id": "2025_29_00339"
+    },
+    {
+     "cas": "12:57",
+     "text": "Účinnost se posunula na 1. 2. 2027.",
+     "steno_id": "2025_29_00346",
+     "hlasovani": {
+      "cislo": 86,
+      "co": "Zákon nabývá účinnosti 1. 2. 2027.",
+      "kdo_navrhl": "Vojtěch Munzar (ODS)"
+     },
+     "hlasovani_skupina": [
+      {
+       "cislo": 87,
+       "co": "Procedura hlasování."
+      }
+     ],
+     "skupina_label": "Předtím"
+    },
+    {
+     "cas": "13:02",
+     "text": "Prošlo zjednodušené prověřování u nákupu na splátky zdarma a technické úpravy.",
+     "steno_id": "2025_29_00356",
+     "hlasovani": {
+      "cislo": 91,
+      "co": "B1: mírnější prověřování u nákupů na splátky zdarma.",
+      "kdo_navrhl": "Patrik Nacher (ANO)"
+     },
+     "hlasovani_skupina": [
+      {
+       "cislo": 88,
+       "co": "A1: technické zpřesnění z rozpočtového výboru."
+      },
+      {
+       "cislo": 89,
+       "co": "F1: technické zpřesnění.",
+       "kdo_navrhl": "Karel Haas (ODS)"
+      },
+      {
+       "cislo": 90,
+       "co": "C1: odstoupení od smlouvy uzavřené na dálku.",
+       "kdo_navrhl": "Patrik Pařil (ANO)"
+      },
+      {
+       "cislo": 92,
+       "co": "C2: pravidla pro úvěry zdarma až od 1. 2. 2027.",
+       "kdo_navrhl": "Patrik Pařil (ANO)"
+      }
+     ],
+     "skupina_label": "Další přijaté návrhy"
+    },
+    {
+     "cas": "13:04",
+     "text": "Prošel kompromis k § 87. Neplatnost smlouvy zůstává, ale u splaceného úvěru a hypotéky splácené 18 měsíců se předpokládá, že člověk na úvěr měl. Jurečkův návrh s rozděleným důkazním břemenem předtím padl.",
+     "steno_id": "2025_29_00364",
+     "hlasovani": {
+      "cislo": 94,
+      "co": "B2: vyvratitelná domněnka úvěruschopnosti v § 87.",
+      "kdo_navrhl": "Patrik Nacher (ANO), Patrik Pařil (ANO)"
+     },
+     "dulezite": true,
+     "hlasovani_skupina": [
+      {
+       "cislo": 93,
+       "co": "G1: důkazní břemeno ve dvou krocích.",
+       "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+      }
+     ],
+     "skupina_label": "Neprošlo"
+    },
+    {
+     "cas": "13:08",
+     "text": "Právo být zapomenut se zkrátilo z 15 na 7 let. Šest let ani rozšíření na hypotéky neprošlo.",
+     "steno_id": "2025_29_00377",
+     "hlasovani": {
+      "cislo": 97,
+      "co": "E: právo být zapomenut po 7 letech.",
+      "kdo_navrhl": "Milan Brázdil (ANO)"
+     },
+     "dulezite": true,
+     "hlasovani_skupina": [
+      {
+       "cislo": 95,
+       "co": "H: právo být zapomenut i u hypoték.",
+       "kdo_navrhl": "Václav Pláteník (KDU-ČSL)"
+      },
+      {
+       "cislo": 96,
+       "co": "D: právo být zapomenut po 6 letech.",
+       "kdo_navrhl": "Zdenka Němečková Crkvenjaš (ODS)"
+      },
+      {
+       "cislo": 98,
+       "co": "F2: bez požadavku odborné způsobilosti u kontokorentů. Prošlo.",
+       "kdo_navrhl": "Karel Haas (ODS)"
+      }
+     ],
+     "skupina_label": "Okolní hlasování"
+    },
+    {
+     "cas": "13:09",
+     "text": "Vyšší strop (pětinásobek místo čtyřnásobku) neprošel, pro bylo jen 25 poslanců. STAN a KDU-ČSL v rozpravě řekly, že ho nepodpoří.",
+     "steno_id": "2025_29_00383",
+     "hlasovani": {
+      "cislo": 99,
+      "co": "F3: strop na pětinásobek zákonného úroku z prodlení.",
+      "kdo_navrhl": "Karel Haas, Vojtěch Munzar, Libor Turek, Jan Skopeček (ODS)"
+     },
+     "dulezite": true
+    },
+    {
+     "cas": "13:12",
+     "text": "Padly i další návrhy KDU-ČSL: zákaz řetězení půjček přes firmy ze stejné skupiny, strop celkového dluhu u malých půjček na dvojnásobek jistiny, rozpis dluhu před vymáháním a varování před exekucí v reklamě.",
+     "steno_id": "2025_29_00393",
+     "hlasovani_skupina": [
+      {
+       "cislo": 100,
+       "co": "G2: zákaz řetězení přes firmy ze stejné skupiny.",
+       "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+      },
+      {
+       "cislo": 101,
+       "co": "G3: u malých půjček nejvýš dvojnásobek jistiny.",
+       "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+      },
+      {
+       "cislo": 102,
+       "co": "G4: rozpis dluhu před zesplatněním a vymáháním.",
+       "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+      },
+      {
+       "cislo": 103,
+       "co": "G5: varování v reklamě a dvě čísla na první straně smlouvy.",
+       "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+      }
+     ],
+     "skupina_label": "Všechna hlasování"
+    },
+    {
+     "cas": "13:13",
+     "text": "Sněmovna zákon schválila. Proti nebyl nikdo. Richterová (Piráti) pak řekla, že to prošlo konsenzem, protože to prošlo řádným procesem.",
+     "steno_id": "2025_29_00395",
+     "hlasovani": {
+      "cislo": 104,
+      "co": "Zákon jako celek."
+     },
+     "dulezite": true
+    }
+   ],
+   "vydani": [
+    {
+     "schuze": 29,
+     "datum_unl": "11.09.2026",
+     "slug": "novela-z-o-spotrebitelskem-uveru",
+     "label": "Stropy na půjčky (11. 9.)"
+    }
+   ],
+   "slovnicek": "treti-cteni"
+  },
+  {
+   "id": "senat",
+   "nazev": "Senát",
+   "kratce": "Senát",
+   "stav": "hotovo",
+   "datum": "22. 10. 2026",
+   "text": "Senát dostal zákon 24. září a 22. října ho schválil beze změn.",
+   "vysledek": "Schválil.",
+   "slovnicek": "senat"
+  },
+  {
+   "id": "prezident",
+   "nazev": "Prezident",
+   "kratce": "Prezident",
+   "stav": "hotovo",
+   "datum": "4. 11. 2026",
+   "text": "Zákon dostal 27. října a 4. listopadu ho podepsal.",
+   "vysledek": "Podepsal.",
+   "slovnicek": "veto-prezidenta",
+   "slovnicek_label": "Co je veto prezidenta? →"
+  },
+  {
+   "id": "ucinnost",
+   "nazev": "Platí",
+   "kratce": "Účinnost",
+   "stav": "ceka",
+   "datum": "od 1. 2. 2027",
+   "text": "Zákon vyšel ve Sbírce zákonů 18. 11. 2026 jako zákon č. 217/2026 Sb. Účinnost má od 1. února 2027, ve třetím čtení ji tam posunul pozměňovací návrh Vojtěcha Munzara. Pravidla směrnice se přitom mají používat už od 20. 11. 2026."
+  }
+ ],
+ "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz.",
+ "opozice": {
+  "eyebrow": "Opozice",
+  "nadpis": "Co říká opozice",
+  "strany": [
+   "ODS",
+   "STAN",
+   "KDU-ČSL",
+   "TOP 09",
+   "Piráti"
+  ],
+  "shrnuti": "Opozice zákon jako celek podpořila, ve třetím čtení nebyl nikdo proti. Lišila se v detailech. ODS chtěla vyšší strop, aby lidé s horší bonitou nemuseli k lichvářům, a radši původní vládní znění § 87 než kompromis. KDU-ČSL podporovala strop, ale chtěla přísnější pojistky proti řetězení půjček a víc informací pro dlužníky. Piráti a STAN hlídali, aby se neoslabila ochrana lidí, kterým poskytovatel půjčil, i když na to neměli.",
+  "argumenty": [
+   {
+    "titulek": "Nízký strop pošle lidi k lichvářům",
+    "text": "Podle ODS lidem, kteří potřebují peníze na rozbitou pračku nebo auto, potřeba nezmizí. Když je legální trh odmítne, půjdou do šedé zóny. Munzar připomínal Slovensko, kde po regulaci zůstalo zhruba 30 procent nebankovních firem."
+   },
+   {
+    "titulek": "Strop ano, ale bez děr",
+    "text": "KDU-ČSL a TOP 09 chtěly zakázat řetězení malých půjček přes sesterské firmy a u malých půjček omezit celkový dluh na dvojnásobek jistiny. Neprošlo."
+   },
+   {
+    "titulek": "Neplatná smlouva jako tlak na poskytovatele",
+    "text": "Piráti a STAN se báli, že vláda oslabí pravidlo, podle kterého je smlouva neplatná, když poskytovatel neprověří, jestli člověk může splácet. Podporovali kompromis B2, který neplatnost zachoval."
+   },
+   {
+    "titulek": "Byznys se splacenými úvěry",
+    "text": "ODS naopak upozorňovala na advokáty, kteří slibují úvěr zadarmo. Spory u finančního arbitra vzrostly z 2 097 v roce 2023 na 11 386 v roce 2025. Proto chtěla původní vládní znění § 87."
+   },
+   {
+    "titulek": "Méně papírů, víc jasných čísel",
+    "text": "Jan Jakob (TOP 09) varoval, že v desítkách stran informací se člověk ztratí. Podpořil návrh, aby na první straně smlouvy byla dvě čísla: kolik si člověk půjčuje a kolik celkem zaplatí."
+   },
+   {
+    "titulek": "Další díra: půjčky přes IČO",
+    "text": "Richterová (Piráti) popsala lidi, které zprostředkovatel donutí založit si živnost, aby půjčka vypadala jako podnikatelská a nevztahovala se na ni ochrana. Ministryně slíbila samostatný zákon."
+   }
+  ],
+  "navrhy": [
+   "zvýšit strop ze čtyřnásobku na pětinásobek zákonného úroku z prodlení, v nejnižší variantě z 48 na 60 procent (Karel Haas, Vojtěch Munzar, Libor Turek, Jan Skopeček); neprošlo",
+   "důkazní břemeno u neplatnosti smlouvy ve dvou krocích (Marian Jurečka); neprošlo",
+   "zákaz řetězení půjček přes firmy ze stejné skupiny, strop dluhu u malých půjček, rozpis dluhu před vymáháním, varování před exekucí v reklamě (Marian Jurečka); neprošlo",
+   "právo být zapomenut po 6 letech (Zdenka Němečková Crkvenjaš a další) a rozšíření na hypotéky (Václav Pláteník); neprošlo",
+   "bez požadavku odborné způsobilosti u kontokorentů (Karel Haas); prošlo",
+   "účinnost od 1. 2. 2027 (Vojtěch Munzar); prošlo"
+  ],
+  "citace": [
+   {
+    "steno_id": "2025_29_00311",
+    "jmeno": "Karel Haas",
+    "strana": "ODS",
+    "citace": "až do posledního okamžiku jsme nevěděli, zda nebude poptávka po tom, aby se ty stropy snižovaly, aby se ty stropy snižovaly. A to je cesta do pekel.",
+    "kontext": "Vysvětloval, proč ODS podala návrh na vyšší strop, i když dokáže žít s vládním kompromisem."
+   },
+   {
+    "steno_id": "2025_29_00325",
+    "jmeno": "Vojtěch Munzar",
+    "strana": "ODS",
+    "citace": "a pak se nebavíme u nich, jestli je správně 48 procent, nebo 60 procent, ale bavíme se o tom, že tam dostanou za velmi tvrdých podmínek třeba 300 procent. A oni ty peníze zkrátka potřebují.",
+    "kontext": "O lidech, které by příliš nízký strop vyhnal na černý trh."
+   },
+   {
+    "steno_id": "2025_14_01249",
+    "jmeno": "Vojtěch Munzar",
+    "strana": "ODS",
+    "citace": "Před regulací na Slovensku působilo na trhu více než 200 nebankovních subjektů. Po jejím zavedení zůstalo přibližně 30 procent.",
+    "kontext": "Příklad Slovenska, které zavedlo stropy v roce 2016."
+   },
+   {
+    "steno_id": "2025_29_00327",
+    "jmeno": "Jan Jakob",
+    "strana": "TOP 09",
+    "citace": "Jak chránit člověka před dluhovou pastí, aniž bychom ho vytlačili z legálního a kontrolovaného trhu?",
+    "kontext": "Podle Jakoba hlavní otázka celého zákona."
+   },
+   {
+    "steno_id": "2025_14_01174",
+    "jmeno": "Olga Richterová",
+    "strana": "Piráti",
+    "citace": "Paní ministryně, jde o to, že ta novela ruší sankci neplatnosti smlouvy v případě, kdy poskytovatel nedostatečně prověřil tu schopnost klienta půjčku splácet.",
+    "kontext": "V prvním čtení, proti zkrácení lhůty pro výbor."
+   },
+   {
+    "steno_id": "2025_14_01261",
+    "jmeno": "Karel Dvořák",
+    "strana": "STAN",
+    "citace": "Mám totiž za to, že ta navrhovaná změna oslabuje pravidlo, které v českém právu funguje už zhruba 15 let.",
+    "kontext": "O původním vládním znění § 87."
+   },
+   {
+    "steno_id": "2025_24_00525",
+    "jmeno": "Marian Jurečka",
+    "strana": "KDU-ČSL",
+    "citace": "Spotřebitel si peníze nepůjčuje proto, aby smlouvu zneplatnil. Půjčuje si je proto, že je potřebuje.",
+    "kontext": "Odůvodňoval návrh, aby důkazní břemeno nenesl jen dlužník."
+   },
+   {
+    "steno_id": "2025_29_00398",
+    "jmeno": "Olga Richterová",
+    "strana": "Piráti",
+    "citace": "Prošlo to konsenzem, protože to prošlo řádným procesem. Bylo to projednáváno, byla předložena kompromisní řešení a ten zákon je prospěšný pro lidi.",
+    "kontext": "Hned po závěrečném hlasování."
+   }
+  ],
+  "citace_nahore": 6
+ },
+ "vlada": {
+  "eyebrow": "Vládní koalice",
+  "nadpis": "Co říká vláda",
+  "strany": [
+   "ANO",
+   "SPD",
+   "Motoristé"
+  ],
+  "shrnuti": "Ministryně financí Alena Schillerová (ANO) říkala, že zákon hlavně převádí evropskou směrnici a že Česko mělo přísná pravidla už od roku 2016. Strop 48 procent podle ní kopíruje to, co soudy dnes považují za hranici dobrých mravů, takže nejde o revoluci. Neplatnost smlouvy má chránit lidi, kteří na úvěr neměli, a ne ty, kdo splácet mohli a jen hledají chybu v papírech. Koalice ocenila, že se zákon dva roky ladil s trhem, neziskovkami i opozicí. Její poslanci prosadili kompromis k § 87, mírnější pravidla pro mobily na splátky a kratší právo být zapomenut.",
+  "argumenty": [
+   {
+    "titulek": "Strop podle soudů, ne od stolu",
+    "text": "Ministerstvo se drželo judikatury, podle které úrok do trojnásobku běžných sazeb ještě odpovídá dobrým mravům. Schillerová přiznala, že se 48 procent nejdřív sama vyděsila, neziskovky jí ale psaly, že je to málo."
+   },
+   {
+    "titulek": "Proti byznysu se splacenými úvěry",
+    "text": "Část advokátů napadá už splacené úvěry, aby klient dostal zpět úroky. Nacher upozornil, že podání k finančnímu arbitrovi se poslední roky každý rok zdvojnásobila. Odpovědí je domněnka, že kdo úvěr splatil, na něj měl."
+   },
+   {
+    "titulek": "Mobil na splátky nemá být hypotéka",
+    "text": "Směrnice zahrnuje i úvěry zdarma. Bez úlevy by operátoři museli prověřovat zákazníky jako banky. Koalice prosadila zjednodušený postup a odklad pravidel na 1. 2. 2027."
+   },
+   {
+    "titulek": "Vyléčená rakovina po sedmi letech",
+    "text": "Pojišťovna u pojištění k úvěru nesmí přihlížet k vyléčené onkologické nemoci. Vláda navrhla 15 let, Sněmovna prosadila 7 let podle návrhu Milana Brázdila (ANO)."
+   },
+   {
+    "titulek": "Spěch kvůli Bruselu",
+    "text": "Pravidla směrnice se mají používat od 20. 11. 2026. Schillerová proto prosazovala zkracování lhůt a ve třetím čtení upozornila, že Česku kvůli zpoždění hrozí řízení s Evropskou komisí."
+   }
+  ],
+  "navrhy": [
+   "mírnější prověřování u nákupu na splátky zdarma (Patrik Nacher, Patrik Pařil, Vladimír Pikora a Vojtěch Munzar z ODS); prošlo",
+   "kompromis k § 87 s domněnkou úvěruschopnosti u splacených úvěrů (Patrik Nacher, Patrik Pařil); prošlo",
+   "pravidla pro úvěry zdarma až od 1. 2. 2027 a jasnější odstoupení od smlouvy online (Patrik Pařil); prošlo",
+   "právo být zapomenut po 7 letech (Milan Brázdil); prošlo"
+  ],
+  "citace": [
+   {
+    "steno_id": "2025_14_01166",
+    "jmeno": "Alena Schillerová",
+    "strana": "ANO",
+    "funkce": "ministryně financí",
+    "citace": "V žádném případě jsme nechtěli nastavit strop ani příliš nízko, ani příliš vysoko a navrhujeme proto výši, která vychází z ustálené judikatury českých soudů.",
+    "kontext": "V úvodním slově v prvním čtení."
+   },
+   {
+    "steno_id": "2025_14_01263",
+    "jmeno": "Alena Schillerová",
+    "strana": "ANO",
+    "funkce": "ministryně financí",
+    "citace": "tak jsem se vyděsila té úrokové sazby 48 procent a říkala jsem si, no, to ne! To je strašné. Ale pak jsem se do toho ponořovala a zjišťovala jsem, že vlastně soudy takto judikují",
+    "kontext": "O tom, jak sama dospěla ke stropu."
+   },
+   {
+    "steno_id": "2025_14_01263",
+    "jmeno": "Alena Schillerová",
+    "strana": "ANO",
+    "funkce": "ministryně financí",
+    "citace": "Existuje tu byznys s úvěry, odkup úvěru od spotřebitele za účelem získání úroku, napadání smluv za podíl na vráceném úroku.",
+    "kontext": "Vysvětlovala, proč chce změnit § 87."
+   },
+   {
+    "steno_id": "2025_14_01178",
+    "jmeno": "Patrik Nacher",
+    "strana": "ANO",
+    "funkce": "místopředseda Sněmovny",
+    "citace": "Těch 48 procent p.a. si myslím, že je nějaký průměr toho, o čem se debatovalo.",
+    "kontext": "Nebankovní firmy podle něj chtěly 60 až 70 procent, jiní méně."
+   },
+   {
+    "steno_id": "2025_29_00319",
+    "jmeno": "Patrik Nacher",
+    "strana": "ANO",
+    "funkce": "místopředseda Sněmovny",
+    "citace": "vlastně bychom z nich udělali kvazi banky, a pak by vlastně ta větší ochrana paradoxně dopadla, že by to zhoršila spotřebitelům.",
+    "kontext": "O mobilních operátorech a prodeji telefonů na splátky."
+   },
+   {
+    "steno_id": "2025_29_00339",
+    "jmeno": "Alena Schillerová",
+    "strana": "ANO",
+    "funkce": "ministryně financí",
+    "citace": "my jsme se posunuli k tomu kompromisnímu návrhu B2. Bylo to fakt hrozně těžké to dát dohromady.",
+    "kontext": "Odpověď Karlu Haasovi (ODS), který chtěl původní vládní znění § 87."
+   },
+   {
+    "steno_id": "2025_29_00313",
+    "jmeno": "Milan Brázdil",
+    "strana": "ANO",
+    "citace": "Onkologicky nemocný člověk, který ukončí svou léčbu, tak dneska se ví, že jenom pět procent po tom sedmém roku vlastně buď ten člověk umře, anebo znovu musí zahájit léčbu. To jsou data.",
+    "kontext": "Obhajoval svůj návrh na právo být zapomenut po sedmi letech."
+   }
+  ],
+  "citace_nahore": 6
+ }
+}

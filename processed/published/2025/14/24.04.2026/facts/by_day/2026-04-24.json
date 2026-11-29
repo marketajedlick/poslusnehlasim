@@ -13,13 +13,12 @@
     "zamitnuto": 0,
     "dlouha_debata": true
   },
-  "dnesni_ucet": "Zákon o cenách benzínu zpět po senátu.\nDruhé kolo prošlo, Senát ho přehlasují.",
-  "zaver": "že pátek uzavřel týden o cenách benzínu schválením zákona ve druhém kole, který Senát předtím vrátil.",
+  "dnesni_ucet": "Zákon o cenách benzínu zpět po Senátu.\nSněmovna Senát přehlasovala.",
+  "zaver": "že pátek uzavřel týden o cenách benzínu: Sněmovna přehlasovala Senát, který zákon zamítl.",
   "vysledek": [
-    "* zrychlené projednávání znovu potvrzeno",
-    "* druhé kolo zákona o cenách schváleno 102:45",
-    "* závěrečné hlasování 112:2",
-    "* Jakob kritizoval přehlasování senátu bez sebereflexe"
+    "* zákon o cenách benzínu prošel přes zamítnutí Senátem 102:45",
+    "* zbylé body schůze vyřazeny 112:2",
+    "* Jakob kritizoval přehlasování Senátu bez sebereflexe"
   ],
   "proslo": 1,
   "zamitnuto": 0

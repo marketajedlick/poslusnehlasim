@@ -1,0 +1,634 @@
+{
+ "slug": "rodicovsky-prispevek",
+ "publikovat": true,
+ "obdobi": 2025,
+ "tisk": 198,
+ "eyebrow": "Sněmovní tisk 198 · vládní návrh",
+ "nazev": "Rodičovský příspěvek stoupne na 400 tisíc korun",
+ "nazev_kratky": "Rodičovský příspěvek 400 tisíc",
+ "perex": "Rodičovský příspěvek stoupne z 350 na 400 tisíc korun, u dvojčat a vícerčat na 800 tisíc. Týká se dětí narozených od 1. ledna 2027. Do stejného zákona Sněmovna přidala opravu superdávky pro samoživitele a nájemné podle okresů.",
+ "meta": "Zvýšení rodičovského příspěvku na 400 000 Kč (tisk 198) krok po kroku: hlasování, pozměňovací návrhy, superdávka a citace vlády i opozice.",
+ "seo_title": "Rodičovský příspěvek 400 000 Kč: celá cesta zákona",
+ "nazev_oficialni": "Vládní návrh zákona, kterým se mění zákon č. 117/1995 Sb., o státní sociální podpoře, ve znění pozdějších předpisů",
+ "typ_predpisu": "novela zákona",
+ "meni_predpisy": [
+  "zákon č. 117/1995 Sb., o státní sociální podpoře",
+  "zákon o dávce státní sociální pomoci (superdávka), pozměňovacími návrhy"
+ ],
+ "klicova_slova": [
+  "rodičovský příspěvek",
+  "rodičák",
+  "400 000 Kč",
+  "superdávka",
+  "dávka státní sociální pomoci",
+  "normativní nájemné",
+  "samoživitelé",
+  "valorizace"
+ ],
+ "aktualizovano": "29.11.2026",
+ "aktualizovano_iso": "2026-11-29",
+ "publikovano": "29.11.2026",
+ "temata": [
+  "s21:novela-z-o-statni-socialni-podpore",
+  "s24:novela-z-o-statni-socialni-podpore",
+  "s24:novela-z-o-statni-socialni-podpore-2"
+ ],
+ "stav": "Zákon platí, vyšel ve Sbírce zákonů jako č. 152/2026 Sb. Vyšší rodičovský příspěvek dostanou rodiče dětí narozených nebo převzatých do péče od 1. 1. 2027.",
+ "predkladatel": "vláda, ministr práce a sociálních věcí Aleš Juchelka (ANO)",
+ "zpravodaj": "Jana Pastuchová (ANO)",
+ "garancni_vybor": "výbor pro sociální politiku",
+ "zneni": {
+  "eyebrow": "Znění na stole",
+  "nadpis": "Vyšší rodičák a k tomu oprava superdávky",
+  "text": "Vláda navrhla jen zvýšení rodičovského příspěvku. Sněmovna do zákona pozměňovacími návrhy ministra Juchelky přidala úpravy superdávky, tedy dávky státní sociální pomoci.",
+  "body": [
+   "Celková částka rodičovského příspěvku stoupne z 350 000 na 400 000 korun. Když se narodí dvojčata nebo vícerčata, je to 800 000 korun.",
+   "Vyšší částka platí pro nejmladší dítě narozené nebo převzaté do trvalé péče od 1. ledna 2027. Kdo má dítě narozené dřív, zůstává u 350 000 korun.",
+   "Státní rozpočet to podle ministra bude v roce 2027 stát asi 230 milionů korun, v dalších letech víc.",
+   "Pravidelné zvyšování podle inflace (valorizace) v zákoně není. Opoziční návrhy na ni neprošly."
+  ],
+  "zmeny": "Prošly jen dva návrhy ministra Juchelky k superdávce, podepsané poslanci napříč Sněmovnou kromě Pirátů. Osamělý rodič s dítětem do 15 let (dosud do 7 let) se nově počítá jako zranitelná domácnost. Normativní nájemné se nestanoví podle velikosti obce, ale podle okresu, a větší domácnost už nemá vycházet hůř než menší. Tyto změny měly podle ministra platit od 1. 10. 2026. Všech 20 návrhů opozice padlo."
+ },
+ "faze": [
+  {
+   "id": "navrh",
+   "nazev": "Vláda poslala návrh do Sněmovny",
+   "kratce": "Návrh",
+   "stav": "hotovo",
+   "datum": "22. 5. 2026",
+   "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně novelu zákona o státní sociální podpoře. Předkládá ji ministr práce a sociálních věcí Aleš Juchelka (ANO). Zvýšení rodičáku na 400 tisíc měla koalice v programovém prohlášení. Vlastní návrh na zvýšení rodičáku s valorizací předložila už v únoru Pavla Pivoňka Vaňková (STAN)."
+  },
+  {
+   "id": "1-cteni",
+   "nazev": "První čtení",
+   "kratce": "1. čtení",
+   "stav": "hotovo",
+   "datum": "2. 6. 2026",
+   "schuze": 21,
+   "text": "O tom, že rodičák má stoupnout, se nikdo nepřel. Debata se točila kolem valorizace a pak sklouzla k osobním urážkám. Návrh na zamítnutí nezazněl.",
+   "vysledek": "Prošlo bez hlasu proti. Zákon jde do výboru pro sociální politiku se zkrácenou lhůtou 25 dní.",
+   "kroky": [
+    {
+     "datum": "2. 6.",
+     "cas": "",
+     "text": "Ministr Juchelka představil návrh: 400 tisíc pro jedno dítě, 800 tisíc pro dvojčata a vícerčata, pro děti narozené od 1. ledna 2027. Ohlásil, že do zákona chce ve druhém čtení přidat úpravy superdávky, a proto navrhne kratší lhůtu pro výbor.",
+     "steno_id": "2025_21_00021"
+    },
+    {
+     "datum": "",
+     "cas": "",
+     "text": "Opoziční kluby slíbily podporu, ale chtěly pravidelnou valorizaci jako u důchodů. Ministr odpověděl, že rodičák se dá čerpat tak pružně, že valorizace je složitá. Marian Jurečka (KDU-ČSL) oponoval, že částka by se jen rozpočítala do zbývajících měsíců.",
+     "steno_id": "2025_21_00033"
+    },
+    {
+     "datum": "",
+     "cas": "",
+     "text": "Katerina Demetrashvili (Piráti) chtěla 420 tisíc a o organizaci Aliance pro rodinu mluvila jako o klerofašistické. Benjamin Činčila (KDU-ČSL) a Vojtěch Munzar (ODS) to odmítli. Ministr Juchelka pak Olgu Richterovou (Piráti) opakovaně nazval lhářkou.",
+     "steno_id": "2025_21_00061"
+    },
+    {
+     "datum": "",
+     "cas": "",
+     "text": "Na konci rozpravy ministr popsal, co chce změnit na superdávce: nájemné podle 77 okresů místo tří velikostí obcí a vyšší ochranu samoživitelů s dětmi do 15 let. Změny mají platit od 1. října 2026.",
+     "steno_id": "2025_21_00095"
+    },
+    {
+     "datum": "",
+     "cas": "16:18",
+     "text": "Zákon dostal výbor pro sociální politiku. Nikdo nebyl proti.",
+     "steno_id": "2025_21_00096",
+     "hlasovani": {
+      "cislo": 4,
+      "co": "Přikázat návrh výboru pro sociální politiku."
+     },
+     "dulezite": true
+    },
+    {
+     "datum": "",
+     "cas": "16:19",
+     "text": "Lhůta pro výbor se zkrátila o 35 dní na 25 dní, jak chtěl ministr.",
+     "steno_id": "2025_21_00096",
+     "hlasovani": {
+      "cislo": 5,
+      "co": "Zkrátit lhůtu pro projednání ve výboru na 25 dní.",
+      "kdo_navrhl": "Aleš Juchelka (ANO)"
+     }
+    }
+   ],
+   "vydani": [
+    {
+     "schuze": 21,
+     "datum_unl": "02.06.2026",
+     "slug": "novela-z-o-statni-socialni-podpore",
+     "label": "Rodičům chtějí přidat (2. 6.)"
+    }
+   ],
+   "slovnicek": "prvni-cteni"
+  },
+  {
+   "id": "vybor",
+   "nazev": "Výbor pro sociální politiku",
+   "kratce": "Výbor",
+   "stav": "hotovo",
+   "datum": "10. 6. 2026",
+   "text": "Výbor zákon projednal 10. června a doporučil ho schválit. Načteno bylo šest pozměňovacích návrhů, žádný z nich výbor nepodpořil.",
+   "kroky": [
+    {
+     "datum": "30. 6. 2026",
+     "text": "Zpravodajka Jana Pastuchová (ANO) přečetla usnesení výboru na začátku druhého čtení.",
+     "steno_id": "2025_24_00943"
+    }
+   ],
+   "slovnicek": "garancni-vybor"
+  },
+  {
+   "id": "2-cteni",
+   "nazev": "Druhé čtení",
+   "kratce": "2. čtení",
+   "stav": "hotovo",
+   "datum": "30. 6. 2026",
+   "schuze": 24,
+   "text": "Večerní debata v silném hluku. Ministr přihlásil dva návrhy k superdávce, opozice přes dvacet dalších: valorizaci, vyšší rodičák od 1. října 2026, zrušení limitu docházky do školky a úpravy superdávky.",
+   "vysledek": "Skončilo. Třetí čtení může začít už po sedmi dnech (129 pro, nikdo proti).",
+   "kroky": [
+    {
+     "datum": "30. 6.",
+     "cas": "",
+     "text": "Ministr Juchelka shrnul návrh a ohlásil pozměňovací návrh k superdávce, který podepsali poslanci všech klubů kromě Pirátů.",
+     "steno_id": "2025_24_00941"
+    },
+    {
+     "datum": "",
+     "cas": "",
+     "text": "Tomio Okamura (SPD) mluvil o prioritě koalice. Benjamin Činčila (KDU-ČSL) a Pavla Pivoňka Vaňková (STAN) mu připomněli, že rodičák o 50 tisíc zvýšila už Fialova vláda.",
+     "steno_id": "2025_24_00947"
+    },
+    {
+     "datum": "",
+     "cas": "",
+     "text": "Ministr vysvětlil návrhy k superdávce: osamělý rodič s dítětem do 15 let bude zranitelná domácnost a normativní nájemné se stanoví podle okresů. Úřad práce k tomu má data z téměř 300 000 nájemních smluv.",
+     "steno_id": "2025_24_00959"
+    },
+    {
+     "datum": "",
+     "cas": "",
+     "text": "Jiří Vojáček (KDU-ČSL) navrhl, aby vyšší rodičák platil už pro děti narozené od 1. října 2026, a ohlásil střet zájmů: jeho dcera čeká dítě.",
+     "steno_id": "2025_24_00967"
+    },
+    {
+     "datum": "",
+     "cas": "",
+     "text": "Olga Richterová (Piráti) vyčetla vládě, že dítě narozené v roce 2026 dostane o 50 tisíc méně. Ministr odpověděl, že vyšší částka pro všechny děti by stála 7,5 miliardy, pro nově narozené jen 230 milionů.",
+     "steno_id": "2025_24_01011"
+    },
+    {
+     "datum": "",
+     "cas": "20:51",
+     "text": "Na návrh ministra se lhůta před třetím čtením zkrátila na sedm dní, aby změny superdávky stihly 1. říjen.",
+     "steno_id": "2025_24_01034",
+     "hlasovani": {
+      "cislo": 160,
+      "co": "Zkrátit lhůtu pro zahájení třetího čtení na sedm dní.",
+      "kdo_navrhl": "Aleš Juchelka (ANO)"
+     },
+     "dulezite": true
+    }
+   ],
+   "vydani": [
+    {
+     "schuze": 24,
+     "datum_unl": "30.06.2026",
+     "slug": "novela-z-o-statni-socialni-podpore-2",
+     "label": "400 tisíc navíc (30. 6.)"
+    }
+   ],
+   "slovnicek": "druhe-cteni"
+  },
+  {
+   "id": "3-cteni",
+   "nazev": "Třetí čtení",
+   "kratce": "3. čtení",
+   "stav": "hotovo",
+   "datum": "8. 7. 2026",
+   "schuze": 24,
+   "text": "Ve středu ráno se o všem rozhodlo za dvacet minut. Prošly jen dva návrhy ministra k superdávce, všechny opoziční padly. Celý zákon pak prošel bez jediného hlasu proti.",
+   "vysledek": "Schváleno 158 hlasy, nikdo nebyl proti.",
+   "kroky": [
+    {
+     "datum": "8. 7.",
+     "cas": "",
+     "text": "Okamura otevřel rozpravu a hned ji ukončil, že se nikdo nehlásí. Richterová a Michaela Šebelová (STAN) gestikulovaly, že chtěly mluvit. Ministr Juchelka pak po dohodě s opozicí rozpravu znovu otevřel.",
+     "steno_id": "2025_24_02221"
+    },
+    {
+     "datum": "",
+     "cas": "",
+     "text": "Opozice v krátké rozpravě obhajovala své návrhy. Richterová upozornila, že dítě narozené 31. prosince dostane o 50 tisíc méně než dítě narozené 1. ledna.",
+     "steno_id": "2025_24_02229"
+    },
+    {
+     "datum": "",
+     "cas": "10:08",
+     "text": "Nejtěsněji padl návrh, aby vyšší rodičák dostaly i děti narozené od 1. října 2026: 64 pro, 66 proti. K přijetí je ale potřeba většina přihlášených. Ministr byl proti všem opozičním návrhům, padla i valorizace, 420 tisíc nebo zrušení limitu 120 hodin ve školce.",
+     "steno_id": "2025_24_02270",
+     "hlasovani": {
+      "cislo": 278,
+      "co": "Vyšší rodičák už pro děti narozené od 1. 10. 2026 (D1).",
+      "kdo_navrhl": "Jiří Vojáček (KDU-ČSL)"
+     },
+     "dulezite": true,
+     "hlasovani_skupina": [
+      {
+       "cislo": 262,
+       "co": "Postup hlasování podle garančního výboru."
+      },
+      {
+       "cislo": 263,
+       "co": "Zrušit limit 120 hodin měsíčně ve školce nebo dětské skupině u dětí do dvou let (A1).",
+       "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)"
+      },
+      {
+       "cislo": 264,
+       "co": "Zrušit limit 120 hodin (C).",
+       "kdo_navrhl": "Benjamin Činčila (KDU-ČSL)"
+      },
+      {
+       "cislo": 265,
+       "co": "Valorizace rodičovského příspěvku (A2).",
+       "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)"
+      },
+      {
+       "cislo": 266,
+       "co": "Automatická valorizace (E).",
+       "kdo_navrhl": "Marie Kršková (KDU-ČSL)"
+      },
+      {
+       "cislo": 267,
+       "co": "Rodičák 420 000 korun (I1).",
+       "kdo_navrhl": "Olga Richterová (Piráti)"
+      },
+      {
+       "cislo": 268,
+       "co": "Rodičák navázaný na minimální mzdu (I2).",
+       "kdo_navrhl": "Olga Richterová (Piráti)"
+      },
+      {
+       "cislo": 269,
+       "co": "Pružnější čerpání rodičáku (H2).",
+       "kdo_navrhl": "Petr Hladík (KDU-ČSL)"
+      },
+      {
+       "cislo": 279,
+       "co": "Zvýšení i pro nevyčerpanou část u dětí narozených v letech 2025 a 2026 (I3).",
+       "kdo_navrhl": "Olga Richterová (Piráti)"
+      },
+      {
+       "cislo": 283,
+       "co": "Otcovská kdykoli do roka od narození (H1).",
+       "kdo_navrhl": "Petr Hladík (KDU-ČSL)"
+      },
+      {
+       "cislo": 284,
+       "co": "Peněžitá pomoc v mateřství i po skončení smlouvy na dobu určitou (I4).",
+       "kdo_navrhl": "Olga Richterová (Piráti)"
+      }
+     ],
+     "skupina_label": "Další návrhy k rodičáku a mateřské"
+    },
+    {
+     "datum": "",
+     "cas": "10:01",
+     "text": "Neprošly ani opoziční návrhy k superdávce, třeba k lidem v oddlužení, k živnostníkům, k bonusu na dítě nebo k autům v registru vozidel.",
+     "steno_id": "2025_24_02254",
+     "hlasovani_skupina": [
+      {
+       "cislo": 270,
+       "co": "Pracovní aktivita jen u rodičů dítěte, ne u všech dospělých v domácnosti (A3).",
+       "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)"
+      },
+      {
+       "cislo": 271,
+       "co": "Příjmy živnostníků podle skutečných příjmů (A4).",
+       "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)"
+      },
+      {
+       "cislo": 272,
+       "co": "Příjem lidí v oddlužení (A5).",
+       "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)"
+      },
+      {
+       "cislo": 273,
+       "co": "Příjem lidí v oddlužení po skutečných srážkách (F1).",
+       "kdo_navrhl": "Hana Ančincová (Piráti)"
+      },
+      {
+       "cislo": 274,
+       "co": "Odečíst splátku stanovenou insolvenčním soudem (F2).",
+       "kdo_navrhl": "Hana Ančincová (Piráti)"
+      },
+      {
+       "cislo": 275,
+       "co": "Bonus na dítě jednotně 1 000 korun měsíčně (A6).",
+       "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)"
+      },
+      {
+       "cislo": 280,
+       "co": "Místo ve školce pro děti od dvou a půl let (D2).",
+       "kdo_navrhl": "Jiří Vojáček (KDU-ČSL)"
+      },
+      {
+       "cislo": 281,
+       "co": "Zletilé dítě mimo domácnost rodičů (F3).",
+       "kdo_navrhl": "Hana Ančincová (Piráti)"
+      },
+      {
+       "cislo": 282,
+       "co": "Úřad práce nevázán registrem vozidel (G).",
+       "kdo_navrhl": "Lenka Martínková Španihelová (Piráti)"
+      }
+     ],
+     "skupina_label": "Návrhy k superdávce"
+    },
+    {
+     "datum": "",
+     "cas": "10:06",
+     "text": "Prošel návrh ministra k superdávce: samoživitelé s dětmi do 15 let a nájemné podle okresů. Nikdo nebyl proti.",
+     "steno_id": "2025_24_02265",
+     "hlasovani": {
+      "cislo": 276,
+      "co": "Úpravy superdávky: zranitelnost a normativní nájemné (B1).",
+      "kdo_navrhl": "Aleš Juchelka (ANO) a další"
+     },
+     "dulezite": true
+    },
+    {
+     "datum": "",
+     "cas": "10:07",
+     "text": "Prošel i druhý ministrův návrh, aby početnější domácnosti neměly nižší normativní nájemné než menší.",
+     "steno_id": "2025_24_02267",
+     "hlasovani": {
+      "cislo": 277,
+      "co": "Normativní nájemné pro početnější domácnosti (B2).",
+      "kdo_navrhl": "Aleš Juchelka (ANO) a další"
+     }
+    },
+    {
+     "datum": "",
+     "cas": "10:15",
+     "text": "Sněmovna zákon schválila. Proti nebyl nikdo.",
+     "steno_id": "2025_24_02290",
+     "hlasovani": {
+      "cislo": 285,
+      "co": "Zákon jako celek."
+     },
+     "dulezite": true
+    }
+   ],
+   "vydani": [
+    {
+     "schuze": 24,
+     "datum_unl": "08.07.2026",
+     "slug": "novela-z-o-statni-socialni-podpore",
+     "label": "Rodičovská čtyři sta tisíc (8. 7.)"
+    }
+   ],
+   "slovnicek": "treti-cteni"
+  },
+  {
+   "id": "senat",
+   "nazev": "Senát",
+   "kratce": "Senát",
+   "stav": "hotovo",
+   "datum": "30. 7. 2026",
+   "text": "Senát dostal zákon 9. 7. 2026 a 30. 7. ho schválil beze změn.",
+   "vysledek": "Schválil.",
+   "slovnicek": "senat"
+  },
+  {
+   "id": "prezident",
+   "nazev": "Prezident",
+   "kratce": "Prezident",
+   "stav": "hotovo",
+   "datum": "17. 8. 2026",
+   "text": "Prezident dostal zákon 10. 8. 2026 a 17. 8. ho podepsal.",
+   "vysledek": "Podepsal.",
+   "slovnicek": "veto-prezidenta",
+   "slovnicek_label": "Co je veto prezidenta? →"
+  },
+  {
+   "id": "ucinnost",
+   "nazev": "Platí",
+   "kratce": "Účinnost",
+   "stav": "ceka",
+   "datum": "od 1. 1. 2027",
+   "text": "Zákon vyšel ve Sbírce zákonů 26. 8. 2026 jako č. 152/2026 Sb. Podle ministra nabývá účinnosti 1. ledna 2027 a vyšší rodičák se týká dětí narozených nebo převzatých do péče od toho dne. Změny superdávky měly podle ministra platit už od 1. října 2026. Přesné dny účinnosti stanoví zákon."
+  }
+ ],
+ "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Hlasování v Senátu tu neuvádíme.",
+ "opozice": {
+  "eyebrow": "Opozice",
+  "nadpis": "Co říká opozice",
+  "strany": [
+   "ODS",
+   "STAN",
+   "KDU-ČSL",
+   "TOP 09",
+   "Piráti"
+  ],
+  "shrnuti": "Opozice zvýšení rodičáku podpořila, v závěrečném hlasování nebyl proti nikdo. Lidovci připomínali, že 400 tisíc měli ve svém balíčku Rodiče+. Vadilo jí, že zákon nemá pravidelnou valorizaci a že vyšší částka platí až pro děti narozené od ledna 2027, takže dítě z prosince 2026 dostane o 50 tisíc méně. Návrhy na valorizaci, dřívější začátek, 420 tisíc nebo zrušení limitu 120 hodin ve školce neprošly. TOP 09 upozorňovala na dluh, ODS (Havránek) valorizaci nepovažuje za cestu k vyšší porodnosti. Úpravy superdávky opozice kromě Pirátů spolupodepsala.",
+  "argumenty": [
+   {
+    "titulek": "Chybí valorizace",
+    "text": "Důchody nebo mateřská se zvyšují automaticky, rodičák jen když se na tom politici shodnou. Mezitím jeho hodnota klesá. STAN, KDU-ČSL i Piráti navrhli valorizaci, každý jinak. Všechny návrhy padly."
+   },
+   {
+    "titulek": "Děti dvojí kategorie",
+    "text": "Vyšší částka platí až od 1. ledna 2027. Rodina s dítětem narozeným 31. prosince dostane o 50 tisíc méně. Opozice připomínala, že ANO a SPD totéž dřív vyčítaly Fialově vládě."
+   },
+   {
+    "titulek": "Pomoc, ale na dluh",
+    "text": "TOP 09 podle Zdeňky Blišťanové pomoc rodinám podporuje, ale chtěla k ní úspory jinde, jinak se z ní stává další položka na dluhový účet."
+   },
+   {
+    "titulek": "Rodinám nepomůžou jen peníze",
+    "text": "Opozice chtěla zrušit limit 120 hodin měsíčně ve školce nebo dětské skupině, pružnější otcovskou a místo ve školce už pro děti od dvou a půl let. Podle lidovců by část těch návrhů rozpočet nezatížila."
+   },
+   {
+    "titulek": "Rekordně málo dětí",
+    "text": "V roce 2025 se podle Hany Ančincové (Piráti) narodilo 77 636 dětí, nejméně za víc než 200 let. Samotné navýšení to podle opozice nezvrátí."
+   }
+  ],
+  "navrhy": [
+   "zrušit limit 120 hodin měsíčně ve školce nebo dětské skupině u dětí do dvou let (Pavla Pivoňka Vaňková, Benjamin Činčila)",
+   "zavést pravidelnou valorizaci rodičáku (Pavla Pivoňka Vaňková, Marie Kršková, Olga Richterová)",
+   "zvýšit rodičák na 420 000 korun nebo ho navázat na minimální mzdu (Olga Richterová)",
+   "vyšší rodičák už pro děti narozené od 1. 10. 2026 (Jiří Vojáček); padl při 64 hlasech pro a 66 proti",
+   "promítnout zvýšení i do nevyčerpané části u dětí narozených v letech 2025 a 2026 (Olga Richterová)",
+   "pružnější čerpání rodičáku a otcovská kdykoli do roka od narození (Petr Hladík)",
+   "místo ve školce pro děti od dvou a půl let (Jiří Vojáček)",
+   "úpravy superdávky u lidí v oddlužení, živnostníků, bonusu na dítě a aut v registru vozidel (STAN, Piráti)"
+  ],
+  "citace": [
+   {
+    "steno_id": "2025_21_00027",
+    "jmeno": "Pavla Pivoňka Vaňková",
+    "strana": "STAN",
+    "citace": "A ten problém není jenom v tom jednorázově navýšit rodičovský příspěvek, ale my říkáme i to, že jak rostou ceny, jak rostou náklady rodin, tak je třeba, aby i rodičovský příspěvek rostl, stejně jako je to třeba u důchodů.",
+    "kontext": "Stanovisko klubu STAN v prvním čtení. Klub navýšení podpořil."
+   },
+   {
+    "steno_id": "2025_24_02229",
+    "jmeno": "Olga Richterová",
+    "strana": "Piráti",
+    "citace": "Je to nespravedlnost, která udělá rozdíl 50 000 korun pro rodiny dětí narozených 31. prosince, ty budou v minusu, a pro rodiny dětí narozených 1. ledna, ty budou v plusu.",
+    "kontext": "Ve třetím čtení, které Juchelka po dohodě s opozicí znovu otevřel."
+   },
+   {
+    "steno_id": "2025_24_00995",
+    "jmeno": "Petr Hladík",
+    "strana": "KDU-ČSL",
+    "citace": "Já budu pobírat na moje dítě 350 000 a maminka, která otěhotněla teprve nedávno, bude pobírat 400 000. To vlastně nedává žádnou logiku.",
+    "kontext": "Tlumočil otázku těhotné kamarádky."
+   },
+   {
+    "steno_id": "2025_24_00965",
+    "jmeno": "Benjamin Činčila",
+    "strana": "KDU-ČSL",
+    "citace": "lidovci navrhli navýšení rodičovského příspěvku ve svém balíčku Rodiče+ a já jsem moc rád, že vláda se k tomu připojila",
+    "kontext": "Ve druhém čtení, kde zároveň navrhl zrušit limit 120 hodin."
+   },
+   {
+    "steno_id": "2025_21_00029",
+    "jmeno": "Zdeňka Blišťanová",
+    "strana": "TOP 09",
+    "citace": "Pomoc rodinám je rozhodně správná, ale bez hledání úspor, bez systémových změn a bez rozpočtové odpovědnosti, se z ní stává jen další položka na dluhový účet, který budou jednou splácet právě ti, kterým dnes chceme pomoci nejvíce.",
+    "kontext": "V prvním čtení o financování navýšení."
+   },
+   {
+    "steno_id": "2025_21_00051",
+    "jmeno": "Katerina Demetrashvili",
+    "strana": "Piráti",
+    "citace": "Pro prosté dorovnání tohoto propadu musíme rodičovský příspěvek zvýšit na minimálně 420 000 korun.",
+    "kontext": "Podle ní od posledního reálného zvýšení vzrostly náklady na život asi o 40 procent."
+   },
+   {
+    "steno_id": "2025_21_00043",
+    "jmeno": "Hana Ančincová",
+    "strana": "Piráti",
+    "citace": "V roce 2025 se narodilo 77 636 dětí a je to nejnižší počet narozených dětí od doby sledování těchto dat, tedy za více než 200 let toho sledování.",
+    "kontext": "O demografii v prvním čtení."
+   },
+   {
+    "steno_id": "2025_24_00997",
+    "jmeno": "Jiří Havránek",
+    "strana": "ODS",
+    "citace": "jsem přesvědčen o tom, že i valorizace, pokud by k ní docházelo, není ničím, co by přineslo vyšší porodnost.",
+    "kontext": "Na rozdíl od zbytku opozice automatickou valorizaci nechtěl. Ocenil, že ministerstvo superdávku probíralo se všemi kluby."
+   }
+  ],
+  "citace_nahore": 6
+ },
+ "vlada": {
+  "eyebrow": "Vládní koalice",
+  "nadpis": "Co říká vláda",
+  "strany": [
+   "ANO",
+   "SPD",
+   "Motoristé"
+  ],
+  "shrnuti": "Ministr Juchelka řekl, že zvýšení má zmírnit dopady inflace a plní programové prohlášení vlády, na kterém se ANO, SPD a Motoristé shodli. Opoziční návrhy na jinou částku odmítl předem. Vyšší rodičák jen pro děti narozené od 1. ledna 2027 obhajoval rozpočtem: pro nově narozené to v příštím roce stojí 230 milionů, pro všechny děti by to bylo 7,5 miliardy. Valorizaci podle něj komplikuje, že se rodičák dá čerpat různě rychle a měnit co čtvrt roku. Do zákona koalice přidala úpravy superdávky, které ministr předem probral se všemi kluby.",
+  "argumenty": [
+   {
+    "titulek": "Inflace vzala rodinám peníze",
+    "text": "Zvýšení o 50 tisíc má podle ministra zmírnit dopady inflace a pomoct rodinám skloubit práci a péči o dítě. Vyšší rodičák taky víc pokryje školku nebo dětskou skupinu."
+   },
+   {
+    "titulek": "Slib z programu",
+    "text": "Ministr připomínal, že rodičák zvýšila z 220 na 300 tisíc už předminulá Babišova vláda a že on sám jako opoziční poslanec navrhoval 400 tisíc. Teď plní programové prohlášení."
+   },
+   {
+    "titulek": "Pro všechny děti by to stálo miliardy",
+    "text": "Pro děti narozené od roku 2027 je dopad do rozpočtu 230 milionů, pro všechny děti by to bylo 7,5 miliardy. Vláda podle ministra zdědila rozpočet ve velkém schodku."
+   },
+   {
+    "titulek": "Valorizace není jako u důchodů",
+    "text": "Rodičák se čerpá postupně a rodiče si můžou měnit výši i rychlost. Podle ministra proto nejde jednoduše zvýšit jednou ročně jako důchod."
+   },
+   {
+    "titulek": "Oprava superdávky",
+    "text": "Data z úřadů práce ukázala, že tři kategorie obcí jsou na nájemné příliš hrubé. Nájemné se proto stanoví podle okresů a samoživitelé s dětmi do 15 let dostanou vyšší ochranu."
+   }
+  ],
+  "navrhy": [
+   "úpravy superdávky: samoživitelé s dětmi do 15 let jako zranitelná domácnost a normativní nájemné podle okresů (Aleš Juchelka a další, podepsali poslanci všech klubů kromě Pirátů); prošlo 152 hlasy",
+   "normativní nájemné pro početnější domácnosti (Aleš Juchelka a další); prošlo 159 hlasy",
+   "zkrátit lhůty pro výbor na 25 dní a před třetím čtením na sedm dní (Aleš Juchelka)"
+  ],
+  "citace": [
+   {
+    "steno_id": "2025_21_00021",
+    "jmeno": "Aleš Juchelka",
+    "strana": "ANO",
+    "funkce": "ministr práce a sociálních věcí",
+    "citace": "Cílem této navrhované změny je snížení dopadů inflace a taktéž následné zlepšení situace rodin s dětmi včetně lepšího sladění osobního a pracovního života.",
+    "kontext": "Úvodní slovo v prvním čtení."
+   },
+   {
+    "steno_id": "2025_21_00083",
+    "jmeno": "Aleš Juchelka",
+    "strana": "ANO",
+    "funkce": "ministr práce a sociálních věcí",
+    "citace": "My v tuto chvíli říkáme, že ani přes jeden z těchto pozměňovacích návrhů nejede vlak, budeme to chtít na 400 000 korun, tak jak to dlouhodobě slibujeme občanům České republiky",
+    "kontext": "O opozičních návrzích na 370 nebo 420 tisíc."
+   },
+   {
+    "steno_id": "2025_21_00033",
+    "jmeno": "Aleš Juchelka",
+    "strana": "ANO",
+    "funkce": "ministr práce a sociálních věcí",
+    "citace": "Flexibilita je natolik velká a skvělá, že nám naopak velmi komplikuje samotnou valorizaci.",
+    "kontext": "Odpověď na požadavky opozice na valorizaci. Sám prý dřív valorizaci chtěl."
+   },
+   {
+    "steno_id": "2025_24_01011",
+    "jmeno": "Aleš Juchelka",
+    "strana": "ANO",
+    "funkce": "ministr práce a sociálních věcí",
+    "citace": "My jsme bohužel zdědili rozpočet ve velkém deficitu, v tuto chvíli pro nově narozené je to 230 milionů dopad do rozpočtu. Pokud by to mělo být pro všechny děti, je to 7,5 miliardy.",
+    "kontext": "Proč vyšší rodičák jen pro děti narozené od roku 2027."
+   },
+   {
+    "steno_id": "2025_21_00025",
+    "jmeno": "Tomio Okamura",
+    "strana": "SPD",
+    "funkce": "předseda Sněmovny",
+    "citace": "Každé dítě je totiž potencionální budoucí pracující člověk, který se bude jednou podílet na financování důchodu i fungování státu.",
+    "kontext": "Za SPD v prvním čtení."
+   },
+   {
+    "steno_id": "2025_24_00945",
+    "jmeno": "Tomio Okamura",
+    "strana": "SPD",
+    "funkce": "předseda Sněmovny",
+    "citace": "Proto se status zranitelné osoby nově rozšíří až do 15 let věku dítěte místo současných sedmi let.",
+    "kontext": "O pozměňovacím návrhu k superdávce, který spolupodepsala Lucie Šafránková (SPD)."
+   },
+   {
+    "steno_id": "2025_24_00963",
+    "jmeno": "Karin Gajdová",
+    "strana": "ANO",
+    "citace": "Nevyřeší všechny problémy mladých rodin, ale pomůže jim lépe zvládnout období, kdy jeden z rodičů pečuje o dítě a příjmy domácnosti jsou zpravidla nižší.",
+    "kontext": "Ve druhém čtení."
+   },
+   {
+    "steno_id": "2025_21_00069",
+    "jmeno": "Jana Pastuchová",
+    "strana": "ANO",
+    "funkce": "zpravodajka",
+    "citace": "neslyšela jsem tady od nikoho, že by byl proti tomuto návrhu na zvýšení rodičovského příspěvku",
+    "kontext": "Zpravodajka reagovala na ostrý projev Kateriny Demetrashvili (Piráti)."
+   }
+  ],
+  "citace_nahore": 6
+ }
+}

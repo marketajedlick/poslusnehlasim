@@ -24,5 +24,14 @@
   },
   "published_at": "backfill",
   "snapshot_dir": "published/2025/19/15.05.2026",
-  "supersedes": null
+  "supersedes": null,
+  "republished_at": "2026-11-29T20:43:01.322210+00:00",
+  "revisions": [
+    {
+      "at": "2026-11-29T20:43:01.322523+00:00",
+      "reason": "Oprava: zákony nenavazovaly na schválení 6. května, 15. 5. šlo o jejich první a jediné schválení ve třetím čtení.",
+      "content_hash": "046be591e126f4b3"
+    }
+  ],
+  "published_hash": "046be591e126f4b3"
 }

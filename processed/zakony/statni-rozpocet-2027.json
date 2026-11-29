@@ -1,0 +1,508 @@
+{
+  "slug": "statni-rozpocet-2027",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 324,
+  "eyebrow": "Sněmovní tisk 324 · vládní návrh",
+  "nazev": "Státní rozpočet na rok 2027: schodek 386 miliard",
+  "nazev_kratky": "Rozpočet 2027",
+  "perex": "Vláda Andreje Babiše navrhuje na rok 2027 příjmy 2 198,6 miliardy, výdaje 2 584,6 miliardy a schodek 386 miliard korun. Sněmovna tato čísla schválila v prvním čtení 22. 10. 2026. Po druhém čtení rozpočet čeká na závěrečné hlasování.",
+  "meta": "Státní rozpočet na rok 2027 (tisk 324) krok po kroku: schodek 386 miliard, hlasování z prvního čtení, druhé čtení a citace vlády i opozice.",
+  "seo_title": "Státní rozpočet 2027: cesta zákona a hlasování",
+  "nazev_oficialni": "Vládní návrh zákona o státním rozpočtu České republiky na rok 2027",
+  "typ_predpisu": "vládní návrh zákona",
+  "klicova_slova": [
+    "státní rozpočet 2027",
+    "schodek 386 miliard",
+    "Alena Schillerová",
+    "výdaje na obranu",
+    "investice",
+    "reforma odměňování",
+    "slevy z jízdného",
+    "Národní rozpočtová rada",
+    "sněmovní tisk 324"
+  ],
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "vl-n-z-o-statnim-rozpoctu-cr-na-rok-2027",
+    "rozpocet-2027-prvni-kolo",
+    "rozpocet-2027-druhe-kolo-25-listopadu"
+  ],
+  "stav": "Po druhém čtení, které skončilo v noci na 26. 11. 2026. Čeká na třetí čtení, kde se hlasuje o pozměňovacích návrzích a o celém rozpočtu.",
+  "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
+  "zpravodaj": "Vladimír Pikora (Motoristé), předseda rozpočtového výboru",
+  "garancni_vybor": "rozpočtový výbor",
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Vládní návrh se schodkem 386 miliard",
+    "text": "Příjmy, výdaje a schodek schválila Sněmovna v prvním čtení a ty se už nemění. Pozměňovací návrhy můžou jen přesouvat peníze mezi kapitolami. Čísla níže jsou z úvodního slova ministryně financí.",
+    "body": [
+      "Příjmy 2 198,6 miliardy korun, výdaje 2 584,6 miliardy korun, schodek 386 miliard korun. Na rok 2026 byl schválený schodek 310 miliard.",
+      "Investice 291 miliard korun. Národní kapitálové výdaje 226,9 miliardy, o 48,8 miliardy víc než letos.",
+      "Na obranu 194,6 miliardy, podle vlády 2,04 procenta HDP. Samotná kapitola Ministerstva obrany má 190,8 miliardy.",
+      "Reforma odměňování ve veřejné správě za 34 miliard. Průměrný plat placený ze státního rozpočtu má vzrůst o 3 709 Kč na 58 130 Kč.",
+      "Na důchody 762,8 miliardy. Průměrný důchod se od ledna 2027 zvýší o 304 Kč.",
+      "Stát zaplatí za své pojištěnce 174,2 miliardy, o 16,5 miliardy víc. Výdaje na státní dluh budou skoro 130 miliard, o 20 miliard víc."
+    ],
+    "zmeny": "Zatím nic schváleného. Rozpočtový výbor 11. 11. doporučil jediný pozměňovací návrh: přesun 452 milionů uvnitř kapitoly Ministerstva zemědělství, z toho 432 milionů na boj se suchem a 20 milionů na vodní záchrannou službu. Ve druhém čtení poslanci načetli další návrhy. Mezi nimi je návrh Andreje Babiše přidat 1,6 miliardy na slevy z jízdného pro studenty a seniory (zpět na 75 procent od 1. 7. 2027) a vzít je z výdajů na důchody. Hlasovat se o všem bude ve třetím čtení."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Vláda poslala návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "30. 9. 2026",
+      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně rozpočet na rok 2027. Předkládá ministryně financí Alena Schillerová (ANO). Sněmovna ho vede jako tisk 324.",
+      "kroky": [
+        {
+          "datum": "12. 10. 2026",
+          "text": "Rozpočtový výbor projednal základní údaje a doporučil je schválit. Svoje stanovisko přednesl předseda Národní rozpočtové rady Mojmír Hampl.",
+          "steno_id": "2025_34_01245"
+        }
+      ],
+      "slovnicek": "schodek",
+      "slovnicek_label": "Co je schodek rozpočtu? →"
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "21. a 22. 10. 2026",
+      "schuze": 34,
+      "text": "U rozpočtu je první čtení jiné než u ostatních zákonů. Sněmovna rovnou schvaluje základní údaje: příjmy, výdaje a schodek. Pak už je pozměňovací návrhy nesmí změnit. Debata trvala dva dny, hlasovalo se ve čtvrtek před půl jedenáctou večer.",
+      "vysledek": "Prošlo. Sněmovna schválila základní údaje se schodkem 386 miliard, 92 hlasů pro, 60 proti. Šest opozičních návrhů vrátit rozpočet vládě padlo.",
+      "kroky": [
+        {
+          "datum": "21. 10.",
+          "cas": "",
+          "text": "Alena Schillerová (ANO) rozpočet uvedla jako rekordně investiční, poctivý a bez fixlování. Vyzdvihla 291 miliard na investice, platovou reformu a obranu nad 2 procenta HDP. Schodek podle ní nešlo za necelý rok stáhnout kvůli dědictví minulé vlády.",
+          "steno_id": "2025_34_01243"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Zpravodaj Vladimír Pikora (Motoristé) přečetl usnesení rozpočtového výboru, který doporučil základní údaje schválit. Věra Kovářová (STAN) pak za jedenáct opozičních členů výboru řekla, že rozpočet je v rozporu s programovým prohlášením vlády, které slibovalo finance blízko vyrovnané bilance.",
+          "steno_id": "2025_34_01247"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Premiér Andrej Babiš (ANO) opozici vyčítal dluhy z minulosti a 95 miliard, které podle něj chyběly v posledním rozpočtu Fialovy vlády. Úroky ze státního dluhu podle něj vzrostly ze 42 miliard v roce 2021 na 130 miliard v roce 2027.",
+          "steno_id": "2025_34_01255"
+        },
+        {
+          "datum": "22. 10.",
+          "cas": "11:05",
+          "text": "Taťána Malá (ANO) jménem ANO, Motoristů a SPD prosadila jednání i po 19. a 21. hodině a rozpočet jako první bod dne. Když ho nestihnou do 14.30, pokračuje se po ústních interpelacích nebo v 18 hodin.",
+          "steno_id": "2025_34_01510",
+          "hlasovani": {
+            "cislo": 225,
+            "co": "Rozpočet (tisk 324) jako první bod dne.",
+            "kdo_navrhl": "Taťána Malá (ANO)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 224,
+              "co": "Jednat a hlasovat i po 19. a 21. hodině.",
+              "kdo_navrhl": "Taťána Malá (ANO)"
+            },
+            {
+              "cislo": 226,
+              "co": "Když se bod nestihne do 14.30, pokračovat po interpelacích nebo v 18 hodin.",
+              "kdo_navrhl": "Taťána Malá (ANO)"
+            }
+          ],
+          "skupina_label": "Další procedurální návrhy"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Jan Skopeček (ODS) řekl, že rozpočet museli sestavovat mimozemšťané. Takový schodek by podle něj odpovídal válce nebo krizi, ne roku, kdy ekonomika roste. Předložil návrh ODS vrátit rozpočet se schodkem 284 miliard.",
+          "steno_id": "2025_34_01785"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Předseda rozpočtového výboru Pikora za sebe řekl, že s rozpočtem spokojený není. Kritizoval i počet studentů vysokých škol. Ministr školství Robert Plaga (ANO) mu odpověděl, že jeho komentář je nepřesný a čísly nepodložený.",
+          "steno_id": "2025_34_01805"
+        },
+        {
+          "datum": "",
+          "cas": "22:23",
+          "text": "Opozice měla šest návrhů usnesení: základní údaje neschválit a vrátit rozpočet vládě s nižším schodkem. V rozpravě je přednesli mimo jiné Jan Skopeček (ODS, 284 miliard), Jan Jakob (TOP 09, 290 nebo 310 miliard), Věra Kovářová (STAN, nejvýš 290 miliard) a Vendula Svobodová (Piráti, pod 350 miliard). Všechny padly, žádný nedostal víc než 59 hlasů.",
+          "hlasovani_skupina": [
+            {
+              "cislo": 231,
+              "co": "Opoziční návrh vrátit rozpočet vládě."
+            },
+            {
+              "cislo": 232,
+              "co": "Opoziční návrh vrátit rozpočet vládě."
+            },
+            {
+              "cislo": 233,
+              "co": "Opoziční návrh vrátit rozpočet vládě."
+            },
+            {
+              "cislo": 234,
+              "co": "Opoziční návrh vrátit rozpočet vládě."
+            },
+            {
+              "cislo": 235,
+              "co": "Opoziční návrh vrátit rozpočet vládě."
+            },
+            {
+              "cislo": 236,
+              "co": "Opoziční návrh vrátit rozpočet vládě."
+            }
+          ],
+          "skupina_label": "Opoziční návrhy"
+        },
+        {
+          "datum": "",
+          "cas": "22:28",
+          "text": "Sněmovna schválila základní údaje rozpočtu podle usnesení rozpočtového výboru. Kapitoly šly k projednání do výborů.",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 237,
+            "co": "Schválit základní údaje rozpočtu: příjmy, výdaje a schodek 386 miliard.",
+            "kdo_navrhl": "rozpočtový výbor"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 34,
+          "datum_unl": "21.10.2026",
+          "slug": "rozpocet-2027-prvni-kolo",
+          "label": "Poctivý rozpočet, schodek 386 miliard (21. 10.)"
+        },
+        {
+          "schuze": 34,
+          "datum_unl": "22.10.2026",
+          "slug": "vl-n-z-o-statnim-rozpoctu-cr-na-rok-2027",
+          "label": "Rozpočet psali mimozemšťané (22. 10.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbory a rozpočtový výbor",
+      "kratce": "Výbory",
+      "stav": "hotovo",
+      "datum": "22. 10. až 11. 11. 2026",
+      "text": "Kapitoly rozpočtu projednaly sněmovní výbory podle usnesení Sněmovny z 22. 10. Všechny je stihly v termínu. Výbor pro lidská práva a petice nepřijal usnesení ke kapitole Úřadu vlády, výbor pro vědu ke kapitole Akademie věd. Rozpočtový výbor 11. 11. projednal celý rozpočet a doporučil jediný pozměňovací návrh.",
+      "kroky": [
+        {
+          "datum": "11. 11. 2026",
+          "text": "Rozpočtový výbor doporučil přesunout 452 milionů uvnitř kapitoly Ministerstva zemědělství: 432 milionů na program proti suchu a nedostatku vody a 20 milionů na vodní záchrannou službu. Celková čísla se nemění.",
+          "steno_id": "2025_37_00318"
+        }
+      ]
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "25. 11. 2026",
+      "schuze": 37,
+      "text": "Ve druhém čtení se o rozpočtu jen mluví a načítají se pozměňovací návrhy. Smí jen přesouvat peníze mezi kapitolami a nesmí stáhnout rezervu vlády pod zákonné minimum. Debata začala ve středu dopoledne a skončila v 0.06.",
+      "vysledek": "Ukončeno. O pozměňovacích návrzích se hlasuje až ve třetím čtení.",
+      "kroky": [
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Schillerová připomněla, že příjmy, výdaje ani schodek se už měnit nesmí. Rezerva vlády musí zůstat aspoň 7,75 miliardy korun.",
+          "steno_id": "2025_37_00314"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Ministryně opozici odpověděla předpovědí Evropské komise: Česko má mít příští rok schodek veřejných financí 3,5 procenta HDP, nižší než sousední země.",
+          "steno_id": "2025_37_00316"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Martin Kupka (ODS) nazval schodek 386 miliard v době růstu ekonomickým faulem. ODS nabízí úspory 101,6 miliardy, hlavně na platech ve státní sféře mimo uniformované složky a armádu.",
+          "steno_id": "2025_37_00348"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Lucie Sedmihradská (STAN) představila balík návrhů STAN, které nemění celkové výdaje ani schodek: víc peněz pro BIS, kybernetickou bezpečnost, hasiče, vědu a obranu.",
+          "steno_id": "2025_37_00396"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Schillerová za premiéra načetla návrh Andreje Babiše: 1,6 miliardy na kompenzace slev z jízdného, aby se sleva pro studenty a seniory od 1. 7. 2027 vrátila na 75 procent. Peníze se vezmou z výdajů na dávky důchodového pojištění.",
+          "steno_id": "2025_37_00486",
+          "dulezite": true
+        },
+        {
+          "datum": "26. 11.",
+          "cas": "00:06",
+          "text": "Předseda Tomio Okamura (SPD) druhé čtení ukončil.",
+          "steno_id": "2025_37_00509"
+        }
+      ],
+      "slovnicek": "druhe-cteni",
+      "vydani": [
+        {
+          "schuze": 37,
+          "datum_unl": "25.11.2026",
+          "slug": "rozpocet-2027-druhe-kolo-25-listopadu",
+          "label": "Stěhování peněz do půlnoci (25. 11.)"
+        }
+      ]
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "probiha",
+      "text": "Hlasuje se o pozměňovacích návrzích, tedy o přesunech mezi kapitolami, a pak o rozpočtu jako celku. Stanovisko k návrhům říká jen ministryně financí. Termín zatím nebyl vyhlášen, Jan Jakob (TOP 09) 25. 11. mluvil o rozhodnutí za týden.",
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "neprobehlo",
+      "text": "Zákon o státním rozpočtu Senát neprojednává. Schvaluje ho jen Poslanecká sněmovna, a tak po třetím čtení půjde rovnou k prezidentovi.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "ceka",
+      "text": "Prezident má 15 dní. Zákon podepíše, nebo ho vrátí. Veto může Sněmovna přehlasovat 101 hlasy.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "ceka",
+      "text": "Rozpočet je na rok 2027. Platit začne vyhlášením ve Sbírce zákonů, den účinnosti stanoví zákon sám. Kdyby nebyl schválený a vyhlášený včas, stát by hospodařil v rozpočtovém provizoriu, jako na začátku roku 2026."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Stenozáznam z hlasování 22. 10. večer zatím nebyl přepsaný, proto u šesti opozičních návrhů neuvádíme, který patří kterému klubu. Čísla u hlasování vedou na psp.cz.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Opozice odmítá schodek 386 miliard v roce, kdy ekonomika roste, inflace je stabilní a nezaměstnanost nízká. Mluvila o krizovém rozpočtu bez krize. Připomínala, že úroky ze státního dluhu mají příští rok stát skoro 130 miliard a že vláda ve svém programu slibovala finance blízko vyrovnané bilance. Opoziční kluby navrhovaly vrátit rozpočet vládě se schodkem od 284 do 310 miliard, Piráti pod 350 miliard. ODS a TOP 09 přinesly vlastní seznamy úspor.",
+    "argumenty": [
+      {
+        "titulek": "Krizový rozpočet bez krize",
+        "text": "Vláda sama čeká růst ekonomiky 2,4 procenta a nízkou nezaměstnanost. Tak velký schodek by se podle opozice hodil do války, covidu nebo krize, ne do dobrých časů."
+      },
+      {
+        "titulek": "V rozporu s vlastním programem",
+        "text": "Programové prohlášení slibuje veřejné finance blízko vyrovnané bilance a bezpečně pod 3 procenty HDP. Jedenáct opozičních členů rozpočtového výboru tvrdí, že rozpočet tomu neodpovídá."
+      },
+      {
+        "titulek": "Účet pro mladé",
+        "text": "Úroky ze státního dluhu mají dosáhnout 130 miliard. Renáta Zajíčková (ODS) označila rozpočet za sobecký vůči mladé generaci."
+      },
+      {
+        "titulek": "Úspory existují",
+        "text": "ODS předložila úspory 101,6 miliardy a schodek 284 miliard. Piráti by ušetřili například 17 miliard na poplatcích za obnovitelné zdroje, které teď platí stát."
+      },
+      {
+        "titulek": "Přesuny místo nafukování",
+        "text": "STAN ve druhém čtení navrhl jen přesuny bez vyššího schodku: víc pro BIS, kybernetickou bezpečnost, hasiče, vědu a obranu."
+      }
+    ],
+    "navrhy": [
+      "1. čtení: vrátit rozpočet vládě se schodkem 284 miliard (Jan Skopeček, ODS)",
+      "1. čtení: vrátit rozpočet se schodkem 290 miliard, případně 310 miliard (Jan Jakob, Michal Zuna, TOP 09)",
+      "1. čtení: schodek nejvýš 290 miliard (Věra Kovářová za opoziční členy rozpočtového výboru)",
+      "1. čtení: snížit schodek pod 350 miliard, víc na obecní bydlení, koleje a vysoké školy (Vendula Svobodová, Piráti)",
+      "2. čtení: balík rozpočtově neutrálních přesunů STAN, mimo jiné 409 milionů pro BIS a 12 miliard navíc na obranu (Lucie Sedmihradská, Josef Flek)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_34_01785",
+        "jmeno": "Jan Skopeček",
+        "strana": "ODS",
+        "funkce": "místopředseda Sněmovny",
+        "citace": "Že to je rozpočet, který museli sestavovat mimozemšťané, kteří netuší nic o České republice",
+        "kontext": "Navázal na svůj přerušený projev a přednesl návrh ODS na schodek 284 miliard."
+      },
+      {
+        "steno_id": "2025_34_01251",
+        "jmeno": "Jan Jakob",
+        "strana": "TOP 09",
+        "citace": "Přesto předkládá krizový rozpočet bez hospodářské krize. A právě to je jeho největší slabina.",
+        "kontext": "O tom, že vláda počítá s růstem ekonomiky 2,4 procenta."
+      },
+      {
+        "steno_id": "2025_34_01247",
+        "jmeno": "Věra Kovářová",
+        "strana": "STAN",
+        "citace": "já a deset dalších členů rozpočtového výboru konstatujeme, že vládní návrh rozpočtu České republiky na rok 2027 je v rozporu s vládním prohlášením té stejné vlády.",
+        "kontext": "Oponentní stanovisko opozičních členů rozpočtového výboru."
+      },
+      {
+        "steno_id": "2025_34_01803",
+        "jmeno": "Renáta Zajíčková",
+        "strana": "ODS",
+        "citace": "tento rozpočet nepodpořím. Považuji ho totiž za velmi nezodpovědný a sobecký vůči mladé generaci.",
+        "kontext": "Mluvila o studentech, mladých párech s hypotékou a dětech ve školce."
+      },
+      {
+        "steno_id": "2025_34_01329",
+        "jmeno": "Martin Kupka",
+        "strana": "ODS",
+        "citace": "Náš návrh spočívá v úsporách ve výši 101,6 miliardy korun. Znamenalo by to, že schodek rozpočtu na příští rok bude 284 miliard korun.",
+        "kontext": "Představení protinávrhu ODS v prvním čtení."
+      },
+      {
+        "steno_id": "2025_37_00348",
+        "jmeno": "Martin Kupka",
+        "strana": "ODS",
+        "citace": "Je to v tomhle ohledu prostě ekonomický faul.",
+        "kontext": "Ve druhém čtení o schodku 386 miliard v době, kdy ekonomika roste."
+      },
+      {
+        "steno_id": "2025_34_01386",
+        "jmeno": "Vendula Svobodová",
+        "strana": "Piráti",
+        "citace": "Stačilo ze státního rozpočtu vyjmout ty poplatky za obnovitelné zdroje energií, to máte 17 miliard.",
+        "kontext": "Kde by podle Pirátů šlo ušetřit."
+      },
+      {
+        "steno_id": "2025_34_01382",
+        "jmeno": "Benjamin Činčila",
+        "strana": "KDU-ČSL",
+        "citace": "Já jsem několikrát někde zmiňoval, že to je krizový rozpočet bez krize, ale přesto si myslím, že tohle není největší problém současného státního rozpočtu.",
+        "kontext": "Stanovisko klubu KDU-ČSL. Za větší problém považuje, že rozpočet neřeší stárnutí populace a proměnu ekonomiky."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) mluví o rekordně investičním a poctivém rozpočtu bez fixlování a mimorozpočtových půjček. Vyzdvihuje investice 291 miliard, víc peněz pro zdravotnictví, platovou reformu ve veřejné správě a obranu, kde kapitola Ministerstva obrany poprvé sama dosáhne 2 procent HDP. Schodek by si přála nižší, ale za necelý rok podle ní nešlo smazat dědictví minulé vlády. Koalice opakuje, že schodek celých veřejných financí bude podle Evropské komise 3,5 procenta HDP, méně než u sousedů. Spokojenost ale není jednoznačná: Motoristé radost ze schodku nemají a předseda rozpočtového výboru Vladimír Pikora řekl, že spokojený není.",
+    "argumenty": [
+      {
+        "titulek": "Rekordní investice",
+        "text": "Investice mají být 291 miliard, z národních zdrojů o 50 miliard víc. Národní kapitálové výdaje rostou o 48,8 miliardy na 226,9 miliardy."
+      },
+      {
+        "titulek": "Obrana poprvé nad 2 procenty",
+        "text": "Na obranu jde 194,6 miliardy, tedy 2,04 procenta HDP. Samotná kapitola Ministerstva obrany má 190,8 miliardy a podle vlády poprvé sama plní alianční závazek."
+      },
+      {
+        "titulek": "Poctivá čísla",
+        "text": "Rozpočet podle vlády nemá nadhodnocené příjmy ani podhodnocené výdaje. Predikci příjmů dvakrát posoudil Výbor pro rozpočtové prognózy a označil ji za realistickou."
+      },
+      {
+        "titulek": "Lidé dostanou víc",
+        "text": "Platová reforma ve veřejné správě za 34 miliard, víc peněz do zdravotního pojištění a valorizace důchodů. Ve druhém čtení koalice přidala návrh vrátit slevy z jízdného pro studenty a seniory na 75 procent."
+      },
+      {
+        "titulek": "Lepší než okolní země",
+        "text": "Podle podzimní predikce Evropské komise bude mít Česko schodek veřejných financí 3,5 procenta HDP, méně než Německo, Rakousko, Slovensko i Polsko."
+      },
+      {
+        "titulek": "Dědictví minulé vlády",
+        "text": "Koalice připomíná 95 miliard, které podle ní chyběly v posledním rozpočtu Fialovy vlády, a díru ve financování dopravních staveb."
+      }
+    ],
+    "navrhy": [
+      "1,6 miliardy na kompenzace slev z jízdného pro studenty a seniory, zpět na 75 procent od 1. 7. 2027, na úkor výdajů na důchody (Andrej Babiš, načetla Alena Schillerová)",
+      "20 milionů navíc Úřadu pro ochranu osobních údajů (Andrej Babiš)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_34_01243",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Je to rozpočet poctivý, bez fixlování, bez krytých mimorozpočtových půjček, bez nadhodnocených příjmů a bez uměle podhodnocených výdajů.",
+        "kontext": "Úvodní slovo v prvním čtení 21. 10. 2026."
+      },
+      {
+        "steno_id": "2025_34_01243",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Samotná kapitola Ministerstva obrany, a to je to důležité, pak se svými 190,8 miliardy korun plní alianční závazek ve výši 2 procent nominálního HDP. Poprvé v historii.",
+        "kontext": "O výdajích na obranu."
+      },
+      {
+        "steno_id": "2025_37_00316",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Česko podle ní bude mít deficit v příštím roce 3,5 procenta HDP. To je, dámy a pánové, bezpečně pod průměrem EU.",
+        "kontext": "Ve druhém čtení o podzimní predikci Evropské komise."
+      },
+      {
+        "steno_id": "2025_34_01255",
+        "jmeno": "Andrej Babiš",
+        "strana": "ANO",
+        "funkce": "předseda vlády",
+        "citace": "Vy jste žádný poctivý rozpočet neměli a vůbec to slovo ani nepoužívejte.",
+        "kontext": "Odpověď opozici, která koalici vyčítala zadlužování."
+      },
+      {
+        "steno_id": "2025_34_01313",
+        "jmeno": "Boris Šťastný",
+        "strana": "Motoristé",
+        "funkce": "předseda klubu Motoristů",
+        "citace": "Jako Motorista i jako občan pochopitelně ze schodku 386 miliard korun radost nemám a není to něco, co bychom si přáli.",
+        "kontext": "Rozpočet přesto hájil jako poctivý odraz reality po minulé vládě."
+      },
+      {
+        "steno_id": "2025_34_01805",
+        "jmeno": "Vladimír Pikora",
+        "strana": "Motoristé",
+        "funkce": "předseda rozpočtového výboru",
+        "citace": "Abych řekl pravdu a naprosto otevřeně s rozpočtem spokojený nejsem.",
+        "kontext": "Vystoupil za sebe, ne jako zpravodaj. Ocenil ale investice a splnění závazku NATO."
+      },
+      {
+        "steno_id": "2025_34_01319",
+        "jmeno": "Radim Fiala",
+        "strana": "SPD",
+        "funkce": "předseda klubu SPD",
+        "citace": "můj zájem je konsolidovat veřejné rozpočty",
+        "kontext": "Hájil rozpočet a připomínal, že Fialova vláda včas nepředložila rozpočet Státního fondu dopravní infrastruktury."
+      },
+      {
+        "steno_id": "2025_34_01809",
+        "jmeno": "Robert Plaga",
+        "strana": "ANO",
+        "funkce": "ministr školství",
+        "citace": "to, co musím komentovat, je váš zcela nepřesný, čísly nepodložený komentář k vysokým školám.",
+        "kontext": "Spor uvnitř koalice: odpověď Pikorovi, podle kterého by na vysoké školy nemělo jít víc lidí."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

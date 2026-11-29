@@ -1,0 +1,428 @@
+{
+  "slug": "pobyt-cizincu",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 144,
+  "eyebrow": "Sněmovní tisk 144 · vládní návrh",
+  "nazev": "Nový cizinecký zákon: pobyty se budou vyřizovat elektronicky",
+  "nazev_kratky": "Cizinecký zákon",
+  "perex": "Zákon o pobytu cizinců z roku 1999 nahradí nový cizinecký zákon. Žádosti o pobyt se budou podávat a vyřizovat elektronicky, občané EU se budou muset po 90 dnech registrovat a stát snáz zruší pobyt pachatelům trestných činů. Sněmovna ho schválila bez jediného hlasu proti, podpořila ho i opozice.",
+  "meta": "Nový cizinecký zákon (tisk 144) krok po kroku: digitalizace pobytů, registrace občanů EU, hlasování, Senát, prezident a citace ze stena.",
+  "seo_title": "Nový cizinecký zákon: cesta zákona a hlasování",
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "s29:vl-n-z-o-vstupu-a-pobytu-cizincu"
+  ],
+  "stav": "Zákon prošel celou cestou. Sněmovna ho schválila 11. 9. 2026, Senát 22. 10., prezident podepsal 4. 11. a 9. 11. byl odeslán do Sbírky zákonů. Obecně má platit od 1. 1. 2029.",
+  "predkladatel": "vláda, ministr vnitra Lubomír Metnar (ANO)",
+  "zpravodaj": "Robert Králíček (ANO)",
+  "garancni_vybor": "výbor pro bezpečnost",
+  "nazev_oficialni": "Vládní návrh zákona o vstupu a pobytu cizinců (cizinecký zákon)",
+  "typ_predpisu": "vládní návrh zákona",
+  "meni_predpisy": [
+    "nový zákon o vstupu a pobytu cizinců (cizinecký zákon), nahrazuje zákon o pobytu cizinců z roku 1999"
+  ],
+  "klicova_slova": [
+    "cizinecký zákon",
+    "zákon o vstupu a pobytu cizinců",
+    "pobyt cizinců",
+    "digitalizace pobytové agendy",
+    "registrace občanů EU",
+    "garant cizince",
+    "migrační kvóty",
+    "migrační pakt",
+    "sněmovní tisk 144",
+    "Lubomír Metnar"
+  ],
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Schválené znění, beze změn",
+    "text": "Sněmovna schválila zákon tak, jak ho poslala vláda. Jediný pozměňovací návrh, od Pirátů, neprošel. Návrh podle opozice z velké části vychází z tisku 782, který připravila minulá vláda a Sněmovna ho nestihla projednat.",
+    "body": [
+      "Nahrazuje zákon o pobytu cizinců z roku 1999, který byl mnohokrát novelizovaný a nepřehledný.",
+      "Žádosti o pobyt se budou podávat a vyřizovat elektronicky přes Integrovaný cizinecký agendový systém, propojený s dalšími databázemi státu.",
+      "Větší odpovědnost mají takzvaní garanti, kteří cizince do Česka zvou, hlavně zaměstnavatelé a školy.",
+      "Vláda může kvótami řídit, z jakých zemí, za jakým účelem a kolik cizinců přichází.",
+      "Stát snáz zruší pobyt pachatelům trestných činů a lidem, kteří ohrožují veřejný pořádek a bezpečnost.",
+      "Občané EU, kteří tu pobývají déle než 90 dní, se budou muset registrovat. Podle ministerstva jde nejméně o 200 000 lidí, o kterých dnes stát neví.",
+      "Zákon zavádí prvky evropského migračního paktu, například bezpečnostní prověřování příchozích (screening).",
+      "Zákon se netýká žadatelů o azyl ani lidí s dočasnou ochranou."
+    ],
+    "zmeny": "Beze změn. Pozměňovací návrh Samuela Volpeho (Piráti), který měl srovnat postavení rodinných příslušníků českých občanů s rodinami jiných Evropanů v Česku, neprošel (43 pro, 69 proti). Ministr byl proti."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Vláda poslala návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "25. 3. 2026",
+      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně úplně nový cizinecký zákon. Předkládá ho ministr vnitra Lubomír Metnar (ANO). Podle ministra o digitalizaci rozhodla už dřívější vláda ANO, pokračovala vláda Petra Fialy a její návrh se v minulém období nestihl projednat. Sněmovna nový návrh vede jako tisk 144."
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "15. 4. 2026",
+      "schuze": 14,
+      "text": "Krátké první čtení těsně před přestávkou ve 14 hodin. Nikdo nenavrhl zákon zamítnout ani vrátit.",
+      "vysledek": "Prošlo bez hlasu proti a zákon šel do výboru pro bezpečnost.",
+      "kroky": [
+        {
+          "datum": "15. 4.",
+          "cas": "",
+          "text": "Metnar zákon představil v hlučném sále. Hlavní změny: elektronické řízení, odpovědnost garantů, kvóty, snazší rušení pobytu a povinná registrace občanů EU. Obecně má zákon platit od 1. ledna 2029, kvůli přípravě nového informačního systému.",
+          "steno_id": "2025_14_00253"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Za SPD zákon podpořil Radek Koten. Michal Zuna (TOP 09) řekl, že s ním nemají zásadní problém, protože z 90 procent vychází z návrhu minulé vlády.",
+          "steno_id": "2025_14_00259"
+        },
+        {
+          "datum": "",
+          "cas": "13:59",
+          "text": "Zákon dostal výbor pro bezpečnost. Nikdo nebyl proti.",
+          "steno_id": "2025_14_00260",
+          "hlasovani": {
+            "cislo": 69,
+            "co": "Přikázat návrh výboru pro bezpečnost."
+          },
+          "dulezite": true
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbor pro bezpečnost",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "30. 4. 2026",
+      "text": "Výbor zákon projednal 30. dubna a doporučil Sněmovně ho schválit, bez pozměňovacích návrhů. Po druhém čtení se jím už nezabýval, o tom rozhodla Sněmovna.",
+      "kroky": [
+        {
+          "datum": "30. 4. 2026",
+          "text": "Výbor pro bezpečnost doporučil zákon schválit (usnesení doručené jako tisk 144/1).",
+          "steno_id": "2025_24_00229"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "24. 6. 2026",
+      "schuze": 24,
+      "text": "Ve druhém čtení padl jediný pozměňovací návrh, od Pirátů. Sněmovna rozhodla, že se výbor zákonem po druhém čtení už nebude zabývat.",
+      "vysledek": "Hotovo. Do třetího čtení šel jeden pozměňovací návrh.",
+      "kroky": [
+        {
+          "datum": "24. 6.",
+          "cas": "",
+          "text": "Vít Rakušan (STAN) řekl, že nejde o stranickou věc. Zákon podle něj připravovali stejní odborníci na ministerstvu vnitra jako za minulé vlády a je dobrý pro Česko.",
+          "steno_id": "2025_24_00231"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Samuel Volpe (Piráti) podal pozměňovací návrh. Nový zákon podle něj zhoršuje postavení rodinných příslušníků českých občanů ze třetích zemí oproti rodinám jiných Evropanů. Metnar odpověděl, že dvojí režim má většina zemí EU.",
+          "steno_id": "2025_24_00235"
+        },
+        {
+          "datum": "",
+          "cas": "15:25",
+          "text": "Na návrh zpravodaje Roberta Králíčka (ANO) se výbor po druhém čtení už zákonem nezabýval.",
+          "steno_id": "2025_24_00242",
+          "hlasovani": {
+            "cislo": 57,
+            "co": "Garanční výbor se po druhém čtení návrhem nebude zabývat (§ 94 odst. 4).",
+            "kdo_navrhl": "Robert Králíček (ANO)"
+          }
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "11. 9. 2026",
+      "schuze": 29,
+      "text": "Krátké třetí čtení. Opozice zákon chválila, výhrady měla jen k drobnostem.",
+      "vysledek": "Schváleno: 128 pro, nikdo proti.",
+      "kroky": [
+        {
+          "datum": "11. 9.",
+          "cas": "",
+          "text": "Rakušan zákon podpořil bez ironie: na návrhu sám dva roky pracoval. Pochybnost měl jen u dětí narozených v Česku, které už automaticky nesledují pobytový status matky.",
+          "steno_id": "2025_29_00403"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Jan Berki (STAN) ocenil nová víza pro dobrovolníky a stážisty a delší pobyt pro studenty, na tři roky.",
+          "steno_id": "2025_29_00407"
+        },
+        {
+          "datum": "",
+          "cas": "13:30",
+          "text": "Pirátský pozměňovací návrh o rodinách českých občanů neprošel. Výbor k němu stanovisko neměl, ministr byl proti.",
+          "steno_id": "2025_29_00412",
+          "hlasovani": {
+            "cislo": 106,
+            "co": "Pozměňovací návrh: rodinní příslušníci občanů ČR jako rodiny občanů EU.",
+            "kdo_navrhl": "Samuel Volpe (Piráti)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 105,
+              "co": "Postup hlasování."
+            }
+          ],
+          "skupina_label": "Předtím"
+        },
+        {
+          "datum": "",
+          "cas": "13:31",
+          "text": "Sněmovna zákon schválila. Proti nebyl nikdo.",
+          "steno_id": "2025_29_00414",
+          "hlasovani": {
+            "cislo": 107,
+            "co": "Návrh zákona jako celek."
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 29,
+          "datum_unl": "11.09.2026",
+          "slug": "vl-n-z-o-vstupu-a-pobytu-cizincu",
+          "label": "Pobyty po novém (11. 9.)"
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "22. 10. 2026",
+      "text": "Senát dostal zákon 24. září a 22. října ho schválil beze změn (usnesení č. 556).",
+      "vysledek": "Schválil.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "hotovo",
+      "datum": "4. 11. 2026",
+      "text": "Prezident dostal zákon 27. října a 4. listopadu ho podepsal.",
+      "vysledek": "Podepsal.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "ceka",
+      "datum": "obecně od 1. 1. 2029",
+      "text": "Zákon byl 9. 11. 2026 odeslán do Sbírky zákonů. Číslo ve Sbírce zatím v datech Sněmovny není. Obecně má zákon platit od 1. ledna 2029, protože se musí připravit nový informační systém. Přesné dny účinnosti stanoví zákon."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Údaje o Senátu, prezidentovi a Sbírce zákonů jsou z historie tisku na psp.cz.",
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministr vnitra Lubomír Metnar (ANO) představil zákon jako důležitý pro bezpečnost. Pravidla pro získání pobytu nerozvolňuje, naopak je zpřesňuje, a pobytová agenda má být rychlejší díky digitalizaci. Zpravodaj Robert Králíček (ANO) mluvil o dlouho očekávané rekodifikaci. SPD zákon označila za první vlaštovku z řady zákonů o migraci. Pirátský pozměňovací návrh o rodinách českých občanů ministr odmítl, protože by podle něj zrušil pojistky, na kterých byla shoda.",
+    "argumenty": [
+      {
+        "titulek": "Starý zákon je nepřehledný",
+        "text": "Platný zákon je z roku 1999 a mnohokrát se měnil. Legislativní rada vlády opakovaně doporučovala napsat nový."
+      },
+      {
+        "titulek": "Elektronicky a rychleji",
+        "text": "Žádosti půjdou přes Integrovaný cizinecký agendový systém. Ten umožní komunikaci on-line a lepší prověřování díky propojení s databázemi státu."
+      },
+      {
+        "titulek": "Víc bezpečnosti",
+        "text": "Snazší rušení pobytu pachatelům trestných činů, kvóty podle zemí a účelu pobytu a větší odpovědnost zaměstnavatelů a škol, které cizince zvou."
+      },
+      {
+        "titulek": "Stát bude vědět, kdo tu žije",
+        "text": "Povinná registrace občanů EU po 90 dnech má podle ministra zachytit nejméně 200 000 lidí, kteří dnes nejsou v základních registrech."
+      },
+      {
+        "titulek": "Proč ne pirátský návrh",
+        "text": "U rodin občanů EU nemůže být Česko tak přísné kvůli evropskému právu. Dvojí režim pro rodiny vlastních občanů a občanů EU má podle ministra většina zemí Unie."
+      }
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_14_00251",
+        "jmeno": "Lubomír Metnar",
+        "strana": "ANO",
+        "funkce": "ministr vnitra",
+        "citace": "Ale chci vám říct, že pro bezpečnost České republiky je to velmi důležitý zákon.",
+        "kontext": "Úvod v prvním čtení, v hlučném sále."
+      },
+      {
+        "steno_id": "2025_14_00253",
+        "jmeno": "Lubomír Metnar",
+        "strana": "ANO",
+        "funkce": "ministr vnitra",
+        "citace": "Odhaduje se, že takto budeme evidovat dalších 200 000 osob, o kterých momentálně nevíme.",
+        "kontext": "O povinné registraci občanů EU, kteří tu pobývají déle než 90 dní."
+      },
+      {
+        "steno_id": "2025_24_00227",
+        "jmeno": "Lubomír Metnar",
+        "strana": "ANO",
+        "funkce": "ministr vnitra",
+        "citace": "Digitalizace tak povede k zefektivnění a zrychlení procesů a zároveň k posílení bezpečnosti.",
+        "kontext": "Úvod ve druhém čtení."
+      },
+      {
+        "steno_id": "2025_24_00237",
+        "jmeno": "Lubomír Metnar",
+        "strana": "ANO",
+        "funkce": "ministr vnitra",
+        "citace": "Já bych chtěl říct, že u rodinných příslušníků občanů EU nemůžeme být tak přísní kvůli evropskému právu a dvoukolejnost má většina zemí Evropské unie.",
+        "kontext": "Reakce na pozměňovací návrh Samuela Volpeho (Piráti)."
+      },
+      {
+        "steno_id": "2025_14_00255",
+        "jmeno": "Robert Králíček",
+        "strana": "ANO",
+        "funkce": "zpravodaj",
+        "citace": "Nejde o zásadní změnu filozofie přístupu k pobytu cizinců, ale o modernizaci systému, který musí odpovídat podmínkám 21. století jak z hlediska efektivity, tak bezpečnosti.",
+        "kontext": "Zpravodajská zpráva v prvním čtení."
+      },
+      {
+        "steno_id": "2025_14_00257",
+        "jmeno": "Radek Koten",
+        "strana": "SPD",
+        "citace": "Je to první vlaštovka ze série zákonů, které budou v rámci tedy těch zákonů, co se týká migrace, pokračovat.",
+        "kontext": "Stanovisko klubu SPD."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Opozice zákon podpořila, ve třetím čtení nikdo nehlasoval proti. Vít Rakušan (STAN), který vedl ministerstvo vnitra v minulé vládě, připomněl, že návrh vychází z práce jeho ministerstva, a vláda podle něj na ni navázala. Michal Zuna (TOP 09) odhadl, že zákon z 90 procent vychází z tisku 782 z minulého období. Výhrady měla opozice k detailům: Rakušan k dětem narozeným v Česku, Piráti k horšímu postavení rodinných příslušníků českých občanů. Pirátský pozměňovací návrh neprošel.",
+    "argumenty": [
+      {
+        "titulek": "Zákon potřebujeme",
+        "text": "Nejde o stranickou věc. Zákon připravili stejní odborníci na ministerstvu vnitra jako za minulé vlády a v minulém období se ho nepodařilo projednat."
+      },
+      {
+        "titulek": "Konec front a wordovských formulářů",
+        "text": "Kvalifikované pracovníky a akademiky, které Česko chce, podle Rakušana odrazovaly zdlouhavé řízení, fronty na přepážkách a kopírování z wordovských dokumentů."
+      },
+      {
+        "titulek": "Rodiny Čechů v horším postavení",
+        "text": "Nový zákon zavádí pro rodinné příslušníky českých občanů samostatný režim. Podle Pirátů mají horší postavení než rodiny jiných Evropanů v Česku, což je nespravedlivé."
+      },
+      {
+        "titulek": "Děti narozené v Česku",
+        "text": "Dítě už automaticky nesleduje pobytový status matky. Když rodiče nepodají žádost včas, dítě zůstane v takzvaném tolerovaném pobytu. To je podle Rakušana přísný trest za chybu, která je většinou nedbalostní."
+      },
+      {
+        "titulek": "Plus pro školy a výzkum",
+        "text": "Jan Berki (STAN) ocenil nová víza pro dobrovolníky a stážisty a dlouhodobý pobyt pro studenty na tři roky, tedy na dobu bakalářského studia."
+      }
+    ],
+    "navrhy": [
+      "srovnat postavení rodinných příslušníků občanů ČR s rodinami občanů jiných států EU (Samuel Volpe, Lenka Martínková Španihelová, Irena Ferčíková Konečná, Michaela Moricová, Piráti); neprošlo 43:69"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_29_00403",
+        "jmeno": "Vít Rakušan",
+        "strana": "STAN",
+        "funkce": "bývalý ministr vnitra",
+        "citace": "Bez ironie říkám, tenhle zákon potřebujeme. Je potřebný.",
+        "kontext": "Třetí čtení."
+      },
+      {
+        "steno_id": "2025_29_00403",
+        "jmeno": "Vít Rakušan",
+        "strana": "STAN",
+        "funkce": "bývalý ministr vnitra",
+        "citace": "Tedy jsem v roli opozičního poslance, který vítá předkládaný návrh, na kterém ještě sám dva roky pracoval.",
+        "kontext": "Na začátku projevu ve třetím čtení."
+      },
+      {
+        "steno_id": "2025_29_00403",
+        "jmeno": "Vít Rakušan",
+        "strana": "STAN",
+        "funkce": "bývalý ministr vnitra",
+        "citace": "To je poměrně přísný trest za chybu, která v drtivé většině případů je nedbalostní, nikoliv záměrná.",
+        "kontext": "O dětech narozených v Česku, které nově automaticky nesledují pobytový status matky."
+      },
+      {
+        "steno_id": "2025_24_00231",
+        "jmeno": "Vít Rakušan",
+        "strana": "STAN",
+        "funkce": "bývalý ministr vnitra",
+        "citace": "Tohle skutečně není stranická záležitost, není to politicky štěpící téma, je to dobrá věc pro Česko a jsem rád, že si tohle pan ministr také uvědomil a na naši práci bezprostředně navázal.",
+        "kontext": "Druhé čtení."
+      },
+      {
+        "steno_id": "2025_14_00259",
+        "jmeno": "Michal Zuna",
+        "strana": "TOP 09",
+        "citace": "My s ním nemáme zásadně problém už i z toho důvodu, že on z nějakých 90 procent tak vyplývá z návrhu, vlastně ze sněmovního tisku 782 z minulého volebního období.",
+        "kontext": "Krátké stanovisko v prvním čtení."
+      },
+      {
+        "steno_id": "2025_24_00235",
+        "jmeno": "Samuel Volpe",
+        "strana": "Piráti",
+        "citace": "Občané České republiky jsou přece také občany Evropské unie, proto já jsem vlastně z toho prvního, nemám vlastně dojem, že by tam měla být ta dvojkolejnost, ale tak jestli ji odůvodní Ministerstvo vnitra.",
+        "kontext": "Druhé čtení, zdůvodnění pozměňovacího návrhu."
+      },
+      {
+        "steno_id": "2025_29_00405",
+        "jmeno": "Samuel Volpe",
+        "strana": "Piráti",
+        "citace": "Myslím si, že náš pozměňovací návrh je takový rozumný kompromis mezi stávajícím stavem a mezi novou implementací, mezi tou novelou, která vlastně nás posouvá od roku 1999, kdy byl ten původní zákon, na nynější stav.",
+        "kontext": "Třetí čtení. Zákon jako celek Piráti podle Volpeho podpoří."
+      },
+      {
+        "steno_id": "2025_29_00407",
+        "jmeno": "Jan Berki",
+        "strana": "STAN",
+        "citace": "Co já kvituju velmi s povděkem, že tam je písmeno m), tedy účast v dobrovolnickém programu jako účel dlouhodobého víza, to považuju za velmi dobrý podnět.",
+        "kontext": "Pohled ze školství a vzdělávání."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

@@ -2,34 +2,44 @@
   "slug": "navrh-zakona-o-statnich-zamestnancich",
   "nazev": "Návrh zákona o státních zaměstnancích",
   "datum": "17.04.2026",
-  "verdikt": "schvaleno",
+  "verdikt": "debata",
   "predmet_lidsky": "státních zaměstnancích",
   "koho": [
     "Koho se to týká? Úředníky a lidi, kteří řeší agendu na ministerstvech a správních úřadech."
   ],
   "fakty": [
     {
-      "text": "Vondráček představil druhé čtení zákona o státních zaměstnancích.",
-      "link_phrase": "zákona o státních"
-    },
-    {
-      "text": "Vaňková uvedl, že starostové návrh podporují kvůli napravení nespravedlnosti v systému.",
+      "text": "Vondráček: zákon o státní službě dosáhl svých limitů.",
       "source": "steno",
-      "steno_id": "2025_14_00600",
-      "citace": "Tak děkuji, pane předsedající.",
-      "link_phrase": "napravení nespravedlnosti v"
+      "steno_id": "2025_14_00620",
+      "citace": "současný zákon o státní službě dosáhl ve stávající podobě svých limitů",
+      "link_phrase": "dosáhl svých limitů"
     },
     {
-      "text": "Hlasování číslo 78, sto třináct hlasů pro, zákon ve druhém čtení schválen.",
+      "text": "Ožanová se přihlásila k pozměňovacím návrhům 801 až 808.",
+      "source": "steno",
+      "steno_id": "2025_14_00705",
+      "citace": "Přihlašuji se k pozměňovacím návrhům 801, 802, 803, 804, 805, 806, 807, 808.",
+      "link_phrase": "k osmi pozměňovacím návrhům"
+    },
+    {
+      "text": "Dvořák se přihlásil k Rakušanovu návrhu na zamítnutí.",
+      "source": "steno",
+      "steno_id": "2025_14_00703",
+      "citace": "hlásím k návrhu na zamítnutí tisku 76, který přednesl v obecné rozpravě Vít Rakušan",
+      "link_phrase": "Starostové chtějí zákon zamítnout"
+    },
+    {
+      "text": "Hlasování 78: sloučení rozpravy k tiskům 76 a 77, 113 pro, nikdo proti. Nešlo o schválení zákona.",
       "source": "votes",
-      "link_phrase": "sto třináct hlasů"
+      "link_phrase": "sto třináct hlasů proti nule"
     }
   ],
   "publikovat": true,
   "priorita": 3,
-  "nadpis": "Nový zákon pro úředníky",
+  "nadpis": "Úředníci: návrhy na stůl",
   "pocet_hlasovani": 1,
-  "proslo": true,
+  "proslo": false,
   "signaly": {
     "proti_max": 0,
     "pritomno_min": 115,
@@ -38,7 +48,7 @@
     "prazdny_sal": true
   },
   "steno_slov": 1323,
-  "lead": "Páteční dopoledne schválili druhé kolo zákona o státních zaměstnancích, sto třináct hlasů proti nule. Starostové mluvili o napravení nespravedlnosti vůči úředníkům, které nový zákon zasáhl po změně pravidel.",
-  "pointa": "Vondráčkův návrh sjednocuje pravidla pro úředníky na ministerstvech a správních úřadech. Jde o dlouho připravovanou rekodifikaci personálních poměrů státu.",
-  "mean": "Zákon mění podmínky státních zaměstnanců na úřadech. Běžného občana se netýká, pokud nepracuje ve státní správě."
+  "lead": "V pátek dopoledne prošel druhým čtením poslanecký zákon o státních zaměstnancích, který ruší služební zákon a úředníky převádí pod pracovní smlouvy. Ve druhém čtení se o zákonu nehlasuje, poslanci jen podávají pozměňovací návrhy. Jediné hlasování, sto třináct hlasů proti nule, spojilo debatu se souvisejícím zákonem.",
+  "pointa": "Radek Vondráček (ANO) zopakoval, že dnešní zákon o státní službě dosáhl svých limitů. Spolupředkladatelka Zuzana Ožanová (ANO) se přihlásila k osmi pozměňovacím návrhům. Starostové chtějí zákon zamítnout, Karel Dvořák (STAN) se přihlásil k návrhu Víta Rakušana. Hlasovat se bude ve třetím čtení.",
+  "mean": "Zákon mění podmínky státních zaměstnanců na úřadech. Rozhodnutí padne až ve třetím čtení."
 }

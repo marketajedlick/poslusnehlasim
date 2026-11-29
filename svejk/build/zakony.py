@@ -220,6 +220,39 @@ def load_zakon(path: Path, *, base_path: str = "") -> dict[str, Any]:
     return z
 
 
+SKUPINY = (
+    ("projednava", "Projednává se"),
+    ("schvaleno", "Schválené"),
+    ("skoncilo", "Neprošlo nebo skončilo"),
+)
+
+
+def zakon_skupina(z: dict[str, Any]) -> str:
+    """Do které skupiny na rozcestníku zákon patří (lze přebít polem `skupina`)."""
+    if z.get("skupina") in dict(SKUPINY):
+        return z["skupina"]
+    faze = z.get("faze") or []
+    # Poslední fáze = účinnost. Když je všechno před ní hotové (nebo se nekonalo)
+    # a účinnost sama nepropadla, zákon je schválený, i když ještě nenabyl účinnosti.
+    if faze and faze[-1].get("stav") != "neprobehlo" and all(
+        f.get("stav") in ("hotovo", "neprobehlo") for f in faze[:-1]
+    ):
+        return "schvaleno"
+    if any(f.get("stav") in ("probiha", "ceka") for f in faze):
+        return "projednava"
+    return "skoncilo"
+
+
+def zakony_po_skupinach(zakony: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """[{id, nazev, zakony}] v pořadí SKUPINY, prázdné skupiny vynechá."""
+    out = []
+    for key, label in SKUPINY:
+        items = [z for z in zakony if zakon_skupina(z) == key]
+        if items:
+            out.append({"id": key, "nazev": label, "zakony": items})
+    return out
+
+
 def obdobi_psp(obdobi: int) -> int:
     """Číslo volebního období v URL psp.cz (2025 → 10)."""
     return {2017: 8, 2021: 9, 2025: 10}.get(obdobi, 10)
@@ -231,13 +264,19 @@ def list_zakony(base_path: str = "") -> list[dict[str, Any]]:
         return []
     out = [load_zakon(p, base_path=base_path) for p in sorted(d.glob("*.json"))]
     out = [z for z in out if z.get("publikovat", True)]
-    out.sort(key=lambda z: z.get("aktualizovano_iso", ""), reverse=True)
+    # nejčerstvěji aktualizované nahoře, při shodě novější tisk
+    out.sort(key=lambda z: (z.get("aktualizovano_iso", ""), int(z.get("tisk") or 0)), reverse=True)
     return out
 
 
 @lru_cache(maxsize=None)
 def _topic_index() -> dict[str, tuple[str, str]]:
-    """slug tématu z vydání → (slug zákona, krátký název zákona)."""
+    """slug tématu z vydání → (slug zákona, krátký název zákona).
+
+    Položka `temata` je buď `slug` (téma v jakékoli schůzi), nebo `s{N}:slug`
+    (jen ve schůzi N) — stejný slug mívají různé tisky se stejným názvem
+    (např. dvě novely zákona o státní sociální podpoře).
+    """
     idx: dict[str, tuple[str, str]] = {}
     d = zakony_dir()
     if not d.is_dir():
@@ -269,9 +308,16 @@ def zakony_for_slovnicek(term_slug: str, base_path: str = "") -> list[dict[str, 
     return out
 
 
-def zakon_for_topic(topic_slug: str, base_path: str = "") -> tuple[str, str] | None:
+def zakon_for_topic(
+    topic_slug: str, base_path: str = "", *, schuze: int | None = None
+) -> tuple[str, str] | None:
     """(href, label) stránky zákona pro článek ve vydání, nebo None."""
-    hit = _topic_index().get(topic_slug or "")
+    idx = _topic_index()
+    hit = None
+    if schuze is not None:
+        hit = idx.get(f"s{int(schuze)}:{topic_slug or ''}")
+    if hit is None:
+        hit = idx.get(topic_slug or "")
     if not hit:
         return None
     slug, label = hit

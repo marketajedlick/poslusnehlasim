@@ -1,0 +1,595 @@
+{
+  "slug": "odvody-zivnostniku",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 11,
+  "eyebrow": "Sněmovní tisk 11 · poslanecký návrh",
+  "nazev": "Nižší minimální zálohy pro živnostníky",
+  "nazev_kratky": "Odvody živnostníků",
+  "perex": "Živnostníkům s hlavní činností klesl minimální základ pro sociální pojištění ze 40 na 35 procent průměrné mzdy. Minimální záloha tak podle ministryně financí Aleny Schillerové klesne z 5 720 na 5 005 korun měsíčně. Senát zákon zamítl, Sněmovna ho přehlasovala a zákon platí.",
+  "meta": "Nižší minimální zálohy OSVČ na sociální pojištění (tisk 11) krok po kroku: hlasování, přehlasování Senátu a citace vlády i opozice ze stenozáznamů.",
+  "seo_title": "Nižší zálohy živnostníků (tisk 11): celá cesta zákona",
+  "nazev_oficialni": "Návrh poslanců Aleny Schillerové, Andreje Babiše, Tomia Okamury, Petra Macinky, Aleše Juchelky, Karla Havlíčka, Taťány Malé, Radima Fialy a Borise Šťastného na vydání zákona, kterým se mění zákon č. 589/1992 Sb., o pojistném na sociální zabezpečení a příspěvku na státní politiku zaměstnanosti, ve znění pozdějších předpisů",
+  "typ_predpisu": "novela zákona",
+  "meni_predpisy": [
+    "zákon č. 589/1992 Sb., o pojistném na sociální zabezpečení a příspěvku na státní politiku zaměstnanosti"
+  ],
+  "klicova_slova": [
+    "OSVČ",
+    "živnostníci",
+    "sociální pojištění",
+    "minimální zálohy",
+    "vyměřovací základ",
+    "konsolidační balíček",
+    "důchody OSVČ"
+  ],
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "novela-z-o-pojistnem-na-socialni-zabezpeceni"
+  ],
+  "stav": "Platí. Sněmovna zákon schválila 25. 3. 2026, Senát ho 7. 5. zamítl a Sněmovna ho 26. 5. přehlasovala 118 hlasy. Prezident podepsal 5. 6. a zákon vyšel ve Sbírce jako č. 90/2026 Sb.",
+  "predkladatel": "koaliční poslanci v čele s Alenou Schillerovou (ANO), ministryní financí; mezi předkladateli jsou i Andrej Babiš (ANO), Tomio Okamura (SPD), Petr Macinka (Motoristé) a ministr práce Aleš Juchelka (ANO)",
+  "zpravodaj": "Jiří Havránek (ODS)",
+  "garancni_vybor": "výbor pro sociální politiku (dále rozpočtový výbor)",
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Zálohy o krok zpátky, rozdíl se vrací",
+    "text": "Samotná změna zákona je krátká, podle zpravodaje zabírá asi šest řádků. Sněmovna k ní přidala jen technický pozměňovací návrh, jak vracet peníze zaplacené navíc.",
+    "body": [
+      "Minimální měsíční vyměřovací základ živnostníka s hlavní činností klesá ze 40 na 35 procent průměrné mzdy, tedy na úroveň roku 2025.",
+      "Minimální záloha na sociální pojištění podle Aleny Schillerové klesne z 5 720 na 5 005 korun měsíčně. Živnostník ušetří 715 korun měsíčně, 8 580 korun ročně.",
+      "Nižší zálohy platí i pro živnostníky v paušálním režimu.",
+      "Co živnostník od ledna 2026 zaplatil navíc, vrátí mu na žádost Česká správa sociálního zabezpečení do dvou měsíců, bez správního řízení. Peníze se nepoužijí na úhradu jeho dluhů u ČSSZ. Paušalisté si o rozdíl sníží budoucí zálohy.",
+      "Kdo od ledna platil už nižší zálohy podle novely, tomu dluh a penále ze zákona zaniknou.",
+      "Ostatní zvýšení z konsolidačního balíčku zůstávají. Návrat před rok 2024 to není."
+    ],
+    "zmeny": "Prošel jediný pozměňovací návrh, návrh A ministra Aleše Juchelky (ANO), připravený s ministerstvem financí. Upravuje vracení rozdílu a zálohy paušalistů. Všechny opoziční návrhy padly. Senát zákon zamítl, Sněmovna potvrdila svou verzi beze změny."
+  },
+  "faze": [
+    {
+      "id": "predehra",
+      "nazev": "Než se o zákonu začalo jednat",
+      "kratce": "Předehra",
+      "stav": "hotovo",
+      "datum": "2023 až 2026",
+      "sbalit": true,
+      "sbalit_label": "Co se dělo předtím",
+      "text": "Minimální odvody živnostníků zvedl konsolidační balíček vlády Petra Fialy. Hnutí ANO slibovalo v kampani, že je sníží.",
+      "kroky": [
+        {
+          "datum": "2023",
+          "text": "Konsolidační balíček (zákon č. 349/2023 Sb.) zvedal minimální měsíční vyměřovací základ živnostníků s hlavní činností z 25 procent průměrné mzdy postupně na 30, 35 a 40 procent v letech 2024 až 2026.",
+          "steno_id": "2025_13_00256"
+        },
+        {
+          "datum": "leden 2026",
+          "text": "Od ledna platil základ 40 procent průměrné mzdy. Podle Aleny Schillerové (ANO) to bylo třetí zvýšení v řadě, o 715 korun měsíčně.",
+          "steno_id": "2025_5_00940"
+        }
+      ]
+    },
+    {
+      "id": "navrh",
+      "nazev": "Koaliční poslanci podali návrh",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "listopad až prosinec 2025",
+      "text": "Návrh podala 6. 11. 2025 skupina poslanců ANO, SPD a Motoristů v čele s Alenou Schillerovou (ANO), dnes ministryní financí. Je to poslanecký, ne vládní návrh. Stanovisko k němu psala ještě vláda Petra Fialy a 10. 12. 2025 s ním nesouhlasila. Organizační výbor pak navrhl schválit zákon zrychleně, už v prvním čtení (§ 90 odst. 2 jednacího řádu). Sněmovna ho vede jako tisk 11."
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "16. 1. 2026",
+      "schuze": 5,
+      "text": "Koalice chtěla zákon schválit rovnou v prvním čtení, den poté, co vláda Andreje Babiše získala důvěru. KDU-ČSL a STAN to vetovaly. Na veto stačí dva kluby a o něm se nehlasuje. ODS se k vetu nepřidala.",
+      "vysledek": "Zrychlené schválení zablokovalo veto KDU-ČSL a STAN. Zákon šel do výboru pro sociální politiku a do rozpočtového výboru, lhůta se zkrátila na 30 dní.",
+      "kroky": [
+        {
+          "datum": "16. 1.",
+          "text": "Alena Schillerová (ANO) návrh uvedla. Chce vrátit základ ze 40 na 35 procent průměrné mzdy. Pomoci má hlavně drobným živnostníkům, jako jsou kurýři, kadeřnice nebo uklízečky.",
+          "steno_id": "2025_5_00940"
+        },
+        {
+          "datum": "",
+          "text": "Zpravodaj Jiří Havránek (ODS) připomněl, že předešlá vláda s návrhem nesouhlasila. Fiskální výhled podle něj odhaduje dopad až na 6 miliard korun, v důvodové zprávě vyčíslení chybí.",
+          "steno_id": "2025_5_00942"
+        },
+        {
+          "datum": "",
+          "text": "Tom Philipp (KDU-ČSL) jménem klubů KDU-ČSL a STAN vetoval schválení v prvním čtení. Zákon tak musel projít i druhým a třetím čtením.",
+          "steno_id": "2025_5_00944",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "text": "Marian Jurečka (KDU-ČSL) tvrdil, že návrh sníží budoucí důchody živnostníků o 1 652 korun měsíčně a rozpočet bude stát 3,5 miliardy ročně. Schillerová a ministr práce Aleš Juchelka (ANO) odpověděli, že podle jejich expertů jde asi o 2 miliardy.",
+          "steno_id": "2025_5_00950"
+        },
+        {
+          "datum": "",
+          "text": "Vojtěch Munzar (ODS) zdůraznil, že se ODS k vetu nepřipojila. Zeptal se, čím koalice výpadek v rozpočtu nahradí.",
+          "steno_id": "2025_5_01004"
+        },
+        {
+          "datum": "",
+          "cas": "13:18",
+          "text": "Garančním výborem se stal výbor pro sociální politiku. Na návrh zpravodaje dostal zákon i rozpočtový výbor.",
+          "steno_id": "2025_5_01007",
+          "hlasovani": {
+            "cislo": 63,
+            "co": "Přikázat návrh výboru pro sociální politiku jako garančnímu."
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 64,
+              "co": "Přikázat návrh i rozpočtovému výboru.",
+              "kdo_navrhl": "Jiří Havránek (ODS)"
+            }
+          ],
+          "skupina_label": "Druhý výbor"
+        },
+        {
+          "datum": "",
+          "cas": "13:20",
+          "text": "Lhůta pro výbory se zkrátila na 30 dní. Navrhla to Jana Pastuchová (ANO).",
+          "steno_id": "2025_5_01009",
+          "hlasovani": {
+            "cislo": 65,
+            "co": "Zkrátit lhůtu pro projednání ve výborech na 30 dní.",
+            "kdo_navrhl": "Jana Pastuchová (ANO)"
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 5,
+          "datum_unl": "16.01.2026",
+          "slug": "novela-z-o-pojistnem-na-socialni-zabezpeceni",
+          "label": "Snížení záloh pro živnostníky (16. 1.)"
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Výbory",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "leden a únor 2026",
+      "text": "Zákon projednaly dva výbory a oba doporučily ho schválit beze změny.",
+      "kroky": [
+        {
+          "datum": "21. 1. a 10. 2. 2026",
+          "text": "Rozpočtový výbor projednávání nejdřív přerušil a dal lhůtu na pozměňovací návrhy. Došly dva, výbor je 10. 2. nepřijal a doporučil zákon schválit.",
+          "steno_id": "2025_10_00490"
+        },
+        {
+          "datum": "18. 2. 2026",
+          "text": "Výbor pro sociální politiku doporučil Sněmovně zákon schválit.",
+          "steno_id": "2025_10_00488"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "4. 3. 2026",
+      "schuze": 10,
+      "text": "Druhé čtení proběhlo večer a skončilo krátce před 23. hodinou. Padlo pět pozměňovacích návrhů, jeden od ministra a čtyři od opozice.",
+      "vysledek": "Pozměňovací návrhy podali Aleš Juchelka (ANO), Piráti, STAN a KDU-ČSL. Hlasovalo se o nich až ve třetím čtení.",
+      "kroky": [
+        {
+          "datum": "4. 3.",
+          "text": "Za navrhovatele vystoupil ministr práce Aleš Juchelka (ANO). Načetl pozměňovací návrh, který připravil s ministryní financí. Řeší, jak vrátit peníze zaplacené navíc od ledna: na žádost, do dvou měsíců a bez správního řízení. Ruší také dluh a penále těm, kdo už platili nižší zálohy.",
+          "steno_id": "2025_10_00486",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "text": "Tomio Okamura (SPD) vyčítal opozici, že zákon zdržela vetem. Slíbil, že zálohy se sníží zpětně od ledna.",
+          "steno_id": "2025_10_00493"
+        },
+        {
+          "datum": "",
+          "text": "Jan Papajanovský (STAN) odpověděl, že bez veta by koalice neměla kdy opravit chyby, které teď řeší ministrův pozměňovací návrh. STAN navrhl snížit základ jen řemeslníkům a zemědělcům. Podle něj by to ušetřilo 2 miliardy.",
+          "steno_id": "2025_10_00501"
+        },
+        {
+          "datum": "",
+          "text": "Vendula Svobodová (Piráti) podala dva návrhy pro rodiče, kteří začali podnikat na rodičovské. Benjamin Činčila (KDU-ČSL) s Marianem Jurečkou navrhli dva kompromisy: snížit základ jen na 37,5 procenta, nebo ho snižovat postupně o bod ročně.",
+          "steno_id": "2025_10_00521"
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "25. 3. 2026",
+      "schuze": 13,
+      "text": "Debata se z velké části točila kolem důchodů. Hlasovalo se po 13. hodině. Prošel jen ministrův pozměňovací návrh, opoziční návrhy padly. Většina ODS hlasovala se zákonem.",
+      "vysledek": "Schváleno 112 hlasy, 9 bylo proti. Zákon šel do Senátu.",
+      "kroky": [
+        {
+          "datum": "18. 3. 2026",
+          "text": "Výbor pro sociální politiku doporučil jen ministrův pozměňovací návrh A. Ostatní nedoporučil.",
+          "steno_id": "2025_13_00204"
+        },
+        {
+          "datum": "25. 3.",
+          "text": "Tomio Okamura (SPD) tvrdil, že Fialova vláda oškubala důchodce. Martin Kupka (ODS) to označil za lež a doložil to čísly o růstu důchodů. Debata o důchodech pak zabrala většinu rozpravy.",
+          "steno_id": "2025_13_00214"
+        },
+        {
+          "datum": "",
+          "text": "Jan Skopeček (ODS) oznámil, že většina klubu ODS zákon podpoří. Je to podle něj jen zastavení růstu na 35 procentech, ne návrat ke stavu před konsolidačním balíčkem.",
+          "steno_id": "2025_13_00260",
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "13:18",
+          "text": "Vendula Svobodová (Piráti) chtěla změnit pořadí hlasování, aby se o jejím návrhu B1 hlasovalo samostatně. Neprošlo, platila procedura výboru.",
+          "steno_id": "2025_13_00285",
+          "hlasovani": {
+            "cislo": 72,
+            "co": "Procedura hlasování podle garančního výboru."
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 71,
+              "co": "Změna pořadí hlasování (B1 před B2).",
+              "kdo_navrhl": "Vendula Svobodová (Piráti)"
+            }
+          ],
+          "skupina_label": "Protinávrh"
+        },
+        {
+          "datum": "",
+          "cas": "13:19",
+          "text": "Prošel pozměňovací návrh A ministra Juchelky o vracení rozdílu v zálohách.",
+          "steno_id": "2025_13_00289",
+          "hlasovani": {
+            "cislo": 73,
+            "co": "Pozměňovací návrh A: vracení rozdílu v zálohách, paušalisté.",
+            "kdo_navrhl": "Aleš Juchelka (ANO)"
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "13:20",
+          "text": "Všechny opoziční návrhy padly. Nejtěsněji návrh B1 pro podnikající rodiče, 78 pro a 81 proti.",
+          "steno_id": "2025_13_00299",
+          "hlasovani_skupina": [
+            {
+              "cislo": 74,
+              "co": "B2: podnikání při péči o dítě do 7 let (místo do 4 let) jako vedlejší činnost.",
+              "kdo_navrhl": "Vendula Svobodová (Piráti)"
+            },
+            {
+              "cislo": 75,
+              "co": "D: nižší základ jen pro řemeslné živnosti, zemědělství, lesní a vodní hospodářství.",
+              "kdo_navrhl": "Jan Papajanovský (STAN)"
+            },
+            {
+              "cislo": 76,
+              "co": "C1: snižovat základ postupně až do roku 2030.",
+              "kdo_navrhl": "Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 77,
+              "co": "C2: základ 37,5 procenta průměrné mzdy místo 35.",
+              "kdo_navrhl": "Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 78,
+              "co": "B1: dva roky nižšího minima (25 procent) po skončení péče o dítě do 4 let.",
+              "kdo_navrhl": "Vendula Svobodová (Piráti)"
+            }
+          ],
+          "skupina_label": "Opoziční pozměňovací návrhy"
+        },
+        {
+          "datum": "",
+          "cas": "13:29",
+          "text": "První hlasování o zákonu předsedající Jiří Barták (Motoristé) prohlásil za zmatečné, protože nepřečetl celé usnesení. Napodruhé zákon prošel.",
+          "steno_id": "2025_13_00303",
+          "hlasovani": {
+            "cislo": 80,
+            "co": "Zákon jako celek (opakované hlasování)."
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "cas": "13:31",
+          "text": "Jan Skopeček (ODS) navrhl doprovodné usnesení: vláda má do konce roku 2026 navrhnout řešení pro živnostníky, kteří kvůli minimálním zálohám mají nízký důchod a berou dávky. Pro bylo 81 poslanců, proti 3, většina se zdržela. Na přijetí to nestačilo.",
+          "steno_id": "2025_13_00309",
+          "hlasovani": {
+            "cislo": 81,
+            "co": "Doprovodné usnesení o nízkých důchodech živnostníků.",
+            "kdo_navrhl": "Jan Skopeček (ODS)"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 13,
+          "datum_unl": "25.03.2026",
+          "slug": "novela-z-o-pojistnem-na-socialni-zabezpeceni",
+          "label": "Živnostníkům klesnou odvody (25. 3.)"
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát zamítl, Sněmovna přehlasovala",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "7. 5. a 26. 5. 2026",
+      "schuze": 20,
+      "text": "Senát zákon dostal 7. 4. 2026 a 7. 5. ho zamítl (usnesení č. 419). Podle Aleny Schillerové proti byli i senátoři ODS, KDU-ČSL, STAN a TOP 09. Sněmovna pak hlasovala znovu, k přehlasování Senátu bylo potřeba 101 hlasů.",
+      "vysledek": "Senát zamítl. Sněmovna ho 26. 5. přehlasovala 118 hlasy, nikdo nebyl proti.",
+      "kroky": [
+        {
+          "datum": "26. 5.",
+          "text": "Senátor Ondřej Lochman vysvětlil, proč Senát zákon zamítl. Výpadek 3 až 3,5 miliardy ročně si stát musí půjčit. Živnostník podle něj ušetří asi 700 korun měsíčně, ale důchod mu klesne asi o 1 500 korun.",
+          "steno_id": "2025_20_00121"
+        },
+        {
+          "datum": "",
+          "text": "Jan Skopeček (ODS) oznámil, že drtivá většina klubu ODS podpoří sněmovní verzi. Marian Jurečka (KDU-ČSL) naposledy varoval před nižšími důchody a schodkem.",
+          "steno_id": "2025_20_00130"
+        },
+        {
+          "datum": "",
+          "cas": "22:00",
+          "text": "Sněmovna zamítnutí Senátem přehlasovala. Nikdo nebyl proti.",
+          "steno_id": "2025_20_00159",
+          "hlasovani": {
+            "cislo": 56,
+            "co": "Schválit zákon ve znění, které Sněmovna poslala Senátu (potřeba 101 hlasů)."
+          },
+          "dulezite": true
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 20,
+          "datum_unl": "26.05.2026",
+          "slug": "novela-z-o-pojistnem-na-socialni-zabezpeceni",
+          "label": "Živnostníci ušetří na odvodech (26. 5.)"
+        }
+      ],
+      "slovnicek": "veto-senatu",
+      "slovnicek_label": "Co je veto Senátu? →"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "hotovo",
+      "datum": "5. 6. 2026",
+      "text": "Prezident zákon dostal 27. 5. 2026 a 5. 6. ho podepsal.",
+      "vysledek": "Podepsal."
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "hotovo",
+      "datum": "červen 2026",
+      "text": "Zákon vyšel ve Sbírce zákonů 10. 6. 2026 jako č. 90/2026 Sb. Den účinnosti ve Sněmovně nezazněl, stanoví ho zákon. Nižší zálohy se platí od účinnosti. Rozdíl zaplacený od ledna 2026 se vrací na žádost, paušalisté si o něj sníží další zálohy."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny, termíny Senátu, prezidenta a Sbírky z evidence tisku na psp.cz. Čísla u hlasování vedou na psp.cz.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "KDU-ČSL",
+      "STAN",
+      "TOP 09",
+      "Piráti"
+    ],
+    "shrnuti": "Opozice nebyla jednotná. KDU-ČSL a STAN zablokovaly zrychlené schválení a tvrdily, že nižší odvody dnes znamenají nižší důchody zítra a díru v rozpočtu. Piráti uznali, že zálohy jsou pro drobné živnostníky vysoké, ale chtěli řešení, které rozpočet nestojí tolik, a pomoc pro podnikající rodiče. ODS se k vetu nepřidala a většina jejích poslanců pro zákon hlasovala ve třetím čtení i při přehlasování Senátu. Podle Jana Skopečka (ODS) jde jen o zastavení růstu na 35 procentech, ne o zrušení konsolidačního balíčku.",
+    "argumenty": [
+      {
+        "titulek": "Nižší zálohy, nižší důchod",
+        "text": "Marian Jurečka (KDU-ČSL) spočítal, že živnostník s minimálními zálohami a 45 lety pojištění bude mít důchod nižší o 1 652 korun měsíčně. STAN připomínal, že medián nově přiznaných důchodů živnostníků je 13 tisíc korun. Lidé s nízkým důchodem pak podle opozice skončí na dávkách."
+      },
+      {
+        "titulek": "Díra v rozpočtu na dluh",
+        "text": "Opozice mluvila o výpadku 3,5 miliardy ročně, zpravodaj Havránek o odhadu až 6 miliard. Rozpočet je ve schodku, takže si stát peníze půjčí. Koalice podle opozice neřekla, čím výpadek nahradí."
+      },
+      {
+        "titulek": "Nůžky proti zaměstnancům",
+        "text": "Podle Jurečky platí zaměstnanci a zaměstnavatelé 93 procent pojistného a živnostníci 7 procent. Snížení rozdíl ještě prohloubí a zaměstnanci budou na důchody živnostníků doplácet víc."
+      },
+      {
+        "titulek": "Cílit, ne plošně",
+        "text": "STAN chtěl úlevu jen pro řemeslníky a zemědělce, kterým podle studií daně a odvody berou nejvíc. KDU-ČSL navrhovala menší nebo postupné snížení. Piráti chtěli pomoci rodičům, kteří začali podnikat na rodičovské."
+      },
+      {
+        "titulek": "Část opozice byla pro",
+        "text": "ODS zákon podpořila. Podle Skopečka a Munzara si živnostníci úlevu zaslouží, nesou riziko a nemají jistoty zaměstnanců. Skopeček chtěl k zákonu přidat úkol pro vládu vyřešit nízké důchody živnostníků, to ale neprošlo."
+      }
+    ],
+    "navrhy": [
+      "veto schválení už v prvním čtení (kluby KDU-ČSL a STAN, ohlásil Tom Philipp)",
+      "snížit základ jen na 37,5 procenta průměrné mzdy (Benjamin Činčila, Marian Jurečka); neprošlo",
+      "snižovat základ postupně až do roku 2030 (Benjamin Činčila, Marian Jurečka); neprošlo",
+      "nižší základ jen pro řemeslné živnosti, zemědělství, lesní a vodní hospodářství (Jan Papajanovský, STAN); neprošlo",
+      "dva roky nižšího minima 25 procent pro rodiče po skončení péče o dítě do 4 let (Vendula Svobodová, Piráti); neprošlo 78:81",
+      "považovat podnikání za vedlejší činnost při péči o dítě do 7 let místo do 4 let (Vendula Svobodová, Piráti); neprošlo",
+      "doprovodné usnesení, aby vláda do konce roku 2026 navrhla řešení pro živnostníky s nízkým důchodem na dávkách (Jan Skopeček, ODS); neprošlo"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_5_00950",
+        "jmeno": "Marian Jurečka",
+        "strana": "KDU-ČSL",
+        "funkce": "bývalý ministr práce a sociálních věcí",
+        "citace": "Snížit budoucí důchody osob samostatně výdělečně činných měsíčně o 1 652 korun. To tady Alena Schillerová záměrně neřekla.",
+        "kontext": "Hned první věta jeho projevu v prvním čtení."
+      },
+      {
+        "steno_id": "2025_5_00944",
+        "jmeno": "Tom Philipp",
+        "strana": "KDU-ČSL",
+        "citace": "Proto se domníváme, že taková novela musí být řádně projednána, a to v prvním, druhém i třetím čtení",
+        "kontext": "Ohlásil veto KDU-ČSL a STAN proti schválení už v prvním čtení."
+      },
+      {
+        "steno_id": "2025_5_01006",
+        "jmeno": "Pavla Pivoňka Vaňková",
+        "strana": "STAN",
+        "citace": "A většina OSVČ opravdu, když se dostane do důchodového věku, tak díky minimálním zálohám mají medián nově přiznávaných důchodů 13 000, a to je opravdu tvrdý signál",
+        "kontext": "Vysvětlovala, proč STAN zablokoval zrychlené schválení."
+      },
+      {
+        "steno_id": "2025_5_00946",
+        "jmeno": "Vendula Svobodová",
+        "strana": "Piráti",
+        "citace": "Proto považujeme za vhodné, aby vláda hledala rozpočtově neutrální řešení, které sníží minimální zálohy, ale současně nezatne do státního rozpočtu sekyru 7 miliard.",
+        "kontext": "Piráti uznali, že pro drobné živnostníky jsou zálohy vysoké."
+      },
+      {
+        "steno_id": "2025_10_00501",
+        "jmeno": "Jan Papajanovský",
+        "strana": "STAN",
+        "citace": "tak vy byste nemohli načíst ten pozměňovací návrh, který načetl pan ministr Juchelka",
+        "kontext": "Odpověď Okamurovi, podle kterého opozice zákon zdržuje."
+      },
+      {
+        "steno_id": "2025_5_01004",
+        "jmeno": "Vojtěch Munzar",
+        "strana": "ODS",
+        "citace": "A protože my vnímáme jako ODS dlouhodobě hodnotu živnostníků, tak si dobře všimněte, že jsme se nepřipojili k vetu tohoto zákona.",
+        "kontext": "ODS na rozdíl od KDU-ČSL a STAN zrychlené schválení nevetovala."
+      },
+      {
+        "steno_id": "2025_13_00260",
+        "jmeno": "Jan Skopeček",
+        "strana": "ODS",
+        "funkce": "místopředseda Sněmovny",
+        "citace": "Alespoň za většinu poslaneckého klubu ODS mohu říci, že tuto novelu zákona podpoříme",
+        "kontext": "Ve třetím čtení. Zákon podle něj jen zastavuje růst na 35 procentech."
+      },
+      {
+        "steno_id": "2025_5_01002",
+        "jmeno": "Michal Kučera",
+        "strana": "TOP 09",
+        "citace": "To znamená, že oni neplatí v Polsku, zemědělci neplatí sociálně pojištění, ale potom na těch důchodech se to projeví.",
+        "kontext": "Příklad z Polska jako varování, že nízké odvody znamenají nízké důchody."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Koalice slíbila živnostníkům před volbami nižší odvody a tímto zákonem vrací minimální základ o jeden rok zpátky, na 35 procent průměrné mzdy. Alena Schillerová (ANO) připomínala, že konsolidační balíček zvedl odvody třikrát za sebou, dohromady asi o 50 tisíc korun. Pomoci chce drobným živnostníkům, aby zůstali v legálním podnikání a nešli na úřad práce nebo do šedé ekonomiky. Dopad do rozpočtu podle koalice činí asi 2 miliardy, ne 3,5 až 6, jak tvrdila opozice. Na námitku o nižších důchodech koalice odpovídala, že si živnostník může platit víc dobrovolně nebo spořit jinak. Peníze zaplacené navíc od ledna se vrátí.",
+    "argumenty": [
+      {
+        "titulek": "Jen jeden krok zpátky",
+        "text": "Základ se vrací ze 40 na 35 procent, tedy na úroveň roku 2025. Ostatní zvýšení z konsolidačního balíčku zůstávají. Igor Hendrych (ANO) to označil za přijatelný kompromis."
+      },
+      {
+        "titulek": "Třikrát zvýšené odvody",
+        "text": "Podle Schillerové zvedla minulá vláda odvody v letech 2024 až 2026 třikrát, naposledy o 715 korun měsíčně. Dohromady je to asi 50 tisíc korun navíc."
+      },
+      {
+        "titulek": "Pomoc drobným živnostníkům",
+        "text": "Kurýři, kadeřnice, kosmetičky nebo uklízečky mají vyšší zálohy, i když nevydělávají víc. Koalice je chce udržet v legálním podnikání, aby nešli na úřad práce."
+      },
+      {
+        "titulek": "Menší dopad, než říká opozice",
+        "text": "Podle expertů koalice stojí snížení asi 2 miliardy korun ročně. Juchelka dodával, že opozice počítá jen náklady, ne daně, které živnostníci zaplatí, když podnikat nepřestanou."
+      },
+      {
+        "titulek": "Důchod je i vlastní volba",
+        "text": "Kdo chce vyšší důchod, může si dobrovolně platit vyšší zálohy, nebo peníze investovat či dát do třetího pilíře. Schillerová slíbila, že třetí pilíř zatraktivní."
+      },
+      {
+        "titulek": "Peníze se vrátí zpětně",
+        "text": "Nižší zálohy platí za celý rok 2026. Co živnostníci zaplatili navíc od ledna, dostanou zpět nebo si o to sníží další platby."
+      }
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_5_00940",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí, předkladatelka",
+        "citace": "Chci připomenout, že toto zvýšení je již třetím zvýšením v řadě a představuje zvýšení odvodové zátěže o dalších 715 korun měsíčně, tedy 8 580 korun ročně.",
+        "kontext": "Úvodní slovo v prvním čtení."
+      },
+      {
+        "steno_id": "2025_5_00952",
+        "jmeno": "Aleš Juchelka",
+        "strana": "ANO",
+        "funkce": "ministr práce a sociálních věcí",
+        "citace": "To znamená, že nám jde hlavně o ty, kteří budou platit více i přesto, že vydělávají stejně, anebo dokonce i méně.",
+        "kontext": "Reagoval na odhady dopadu do rozpočtu, koaliční experti podle něj počítají asi 2 miliardy."
+      },
+      {
+        "steno_id": "2025_5_00994",
+        "jmeno": "Lucie Šafránková",
+        "strana": "SPD",
+        "citace": "Protože i mnoho živnostníků, se kterými já mluvím, tak neřeší nějaké tady naše politické spory, ale řeší právě to, jestli si budou moci dovolit vůbec dál podnikat, zaplatit odvody energie a jestli taky uživí svoji vlastní rodinu.",
+        "kontext": "Stanovisko klubu SPD v prvním čtení."
+      },
+      {
+        "steno_id": "2025_5_00962",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Ale oni přece mají svou vlastní zodpovědnost, mohou i dobrovolně si zvýšit odvody, když chtějí a mají-li na to",
+        "kontext": "Odpověď na námitku, že živnostníci budou mít nižší důchody."
+      },
+      {
+        "steno_id": "2025_10_00493",
+        "jmeno": "Tomio Okamura",
+        "strana": "SPD",
+        "funkce": "předseda Sněmovny, spolupředkladatel",
+        "citace": "Ještě dodám, že odvody všem živnostníkům snížíme zpětně od ledna, takže si dosavadní zvýšené zálohy budou moci vyúčtovat a peníze jim budou vráceny.",
+        "kontext": "Ve druhém čtení, kdy opozici vyčítal zdržování."
+      },
+      {
+        "steno_id": "2025_13_00256",
+        "jmeno": "Igor Hendrych",
+        "strana": "ANO",
+        "citace": "Pouze jeden, a to je to, že zachováváme vlastně ten měsíční vyměřovací základ OSVČ na těch 35 procentech roku 2025.",
+        "kontext": "Ve třetím čtení vysvětloval, co z konsolidačního balíčku zákon mění."
+      },
+      {
+        "steno_id": "2025_20_00152",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Nechte na nich, jak s těmi penězi naloží.",
+        "kontext": "Před přehlasováním Senátu, k námitce o nižších důchodech."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}

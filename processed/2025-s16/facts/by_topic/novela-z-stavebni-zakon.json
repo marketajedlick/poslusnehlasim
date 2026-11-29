@@ -2,25 +2,37 @@
   "slug": "novela-z-stavebni-zakon",
   "nazev": "Novela z. - stavební zákon",
   "datum": "06.05.2026",
-  "verdikt": "prvni_cteni",
+  "verdikt": "schvaleno",
   "predmet_lidsky": "stavebním zákoně",
   "koho": [
     "Koho se to týká? Každého, kdo staví dům, dělá přístavbu nebo čeká na úřad."
   ],
   "fakty": [
     {
-      "text": "První čtení novely stavebního zákona prošlo sto deseti hlasy.",
-      "source": "votes",
-      "link_phrase": "První čtení novely stavebního zákona prošlo sto deseti hlasy"
+      "text": "Mrázová: funkce geoportálu nejsou otestované.",
+      "source": "steno",
+      "steno_id": "2025_16_00338",
+      "citace": "některé jeho klíčové funkcionality nejsou dosud dostatečně otestovány a připraveny pro plnohodnotné použití v praxi.",
+      "link_phrase": "klíčové funkce geoportálu ještě nejsou otestované"
     },
     {
-      "text": "Druhé hlasování ve stejný večer, sto dvacet tři pro.",
-      "source": "votes",
-      "link_phrase": "sto dvacet tři"
+      "text": "Zuzana Ožanová (ANO), zpravodajka: přechodné období se prodlužuje do 30. 6. 2027.",
+      "source": "steno",
+      "steno_id": "2025_16_00340",
+      "citace": "Proto se navrhuje do 30. 6. 2027",
+      "link_phrase": "do 30. 6. 2027"
     },
     {
-      "text": "Novelu stavebního zákona předložila poslankyně Zuzana Mrázová (bod 63).",
-      "link_phrase": "Novelu předložila poslankyně Zuzana Mrázová"
+      "text": "Havránek: ODS devadesátku blokovat nebude.",
+      "source": "steno",
+      "steno_id": "2025_16_00342",
+      "citace": "Nebudeme nijak blokovat tuto devadesátku.",
+      "link_phrase": "za ODS to řekl Jiří Havránek"
+    },
+    {
+      "text": "Hlasování 66: pokračovat tak, aby šlo schválit už v prvním čtení (110:0). Hlasování 67: zákon schválen, 123 pro, nikdo proti.",
+      "source": "votes",
+      "link_phrase": "sto dvacet tři hlasů proti nule"
     }
   ],
   "publikovat": true,
@@ -36,7 +48,7 @@
     "prazdny_sal": true
   },
   "steno_slov": 7904,
-  "lead": "Večer Sněmovna schválila další kolo změny zákonů stavebního zákona, sto deset a pak sto dvacet tři hlasů proti nule. Prošlo až po celodenní debatě o sudetoněmeckém sjezdu.",
-  "pointa": "Večer prošlo první kolo změny zákonů stavebního zákona. Finální podobu dostane až na dvacáté schůzi 28. května. První čtení novely stavebního zákona prošlo sto deseti hlasy. Novelu předložila poslankyně Zuzana Mrázová.",
+  "lead": "Večer Sněmovna hned v prvním čtení schválila malou novelu stavebního zákona, sto dvacet tři hlasů proti nule. Obce a pořizovatelé územních plánů nemusí povinně používat národní geoportál územního plánování. Přechodné období se prodlužuje o rok, do 30. 6. 2027.",
+  "pointa": "Ministryně pro místní rozvoj Zuzana Mrázová (ANO), která novelu podala jako poslankyně, řekla, že klíčové funkce geoportálu ještě nejsou otestované. Opozice zrychlené schválení neblokovala, za ODS to řekl Jiří Havránek. Zákon jde do Senátu.",
   "mean": "Změny se dotknou každého, kdo řeší stavbu nebo rekonstrukci u úřadu. Konkrétní úpravy závisí na finálním znění."
 }

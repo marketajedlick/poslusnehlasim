@@ -9,12 +9,19 @@
   ],
   "fakty": [
     {
-      "text": "Hlasování číslo 110, pro 178, proti 1. S návrhem zákona byl vysloven souhlas.",
-      "link_phrase": "sto sedmdesát osm hlasů pro, jeden proti"
+      "text": "Hlasování číslo 235: sto čtyři pro, osmdesát sedm proti. Sněmovna vyslovila souhlas se zákonem o státním rozpočtu na rok 2026.",
+      "source": "votes",
+      "link_phrase": "sto čtyři hlasy pro, osmdesát sedm proti"
     },
     {
-      "text": "Hlasování číslo 239, pro 142, proti nikdo. Návrh usnesení byl schválen.",
-      "link_phrase": "sto čtyřicet dva hlasy pro, nikdo proti"
+      "text": "Prošly čtyři pozměňovací návrhy Andreje Babiše (hlasování 172 až 175) a návrh Zuzany Mrázové na 50 milionů na podporu bydlení (hlasování 212).",
+      "source": "votes",
+      "link_phrase": "čtyři od Andreje Babiše"
+    },
+    {
+      "text": "Rozpočty fondů SFA, SFDI, SFPI a SZIF prošly (hlasování 239 až 242), rozpočet SFŽP napodruhé (hlasování 246).",
+      "source": "votes",
+      "link_phrase": "rozpočty státních fondů"
     }
   ],
   "publikovat": true,
@@ -30,7 +37,7 @@
     "prazdny_sal": false
   },
   "steno_slov": 144303,
-  "lead": "Státní rozpočet prošel v závěrečném hlasování, sto sedmdesát osm hlasů pro, jeden proti. Večer padly i rozpočty většiny fondů.",
-  "pointa": "Den trval do večera a přinesl přes sto dílčích hlasování k pozměňovacím návrhům. Usnesení o schválení rozpočtu prošlo sto čtyřicet dva hlasy pro, nikdo proti. Závěrečné schválení navazovalo na druhé kolo ze středy 4. března.",
+  "lead": "Státní rozpočet na rok 2026 v závěrečném hlasování prošel, sto čtyři hlasy pro, osmdesát sedm proti. Večer prošly i rozpočty státních fondů.",
+  "pointa": "Den trval do večera a přinesl přes sto dílčích hlasování k pozměňovacím návrhům. Prošlo jich pět, čtyři od Andreje Babiše a jeden od Zuzany Mrázové (obě ANO). Opoziční návrhy, včetně peněz navíc pro armádu, padly. Závěrečné schválení navazovalo na druhé kolo ze středy 4. března.",
   "mean": "Závěrečné hlasování je finální schválení rozpočtu na rok 2026. Schodek kolem 310 miliard dělí politiku na dvě poloviny, peníze půjdou od armády po školství."
 }

@@ -24,13 +24,18 @@
   "published_at": "backfill",
   "snapshot_dir": "published/2025/20/03.06.2026",
   "supersedes": null,
-  "republished_at": "2026-10-28T09:31:03.474482+00:00",
+  "republished_at": "2026-11-29T20:45:15.531752+00:00",
   "revisions": [
     {
       "at": "2026-10-28T09:31:03.474487+00:00",
       "reason": "Zmrazení po merge main: opravy publikovaných článků z PR #3 (c0244781: verdikty, rozbité věty, počty a data)",
       "content_hash": "382eb7e7b8e740e8"
+    },
+    {
+      "at": "2026-11-29T20:45:15.532269+00:00",
+      "reason": "Oprava: zamítnutí EET padlo 33:100 (č. 174), vrácení vládě 52:94 (č. 175), hodnoty byly prohozené. Slovo hausnumero ve stenu nezaznělo.",
+      "content_hash": "e4c0ce6a099830bc"
     }
   ],
-  "published_hash": "382eb7e7b8e740e8"
+  "published_hash": "e4c0ce6a099830bc"
 }

@@ -25,13 +25,23 @@
   "published_at": "backfill",
   "snapshot_dir": "published/2025/3/26.11.2025",
   "supersedes": null,
-  "republished_at": "2026-10-28T09:31:04.507986+00:00",
+  "republished_at": "2026-11-29T20:37:30.133255+00:00",
   "revisions": [
     {
       "at": "2026-10-28T09:31:04.507990+00:00",
       "reason": "Zmrazení po merge main: opravy publikovaných článků z PR #3 (c0244781: verdikty, rozbité věty, počty a data)",
       "content_hash": "ca34da29f0a8ae20"
+    },
+    {
+      "at": "2026-11-29T20:37:21.950156+00:00",
+      "reason": "Oprava: rozpočet na rok 2026 v prvním čtení neprošel. Hlasování 8 (105:64) bylo usnesení výboru, kterým Sněmovna rozpočet vrátila vládě.",
+      "content_hash": "57fdcd46eee104dc"
+    },
+    {
+      "at": "2026-11-29T20:37:30.133535+00:00",
+      "reason": "Oprava: o opakované lži mluvil Stanjura, ne Schillerová.",
+      "content_hash": "67da0ac0bab937b7"
     }
   ],
-  "published_hash": "ca34da29f0a8ae20"
+  "published_hash": "67da0ac0bab937b7"
 }

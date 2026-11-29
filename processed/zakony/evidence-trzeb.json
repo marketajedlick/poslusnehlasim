@@ -1,0 +1,829 @@
+{
+  "slug": "evidence-trzeb",
+  "publikovat": true,
+  "obdobi": 2025,
+  "tisk": 189,
+  "eyebrow": "Sněmovní tisk 189 · vládní návrh",
+  "nazev": "Návrat elektronické evidence tržeb (EET 2.0)",
+  "nazev_kratky": "Evidence tržeb (EET 2.0)",
+  "perex": "Vláda vrací elektronickou evidenci tržeb, tentokrát bez povinných účtenek. Evidovat se mají platby při osobním kontaktu se zákazníkem, hotovostí i kartou. K zákonu je přibalený daňový balíček: školkovné, sleva na studenta, spropitné bez daně a nižší DPH na nealko v restauracích.",
+  "meta": "Návrat EET (tisk 189) krok po kroku: hlasování ze všech čtení, senátní změny, které Sněmovna přehlasovala, znění zákona a citace vlády i opozice.",
+  "seo_title": "Návrat EET 2.0: cesta zákona o evidenci tržeb a hlasování",
+  "nazev_oficialni": "Vládní návrh zákona o evidenci tržeb a o změně některých dalších zákonů",
+  "typ_predpisu": "vládní návrh zákona",
+  "meni_predpisy": [
+    "nový zákon o evidenci tržeb",
+    "zákon o daních z příjmů (mimo jiné školkovné, sleva na studenta, zaměstnanecké benefity, spropitné, režim EET OFF v paušální dani)",
+    "zákon o dani z přidané hodnoty (12 procent na nealkoholické nápoje ve stravovacích službách)",
+    "předpisy o pojistném (spropitné bez odvodů)"
+  ],
+  "klicova_slova": [
+    "EET",
+    "EET 2.0",
+    "elektronická evidence tržeb",
+    "evidence tržeb",
+    "EET OFF",
+    "paušální daň",
+    "školkovné",
+    "sleva na studenta",
+    "spropitné",
+    "DPH na nealkoholické nápoje",
+    "sněmovní tisk 189",
+    "Alena Schillerová"
+  ],
+  "aktualizovano": "29.11.2026",
+  "aktualizovano_iso": "2026-11-29",
+  "publikovano": "29.11.2026",
+  "temata": [
+    "vl-n-z-o-evidenci-trzeb-eu",
+    "vl-n-z-o-evidenci-trzeb",
+    "vl-n-z-o-evidenci-trzeb-2"
+  ],
+  "stav": "Zákon platí. Vyšel ve Sbírce zákonů jako č. 180/2026 Sb. Evidence se má podle ministryně financí spustit 1. ledna 2027, první měsíc v pilotním režimu bez pokut.",
+  "predkladatel": "vláda, místopředsedkyně vlády a ministryně financí Alena Schillerová (ANO)",
+  "zpravodaj": "Vlastimil Hebr (ANO)",
+  "garancni_vybor": "rozpočtový výbor",
+  "zneni": {
+    "eyebrow": "Znění na stole",
+    "nadpis": "Platí sněmovní znění z 15. července",
+    "text": "Senát zákon vrátil se čtyřmi změnami, Sněmovna je odmítla a 9. září setrvala na svém textu. Platí tedy verze, kterou poslanci schválili ve třetím čtení.",
+    "body": [
+      "Evidují se tržby placené při osobním kontaktu se zákazníkem: hotovost, karta, QR kód, mobil nebo hodinky. Běžné převody mezi účty a úhrady faktur na dálku se evidovat nebudou.",
+      "Účtenky se tisknout nemusí, není potřeba ani tiskárna. Nejmenším podnikatelům dá stát zdarma aplikaci do mobilu, tabletu nebo počítače.",
+      "Státu se posílá jen celková částka, místo a čas tržby. Co kdo koupil, ani kdo nakupoval, se neeviduje.",
+      "Režim EET OFF: paušalisté v prvním pásmu s příjmy do 1 milionu korun se můžou z evidence vyvázat. Místo stokoruny pak platí daň 1 500 korun měsíčně (přirážka 1 400 korun) a k tomu odvody.",
+      "Spolky, dobrovolní hasiči nebo pořadatelé vesnických zábav evidovat nemusí, pokud nepodnikají. V zákoně zůstává výjimka pro prodej vánočních kaprů.",
+      "Daňový balíček: návrat školkovného a slevy na studenta, uvolnění zaměstnaneckých benefitů, dobrovolné spropitné v gastronomii do 7 procent tržeb bez daně a odvodů, DPH 12 procent na nealko v restauracích a jednorázová sleva na evidenci tržeb až 5 000 korun.",
+      "Ministerstvo financí čeká přínos 14,4 miliardy korun ročně, Centrum veřejných financí 13,9 miliardy. Vrácené úlevy podle ministryně stojí asi 5 miliard."
+    ],
+    "zmeny": "Rozpočtový výbor doporučil schválit zákon beze změn. Ve třetím čtení pak prošlo šest úprav: vybrané preventivní prohlídky, screeningy, očkování a diagnostika placené zaměstnavatelem se nezdaní (Adam Vojtěch, ANO), upřesnění spropitného a odklad certifikátů a hlášení pokladen nejdřív na 1. 11. 2026 (oba Patrik Pařil, ANO), zdvojnásobení limitů příjmů pro povinné daňové přiznání na 100 000 a 40 000 korun (Vojtěch Munzar, ODS), tiché víno znovu daňově uznatelné jako reklamní předmět (Radim Fiala, SPD) a legislativně technické úpravy. Všechny návrhy na vyjmutí plateb kartou neprošly."
+  },
+  "faze": [
+    {
+      "id": "navrh",
+      "nazev": "Vláda poslala návrh do Sněmovny",
+      "kratce": "Návrh",
+      "stav": "hotovo",
+      "datum": "11. 5. 2026",
+      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně zákon o nové evidenci tržeb, kterou sama nazývá EET 2.0. Předkládá ministryně financí Alena Schillerová (ANO). První EET začala platit v roce 2016, zrušená byla v roce 2022. Organizační výbor 14. 5. doporučil jako garanční rozpočtový výbor.",
+      "slovnicek": "eet",
+      "slovnicek_label": "Co je EET? →"
+    },
+    {
+      "id": "1-cteni",
+      "nazev": "První čtení",
+      "kratce": "1. čtení",
+      "stav": "hotovo",
+      "datum": "3. 6. 2026",
+      "schuze": 20,
+      "text": "Debata trvala do večera. ODS a TOP 09 chtěly zákon zamítnout nebo vrátit vládě, obojí padlo. Ministryně si prosadila kratší lhůtu pro výbor.",
+      "vysledek": "Prošlo. Zamítnutí padlo (33 pro, 100 proti) a zákon jde do rozpočtového výboru se lhůtou 30 dní.",
+      "kroky": [
+        {
+          "datum": "3. 6.",
+          "text": "Ministryně Schillerová (ANO) návrh uvedla: žádné povinné účtenky, aplikace zdarma, evidovat jen částku, místo a čas. Zákon má platit od ledna 2027 a přinést až 15 miliard ročně. Zpravodaj Vlastimil Hebr (ANO) doporučil poslat zákon dál.",
+          "steno_id": "2025_20_01033"
+        },
+        {
+          "datum": "",
+          "text": "Jan Jakob (TOP 09) navrhl zákon zamítnout jako zbytečný, případně ho vrátit vládě, protože podle něj odporuje nálezu Ústavního soudu. Stejné návrhy podali Michal Kučera (TOP 09) a Vojtěch Munzar (ODS).",
+          "steno_id": "2025_20_01037"
+        },
+        {
+          "datum": "",
+          "text": "Boris Šťastný (Motoristé) řekl, že Motoristé EET v programu neměli. Připojili se kvůli výjimce do 1 milionu pro paušalisty a kvůli tomu, že se nebudou zvyšovat daně.",
+          "steno_id": "2025_20_01051"
+        },
+        {
+          "datum": "",
+          "text": "Zdeněk Hřib (Piráti) zpochybnil odhad 15 miliard. První EET podle něj slibovala 10 miliard za tři roky.",
+          "steno_id": "2025_20_01081"
+        },
+        {
+          "datum": "",
+          "text": "Schillerová v závěru odkázala na podrobnou analýzu dopadů a řekla, že posedlá EET není. Navrhla zkrátit lhůtu pro výbor na 30 dní.",
+          "steno_id": "2025_20_01083",
+          "vydani": {
+            "schuze": 20,
+            "datum_unl": "03.06.2026",
+            "slug": "vl-n-z-o-evidenci-trzeb-eu",
+            "label": "Psali jsme →"
+          }
+        },
+        {
+          "datum": "",
+          "text": "Návrh na zamítnutí neprošel.",
+          "hlasovani": {
+            "cislo": 174,
+            "co": "Zamítnout návrh v prvním čtení.",
+            "kdo_navrhl": "Jan Jakob (TOP 09), Michal Kučera (TOP 09), Vojtěch Munzar (ODS)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 175,
+              "co": "Vrátit návrh vládě k dopracování.",
+              "kdo_navrhl": "Jan Jakob (TOP 09), Michal Kučera (TOP 09), Vojtěch Munzar (ODS)"
+            }
+          ],
+          "skupina_label": "Potom"
+        },
+        {
+          "datum": "",
+          "text": "Zákon dostal rozpočtový výbor. Munzar chtěl přidat i hospodářský a ústavně-právní výbor, to neprošlo.",
+          "hlasovani": {
+            "cislo": 176,
+            "co": "Přikázat návrh rozpočtovému výboru."
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 177,
+              "co": "Přikázat i hospodářskému výboru.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 178,
+              "co": "Přikázat i ústavně-právnímu výboru.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            }
+          ],
+          "skupina_label": "Další výbory"
+        },
+        {
+          "datum": "",
+          "text": "Lhůta pro výbor se zkrátila na 30 dní.",
+          "hlasovani": {
+            "cislo": 179,
+            "co": "Zkrátit lhůtu k projednání ve výboru na 30 dní.",
+            "kdo_navrhl": "Alena Schillerová (ANO)"
+          }
+        }
+      ],
+      "slovnicek": "prvni-cteni"
+    },
+    {
+      "id": "vybor",
+      "nazev": "Rozpočtový výbor",
+      "kratce": "Výbor",
+      "stav": "hotovo",
+      "datum": "30. 6. 2026",
+      "text": "Rozpočtový výbor zákon probral na své 19. schůzi. Hlasoval o devíti pozměňovacích návrzích a nakonec doporučil Sněmovně schválit zákon beze změn (usnesení č. 119, tisk 189/2).",
+      "kroky": [
+        {
+          "datum": "7. 7. 2026",
+          "text": "Zpravodaj Hebr shrnul, jak výbor rozhodl.",
+          "steno_id": "2025_25_00012"
+        }
+      ],
+      "slovnicek": "garancni-vybor"
+    },
+    {
+      "id": "2-cteni",
+      "nazev": "Druhé čtení",
+      "kratce": "2. čtení",
+      "stav": "hotovo",
+      "datum": "7. 7. 2026",
+      "schuze": 25,
+      "text": "Druhé čtení se konalo na mimořádné schůzi. V podrobné rozpravě se sešly desítky pozměňovacích návrhů. Jiří Havránek (ODS) sám podal dokument s 37 návrhy, Libor Vondráček (SPD) chtěl z evidence vyjmout vánoční stromky.",
+      "vysledek": "Hotovo. Lhůta před třetím čtením se zkrátila na sedm dní.",
+      "kroky": [
+        {
+          "datum": "7. 7.",
+          "text": "Schillerová připomněla, že výbor doporučil zákon beze změn, a odmítla výrok Vojtěcha Munzara (ODS) o digitalizaci staré nedůvěry. Přínos odhadla na 14,4 miliardy ročně.",
+          "steno_id": "2025_25_00010"
+        },
+        {
+          "datum": "",
+          "text": "Vendula Svobodová (Piráti) řekla, že Piráti EET 2.0 neodmítají, ale bojí se dopadu na nejmenší. Jan Papajanovský (STAN) označil spojení EET a daňových slev za schizofrenní politiku.",
+          "steno_id": "2025_25_00019"
+        },
+        {
+          "datum": "",
+          "text": "Petr Bendl (ODS) chtěl tvrdé pojistky proti zneužití dat a pokuty až 10 milionů. Michaela Moricová (Piráti) mluvila o státním transakčním datovém systému.",
+          "steno_id": "2025_25_00066"
+        },
+        {
+          "datum": "",
+          "text": "Lhůta mezi druhým a třetím čtením se na návrh ministryně zkrátila na sedm dní. Pak Taťána Malá (ANO) navrhla přerušit schůzi do 15. 7.",
+          "steno_id": "2025_25_00113",
+          "hlasovani": {
+            "cislo": 3,
+            "co": "Zkrátit lhůtu mezi druhým a třetím čtením na sedm dní.",
+            "kdo_navrhl": "Alena Schillerová (ANO)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 4,
+              "co": "Přerušit schůzi do středy 15. 7. do 9 hodin.",
+              "kdo_navrhl": "Taťána Malá (ANO)"
+            }
+          ],
+          "skupina_label": "Potom",
+          "vydani": {
+            "schuze": 25,
+            "datum_unl": "07.07.2026",
+            "slug": "vl-n-z-o-evidenci-trzeb",
+            "label": "Psali jsme →"
+          }
+        }
+      ],
+      "slovnicek": "druhe-cteni"
+    },
+    {
+      "id": "3-cteni",
+      "nazev": "Třetí čtení",
+      "kratce": "3. čtení",
+      "stav": "hotovo",
+      "datum": "15. 7. 2026",
+      "schuze": 25,
+      "text": "Dopoledne ještě rozprava, od 12.06 hlasování. Poslanci hlasovali o zamítnutí a pak o desítkách pozměňovacích návrhů. Z pozměňovacích návrhů prošly jen ty, se kterými souhlasila ministryně.",
+      "vysledek": "Schváleno: 85 pro, 49 proti. Zákon jde do Senátu.",
+      "kroky": [
+        {
+          "datum": "15. 7.",
+          "text": "Schillerová otevřela rozpravu průzkumem agentury STEM, podle kterého EET podporuje 65 procent lidí.",
+          "steno_id": "2025_25_00120"
+        },
+        {
+          "datum": "",
+          "text": "Jan Jakob (TOP 09) se ptal, jaký problém roku 2026 řeší nástroj z roku 2016. Jan Skopeček (ODS) označil zákon za zbytečný, protože finanční správa má kontrolní hlášení a většina plateb jde kartou.",
+          "steno_id": "2025_25_00146"
+        },
+        {
+          "datum": "",
+          "text": "Jana Patková (Piráti) upozornila, že vedlejší živnostníci do paušálního režimu vstoupit nemůžou, takže jim EET OFF nepomůže. Karel Haas (ODS) četl koaliční návrh vyjmout vánoční stromky, když zákon už má výjimku pro kapry.",
+          "steno_id": "2025_25_00152"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Návrh Vojtěcha Munzara (ODS) na zamítnutí neprošel. Hned potom Sněmovna jednomyslně stáhla doprovodné usnesení a schválila legislativně technické úpravy.",
+          "steno_id": "2025_25_00170",
+          "hlasovani": {
+            "cislo": 7,
+            "co": "Zamítnout návrh zákona.",
+            "kdo_navrhl": "Vojtěch Munzar (ODS)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 6,
+              "co": "Schválit hlasovací proceduru."
+            },
+            {
+              "cislo": 8,
+              "co": "Stáhnout doprovodné usnesení.",
+              "kdo_navrhl": "Jan Papajanovský (STAN)"
+            },
+            {
+              "cislo": 10,
+              "co": "Legislativně technické úpravy (načetl Karel Haas pro Vojtěcha Munzara).",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            }
+          ],
+          "skupina_label": "Procedura"
+        },
+        {
+          "datum": "",
+          "text": "Prošlo pět pozměňovacích návrhů, všechny se souhlasem ministryně. Zdvojnásobení limitů pro daňové přiznání od Munzara (ODS) podpořilo 159 poslanců, nikdo nebyl proti.",
+          "steno_id": "2025_25_00202",
+          "hlasovani_skupina": [
+            {
+              "cislo": 12,
+              "co": "A: preventivní prohlídky, screeningy, očkování a diagnostika placené zaměstnavatelem bez zdanění.",
+              "kdo_navrhl": "Adam Vojtěch (ANO)"
+            },
+            {
+              "cislo": 14,
+              "co": "F1: spropitné obdrží zaměstnanec, plátcem příjmu je zaměstnavatel.",
+              "kdo_navrhl": "Patrik Pařil (ANO)"
+            },
+            {
+              "cislo": 22,
+              "co": "B4: zdvojnásobit limity příjmů pro povinné daňové přiznání na 100 000 a 40 000 korun.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 25,
+              "co": "F2: certifikáty a hlášení evidenčních jednotek nejdřív od 1. 11. 2026.",
+              "kdo_navrhl": "Patrik Pařil (ANO)"
+            },
+            {
+              "cislo": 84,
+              "co": "N: tiché víno znovu daňově uznatelné jako reklamní předmět.",
+              "kdo_navrhl": "Radim Fiala (SPD)"
+            }
+          ],
+          "skupina_label": "Co prošlo"
+        },
+        {
+          "datum": "",
+          "text": "Opozice chtěla vyřadit z evidence platby kartou a převody. Neprošlo to ani v jedné podobě.",
+          "steno_id": "2025_25_00333",
+          "hlasovani": {
+            "cislo": 85,
+            "co": "O1: vyjmout bezhotovostní převody z tržeb podléhajících EET.",
+            "kdo_navrhl": "Jan Jakob (TOP 09)"
+          },
+          "dulezite": true,
+          "hlasovani_skupina": [
+            {
+              "cislo": 19,
+              "co": "2.1: vyjmout z EET všechny tržby placené bezhotovostním převodem.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 20,
+              "co": "B2.2: vyjmout převody na účet u poskytovatele platebních služeb v ČR.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            }
+          ],
+          "skupina_label": "Další pokusy"
+        },
+        {
+          "datum": "",
+          "text": "Padly i návrhy na širší výjimky pro malé podnikatele a na zrušení placeného režimu EET OFF.",
+          "steno_id": "2025_25_00188",
+          "hlasovani_skupina": [
+            {
+              "cislo": 15,
+              "co": "B1.1: vyjmout všechny s příjmy do 2 milionů a zrušit EET OFF.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 16,
+              "co": "B1.2: vyjmout fyzické osoby s příjmy do 2 milionů a zrušit EET OFF.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 17,
+              "co": "B1.3: vyjmout všechny s příjmy do 1 milionu a zrušit EET OFF.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 18,
+              "co": "B1.4: vyjmout fyzické osoby s příjmy do 1 milionu a zrušit EET OFF.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 21,
+              "co": "B3: zrušit režim EET OFF.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 23,
+              "co": "C: tržby mimo provozovnu evidovat souhrnně do konce dne.",
+              "kdo_navrhl": "Jana Filipovičová (KDU-ČSL)"
+            },
+            {
+              "cislo": 24,
+              "co": "E: vyjmout vedlejší živnostníky bez zaměstnanců s příjmy do 400 000 korun.",
+              "kdo_navrhl": "Vendula Svobodová (Piráti)"
+            },
+            {
+              "cislo": 29,
+              "co": "G3: dodatečné odeslání tržby do pěti pracovních dnů, bez sankce při výpadku systému.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 30,
+              "co": "G4: vyjmout prodej vlastní zemědělské produkce do 50 000 korun ročně.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 32,
+              "co": "I: omezit výjimku veřejně prospěšných poplatníků.",
+              "kdo_navrhl": "Věra Kovářová (STAN)"
+            },
+            {
+              "cislo": 36,
+              "co": "K: vyjmout prodej vánočních stromků od 1. do 24. prosince.",
+              "kdo_navrhl": "Libor Vondráček (SPD)"
+            }
+          ],
+          "skupina_label": "Výjimky a EET OFF"
+        },
+        {
+          "datum": "",
+          "text": "Neprošly ani pojistky pro data, které chtěl Petr Bendl (ODS).",
+          "steno_id": "2025_25_00227",
+          "hlasovani_skupina": [
+            {
+              "cislo": 33,
+              "co": "J1: data EET jen pro daňové účely, logovat přístupy a informovat poplatníka.",
+              "kdo_navrhl": "Petr Bendl (ODS)"
+            },
+            {
+              "cislo": 34,
+              "co": "J2: pokuty za zneužití dat do 5 milionů, u úředníků a dodavatelů do 10 milionů.",
+              "kdo_navrhl": "Petr Bendl (ODS)"
+            },
+            {
+              "cislo": 35,
+              "co": "J3: omezit použití dat v analytice, logovat přístupy, výroční zpráva.",
+              "kdo_navrhl": "Petr Bendl (ODS)"
+            }
+          ],
+          "skupina_label": "Ochrana dat"
+        },
+        {
+          "datum": "",
+          "text": "Opozice chtěla daňový balíček z EET vyndat nebo upravit: bez spropitného, bez slevy na studenta, bez školkovného, bez DPH 12 procent na nealko, případně školkovné pro všechny rodiče. Nic z toho neprošlo. Nejtěsněji padl návrh Jana Papajanovského (STAN) na osvobození služebních bytů, 65 pro a 66 proti.",
+          "steno_id": "2025_25_00241",
+          "hlasovani_skupina": [
+            {
+              "cislo": 13,
+              "co": "O5: vypustit osvobození spropitného od daně.",
+              "kdo_navrhl": "Jan Jakob (TOP 09)"
+            },
+            {
+              "cislo": 26,
+              "co": "O2: vypustit změny benefitů, slevu na studenta, školkovné a slevu na EET.",
+              "kdo_navrhl": "Jan Jakob (TOP 09)"
+            },
+            {
+              "cislo": 27,
+              "co": "G1: školkovné jako vratný bonus už za rok 2026.",
+              "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+            },
+            {
+              "cislo": 40,
+              "co": "L4: osvobodit služební byt či dům poskytnutý zaměstnanci.",
+              "kdo_navrhl": "Jan Papajanovský (STAN)"
+            },
+            {
+              "cislo": 43,
+              "co": "L7: vypustit obnovení slevy na studenta.",
+              "kdo_navrhl": "Jan Papajanovský (STAN)"
+            },
+            {
+              "cislo": 44,
+              "co": "L8: vypustit obnovení školkovného.",
+              "kdo_navrhl": "Jan Papajanovský (STAN)"
+            },
+            {
+              "cislo": 45,
+              "co": "L9: vypustit slevu na evidenci tržeb až 5 000 korun.",
+              "kdo_navrhl": "Jan Papajanovský (STAN)"
+            },
+            {
+              "cislo": 86,
+              "co": "O3: ponechat dnešní DPH na nealko v gastronomii.",
+              "kdo_navrhl": "Jan Jakob (TOP 09)"
+            }
+          ],
+          "skupina_label": "Daňový balíček"
+        },
+        {
+          "datum": "",
+          "text": "Jiří Havránek (ODS) podal 37 návrhů na výjimky z EET pro jednotlivé obory, od chovu koní a velbloudů přes zpracování jaderného paliva po kosmickou dopravu. Všechny padly (hlasování 47 až 83).",
+          "steno_id": "2025_25_00255",
+          "hlasovani_skupina": [
+            {
+              "cislo": 47,
+              "co": "M1: vyjmout chov koní.",
+              "kdo_navrhl": "Jiří Havránek (ODS)"
+            },
+            {
+              "cislo": 48,
+              "co": "M2: vyjmout chov velbloudů.",
+              "kdo_navrhl": "Jiří Havránek (ODS)"
+            },
+            {
+              "cislo": 52,
+              "co": "M6: vyjmout zpracování jaderného paliva.",
+              "kdo_navrhl": "Jiří Havránek (ODS)"
+            },
+            {
+              "cislo": 59,
+              "co": "M13: vyjmout kosmickou dopravu.",
+              "kdo_navrhl": "Jiří Havránek (ODS)"
+            }
+          ],
+          "skupina_label": "Ukázka"
+        },
+        {
+          "datum": "",
+          "text": "Sněmovna zákon schválila.",
+          "steno_id": "2025_25_00340",
+          "hlasovani": {
+            "cislo": 88,
+            "co": "Souhlas s návrhem zákona ve znění pozměňovacích návrhů."
+          },
+          "dulezite": true,
+          "vydani": {
+            "schuze": 25,
+            "datum_unl": "15.07.2026",
+            "slug": "vl-n-z-o-evidenci-trzeb-2",
+            "label": "Psali jsme →"
+          }
+        }
+      ],
+      "slovnicek": "treti-cteni"
+    },
+    {
+      "id": "senat",
+      "nazev": "Senát",
+      "kratce": "Senát",
+      "stav": "hotovo",
+      "datum": "21. 7. až 24. 8. 2026",
+      "text": "Senát dostal zákon 21. července a 24. srpna ho vrátil se čtyřmi změnami. Nezamítl ho. Chtěl vyjmout z evidence platby kartou a další bezhotovostní platby, zrušit placený režim EET OFF a místo něj dát výjimku automaticky všem paušalistům v prvním pásmu s příjmy do 1 milionu, osvobodit přímý prodej vlastních zemědělských produktů a zrušit limit pro zdravotní benefity (se seznamem, na co se nevztahuje).",
+      "vysledek": "Vrátil se změnami.",
+      "slovnicek": "senat"
+    },
+    {
+      "id": "senat-vratka",
+      "nazev": "Sněmovna o senátních změnách",
+      "kratce": "Vratka",
+      "stav": "hotovo",
+      "datum": "9. 9. 2026",
+      "schuze": 30,
+      "text": "Senátní změny přišel obhájit senátor Tomáš Třetina. Ministryně je odmítla. TOP 09 řekla, že Senát zákon zlepšil, ale nepodpoří ani jednu verzi. Senátní verzi nepodpořil nikdo a na původním textu Sněmovna setrvala 104 hlasy, potřeba bylo 101.",
+      "vysledek": "Sněmovna setrvala na svém znění (104 pro, 45 proti).",
+      "kroky": [
+        {
+          "datum": "9. 9.",
+          "text": "Schillerová ukázala brožuru EET 2.0 a senátní změny odmítla. Plošnou výjimku pro paušalisty přirovnala k samolepce na autě, že jezdí nejvýš třicítkou.",
+          "steno_id": "2025_30_00257"
+        },
+        {
+          "datum": "",
+          "text": "Senátor Třetina vysvětlil čtyři změny. Hlášení plateb kartou přirovnal k tomu, jako by vám někdo posílal esemesku, že s vámi právě telefonuje.",
+          "steno_id": "2025_30_00259"
+        },
+        {
+          "datum": "",
+          "text": "Matěj Ondřej Havel (TOP 09) mluvil o dvou variantách téhož chybného principu. Karel Haas (ODS) shrnul postoj odpůrců do dvou vět o malém státě.",
+          "steno_id": "2025_30_00261"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Senátní verze neprošla, pro nehlasoval nikdo.",
+          "steno_id": "2025_30_00299",
+          "hlasovani": {
+            "cislo": 37,
+            "co": "Schválit zákon ve znění Senátu."
+          },
+          "dulezite": true
+        },
+        {
+          "datum": "",
+          "text": "Sněmovna potvrdila své původní znění. K tomu je potřeba 101 hlasů.",
+          "steno_id": "2025_30_00299",
+          "hlasovani": {
+            "cislo": 38,
+            "co": "Setrvat na znění, které Sněmovna poslala Senátu (potřeba 101 hlasů)."
+          },
+          "dulezite": true,
+          "vydani": {
+            "schuze": 30,
+            "datum_unl": "09.09.2026",
+            "slug": "vl-n-z-o-evidenci-trzeb",
+            "label": "Psali jsme →"
+          }
+        }
+      ],
+      "slovnicek": "veto-senatu",
+      "slovnicek_label": "Co je veto Senátu? →"
+    },
+    {
+      "id": "prezident",
+      "nazev": "Prezident",
+      "kratce": "Prezident",
+      "stav": "hotovo",
+      "datum": "17. 9. 2026",
+      "text": "Zákon dostal prezident 11. září a 17. září ho podepsal.",
+      "vysledek": "Podepsal.",
+      "slovnicek": "veto-prezidenta",
+      "slovnicek_label": "Co je veto prezidenta? →"
+    },
+    {
+      "id": "ucinnost",
+      "nazev": "Platí",
+      "kratce": "Účinnost",
+      "stav": "ceka",
+      "datum": "od 1. 1. 2027 (spuštění evidence)",
+      "text": "Zákon vyšel ve Sbírce zákonů jako č. 180/2026 Sb. Ministryně Schillerová ve Sněmovně mluvila o spuštění evidence 1. ledna 2027, první měsíc má běžet pilotní režim bez pokut. Přesné dny účinnosti jednotlivých částí stanoví zákon."
+    }
+  ],
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Hlasování z prvního čtení (174 až 179) proběhla v noci a v našich datech stenozáznamu chybí, jejich obsah je podle stenozáznamu na psp.cz. Čísla u hlasování vedou na psp.cz.",
+  "opozice": {
+    "eyebrow": "Opozice",
+    "nadpis": "Co říká opozice",
+    "strany": [
+      "ODS",
+      "KDU-ČSL",
+      "TOP 09",
+      "STAN",
+      "Piráti"
+    ],
+    "shrnuti": "ODS a TOP 09 návrat EET odmítají celý. Podle nich má finanční správa kontrolní hlášení a další nástroje a většina plateb už jde kartou, takže evidence je zbytečná a jen projevuje nedůvěru k podnikatelům. Opozice nevěří odhadu výnosu a vadí jí, že stát chce evidovat i platby kartou, které už mají bankovní stopu. Varovala před zneužitím dat a před dopadem na drobné živnostníky, kterým placený režim EET OFF podle ní nepomůže. Kritizovala i to, že k EET vláda přibalila daňové slevy. Piráti řekli, že EET 2.0 přímo neodmítají, ale mají řadu výhrad. Senátní změny opozice uvítala, TOP 09 ale nepodpořila ani senátní verzi.",
+    "argumenty": [
+      {
+        "titulek": "Zbytečné, finanční správa vidí i bez EET",
+        "text": "Finanční správa má kontrolní hlášení a další nástroje. Bezhotovostní platby tvoří podle Jana Skopečka (ODS) 80 až 85 procent hodnoty spotřebitelských plateb, hotovost jen 15 až 20 procent."
+      },
+      {
+        "titulek": "Karty mají stopu, není třeba je hlásit",
+        "text": "Platba kartou zůstává u banky. Opozice se odvolávala na nález Ústavního soudu z roku 2017, který tehdy převody z EET vyřadil. Matěj Ondřej Havel (TOP 09) to nazval digitální duplicitou."
+      },
+      {
+        "titulek": "Výnos je hausnumero",
+        "text": "Zdeněk Hřib (Piráti) připomněl, že první EET měla vynést 10 miliard za tři roky. Opozice se ptala, kolik bude systém stát státní rozpočet i podnikatele a jaký bude čistý výsledek."
+      },
+      {
+        "titulek": "Dopadne na nejmenší",
+        "text": "Vedlejší živnostníci nemůžou do paušálního režimu, takže jim EET OFF nepomůže. Senioři nebo maminky s drobným přivýdělkem buď zaplatí systém, nebo skončí. Za výjimku přes EET OFF se navíc platí 1 400 korun měsíčně."
+      },
+      {
+        "titulek": "Data bez pojistek",
+        "text": "Stát podle Petra Bendla (ODS) dostane datový rentgen českého podnikání. Opozice chtěla data jen pro daňové účely, záznam přístupů a vysoké pokuty za zneužití. Neprošlo."
+      },
+      {
+        "titulek": "Daňové dárky přibalené k EET",
+        "text": "Spropitné, školkovné, sleva na studenta a nižší DPH na nealko podle opozice nemají s evidencí co dělat a měly se projednat zvlášť. KDU-ČSL vadilo, že školkovné nedosáhne na rodiny, které ho potřebují nejvíc."
+      }
+    ],
+    "navrhy": [
+      "zamítnout zákon v prvním čtení (Jan Jakob, Michal Kučera, Vojtěch Munzar) a ve třetím čtení (Vojtěch Munzar)",
+      "vrátit zákon vládě k dopracování (Jan Jakob, Michal Kučera, Vojtěch Munzar)",
+      "vyjmout z EET platby kartou a bezhotovostní převody (Vojtěch Munzar, Jan Jakob)",
+      "vyjmout podnikatele s příjmy do 1 nebo 2 milionů a zrušit placený režim EET OFF (Vojtěch Munzar)",
+      "vyjmout vedlejší živnostníky do 400 000 korun (Vendula Svobodová) a prodej vlastní zemědělské produkce do 50 000 korun (Marian Jurečka)",
+      "pojistky pro data EET a pokuty za jejich zneužití (Petr Bendl)",
+      "vypustit spropitné, slevu na studenta, školkovné, slevu na EET a DPH 12 procent na nealko (Jan Jakob, Jan Papajanovský)",
+      "školkovné jako vratný bonus už za rok 2026 (Marian Jurečka)",
+      "37 výjimek pro jednotlivé obory, od chovu koní po kosmickou dopravu (Jiří Havránek)"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_20_01071",
+        "jmeno": "Vojtěch Munzar",
+        "strana": "ODS",
+        "citace": "EET 2.0 není modernizace důvěry, je to digitalizace nedůvěry.",
+        "kontext": "V prvním čtení, kde navrhl zákon zamítnout nebo vrátit vládě."
+      },
+      {
+        "steno_id": "2025_25_00146",
+        "jmeno": "Jan Skopeček",
+        "strana": "ODS",
+        "funkce": "místopředseda Sněmovny",
+        "citace": "Já ten zákon považuji za špatný, ale především zbytečný.",
+        "kontext": "Na začátku projevu ve třetím čtení."
+      },
+      {
+        "steno_id": "2025_25_00138",
+        "jmeno": "Jan Jakob",
+        "strana": "TOP 09",
+        "citace": "Jaký problém roku 2026 nebo 2027 se vláda snaží řešit nástrojem z roku 2016?",
+        "kontext": "Otázku položil už v prvním čtení a podle něj na ni nedostal odpověď."
+      },
+      {
+        "steno_id": "2025_25_00066",
+        "jmeno": "Petr Bendl",
+        "strana": "ODS",
+        "citace": "Stát nesmí vytvářet datový rentgen českého podnikání a potom po podnikatelích chtít, aby jen věřili, že se nic nestane.",
+        "kontext": "Varoval, že data o tržbách by mohla posloužit silným skupinám proti menším konkurentům."
+      },
+      {
+        "steno_id": "2025_25_00021",
+        "jmeno": "Jan Papajanovský",
+        "strana": "STAN",
+        "citace": "předložený návrh zákona o elektronické evidenci tržeb je důkazem vládní schizofrenní politiky.",
+        "kontext": "Stanovisko klubu STAN ve druhém čtení. Vadilo mu, že vláda zároveň zavádí kontrolu a rozdává daňové výjimky."
+      },
+      {
+        "steno_id": "2025_25_00080",
+        "jmeno": "Benjamin Činčila",
+        "strana": "KDU-ČSL",
+        "citace": "Ale potom nerozumím tomu, proč vy zavádíte to školkovné právě jenom pro určitou vybranou skupinu, která jej tolik nepotřebuje.",
+        "kontext": "O tom, že školkovné jako sleva na dani nedosáhne na rodiny s nízkými příjmy."
+      },
+      {
+        "steno_id": "2025_25_00019",
+        "jmeno": "Vendula Svobodová",
+        "strana": "Piráti",
+        "citace": "Za Piráty neříkáme EET 2.0 ne, ale máme řadu připomínek, protože máme obavu, že evidence tržeb neúměrně dopadne na ty nejmenší.",
+        "kontext": "Stanovisko klubu Pirátů ve druhém čtení."
+      },
+      {
+        "steno_id": "2025_30_00261",
+        "jmeno": "Matěj Ondřej Havel",
+        "strana": "TOP 09",
+        "citace": "Senát odstranil absurdní poplatek za výjimku. Neodstranil však systém, který potřebu takové výjimky vytváří.",
+        "kontext": "O senátním zrušení placeného režimu EET OFF. TOP 09 nepodpořila ani senátní, ani sněmovní verzi."
+      }
+    ],
+    "citace_nahore": 6
+  },
+  "vlada": {
+    "eyebrow": "Vládní koalice",
+    "nadpis": "Co říká vláda",
+    "strany": [
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) tvrdí, že EET 2.0 narovná podnikání: kdo platí daně poctivě, nemá být v nevýhodě proti tomu, kdo tržby tají. Nová verze je podle ní jednodušší než ta z roku 2016, bez účtenek, s aplikací zdarma a s minimem údajů. Evidovat se má každá platba při osobním kontaktu, ať bankovkou, nebo kartou, protože jinak by se systém dal snadno obejít a finanční správa by přišla o data. Vláda se opírá o podporu Hospodářské komory a dalších svazů a o průzkum STEM, podle kterého EET chce 65 procent lidí. Z výnosu chce vrátit školkovné, slevu na studenta a benefity a pomoct gastronomii. Motoristé EET v programu neměli a přidali se kvůli výjimce pro nejmenší a slibu nezvyšovat daně.",
+    "argumenty": [
+      {
+        "titulek": "Stejná pravidla pro všechny",
+        "text": "Kdo tržby nepřizná, má podle vlády neoprávněnou výhodu. Podle Karla Havlíčka (ANO) to v šedém režimu dělá 50 procent rozdílu proti poctivé konkurenci."
+      },
+      {
+        "titulek": "Jednodušší než EET z roku 2016",
+        "text": "Žádné povinné účtenky ani tiskárny, aplikace zdarma, jen částka, místo a čas tržby. První měsíc bez pokut. Nejmenší paušalisté si můžou vybrat režim EET OFF."
+      },
+      {
+        "titulek": "Na způsobu placení nezáleží",
+        "text": "Platí se kartou, mobilem, hodinkami i QR kódem. Kdyby se evidovala jen hotovost, systém by od začátku zaostával a obcházel by se přes cizí účty, elektronické peněženky nebo zahraniční platební služby."
+      },
+      {
+        "titulek": "Peníze bez zvyšování daní",
+        "text": "Ministerstvo počítá s 14,4 miliardy ročně, Centrum veřejných financí s 13,9 miliardy. I po zaplacení vrácených úlev má zůstat zhruba 10 miliard ročně."
+      },
+      {
+        "titulek": "Úlevy pro rodiny a gastronomii",
+        "text": "Vrací se školkovné a sleva na studenta, spropitné do 7 procent tržeb bude bez daně a odvodů a nealko v restauracích bude za 12 procent DPH. Číšníkům to podle vlády pomůže i u hypoték."
+      },
+      {
+        "titulek": "Běžné v Evropě a chtějí to podnikatelé",
+        "text": "Evidence tržeb funguje ve více než 20 zemích EU, včetně všech zemí Visegrádu kromě Česka. Podle vlády zákon podporuje Hospodářská komora, Konfederace zaměstnavatelských a podnikatelských svazů i Svaz obchodu a cestovního ruchu."
+      }
+    ],
+    "navrhy": [
+      "vybrané preventivní prohlídky, screeningy a očkování placené zaměstnavatelem bez zdanění (Adam Vojtěch)",
+      "upřesnění spropitného a odklad certifikátů a hlášení pokladen nejdřív na 1. 11. 2026 (Patrik Pařil)",
+      "tiché víno znovu daňově uznatelné jako reklamní předmět (Radim Fiala)",
+      "vyjmout z EET prodej vánočních stromků (Libor Vondráček), neprošlo"
+    ],
+    "citace": [
+      {
+        "steno_id": "2025_20_01033",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "místopředsedkyně vlády a ministryně financí",
+        "citace": "Za prvé, nezavádí povinnost tisknout účtenky, to znamená, žádné povinné tiskárny, žádné stohy papíru kvůli evidenci tržeb.",
+        "kontext": "V úvodním slovu v prvním čtení vysvětlovala, čím se EET 2.0 liší od první verze."
+      },
+      {
+        "steno_id": "2025_20_01035",
+        "jmeno": "Vlastimil Hebr",
+        "strana": "ANO",
+        "funkce": "zpravodaj rozpočtového výboru",
+        "citace": "Elektronická evidence tržeb v různých podobách funguje ve více než 20 zemích Evropské unie.",
+        "kontext": "Zpravodajská zpráva v prvním čtení."
+      },
+      {
+        "steno_id": "2025_20_01051",
+        "jmeno": "Boris Šťastný",
+        "strana": "Motoristé",
+        "funkce": "ministr pro sport, prevenci a zdraví",
+        "citace": "Tedy že se domníváme, že drobní živnostníci, trhovci, venkovští řemeslníci anebo třeba i babičky prodávající med a bylinky, by v systému EET neměli být zahrnuti.",
+        "kontext": "Vysvětloval, proč Motoristé EET podpořili, i když ho neměli v programu."
+      },
+      {
+        "steno_id": "2025_25_00017",
+        "jmeno": "Karel Havlíček",
+        "strana": "ANO",
+        "funkce": "místopředseda vlády a ministr průmyslu a obchodu",
+        "citace": "Ano, tehdy i některé z těchto asociací, které reprezentují 90 procent českého byznysu, měly skutečně určité obavy, protože byly strašeny tím, že to nezvládnou jejich členové, tím, že to bude příliš drahé, tím, že budou bankroty a tak dále. Nic z toho se neprokázalo.",
+        "kontext": "Reagoval na Jana Jakoba (TOP 09), podle kterého podnikatelé EET berou jako buzeraci."
+      },
+      {
+        "steno_id": "2025_25_00010",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "místopředsedkyně vlády a ministryně financí",
+        "citace": "Ministerstvo financí odhaduje přínos EET 2.0 na konzervativních 14,4 miliardy korun ročně. Nezávislí ekonomové z centra veřejných financí dospěli k odhadu 13,9 miliardy korun ročně.",
+        "kontext": "Ve druhém čtení odpovídala na pochybnosti opozice o výnosu."
+      },
+      {
+        "steno_id": "2025_25_00162",
+        "jmeno": "Radim Fiala",
+        "strana": "SPD",
+        "citace": "Já si myslím, že my jsme všichni přece Česká republika a musíme pomoct českým vinohradníkům, českým vinařům, aby byli schopni odolávat konkurenci hlavně z Rakouska, kterou mají za domem, doslova za domem.",
+        "kontext": "Hájil svůj pozměňovací návrh o tichém víně jako reklamním předmětu, který pak prošel."
+      },
+      {
+        "steno_id": "2025_30_00257",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "místopředsedkyně vlády a ministryně financí",
+        "citace": "Neexistuje rozumný důvod, proč by platba tisícikorunovou bankovkou měla evidenci podléhat, zatímco stejná platba uskutečněná mobilem či hodinkami nikoliv.",
+        "kontext": "Proti senátnímu návrhu vyřadit z evidence platby kartou."
+      },
+      {
+        "steno_id": "2025_30_00257",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "místopředsedkyně vlády a ministryně financí",
+        "citace": "Je to něco podobného, jako kdybyste vyhlásili, že kontrola dodržování rychlostních limitů na silnicích a dálnicích se netýká toho, kdo si nalepí na automobil samolepku, že jezdí maximálně 30 kilometrů za hodinu.",
+        "kontext": "O senátní plošné výjimce pro paušalisty s příjmy do 1 milionu."
+      }
+    ],
+    "citace_nahore": 6
+  }
+}
