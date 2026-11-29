@@ -16,13 +16,6 @@
       "link_phrase": "Zůstal pevný plán závěrečných hlasování"
     },
     {
-      "text": "Malá: 72 zákonů minule, 32 teď.",
-      "source": "steno",
-      "steno_id": "2025_37_00813",
-      "citace": "za stejnou dobu v minulém volebním období bylo vyhlášeno 72 zákonů ve Sbírce zákonů, zatímco letos je to nebo toto volební období je to 32",
-      "link_phrase": "třicet dva zákonů, v minulém období sedmdesát dva"
-    },
-    {
       "text": "Malá: konstruktivně jen v noci, bez projevů z AI.",
       "source": "steno",
       "steno_id": "2025_37_00813",
@@ -38,34 +31,6 @@
       "link_phrase": "část koaličních poslanců odešla ze sálu"
     },
     {
-      "text": "Hřib: přes půlnoc 4x ve vládě, 27x v opozici.",
-      "source": "steno",
-      "steno_id": "2025_37_00817",
-      "citace": "Jednání přes půlnoc v tom, kdy jste byli ve vládě, 4x, když jste byli v opozici, 27x",
-      "link_phrase": "jednalo se přes půlnoc dvacet sedmkrát"
-    },
-    {
-      "text": "Jurečka: plamenný projev a odchod.",
-      "source": "steno",
-      "steno_id": "2025_37_00819",
-      "citace": "Tak paní předsedkyně Malá sem přijde, přednese plamenný projev, a zavřou se dveře a odejde pryč.",
-      "link_phrase": "přednese plamenný projev, zavřou se dveře a odejde pryč"
-    },
-    {
-      "text": "Bartoš: bod o toastové lince.",
-      "source": "steno",
-      "steno_id": "2025_37_00823",
-      "citace": "Komu z vlády vadí stejně jako Pirátům, že Karel Havlíček nechal odpustit vymáhání 100 milionů za inovativní toastové linky a zaplatí to občané České republiky?",
-      "link_phrase": "komu z vlády vadí stejně jako Pirátům"
-    },
-    {
-      "text": "Nacher čte Bartošův bod podruhé: chyba tam je.",
-      "source": "steno",
-      "steno_id": "2025_37_00850",
-      "citace": "stejně tam je chyba",
-      "link_phrase": "stejně tam je chyba"
-    },
-    {
       "text": "Šebelová: trestní zákoník s dětským certifikátem jako první bod.",
       "source": "steno",
       "steno_id": "2025_37_00829",
@@ -73,33 +38,11 @@
       "link_phrase": "trestní zákoník s výživným a dětským certifikátem"
     },
     {
-      "text": "[scéna] Macinka ukazuje časopis s Rakušanem.",
-      "source": "steno",
-      "steno_id": "2025_37_00829",
-      "citace": "(Ministr Macinka ukazuje časopis s poslancem Rakušanem na titulní straně.)",
-      "kind": "scene",
-      "link_phrase": "ukazoval Šebelové časopis"
-    },
-    {
       "text": "Hlasování 168: 68 pro, 26 proti, nepřijato.",
       "source": "steno",
       "steno_id": "2025_37_00852",
       "citace": "V hlasování číslo 168 bylo přihlášeno 160 poslanců, pro 68, proti 26. Návrh nebyl přijat.",
       "link_phrase": "Návrh nezískal většinu"
-    },
-    {
-      "text": "Richterová: hlasy pro dětský certifikát podle klubů.",
-      "source": "steno",
-      "steno_id": "2025_37_00857",
-      "citace": "Bylo tady 16 hlasů od ODS, 17 hlasů od STANu, 15 hlasů od Pirátů, 9 hlasů od KDU-ČSL, 9 hlasů od TOP 09 pro zařazení dětského certifikátu. 2 hlasy od hnutí ANO.",
-      "link_phrase": "z ANO hlasovali pro dva"
-    },
-    {
-      "text": "Juchelka: důchodové pojištění musí projít dnes.",
-      "source": "steno",
-      "steno_id": "2025_37_00867",
-      "citace": "pokud neprojednáme dnes důchodové pojištění, bude velmi problematické v příštím roce vyplatit důchody, na které je napojen tady tento zákon v rámci řádné valorizace.",
-      "link_phrase": "problém vyplatit v příštím roce důchody s řádnou valorizací"
     },
     {
       "text": "Hřib: šifrovaný telefon.",
@@ -116,18 +59,11 @@
       "link_phrase": "zazvonily tři cizí mobily"
     },
     {
-      "text": "Fiala: Šebelovou k mandátovému výboru.",
-      "source": "steno",
-      "steno_id": "2025_37_00877",
-      "citace": "já vám říkám, že já za to, co jste tady předvedli, vás dám k mandátovému a imunitnímu výboru",
-      "link_phrase": "dá k mandátovému a imunitnímu výboru"
-    },
-    {
       "text": "Jakob: granát a šrapnely.",
       "source": "steno",
       "steno_id": "2025_37_00879",
       "citace": "Ona sem přijde, hodí granát, rozlítnou se šrapnely a na začátku dnešního jednání to znamenalo hodinu a čtvrt.",
-      "link_phrase": "hodí granát a rozlítnou se šrapnely"
+      "link_phrase": "granát, ze kterého se rozlétly šrapnely"
     },
     {
       "text": "Malá: jednat i po 14. hodině do odhlasování daně.",
@@ -154,15 +90,15 @@
   "publikovat": true,
   "priorita": 2,
   "nadpis": "Granát\nna dobré ráno",
-  "lead": "Pátek měl patřit závěrečným hlasováním o zákonech, jako první o dani z rafinérské marže. Předsedkyně největšího klubu Taťána Malá (ANO) ale hned ráno vystoupila s projevem o tom, jak opozice obstrukcemi ochromila Sněmovnu a škodí lidem. Opozice odpověděla projevy a jedenácti návrhy, co dát na program místo toho. Na program se nedostal ani jeden. Plán zůstal, jak byl, jen se k první dani poslanci dostali až po dlouhé hádce o tom, kdo tu vlastně zdržuje.",
-  "pointa": "Malá ráno spočítala, že za prvních tři sta osmdesát osm dní vyšlo ve Sbírce zákonů třicet dva zákonů, v minulém období sedmdesát dva. Dodala, že rozumně opozice jedná jen v noci, když už nemá týmy, které jí vytáhnou projevy z AI. Po projevu část koaličních poslanců odešla ze sálu a Jurečka si postěžoval, že Malá přednese plamenný projev, zavřou se dveře a odejde pryč. Zdeněk Hřib (Piráti) přinesl vlastní statistiku: když bylo ANO v opozici, jednalo se přes půlnoc dvacet sedmkrát, když vládlo, čtyřikrát.\n\nMinistr a šéf klubu Boris Šťastný (Motoristé) připomněl, že Sněmovna není literární kroužek ani soutěž v délce projevů. Vicepremiér Petr Macinka (Motoristé) mezitím ukazoval Šebelové časopis s Vítem Rakušanem (STAN) na titulní straně a hádka o programu se stočila ke kauze Dozimetr a k tomu, kdo smí venku říkat, co zaznělo ve vyšetřovací komisi. Radim Fiala (SPD) slíbil, že Šebelovou dá k mandátovému a imunitnímu výboru. Hřibovi do projevu zazvonily tři cizí mobily. Pokaždé je uvítal jako šifrovaný telefon. Jakob to celé popsal tak, že Malá přijde, hodí granát a rozlítnou se šrapnely.\n\nPoslušně podotýkám, že když Malá odpoledne prosila o čas navíc, Marek Benda (ODS) jí ho dal a připomněl, že tři a půl hodiny ráno obstruovala sama.",
-  "mean": "Pořad určuje, o čem Sněmovna ten den jedná. Žádný z jedenácti opozičních návrhů se na program nedostal, poslanci zůstali u plánu závěrečných hlasování a v pátek stihli jen daň z rafinérské marže. Schůze pokračuje v úterý prvního prosince.",
+  "lead": "Pátek měl patřit závěrečným hlasováním. Předsedkyně klubu ANO Taťána Malá ho ale zahájila projevem o tom, jak opozice zdržuje a škodí lidem. Opozice odpověděla projevy a jedenácti návrhy na změnu programu. Nedostal se na něj ani jeden.",
+  "pointa": "Malá tvrdila, že opozice rozumně jedná jen v noci, když už nemá týmy, které jí vytáhnou projevy z AI. Po projevu část koaličních poslanců odešla ze sálu.\n\nHádka se stočila k Dozimetru. Zdeňku Hřibovi (Piráti) do projevu zazvonily tři cizí mobily. Každý uvítal jako šifrovaný telefon. Jan Jakob (TOP 09) popsal vystoupení Malé jako granát, ze kterého se rozlétly šrapnely.\n\nPoslušně podotýkám, že když Malá odpoledne prosila o čas navíc, Marek Benda (ODS) jí ho dal. Připomněl, že tři a půl hodiny ráno obstruovala sama.",
+  "mean": "Poslanci zůstali u původního programu a stihli jen daň z rafinérské marže. Schůze pokračuje v úterý prvního prosince.",
   "citace_text": "Ona sem přijde, hodí granát, rozlítnou se šrapnely a na začátku dnešního jednání to znamenalo hodinu a čtvrt.",
   "citace_autor": "Jan Jakob (TOP 09)",
   "steno_id": "2025_37_00879",
   "pocet_hlasovani": 11,
   "proslo": false,
   "spor_o_porad": true,
-  "pointa_sbalit": "<strong>Co se na program nedostalo</strong>\n- Marian Jurečka (KDU-ČSL) chtěl, aby vicepremiér Karel Havlíček (ANO) vysvětlil, proč ministerstvo průmyslu nevymáhá dotaci pekárně Penam na toastovou linku. Ivan Bartoš (Piráti) k tomu přidal bod s titulkem, komu z vlády vadí stejně jako Pirátům, že Havlíček nechal odpustit vymáhání sto milionů za inovativní toastové linky. Předsedající Patrik Nacher (ANO) ho přečetl dvakrát a podotkl, že stejně tam je chyba.\n- Jan Jakob (TOP 09) chtěl výzvu vládě, ať stáhne zákon o České televizi a Českém rozhlasu, Matěj Ondřej Havel (TOP 09) odvolání Tomia Okamury (SPD) z čela Sněmovny.\n- Michaela Šebelová (STAN) navrhla jako první bod trestní zákoník s výživným a dětským certifikátem, tedy přesně tu ochranu dětí, kterou Malá ráno opozici vyčítala. Návrh nezískal většinu, čtyřicet tři poslanců se zdrželo. Olga Richterová (Piráti) spočítala, že z ANO hlasovali pro dva.\n- Michal Kučera (TOP 09) navrhl bod Zlepšení práce Poslanecké sněmovny. Lucie Sedmihradská (STAN) chtěla zprávy o tom, kdy stát narazí do dluhové brzdy, Zdena Kašparová (STAN) zákon o vědě, Vendula Svobodová (Piráti) odvody podnikajících rodičů po rodičovské a Jan Papajanovský (STAN) vlastní změnu slevy na poplatníka.\n\nShrnuto: opozice chtěla mluvit o kauzách vlády, o médiích a o vlastních zákonech. Nic z toho se na program nedostalo.\n\n<strong>Co se na program dostalo</strong>\nNic nového. Zůstal pevný plán závěrečných hlasování, jako první daň z rafinérské marže. Ministr práce Aleš Juchelka (ANO) prosil, ať se v pátek stihne i změna důchodového pojištění, protože bez ní bude podle něj problém vyplatit v příštím roce důchody s řádnou valorizací. Na tu už nedošlo. Malá si nakonec nechala odhlasovat jednání i po druhé hodině, ale jen do konce daně. Pak se schůze přerušila do úterý.",
+  "pointa_sbalit": "<strong>Co se na program nedostalo</strong>\n- Jurečka a Bartoš: nevymáhaná dotace na toastovou linku Penamu.\n- Jakob: stažení zákona o České televizi a Českém rozhlasu. Havel: odvolání Tomia Okamury.\n- Šebelová: trestní zákoník s výživným a dětským certifikátem jako první bod. Návrh nezískal většinu.\n- Kučera: zlepšení práce Sněmovny. Sedmihradská: dluhová brzda. Kašparová: zákon o vědě. Svobodová: odvody podnikajících rodičů. Papajanovský: sleva na poplatníka.\n\nŽádný z jedenácti návrhů se na program nedostal.\n\n<strong>Co se na program dostalo</strong>\nNic nového. Zůstal pevný plán závěrečných hlasování, jako první daň z rafinérské marže. Ministr Juchelka chtěl stihnout i důchodové pojištění, na to už nedošlo. Malá si nechala odhlasovat jednání i po druhé hodině, jen do konce daně. Pak se schůze přerušila do úterý.",
   "pointa_sbalit_label": "Co se na program dostalo a co ne"
 }

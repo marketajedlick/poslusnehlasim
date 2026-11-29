@@ -4,10 +4,10 @@
   "schuze": 37,
   "datum_unl": "26.11.2026",
   "iso": "2026-11-26",
-  "state": "approved",
+  "state": "published",
   "topic_slugs": [
-    "financni-zavazky-na-dalnici-d35",
     "navrh-na-pus-sil-mo-v-zahranicnich-operacich-v-r",
+    "financni-zavazky-na-dalnici-d35",
     "vl-n-z-o-platformove-praci"
   ],
   "recommended_slugs": [
@@ -74,8 +74,34 @@
     "topics_built_at": "2026-11-29T07:14:57.565117+00:00",
     "fingerprint": "557199a22171c0eb"
   },
-  "published_at": null,
-  "snapshot_dir": null,
+  "published_at": "2026-11-29T12:47:09.555899+00:00",
+  "snapshot_dir": "published/2025/37/26.11.2026",
   "supersedes": null,
-  "approved_hash": "fc6e35a175825bee"
+  "approved_hash": "fc6e35a175825bee",
+  "published_hash": "a51c1075d142673b",
+  "assets": {
+    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-26/assets/2026-11-26.png",
+    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-26/assets/2026-11-26.png",
+    "carousel": [
+      "01-ucet.png",
+      "carousel/02-citace.png",
+      "carousel/03-citace.png",
+      "carousel/04-citace.png",
+      "carousel/05-skore.png"
+    ],
+    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-26/assets/caption.txt"
+  },
+  "republished_at": "2026-11-29T15:32:44.408769+00:00",
+  "revisions": [
+    {
+      "at": "2026-11-29T12:49:14.793692+00:00",
+      "reason": "Copywriting: kratší úvody a shrnutí, méně opakování, srozumitelnější formulace. Opraveno pořadí reakcí v debatě o D35.",
+      "content_hash": "8e16b39306ff33a8"
+    },
+    {
+      "at": "2026-11-29T15:32:44.408955+00:00",
+      "reason": "Zkrácení vydání: odstranění vedlejších odboček a opakování, stručnější úvody, hlášení a přehledy programu.",
+      "content_hash": "a51c1075d142673b"
+    }
+  ]
 }

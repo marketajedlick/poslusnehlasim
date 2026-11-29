@@ -9,13 +9,6 @@
   ],
   "fakty": [
     {
-      "text": "Juchelka: transpozice je povinnost, ne volba.",
-      "source": "steno",
-      "steno_id": "2025_37_00737",
-      "citace": "Nejde tedy o naši volbu, ale jde o povinnost.",
-      "link_phrase": "povinný přepis evropské směrnice"
-    },
-    {
       "text": "Juchelka: lhůta 2. prosince 2026, zkrácení lhůty na 7 dní.",
       "source": "steno",
       "steno_id": "2025_37_00737",
@@ -73,48 +66,6 @@
       "citace": "(Ministr s díky odmítá.)",
       "kind": "scene",
       "link_phrase": "Ministr s díky odmítl"
-    },
-    {
-      "text": "Schillerová: Kobra syčí.",
-      "source": "steno",
-      "steno_id": "2025_37_00753",
-      "citace": "Ta Kobra syčí. A syčí čím dál víc!",
-      "link_phrase": "syčí čím dál víc"
-    },
-    {
-      "text": "Ferčíková Konečná: kobra těžkopádně loví.",
-      "source": "steno",
-      "steno_id": "2025_37_00759",
-      "citace": "než pak dělat kobru, která syčí a která těžkopádně loví a zasahuje",
-      "link_phrase": "těžkopádně loví"
-    },
-    {
-      "text": "Havránek: luddité bořili stroje.",
-      "source": "steno",
-      "steno_id": "2025_37_00769",
-      "citace": "A opravdu jako luddité tehdy bořili stroje",
-      "link_phrase": "k ludditům"
-    },
-    {
-      "text": "Novák: obraťte se na inspekci nebo na poslance.",
-      "source": "steno",
-      "steno_id": "2025_37_00775",
-      "citace": "obraťte se na Státní úřad inspekce práce nebo třeba na své poslance, kteří vám s tím pomůžou.",
-      "link_phrase": "nebo na své poslance"
-    },
-    {
-      "text": "Richterová: pomohlo někomu podání na inspekci?",
-      "source": "steno",
-      "steno_id": "2025_37_00779",
-      "citace": "Mě by opravdu zajímalo, jestli jste mluvil s někým, komu pomohlo podání na Státní úřad inspekce práce",
-      "link_phrase": "komu podání na inspekci pomohlo"
-    },
-    {
-      "text": "Havránek: jako jediný se zastal ministra.",
-      "source": "steno",
-      "steno_id": "2025_37_00793",
-      "citace": "já mám pocit, že dneska jsem tady stál jako jediný, kdo se zastával pana ministra Juchelky v oblasti platformové práce.",
-      "link_phrase": "zastával jako jediný"
     }
   ],
   "publikovat": true,
@@ -130,9 +81,9 @@
     "prazdny_sal": true
   },
   "steno_slov": 38306,
-  "lead": "Šlo o lidi, kteří přes aplikace vozí jídlo, nákupy nebo zákazníky. Zákon o platformové práci má říct, kdy je takový kurýr ve skutečnosti zaměstnanec, a dát mu právo vědět, podle čeho ho aplikace řídí a proč mu třeba zablokovala účet. V říjnu přežil první kolo, ve čtvrtek večer přišlo druhé, kdy poslanci navrhují změny. Ministr práce Aleš Juchelka (ANO) zopakoval, že jde o povinný přepis evropské směrnice, drží se minima a lhůta vyprší druhého prosince. Irena Ferčíková Konečná (Piráti) pak přišla k pultu s velkým kurýrním batohem firmy Wolt na zádech.",
-  "pointa": "Předsedající Jan Skopeček (ODS) jí doporučil batoh sundat, protože jsou v historickém sále a nejsou v divadle. Ferčíková Konečná odpověděla, že to není rekvizita, ale pracovní nástroj lidí, které tu zastupuje. Pak z boxu vytahovala příběhy, které jí kurýři poslali po jejím videu ze směny s kurýrem. Jednomu se v průtrži rozbilo auto a firma se ho ještě ptala, jak doručí poslední objednávku. Ministr Juchelka z místa poznamenal, že je to hrozné.\n\nMinistryně financí Alena Schillerová (ANO) se ohradila, že vláda platformy nehájí, a pochválila společný kontrolní tým tří ministerstev jménem Kobra, který prý syčí čím dál víc. Ferčíková Konečná odvětila, že lidem pomůžou spíš práva než kobra, která syčí a těžkopádně loví. Jiří Havránek (ODS) přirovnal strach z platforem k ludditům, kteří v devatenáctém století rozbíjeli stroje.\n\nZpravodaj Marek Novák (ANO) poradil vykořisťovaným kurýrům, ať se obrátí na inspekci práce nebo na své poslance. Olga Richterová (Piráti) se zeptala, jestli mluvil s někým, komu podání na inspekci pomohlo. Havránek pak v dlouhém projevu konstatoval, že se ministra Juchelky zastával jako jediný, a to z opoziční lavice. Pozměňovací návrhy podávala opozice i koalice, rozhodne se o nich až v závěrečném hlasování.\n\nPoslušně podotýkám, že Ferčíková Konečná nabídla ministrovi, ať si historku z boxu vylosuje sám. Ministr s díky odmítl.",
-  "mean": "Lidé, kteří pracují přes aplikace, mají získat právo vědět, jak je algoritmus řídí, a na přezkum jeho rozhodnutí člověkem. Když platforma tvrdí, že nejsou zaměstnanci, bude to muset dokázat. Ve druhém kole se o zákonu nehlasuje, poslanci jen podávají pozměňovací návrhy. Ministr chce čekání na závěrečné hlasování zkrátit na sedm dní, protože evropská lhůta vyprší druhého prosince.",
+  "lead": "Kurýrům práci přiděluje aplikace. Nový zákon jim má dát právo vědět, podle čeho je řídí, a určit, kdy jsou zaměstnanci. Irena Ferčíková Konečná (Piráti) přišla k řečnickému pultu s kurýrním batohem firmy Wolt.",
+  "pointa": "Předsedající Jan Skopeček (ODS) jí doporučil batoh sundat, protože nejsou v divadle. Ferčíková Konečná odpověděla, že to není rekvizita, ale pracovní nástroj lidí, které tu zastupuje.\n\nZ boxu vytahovala příběhy kurýrů. Jednomu se v průtrži rozbilo auto a firma se ptala, jak doručí poslední objednávku. Ministr práce Aleš Juchelka (ANO) poznamenal, že je to hrozné.\n\nZákon v říjnu přežil první kolo, teď poslanci navrhují změny. Juchelka připomněl, že lhůta vyprší druhého prosince.\n\nPoslušně podotýkám, že poslankyně nabídla ministrovi, ať si historku z boxu vylosuje sám. Ministr s díky odmítl.",
+  "mean": "Zákon má dát lidem pracujícím přes aplikace větší ochranu. O něm i navržených změnách se rozhodne v závěrečném hlasování.",
   "citace_text": "Tohle je pracovní nástroj lidí, které tady zastupuji v tomhle historickém sále.",
   "citace_autor": "Irena Ferčíková Konečná (Piráti)",
   "steno_id": "2025_37_00745"

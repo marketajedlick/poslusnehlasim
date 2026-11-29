@@ -9,13 +9,6 @@
   ],
   "fakty": [
     {
-      "text": "Schillerová představuje daň potřetí.",
-      "source": "steno",
-      "steno_id": "2025_37_00882",
-      "citace": "Do třetice vám tady představují ve třetím čtení návrh Ministerstva financí, kterým se zavádí mimořádné zdanění nárůstu rafinérských marží",
-      "link_phrase": "představovala potřetí"
-    },
-    {
       "text": "Schillerová: výnos zhruba 5,5 miliardy.",
       "source": "steno",
       "steno_id": "2025_37_00882",
@@ -30,67 +23,11 @@
       "link_phrase": "sazbu snížit z padesáti na třicet devět a půl procenta"
     },
     {
-      "text": "Munzar: sektorové daně jsou zlo.",
-      "source": "steno",
-      "steno_id": "2025_37_00886",
-      "citace": "Sektorové daně jsou zlo už ze svého principu.",
-      "link_phrase": "sektorové daně jsou zlo už ze svého principu"
-    },
-    {
-      "text": "Papajanovský: škrty za 100 miliard, schodek 400.",
-      "source": "steno",
-      "steno_id": "2025_37_00888",
-      "citace": "My máme připravené okamžité škrty za 100 miliard korun, ale ten deficit je 400 miliard.",
-      "link_phrase": "Na škrty má STAN podle něj sto miliard, jenže schodek je čtyři sta"
-    },
-    {
-      "text": "Munzar na Papajanovského: vyděsilo mě to.",
-      "source": "steno",
-      "steno_id": "2025_37_00890",
-      "citace": "A mě to upřímně řečeno vyděsilo.",
-      "link_phrase": "Munzara to upřímně řečeno vyděsilo"
-    },
-    {
-      "text": "Kučera: socialistické návrhy STAN.",
-      "source": "steno",
-      "steno_id": "2025_37_00894",
-      "citace": "Nicméně já musím na začátek ještě trošku zareagovat na ty socialistické návrhy, které tady předvedl pan kolega Papajanovský.",
-      "link_phrase": "Kučera mluvil o socialistických návrzích"
-    },
-    {
       "text": "Kučera: firma za 2024 a 2025 ve ztrátě, referenční rok 2025.",
       "source": "steno",
       "steno_id": "2025_37_00896",
       "citace": "A za roky 2024 a 2025 vykázali souhrnnou čistou ztrátu téměř 15 miliard korun.",
       "link_phrase": "za roky 2024 a 2025 vykázala ztrátu"
-    },
-    {
-      "text": "Skopeček: vlastní pronajímaný byt jako rezerva na důchod.",
-      "source": "steno",
-      "steno_id": "2025_37_00900",
-      "citace": "jako je můj případ, kdy si držím svůj první byt, který jsem si koupil malý a kam už se dneska s rodinou nevejdu, platím za něj hypotéku, pronajímám ho, ale mám ho jako svoji rezervu na svůj důchod",
-      "link_phrase": "drží svůj první malý byt, pronajímá ho a má ho jako rezervu na důchod"
-    },
-    {
-      "text": "Hlasování o A9 (investiční byty) řídí Skopeček, zamítnuto.",
-      "source": "steno",
-      "steno_id": "2025_37_00972",
-      "citace": "V hlasování číslo 201 bylo přihlášeno 156 poslanců, pro hlasovalo 33, proti 118. Návrh byl zamítnut.",
-      "link_phrase": "Později sám řídil hlasování"
-    },
-    {
-      "text": "Vojáček: erár se rozhlíží po krajině.",
-      "source": "steno",
-      "steno_id": "2025_37_00906",
-      "citace": "Základní problém je v tom, že erár, tedy stát, nemá peníze a tak se rozlíží po krajině a momentálně se jeho oko upřelo na rafinérie.",
-      "link_phrase": "rozhlíží se po krajině a jeho oko se upřelo na rafinérie"
-    },
-    {
-      "text": "Vojáček: firma je jedna.",
-      "source": "steno",
-      "steno_id": "2025_37_00906",
-      "citace": "Je jich tedy málo, těch firem, přesněji je pouze jedna, což je další lehce neobvyklé a bizarní.",
-      "link_phrase": "je podle něj málo, přesněji jedna"
     },
     {
       "text": "Schillerová děkuje za stručnost.",
@@ -100,18 +37,11 @@
       "link_phrase": "hlavně za stručnost"
     },
     {
-      "text": "Schillerová neodpoví, Munzarovi písemně.",
-      "source": "steno",
-      "steno_id": "2025_37_00910",
-      "citace": "Mám tam některé dotazy, na který teď z časových důvodů nebudu odpovídat, ale jsem domluvená třeba s panem místopředsedou Munzarem, že mi to pošle, já mu na to budu reagovat písemně.",
-      "link_phrase": "Munzarovi slíbila odpověď písemně"
-    },
-    {
       "text": "Svárovská: trvalá daň z nadměrných zisků.",
       "source": "steno",
       "steno_id": "2025_37_00904",
       "citace": "Navrhujeme zavést trvalou daň z nadměrných zisků velkých podnikových skupin.",
-      "link_phrase": "trvalá daň z nadměrných zisků"
+      "link_phrase": "Trvalá daň z nadměrných zisků"
     },
     {
       "text": "Návrh D napoprvé: 3 pro.",
@@ -158,7 +88,7 @@
   ],
   "publikovat": true,
   "priorita": 1,
-  "nadpis": "Dopis\ndoručen",
+  "nadpis": "Daň\npro jednoho",
   "pocet_hlasovani": 35,
   "proslo": true,
   "signaly": {
@@ -169,9 +99,9 @@
     "prazdny_sal": true
   },
   "steno_slov": 16874,
-  "lead": "Rafinérie mají státu odvést polovinu toho, o co jim letos narostla marže proti roku 2025, tedy rozdíl mezi cenou ropy a cenou benzinu a nafty. Ministryně financí Alena Schillerová (ANO) zákon o daních z příjmů představovala potřetí a slibuje z něj zhruba pět a půl miliardy. V pátek ho Sněmovna v závěrečném hlasování schválila. Obě české rafinérie, v Litvínově a v Kralupech nad Vltavou, provozuje jedna firma. Ve druhém kole tomu Martin Kupka (ODS) říkal vymáhací dopis s jedním adresátem. Teď odešel i s razítkem.",
-  "pointa": "Opozice se shodla, že daň je špatně, jen ne na tom, proč. Poslanec Munzar (ODS) zopakoval, že sektorové daně jsou zlo už ze svého principu. Jan Jakob (TOP 09) upozornil, že si firma daň odečte jako náklad a o kus peněz tak přijdou i obce a kraje. Chtěl proto odpočet zrušit a sazbu snížit z padesáti na třicet devět a půl procenta. Michal Kučera (TOP 09) připomněl, že firma podle vlastních údajů za roky 2024 a 2025 vykázala ztrátu, a vláda přitom bere rok 2025 jako měřítko běžného stavu.\n\nPak se opozice pustila do sebe. Jan Papajanovský (STAN) řekl, že by STAN rafinérskou daň v principu bral, jen ne v téhle podobě, a k tomu představil balík dalších změn, od zdanění prodeje investičních bytů po velké zisky z akcií. Na škrty má STAN podle něj sto miliard, jenže schodek je čtyři sta. Munzara to upřímně řečeno vyděsilo, Kučera mluvil o socialistických návrzích. Místopředseda Sněmovny Jan Skopeček (ODS) se proti dani z investičních bytů postavil s osobním příkladem: drží svůj první malý byt, pronajímá ho a má ho jako rezervu na důchod. Později sám řídil hlasování, ve kterém zdanění investičních bytů neprošlo.\n\nJiří Vojáček (KDU-ČSL) to shrnul obrazem státu, který nemá peníze, rozhlíží se po krajině a jeho oko se upřelo na rafinérie. Firem, na které daň dopadne, je podle něj málo, přesněji jedna. Schillerová na konci poděkovala za konstruktivní debatu a hlavně za stručnost. Na otázky z časových důvodů neodpověděla, Munzarovi slíbila odpověď písemně.\n\nPři hlasování neprošel ani jeden pozměňovací návrh opozice. Nejhůř dopadla trvalá daň z nadměrných zisků, kterou navrhla Gabriela Svárovská (Zelení, klub Pirátů): napoprvé tři hlasy pro. Jan Bartošek (KDU-ČSL) hlasování zpochybnil, protože mu záznam ukázal pro, a napodruhé zbyly dva. O pár hlasování později Tom Philipp (KDU-ČSL) nahlásil, že i on má u toho opakovaného hlasování na sjetině pro, i když hlasoval proti. Celý zákon pak Sněmovna schválila a posílá ho do Senátu.\n\nPoslušně podotýkám, že jedinou změnou, která v pátek prošla, byla zpravodajova oprava pár slov v přechodném ustanovení: místo „použije již za“ tam bude „použijí od“.",
-  "mean": "Rafinérie mají státu odvést polovinu nárůstu hrubé marže proti roku 2025, za letošek i za rok 2027. V Česku to prakticky znamená jednu firmu. Sněmovna zákon v závěrečném hlasování schválila bez jediného opozičního pozměňovacího návrhu, zákon míří do Senátu.",
+  "lead": "Obě české rafinérie provozuje jedna firma. Právě ona má na nové dani prakticky odvést polovinu nárůstu marže proti roku 2025. Marže je rozdíl mezi cenou ropy a pohonných hmot. Ministryně financí Alena Schillerová (ANO) slibuje zhruba pět a půl miliardy. Martin Kupka (ODS) tomu ve druhém kole říkal vymáhací dopis s jedním adresátem. Teď dostal razítko.",
+  "pointa": "Jan Jakob (TOP 09) chtěl sazbu snížit z padesáti na třicet devět a půl procenta a zrušit možnost odečíst daň jako náklad. Michal Kučera (TOP 09) připomněl, že firma za roky 2024 a 2025 vykázala ztrátu.\n\nSchillerová poděkovala za konstruktivní debatu a hlavně za stručnost. Na otázky už čas neměla.\n\nNeprošla žádná opoziční úprava. Trvalá daň z nadměrných zisků dostala napoprvé tři hlasy pro. Jan Bartošek (KDU-ČSL) hlasování zpochybnil, napodruhé zbyly dva. Tom Philipp (KDU-ČSL) pak nahlásil, že i on má u toho opakovaného hlasování na sjetině pro, i když hlasoval proti. Celý zákon pak Sněmovna schválila.\n\nPoslušně podotýkám, že jedinou změnou byla zpravodajova oprava pár slov: místo „použije již za“ bude „použijí od“.",
+  "mean": "Daň z nárůstu rafinérské marže se má vybírat za letošek i za rok 2027. Zákon míří do Senátu.",
   "citace_text": "Základní problém je v tom, že erár, tedy stát, nemá peníze a tak se rozlíží po krajině a momentálně se jeho oko upřelo na rafinérie.",
   "citace_autor": "Jiří Vojáček (KDU-ČSL)",
   "steno_id": "2025_37_00906"

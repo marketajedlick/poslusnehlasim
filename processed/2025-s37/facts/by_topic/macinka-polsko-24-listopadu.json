@@ -9,32 +9,11 @@
   ],
   "fakty": [
     {
-      "text": "Nacher: Malá přepouští první místo ministru zahraničí.",
-      "source": "steno",
-      "steno_id": "2025_37_00002",
-      "citace": "kde na prvním místě byla Taťána Malá, která tedy přepustí místo ministru zahraničí Petrovi Macinkovi.",
-      "link_phrase": "Taťána Malá mu přepustila své místo"
-    },
-    {
       "text": "Stojanová: střela dopadla asi 300 metrů od obytného domu.",
       "source": "steno",
       "steno_id": "2025_37_00007",
       "citace": "v pátek dopadly na území členského státu Evropské unie, to znamená Polska, ruské střely, jedna zhruba 300 metrů od obytného domu.",
       "link_phrase": "jedna asi tři sta metrů od obytného domu"
-    },
-    {
-      "text": "Macinka: nerozumí soutěži, kdo odsoudí hlasitěji.",
-      "source": "steno",
-      "steno_id": "2025_37_00003",
-      "citace": "Proto trochu nerozumím představě, že bychom tady měli dnes soutěžit v tom, kdo dokáže tutéž událost odsoudit znovu, případně ještě o něco hlasitěji.",
-      "link_phrase": "nerozumí představě soutěžit, kdo tutéž událost odsoudí znovu a ještě hlasitěji"
-    },
-    {
-      "text": "Macinka se omlouvá za délku výčtu.",
-      "source": "steno",
-      "steno_id": "2025_37_00003",
-      "citace": "Dámy a pánové, omlouvám se, pokud jsem byl trošku delší, ale vyjmenoval jsem tady celou řadu událostí z několika evropských zemí, které se odehrály za poslední necelé tři roky.",
-      "link_phrase": "Macinka se za délku výčtu omluvil"
     },
     {
       "text": "Macinka: ruským hokejistkám výjimku neudělí.",
@@ -58,25 +37,11 @@
       "link_phrase": "další usnesení Sněmovny nepovažuje za nezbytné"
     },
     {
-      "text": "Hřib: kravata dopravního podniku, chybějící žhářství v garážích.",
-      "source": "steno",
-      "steno_id": "2025_37_00005",
-      "citace": "Není to jenom tím, že jsem si dneska vzal tady kravatu pražského Dopravního podniku, že tedy pan ministr Macinka nezmínil v tom výčtu incidentů, které tady páchá Rusko na území Evropy, třeba ten pokus o žhářství právě v garážích pražského Dopravního podniku",
-      "link_phrase": "vzal kravatu pražského dopravního podniku"
-    },
-    {
       "text": "Hřib: pointa projevu chyběla.",
       "source": "steno",
       "steno_id": "2025_37_00005",
       "citace": "A bohužel tam vlastně ta pointa nějakým způsobem absentovala. Zcela.",
       "link_phrase": "chyběl závěr, co s tím vláda udělá"
-    },
-    {
-      "text": "Rakušan: slova od vlády slyší po čtyřech měsících, mimo pořad.",
-      "source": "steno",
-      "steno_id": "2025_37_00009",
-      "citace": "Taková slova ze strany vlády jsem tady chtěl slyšet čtyři měsíce, co načítám usnesení, ať se zabýváme bezpečností. Dočkal jsem se ho dnes mimo pořad jednání, ale zaplaťpánbůh za to.",
-      "link_phrase": "taková slova chtěl od vlády slyšet čtyři měsíce"
     },
     {
       "text": "Rakušan: neshodnou se jen na tom, jestli je usnesení potřeba.",
@@ -86,28 +51,21 @@
       "link_phrase": "Pohádali se jen o to, jestli to má Sněmovna napsat i do usnesení"
     },
     {
-      "text": "Demetrashvili: jedenáct armád cvičí v Polsku, naši sedí doma.",
-      "source": "steno",
-      "steno_id": "2025_37_00027",
-      "citace": "11 evropských armád teď v Polsku cvičí, jak společně zajistit mír, až ruská agrese na Ukrajině skončí, a naši vojáci sedí doma, protože to SPD nechce.",
-      "link_phrase": "čeští vojáci sedí doma"
-    },
-    {
       "text": "Skopeček: Rakušanův bod s usnesením k Polsku jde k hlasování, zamítnut.",
       "source": "steno",
       "steno_id": "2025_37_00086",
       "citace": "Dalším návrhem je návrh pana poslance Rakušana na bod, který nese název Usnesení odsuzující bezpečnostní incident na území Polska.",
-      "link_phrase": "Rakušan usnesení, které ruské střely odsuzuje"
+      "link_phrase": "navrhl usnesení, které ruské střely odsuzuje"
     }
   ],
   "publikovat": true,
   "priorita": 1,
   "nadpis": "Odsoudit znovu\na ještě hlasitěji",
-  "lead": "V pátek dopadly na jihovýchod Polska ruské střely, jedna asi tři sta metrů od obytného domu. Na začátku úterní schůze proto jako první promluvil místopředseda vlády a ministr zahraničí Petr Macinka (Motoristé), předsedkyně největšího klubu Taťána Malá mu přepustila své místo. Vyjmenoval ruské útoky po Evropě za necelé tři roky, od požárů obchodních center po zápalné balíky. Pak řekl, že nerozumí představě soutěžit, kdo tutéž událost odsoudí znovu a ještě hlasitěji, a že další usnesení Sněmovny nepovažuje za nezbytné.",
-  "pointa": "Macinka se za délku výčtu omluvil a přidal dvě odbočky. Ruským hokejistkám vízovou výjimku na mistrovství v Ostravě neudělí, protože jde o oficiální reprezentaci. Na koncert Anny Netrebko by si ale klidně šel koupit lístek do první řady.\n\nZdeněk Hřib (Piráti) si na schůzi vzal kravatu pražského dopravního podniku a ministrovi vyčetl, že v seznamu chyběl pokus o žhářství v garážích téhož podniku. Hlavně ale podle něj chyběl závěr, co s tím vláda udělá. Vít Rakušan (STAN) ministrovi poděkoval a dodal, že taková slova chtěl od vlády slyšet čtyři měsíce. Katerina Demetrashvili (Piráti) připomněla, že jedenáct evropských armád teď v Polsku cvičí a čeští vojáci sedí doma.\n\nOpozice pak navrhla několik bodů k Polsku a obraně. Rakušan usnesení, které ruské střely odsuzuje, Hřib společné česko-polské cvičení proti dronům. Na program se nedostal ani jeden.\n\nPoslušně podotýkám, že ministr i opozice se shodli, co Rusko v Evropě dělá. Pohádali se jen o to, jestli to má Sněmovna napsat i do usnesení, a usnesení se na program nedostalo.",
+  "lead": "Ministr zahraničí Petr Macinka (Motoristé) vyjmenoval ruské útoky po Evropě, další usnesení Sněmovny nepovažuje za nezbytné. Mluvil o střelách, které v pátek dopadly na jihovýchod Polska, jedna asi tři sta metrů od obytného domu.",
+  "pointa": "Ruským hokejistkám vízovou výjimku na mistrovství v Ostravě neudělí. Na koncert Anny Netrebko by si ale klidně šel koupit lístek do první řady.\n\nZdeněk Hřib (Piráti) ministrovi vyčetl, že ve výčtu útoků chyběl závěr, co s tím vláda udělá. Vít Rakušan (STAN) navrhl usnesení, které ruské střely odsuzuje, Hřib společné česko-polské cvičení proti dronům. Na program se nedostal ani jeden bod.\n\nPoslušně podotýkám, že ministr i opozice se shodli, co Rusko v Evropě dělá. Pohádali se jen o to, jestli to má Sněmovna napsat i do usnesení.",
   "pointa_tail": "",
   "pointa_end": "",
-  "mean": "Za Česko se k ruským střelám v Polsku vyjádřila jen vláda, Sněmovna vlastní usnesení nepřijala. Ministr zahraničí podal informaci na začátku schůze, opoziční body k Polsku a obraně se na program nedostaly.",
+  "mean": "Sněmovna vlastní usnesení k ruským střelám v Polsku nepřijala. Opoziční návrhy se na program nedostaly.",
   "citace_text": "Proto trochu nerozumím představě, že bychom tady měli dnes soutěžit v tom, kdo dokáže tutéž událost odsoudit znovu, případně ještě o něco hlasitěji.",
   "citace_autor": "Petr Macinka (Motoristé)",
   "steno_id": "2025_37_00003",

@@ -4,8 +4,10 @@
   "schuze": 37,
   "datum_unl": "24.11.2026",
   "iso": "2026-11-24",
-  "state": "approved",
+  "state": "published",
   "topic_slugs": [
+    "macinka-polsko-24-listopadu",
+    "debata-porad-s37-24-listopadu",
     "novela-z-energeticky-zakon"
   ],
   "recommended_slugs": [
@@ -51,8 +53,34 @@
     "topics_built_at": "2026-11-29T07:14:57.565117+00:00",
     "fingerprint": "557199a22171c0eb"
   },
-  "published_at": null,
-  "snapshot_dir": null,
+  "published_at": "2026-11-29T12:47:05.027121+00:00",
+  "snapshot_dir": "published/2025/37/24.11.2026",
   "supersedes": null,
-  "approved_hash": "41d1ac7cd40e9863"
+  "approved_hash": "41d1ac7cd40e9863",
+  "published_hash": "4c68bbe83fc91dc4",
+  "assets": {
+    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-24/assets/2026-11-24.png",
+    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-24/assets/2026-11-24.png",
+    "carousel": [
+      "01-ucet.png",
+      "carousel/02-citace.png",
+      "carousel/03-citace.png",
+      "carousel/04-citace.png",
+      "carousel/05-skore.png"
+    ],
+    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-24/assets/caption.txt"
+  },
+  "republished_at": "2026-11-29T15:32:41.365546+00:00",
+  "revisions": [
+    {
+      "at": "2026-11-29T12:49:09.157140+00:00",
+      "reason": "Copywriting: kratší úvody a shrnutí, méně opakování, srozumitelnější formulace.",
+      "content_hash": "fc33bed390a0fd7b"
+    },
+    {
+      "at": "2026-11-29T15:32:41.365686+00:00",
+      "reason": "Zkrácení vydání: odstranění vedlejších odboček a opakování, stručnější úvody, hlášení a přehledy programu.",
+      "content_hash": "4c68bbe83fc91dc4"
+    }
+  ]
 }
