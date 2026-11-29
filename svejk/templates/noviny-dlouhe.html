@@ -4,7 +4,7 @@
 {% include "head-noviny.html" %}
 <title>{{ page_title }}</title>
 <meta name="description" content="{{ meta_description | default(site_meta_description, true) }}" />
-<link rel="canonical" href="{{ canonical_url }}" />
+<link rel="canonical" href="{{ link_canonical_url | default(canonical_url, true) }}" />
 {% include "og-meta.html" %}
 <script type="application/ld+json">{{ article_json_ld | tojson }}</script>
 {% if website_json_ld %}
