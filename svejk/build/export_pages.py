@@ -174,8 +174,17 @@ def _base_path() -> str:
     return os.environ.get("SVEJK_BASE_PATH", "").rstrip("/")
 
 
-def homepage_canonical_url(site_url: str, edition, base_path: str = "") -> str:
-    """Homepage nese plný text vydání; kanonická adresa je stálé /vydani/DATUM/."""
+def homepage_canonical_url(site_url: str, base_path: str = "") -> str:
+    """<link rel="canonical"> homepage míří na sebe (/), ne na dnešní vydání.
+
+    Canonical na /vydani/DATUM/ říkal Googlu, že / je duplikát (GSC: „Google
+    chose different canonical“), a cíl se měnil s každým vydáním.
+    """
+    return f"{site_url.rstrip('/')}{base_path.rstrip('/')}/"
+
+
+def homepage_edition_url(site_url: str, edition, base_path: str = "") -> str:
+    """Stálá adresa vydání na homepage — pro sdílení, og:url, JSON-LD a korektury."""
     href = edition_pages_href(
         edition.obdobi, edition.schuze, edition.datum_unl, base_path
     )
@@ -692,7 +701,8 @@ def run_export_pages(
             link_mode="pages",
             obdobi=obdobi,
             base_path=base,
-            canonical_url=homepage_canonical_url(site, homepage_edition, base),
+            canonical_url=homepage_edition_url(site, homepage_edition, base),
+            link_canonical_url=homepage_canonical_url(site, base),
             is_homepage=True,
         )
         written.append(_write_page_html(out, "index.html", index_html))

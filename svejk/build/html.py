@@ -659,7 +659,10 @@ def render_den_html(
     canonical_url: str = "",
     meta_description: str = "",
     is_homepage: bool = False,
+    link_canonical_url: str = "",
 ) -> str:
+    """canonical_url = adresa vydání (sdílení, og:url, JSON-LD, korektury);
+    link_canonical_url přepíše jen <link rel="canonical"> (homepage → /)."""
     _ = day_path
     # build_den_content vrací sdílený objekt z cache; odkazy níž se do něj vkládají,
     # takže druhé vykreslení (homepage) by jinak vnořilo <a> do <a>.
@@ -959,6 +962,7 @@ def render_den_html(
         ),
         newsletter=cfg,
         canonical_url=canonical_url,
+        link_canonical_url=link_canonical_url or canonical_url,
         meta_description=meta_description,
         page_title=page_title,
         article_json_ld=json_ld,
