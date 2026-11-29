@@ -62,7 +62,7 @@
       "source": "steno",
       "steno_id": "2025_37_00226",
       "citace": "Hlasování číslo 110, bylo přihlášeno 170, pro 20, proti 53. Návrh nebyl přijat.",
-      "link_phrase": "Návrh neprošel"
+      "link_phrase": "Pospíšilův návrh neprošel"
     },
     {
       "text": "Hlasování 123: zákon schválen, nikdo proti.",
@@ -77,6 +77,13 @@
       "steno_id": "2025_37_00162",
       "citace": "Ta debata, která tady probíhá, tak kupodivu neprobíhá k samotné podstatě rostlinolékařského zákona nebo respektive zákona o rostlinolékařské péči, ale probíhá k plno pozměňovacím návrhům",
       "link_phrase": "o samotných postřicích se v rozpravě skoro nemluvilo"
+    },
+    {
+      "text": "Hladík: v Brně to bude 3,40 Kč na kubík.",
+      "source": "steno",
+      "steno_id": "2025_37_00138",
+      "citace": "Když si to přepočítáme do cen vody, tak v městě Brně, ze kterého jsem, to bude 3,40 korun na kubík.",
+      "link_phrase": "o tři koruny čtyřicet za kubík"
     }
   ],
   "publikovat": true,
@@ -93,8 +100,8 @@
   },
   "steno_slov": 14181,
   "lead": "K zákonu o postřicích poslanci přibalili dražší podzemní vodu. Poplatek má stoupnout ze dvou korun za kubík na sedm. Vláda už s penězi počítá v příštím rozpočtu.",
-  "pointa": "Zákon se táhne od léta. V červnu ho koalice vrátila do druhého kola, podle Martina Šmídy (Piráti) kvůli přílepku o norování lišek, tedy lovu v norách se psy.\n\nZ poplatku za vodu dosud dostávaly polovinu kraje. Nově má šest sedmin jít ministerstvu zemědělství. Krajům má výpadek nahradit dotace. Hejtman Ladislav Okleštěk (ANO) slovu ministra věří. Michal Kučera (TOP 09) připomněl, že zítra tady bude ministr, kterému nebude třeba věřit.\n\nJiří Pospíšil (TOP 09) chtěl myslivcům vzít právo střílet toulavé psy a kočky. Předsedající Patrik Nacher (ANO) přes hluk neslyšel, jak to dopadne s těmi kočkami. Návrh neprošel. Celý zákon naopak prošel bez jediného hlasu proti.\n\nPoslušně podotýkám, že o samotných postřicích se v rozpravě skoro nemluvilo.",
-  "mean": "Vyšší poplatek se může promítnout do ceny vody z kohoutku. Zákon míří do Senátu.",
+  "pointa": "Zákon se táhne od léta. V červnu ho koalice vrátila do druhého kola, podle Martina Šmídy (Piráti) kvůli přílepku o norování lišek, tedy lovu v norách se psy.\n\nZ poplatku za vodu dosud dostávaly polovinu kraje. Nově má šest sedmin jít ministerstvu zemědělství. Krajům má výpadek nahradit dotace. Hejtman Ladislav Okleštěk (ANO) slovu ministra věří. Michal Kučera (TOP 09) připomněl, že zítra tady bude ministr, kterému nebude třeba věřit.\n\nJiří Pospíšil (TOP 09) navrhl, aby myslivci už nesměli střílet toulavé psy a kočky. V sále byl takový hluk, že předsedající Patrik Nacher (ANO) přestal slyšet, jak to dopadne s těmi kočkami. Pospíšilův návrh neprošel. Zákon o postřicích i s dražší vodou pak Sněmovna schválila bez jediného hlasu proti.\n\nPoslušně podotýkám, že o samotných postřicích se v rozpravě skoro nemluvilo.",
+  "mean": "Poplatek platí ti, kdo čerpají podzemní vodu, tedy i vodárny, a ty si ho mohou promítnout do vodného. V Brně by to podle Petra Hladíka (KDU-ČSL) znamenalo o tři koruny čtyřicet za kubík víc. Sněmovna zákon schválila, teď ho dostane Senát.",
   "citace_text": "Nejprve se do rozpočtu započítají 2 miliardy korun nepodložené žádným zákonem a teprve následně se prostřednictvím pozměňovacího návrhu hledá způsob, jak tento příjem zajistit.",
   "citace_autor": "Lucie Sedmihradská (STAN)",
   "steno_id": "2025_37_00134"
