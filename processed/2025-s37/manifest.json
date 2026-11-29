@@ -1,0 +1,39 @@
+{
+  "obdobi": 2025,
+  "schuze": 37,
+  "steps": {
+    "compose": {
+      "done": true,
+      "days": 4,
+      "files": [
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-24.md",
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-25.md",
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-26.md",
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-27.md"
+      ],
+      "html_files": [
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-24-steno.html",
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-24.html",
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-25-steno.html",
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-25.html",
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-26-steno.html",
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-26.html",
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-27-steno.html",
+        "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-27.html"
+      ],
+      "last_partial_compose": {
+        "den": "24.11.2026",
+        "built_at": "2026-11-29T12:48:24.848816+00:00",
+        "days": 1,
+        "files": [
+          "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-24.md"
+        ],
+        "html_files": [
+          "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-24.html",
+          "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/out/noviny-dlouhe/2026-11-24-steno.html"
+        ]
+      }
+    }
+  },
+  "built_at": "2026-11-29T12:48:24.849101+00:00"
+}

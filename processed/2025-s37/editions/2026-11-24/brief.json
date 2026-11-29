@@ -1,0 +1,63 @@
+{
+  "datum_unl": "24.11.2026",
+  "iso": "2026-11-24",
+  "recommended": [
+    {
+      "slug": "novela-z-energeticky-zakon",
+      "nazev": "Novela z. - energetický zákon",
+      "score": 39,
+      "meta": {
+        "priorita": 2,
+        "signaly": {
+          "proti_max": 0,
+          "pritomno_min": 172,
+          "jednomyslne": true,
+          "spor": false,
+          "prazdny_sal": false
+        },
+        "steno_slov": 13088,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "energetický zákon",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_37_00093",
+          "citace": "(energetický zákon)"
+        },
+        {
+          "text": "(V sále je hluk.) A kolegy a kolegyně prosím, protože už jsme začali jednací den, je otevřený bod, aby se s diskusemi případně vzdálili ze sálu, platí to i pro pány ministry.",
+          "source": "steno",
+          "steno_id": "2025_37_00093",
+          "citace": "(V sále je hluk.) A kolegy a kolegyně prosím, protože už jsme začali jednací den, je otevřený bod, aby se s diskusemi případně vzdálili ze sálu, platí to i pro pány ministry."
+        },
+        {
+          "text": "2 Upozorňuji, že je navrženo, abychom s návrhem zákona vyslovili souhlas již v prvém čtení.",
+          "source": "steno",
+          "steno_id": "2025_37_00093",
+          "citace": "2 Upozorňuji, že je navrženo, abychom s návrhem zákona vyslovili souhlas již v prvém čtení."
+        },
+        {
+          "text": "Mám velkou radost a věřím, že to ocení i naši oponenti, že se nám podařilo vyjednat v Evropě a přesvědčit 19 zemí o odkladu takzvaného metanového nařízení.",
+          "source": "steno",
+          "steno_id": "2025_37_00094",
+          "citace": "Mám velkou radost a věřím, že to ocení i naši oponenti, že se nám podařilo vyjednat v Evropě a přesvědčit 19 zemí o odkladu takzvaného metanového nařízení."
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "day_stats": {
+    "pocet_hlas_zakon": 1,
+    "proslo_vote": 1,
+    "zamitnuto_vote": 0,
+    "spor_o_porad": true,
+    "calendar_isos": [
+      "2026-11-24",
+      "2026-11-25"
+    ]
+  }
+}

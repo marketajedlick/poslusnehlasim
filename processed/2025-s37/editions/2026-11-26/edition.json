@@ -1,0 +1,89 @@
+{
+  "key": "2025/37/26.11.2026",
+  "obdobi": 2025,
+  "schuze": 37,
+  "datum_unl": "26.11.2026",
+  "iso": "2026-11-26",
+  "state": "draft",
+  "topic_slugs": [
+    "navrh-na-pus-sil-mo-v-zahranicnich-operacich-v-r",
+    "financni-zavazky-na-dalnici-d35",
+    "vl-n-z-o-platformove-praci"
+  ],
+  "recommended_slugs": [
+    "financni-zavazky-na-dalnici-d35",
+    "navrh-na-pus-sil-mo-v-zahranicnich-operacich-v-r",
+    "vl-n-z-o-platformove-praci"
+  ],
+  "rejected_slugs": [
+    "odpoved-na-pisemnou-interpelaci-e-sramkove-na-a-",
+    "odpoved-na-pisemnou-interpelaci-i-fercikove-kone-2",
+    "odpoved-na-pisemnou-interpelaci-m-jurecky-na-a-j",
+    "odpoved-na-pisemnou-interpelaci-m-smidy-na-a-bab",
+    "odpoved-na-pisemnou-interpelaci-s-volpeho-na-a-b",
+    "odpoved-na-pisemnou-interpelaci-g-svarovske-na-a",
+    "odpoved-na-pisemnou-interpelaci-g-svarovske-na-i",
+    "odpoved-na-pisemnou-interpelaci-j-patkove-na-i-c",
+    "odpoved-na-pisemnou-interpelaci-m-moricove-na-k-",
+    "odpoved-na-pisemnou-interpelaci-o-richterove-na-",
+    "odpoved-na-pisemnou-interpelaci-g-svarovske-na-k",
+    "odpoved-na-pisemnou-interpelaci-i-adamce-na-m-se",
+    "odpoved-na-pisemnou-interpelaci-i-fercikove-kone",
+    "odpoved-na-pisemnou-interpelaci-j-patkove-i-cerv",
+    "odpoved-na-pisemnou-interpelaci-m-jurecky-na-a-b",
+    "odpoved-na-pisemnou-interpelaci-m-moricove-na-m-",
+    "odpoved-na-pisemnou-interpelaci-o-richterove-na--2",
+    "novela-z-zakonik-prace"
+  ],
+  "brief_path": "editions/2026-11-26/brief.md",
+  "feedback": [],
+  "metrics": {
+    "state": "draft",
+    "stale": false,
+    "link_phrase_coverage": {
+      "total": 48,
+      "linked": 48,
+      "percent": 100.0,
+      "missing": []
+    },
+    "citace_in_steno": {
+      "checked": 48,
+      "ok": 48,
+      "percent": 100.0,
+      "bad": []
+    },
+    "party_labels": {
+      "errors": 0,
+      "warns": 0,
+      "by_code": {},
+      "items": []
+    },
+    "generic_topic_count": 0,
+    "steno_passages": 49,
+    "steno_missing_article_phrase": 0,
+    "jazykolam_duplicates": [],
+    "shared_topics": {},
+    "ok": true,
+    "errors": []
+  },
+  "inputs": {
+    "votes_count": 209,
+    "votes_max_cislo": 209,
+    "steno_count": 992,
+    "steno_last_poradi": 992,
+    "topics_built_at": "2026-11-29T07:14:57.565117+00:00",
+    "fingerprint": "557199a22171c0eb"
+  },
+  "assets": {
+    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-26/assets/2026-11-26.png",
+    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-26/assets/2026-11-26.png",
+    "carousel": [
+      "01-ucet.png",
+      "carousel/02-citace.png",
+      "carousel/03-citace.png",
+      "carousel/04-citace.png",
+      "carousel/05-skore.png"
+    ],
+    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-26/assets/caption.txt"
+  }
+}

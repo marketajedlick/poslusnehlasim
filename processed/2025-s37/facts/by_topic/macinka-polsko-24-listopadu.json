@@ -1,0 +1,75 @@
+{
+  "slug": "macinka-polsko-24-listopadu",
+  "nazev": "Informace ministra zahraničí k ruským střelám v Polsku a opoziční návrhy usnesení",
+  "datum": "24.11.2026",
+  "verdikt": "debata",
+  "predmet_lidsky": "jak má Česko a Sněmovna reagovat na ruské střely, které v pátek dopadly v Polsku",
+  "koho": [
+    "Koho se to týká? Každého, komu záleží na tom, jestli spojenci v NATO slyší od Česka podporu. Sněmovna ten den k Polsku žádné usnesení nepřijala."
+  ],
+  "fakty": [
+    {
+      "text": "Stojanová: střela dopadla asi 300 metrů od obytného domu.",
+      "source": "steno",
+      "steno_id": "2025_37_00007",
+      "citace": "v pátek dopadly na území členského státu Evropské unie, to znamená Polska, ruské střely, jedna zhruba 300 metrů od obytného domu.",
+      "link_phrase": "jedna asi tři sta metrů od obytného domu"
+    },
+    {
+      "text": "Macinka: ruským hokejistkám výjimku neudělí.",
+      "source": "steno",
+      "steno_id": "2025_37_00003",
+      "citace": "Tu výjimku jim neudělím.",
+      "link_phrase": "Ruským hokejistkám vízovou výjimku na mistrovství v Ostravě neudělí"
+    },
+    {
+      "text": "Macinka: na Netrebko by šel do první řady.",
+      "source": "steno",
+      "steno_id": "2025_37_00003",
+      "citace": "Kdyby se měl u nás takový koncert konat znovu, tak já bych osobně proti tomu vůbec nic neměl, možná bych si dokonce šel koupit lístek do první řady.",
+      "link_phrase": "klidně šel koupit lístek do první řady"
+    },
+    {
+      "text": "Macinka: další usnesení nepovažuje za nezbytné.",
+      "source": "steno",
+      "steno_id": "2025_37_00003",
+      "citace": "No a za těchto okolností tedy nepovažuji za nezbytné, abychom přijímali nějaké další usnesení, které by pouze zopakovalo stanovisko, které jaksi již česká vláda veřejně vyjádřila.",
+      "link_phrase": "další usnesení Sněmovny nepovažuje za nezbytné"
+    },
+    {
+      "text": "Hřib: pointa projevu chyběla.",
+      "source": "steno",
+      "steno_id": "2025_37_00005",
+      "citace": "A bohužel tam vlastně ta pointa nějakým způsobem absentovala. Zcela.",
+      "link_phrase": "chyběl závěr, co s tím vláda udělá"
+    },
+    {
+      "text": "Rakušan: neshodnou se jen na tom, jestli je usnesení potřeba.",
+      "source": "steno",
+      "steno_id": "2025_37_00009",
+      "citace": "V čem se neshodneme, je fakt, že dnešní usnesení, které budeme navrhovat, není potřeba.",
+      "link_phrase": "Pohádali se jen o to, jestli to má Sněmovna napsat i do usnesení"
+    },
+    {
+      "text": "Skopeček: Rakušanův bod s usnesením k Polsku jde k hlasování, zamítnut.",
+      "source": "steno",
+      "steno_id": "2025_37_00086",
+      "citace": "Dalším návrhem je návrh pana poslance Rakušana na bod, který nese název Usnesení odsuzující bezpečnostní incident na území Polska.",
+      "link_phrase": "navrhl usnesení, které ruské střely odsuzuje"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 1,
+  "nadpis": "Odsoudit znovu\na ještě hlasitěji",
+  "lead": "Ministr zahraničí Petr Macinka (Motoristé) vyjmenoval ruské útoky po Evropě, další usnesení Sněmovny nepovažuje za nezbytné. Mluvil o střelách, které v pátek dopadly na jihovýchod Polska, jedna asi tři sta metrů od obytného domu.",
+  "pointa": "Ruským hokejistkám vízovou výjimku na mistrovství v Ostravě neudělí. Na koncert Anny Netrebko by si ale klidně šel koupit lístek do první řady.\n\nZdeněk Hřib (Piráti) ministrovi vyčetl, že ve výčtu útoků chyběl závěr, co s tím vláda udělá. Vít Rakušan (STAN) navrhl usnesení, které ruské střely odsuzuje, Hřib společné česko-polské cvičení proti dronům. Na program se nedostal ani jeden bod.\n\nPoslušně podotýkám, že ministr i opozice se shodli, co Rusko v Evropě dělá. Pohádali se jen o to, jestli to má Sněmovna napsat i do usnesení.",
+  "pointa_tail": "",
+  "pointa_end": "",
+  "mean": "Sněmovna vlastní usnesení k ruským střelám v Polsku nepřijala. Opoziční návrhy se na program nedostaly.",
+  "citace_text": "Proto trochu nerozumím představě, že bychom tady měli dnes soutěžit v tom, kdo dokáže tutéž událost odsoudit znovu, případně ještě o něco hlasitěji.",
+  "citace_autor": "Petr Macinka (Motoristé)",
+  "steno_id": "2025_37_00003",
+  "pocet_hlasovani": 8,
+  "proslo": false,
+  "spor_o_porad": true
+}

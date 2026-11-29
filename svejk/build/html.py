@@ -227,6 +227,7 @@ def _edition_slovnicek(
                 item.lead_tail,
                 item.mean,
                 item.kuriozita,
+                item.pointa_sbalit,
                 item.pointa,
                 item.pointa_tail,
                 item.citace_text,

@@ -1,0 +1,77 @@
+{
+  "slug": "debata-porad-s37-24-listopadu",
+  "nazev": "Debata o pořadu schůze",
+  "datum": "24.11.2026",
+  "verdikt": "debata",
+  "predmet_lidsky": "o čem bude Sněmovna celý týden jednat: koaliční plán proti desítkám opozičních návrhů",
+  "koho": [
+    "Koho se to týká? Každého, kdo čeká na konkrétní zákon. Pořad rozhoduje, jestli se o Polsku, suchu, sociálních službách nebo brněnských tunelech bude vůbec mluvit."
+  ],
+  "fakty": [
+    {
+      "text": "Malá: jednat a hlasovat i po 19. a 21. hodině.",
+      "source": "steno",
+      "steno_id": "2025_37_00017",
+      "citace": "navrhuji, aby Poslanecká sněmovna dnes jednala a meritorně i procedurálně hlasovala po 19. i 21. hodině, a to o všech návrzích.",
+      "link_phrase": "K tomu jednání i po sedmé a deváté večer"
+    },
+    {
+      "text": "Skopeček: úterý vyřízeno, deset bodů za sebou.",
+      "source": "steno",
+      "steno_id": "2025_37_00088",
+      "citace": "Tím jsme se vypořádali s úterkem, ale jsou tu návrhy na středu 25. 11.",
+      "link_phrase": "za ním devět dalších bodů"
+    },
+    {
+      "text": "Skopeček: Intersputnik mezi novými body.",
+      "source": "steno",
+      "steno_id": "2025_37_00086",
+      "citace": "sněmovní tisk 314, vládní návrh k vyslovení souhlasu s vystoupením ČR z mezinárodní organizace Intersputnik",
+      "link_phrase": "vystoupení Česka z organizace Intersputnik"
+    },
+    {
+      "text": "Jurečka: funkce PAUZA.",
+      "source": "steno",
+      "steno_id": "2025_37_00075",
+      "citace": "A máte novou funkci PAUZA, kterou jste nám dneska představil jako převratnou novinku?",
+      "link_phrase": "novou funkci PAUZA"
+    },
+    {
+      "text": "Barták: představena, ale nespuštěná.",
+      "source": "steno",
+      "steno_id": "2025_37_00076",
+      "citace": "Takhle, musím vám říct, že byla představena, ale nebyla tady spuštěná na té obrazovce ještě.",
+      "link_phrase": "jen na obrazovce ještě neběží"
+    },
+    {
+      "text": "Jurečka: tak je to se vším.",
+      "source": "steno",
+      "steno_id": "2025_37_00077",
+      "citace": "No a tak je to se vším.",
+      "link_phrase": "tak je to se vším"
+    },
+    {
+      "text": "Barták: novinka od příštího týdne.",
+      "source": "steno",
+      "steno_id": "2025_37_00080",
+      "citace": "dostal jsem informaci od organizačního výboru, že tato novinka bude spuštěna od příštího týdne.",
+      "link_phrase": "Naběhne od příštího týdne"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 2,
+  "nadpis": "Funkce PAUZA\nnaběhne příští týden",
+  "lead": "Opozice chtěla mluvit o Polsku, Babišových cestách a brněnských tunelech. Na program se nedostal ani jeden její bod. Zůstal plán ANO, SPD a Motoristů, od energií přes rozpočet po daně a důchody. K tomu jednání i po sedmé a deváté večer.",
+  "pointa": "Marian Jurečka (KDU-ČSL) se večer zeptal na novou funkci PAUZA, kterou poslancům ten den představili. Předsedající Jiří Barták (Motoristé) přiznal, že jen na obrazovce ještě neběží. Naběhne od příštího týdne. Jurečka poznamenal, že tak je to se vším.",
+  "pointa_tail": "",
+  "pointa_end": "",
+  "mean": "Opoziční návrhy se na program nedostaly. Poslanci se budou držet koaličního plánu.",
+  "citace_text": "A máte novou funkci PAUZA, kterou jste nám dneska představil jako převratnou novinku?",
+  "citace_autor": "Marian Jurečka (KDU-ČSL)",
+  "steno_id": "2025_37_00075",
+  "pocet_hlasovani": 83,
+  "proslo": false,
+  "spor_o_porad": true,
+  "pointa_sbalit": "<strong>Co se na program nedostalo</strong>\n- Polsko a obrana (Hřib, Rakušan a další): odsouzení ruských střel, společné cvičení proti dronům a pomoc Ukrajině.\n- Premiér a ministři (Havel, Kupka, Jurečka a další): Babišovy cesty, Agrofert, práce vlády a dražší osobní asistence.\n- Kraje a životní prostředí (Hladík, Niemiec, Patková a další): brněnské tunely, Heřmanická halda, Krkonoše a sucho.\n- Šebelová: odvolání Tomia Okamury a vyškrtnutí zákona o střetu zájmů.\n\nŽádný z opozičních návrhů se na program nedostal.\n\n<strong>Co se na program dostalo</strong>\nKoaliční plán: v úterý energetický zákon a za ním devět dalších bodů, ve středu státní závěrečný účet a rozpočet, ve čtvrtek mise vojáků, D35 a práce přes aplikace, v pátek daně a důchody. Mezi novými body bylo i vystoupení Česka z organizace Intersputnik.",
+  "pointa_sbalit_label": "Co se na program dostalo a co ne"
+}

@@ -42,7 +42,7 @@ V `facts/by_day/{YYYY-MM-DD}.json`:
 - Citace **doslovně** ze stenoprotokolu — nikdy si nevymýšlej.
 - Skóre dne jen u **zákonů**, ne procedury.
 - Do `dnesni_ucet`, `zaver` a `vysledek` **nepiš schválení pořadu schůze** — i když šlo o maraton hlasování, výsledek procedury není pointa dne. Absurdní detaily z boje o pořad patří do sekce, ne do hlavního hlášení.
-- **Debata o pořadu** (`debata-porad-*`, `spor_o_porad: true`): sekci piš ve dvou částech — **co se do pořadu / na program nedostalo** (vylistuj návrhy + shrnutí) a **co se do pořadu dostalo** (finální program + shrnutí). U pořadu **nepiš „padlo“** (to je váha zákona), piš **„nedostalo se na program“**. Detail §2a v `poslusne-hlasim-pravidla.md`.
+- **Debata o pořadu** (`debata-porad-*`, `spor_o_porad: true`): sekci piš ve dvou částech — **co se do pořadu / na program nedostalo** (vylistuj návrhy + shrnutí) a **co se do pořadu dostalo** (finální program + shrnutí). Oba seznamy patří do `pointa_sbalit` (na webu sbalené, `pointa_sbalit_label`: „Co se na program dostalo a co ne“), scény do `pointa`. U pořadu **nepiš „padlo“** (to je váha zákona), piš **„nedostalo se na program“**. Detail §2a v `poslusne-hlasim-pravidla.md`.
 - Žádné em/en pomlčky.
 - Čísla v lead/pointa piš **slovně** (kromě skóre typu 97:51).
 - Citát dne (`jazykolam`) nesmí být stejná věta jako citát v článku (`citace_text` ani `fakty[].citace`).

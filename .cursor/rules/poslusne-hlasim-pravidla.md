@@ -162,6 +162,7 @@ Do `fakty[]` ulož citace k **schválenému** pořadu (veto nových bodů, potvr
 | Pole | Pořadí obsahu |
 |---|---|
 | `lead` | kontext (proč se o pořadu hlasovalo) → **co se nedostalo na program** (hlavní návrhy + shrnutí) → **co zůstalo** (finální program + shrnutí) |
+| `pointa_sbalit` | **seznamy** „Co se na program nedostalo“ / „Co se na program dostalo“ (`<strong>` podnadpisy, odrážky, shrnutí). Na webu jsou **sbalené** (rozbalí se kliknutím), v e-mailu nejsou. Popisek tlačítka: `pointa_sbalit_label` = „Co se na program dostalo a co ne“ |
 | `pointa` | scény a citáty ze stena — nejdřív boj o body mimo program, pak potvrzení programu; chronologie ze stenozáznamu |
 | `mean` | pořad určuje, o čem se ten den mluví; bez skóre hlasování |
 | `fakty[]` | logicky rozdělené: body mimo program vs. schválený program; každý záznam s `steno_id` |

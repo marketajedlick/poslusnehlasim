@@ -1,0 +1,91 @@
+{
+  "key": "2025/37/24.11.2026",
+  "obdobi": 2025,
+  "schuze": 37,
+  "datum_unl": "24.11.2026",
+  "iso": "2026-11-24",
+  "state": "published",
+  "topic_slugs": [
+    "macinka-polsko-24-listopadu",
+    "debata-porad-s37-24-listopadu",
+    "novela-z-energeticky-zakon"
+  ],
+  "recommended_slugs": [
+    "novela-z-energeticky-zakon"
+  ],
+  "rejected_slugs": [],
+  "brief_path": "editions/2026-11-24/brief.md",
+  "feedback": [],
+  "metrics": {
+    "state": "draft",
+    "stale": false,
+    "link_phrase_coverage": {
+      "total": 37,
+      "linked": 37,
+      "percent": 100.0,
+      "missing": []
+    },
+    "citace_in_steno": {
+      "checked": 37,
+      "ok": 37,
+      "percent": 100.0,
+      "bad": []
+    },
+    "party_labels": {
+      "errors": 0,
+      "warns": 0,
+      "by_code": {},
+      "items": []
+    },
+    "generic_topic_count": 0,
+    "steno_passages": 38,
+    "steno_missing_article_phrase": 0,
+    "jazykolam_duplicates": [],
+    "shared_topics": {},
+    "ok": true,
+    "errors": []
+  },
+  "inputs": {
+    "votes_count": 209,
+    "votes_max_cislo": 209,
+    "steno_count": 992,
+    "steno_last_poradi": 992,
+    "topics_built_at": "2026-11-29T07:14:57.565117+00:00",
+    "fingerprint": "557199a22171c0eb"
+  },
+  "published_at": "2026-11-29T12:47:05.027121+00:00",
+  "snapshot_dir": "published/2025/37/24.11.2026",
+  "supersedes": null,
+  "approved_hash": "41d1ac7cd40e9863",
+  "published_hash": "2ea674e7d91a3ca6",
+  "assets": {
+    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-24/assets/2026-11-24.png",
+    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-24/assets/2026-11-24.png",
+    "carousel": [
+      "01-ucet.png",
+      "carousel/02-citace.png",
+      "carousel/03-citace.png",
+      "carousel/04-citace.png",
+      "carousel/05-skore.png"
+    ],
+    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/mbabane/processed/2025-s37/editions/2026-11-24/assets/caption.txt"
+  },
+  "republished_at": "2026-11-29T15:37:23.326925+00:00",
+  "revisions": [
+    {
+      "at": "2026-11-29T12:49:09.157140+00:00",
+      "reason": "Copywriting: kratší úvody a shrnutí, méně opakování, srozumitelnější formulace.",
+      "content_hash": "fc33bed390a0fd7b"
+    },
+    {
+      "at": "2026-11-29T15:32:41.365686+00:00",
+      "reason": "Zkrácení vydání: odstranění vedlejších odboček a opakování, stručnější úvody, hlášení a přehledy programu.",
+      "content_hash": "4c68bbe83fc91dc4"
+    },
+    {
+      "at": "2026-11-29T15:37:23.327074+00:00",
+      "reason": "Odstraněn odstavec o Jurečkově slibu a přestávce bez člena vlády (pořad schůze).",
+      "content_hash": "2ea674e7d91a3ca6"
+    }
+  ]
+}
