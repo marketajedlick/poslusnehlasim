@@ -3079,3 +3079,15 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
   text-transform:uppercase;color:var(--white);background:var(--char);vertical-align:1px;
 }
 .zakon-krok--ulice{border-left:3px solid var(--char);padding-left:10px}
+
+/* sbalitelný blok v článku (pointa_sbalit), např. seznam návrhů k pořadu schůze */
+.article-more{margin:4px 0 18px}
+.article-more > summary{
+  cursor:pointer;font-family:var(--font-sans);font-size:12.5px;font-weight:800;letter-spacing:.04em;
+  color:var(--char);text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px;
+  list-style:none;padding:6px 0;
+}
+.article-more > summary::-webkit-details-marker{display:none}
+.article-more > summary::before{content:"+ ";color:var(--orange)}
+.article-more[open] > summary::before{content:"− "}
+.article-more > .p{margin-top:10px}

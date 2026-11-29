@@ -108,6 +108,8 @@ class DenItem:
     citace4_text: str = ""
     citace4_autor: str = ""
     citace4_href: str = ""
+    pointa_sbalit: str = ""
+    pointa_sbalit_label: str = ""
     pointa: str = ""
     pointa_tail: str = ""
     pointa_end: str = ""
@@ -630,6 +632,8 @@ def build_den_content(
         citace4_text = (fact.get("citace4_text") or "").strip()
         citace4_autor = (fact.get("citace4_autor") or "").strip()
         citace4_href = (fact.get("citace4_href") or "").strip()
+        pointa_sbalit = (fact.get("pointa_sbalit") or "").strip() if has_custom_lead else ""
+        pointa_sbalit_label = (fact.get("pointa_sbalit_label") or "").strip()
         pointa = (fact.get("pointa") or "").strip() if has_custom_lead else ""
         pointa_tail = (fact.get("pointa_tail") or "").strip() if has_custom_lead else ""
         pointa_end = (fact.get("pointa_end") or "").strip() if has_custom_lead else ""
@@ -658,6 +662,8 @@ def build_den_content(
                 citace4_text=citace4_text,
                 citace4_autor=citace4_autor,
                 citace4_href=citace4_href,
+                pointa_sbalit=pointa_sbalit,
+                pointa_sbalit_label=pointa_sbalit_label,
                 pointa=pointa,
                 pointa_tail=pointa_tail,
                 pointa_end=pointa_end,
@@ -1013,6 +1019,8 @@ def _sanitize_den_content_inner(content: DenContent) -> None:
         item.citace3_autor = _sanitize_text_export(item.citace3_autor)
         item.citace4_text = _sanitize_citace_export(item.citace4_text)
         item.citace4_autor = _sanitize_text_export(item.citace4_autor)
+        item.pointa_sbalit = _sanitize_text_export(item.pointa_sbalit)
+        item.pointa_sbalit_label = _sanitize_text_export(item.pointa_sbalit_label)
         item.pointa = _sanitize_text_export(item.pointa)
         item.pointa_tail = _sanitize_text_export(item.pointa_tail)
         item.pointa_end = _sanitize_text_export(item.pointa_end)

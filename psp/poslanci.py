@@ -207,6 +207,9 @@ def load_poslanci(
     return out
 
 
+_ZAVORKA_ZA = re.compile(r"\s*\(")
+
+
 # osoby.unl PSP značí ženy "Ž" (někdy bez diakritiky "Z"); "F" kvůli starším datům/testům.
 _ZENSKE_POHLAVI = frozenset({"Ž", "Z", "F"})
 
@@ -261,6 +264,10 @@ class _MatchRule:
     klub: str
     # Literál, který v textu musí být, aby měl regex smysl (rychlý předfiltr).
     needle: str = ""
+    # Celé jméno: když už za ním stojí závorka se stranou, neanotuje se, ale
+    # blokuje kratší shody uvnitř (jinak by „Vojtěch Munzar (ODS)“ dostal
+    # „Vojtěch (ANO)“ podle příjmení Adama Vojtěcha).
+    block_if_paren: bool = False
 
 
 class PoslanecRegistry:
@@ -277,13 +284,19 @@ class PoslanecRegistry:
         by_prijmeni: dict[str, list[Poslanec]] = {}
         for p in poslanci:
             by_prijmeni.setdefault(p.prijmeni, []).append(p)
+        vsechna_prijmeni = frozenset(by_prijmeni)
+
+        def tvary(p: Poslanec) -> set[str]:
+            # Skloněný tvar, který je zároveň příjmením jiného poslance, patří
+            # tomu druhému (2. pád „Kupec“ = „Kupka“, ale Martin Kupka je ODS).
+            return _prijmeni_tvary(p.prijmeni, p.pohlavi) - (vsechna_prijmeni - {p.prijmeni})
 
         rules: list[tuple[int, _MatchRule]] = []
 
         for prijmeni, group in by_prijmeni.items():
             if len(group) == 1:
                 p = group[0]
-                for tvar in _prijmeni_tvary(p.prijmeni, p.pohlavi):
+                for tvar in tvary(p):
                     rules.append(
                         (
                             len(tvar),
@@ -298,9 +311,10 @@ class PoslanecRegistry:
                     (
                         len(p.jmeno) + len(p.prijmeni) + 1,
                         _MatchRule(
-                            self._full_name_pattern(p.jmeno, p.prijmeni, p.pohlavi),
+                            self._full_name_pattern(p.jmeno, tvary(p)),
                             _display_klub(p),
                             p.jmeno,
+                            block_if_paren=True,
                         ),
                     )
                 )
@@ -311,16 +325,17 @@ class PoslanecRegistry:
                     (
                         len(p.jmeno) + len(p.prijmeni) + 1,
                         _MatchRule(
-                            self._full_name_pattern(p.jmeno, p.prijmeni, p.pohlavi),
+                            self._full_name_pattern(p.jmeno, tvary(p)),
                             _display_klub(p),
                             p.jmeno,
+                            block_if_paren=True,
                         ),
                     )
                 )
             default = _DEFAULT_PRIJMENI.get(prijmeni)
             if default:
                 p0 = next((x for x in group if x.klub == default), group[0])
-                for tvar in _prijmeni_tvary(p0.prijmeni, p0.pohlavi):
+                for tvar in tvary(p0):
                     rules.append(
                         (
                             len(tvar),
@@ -349,15 +364,12 @@ class PoslanecRegistry:
             re.UNICODE,
         )
 
-    def _full_name_pattern(
-        self, jmeno: str, prijmeni: str, pohlavi: str
-    ) -> re.Pattern[str]:
+    def _full_name_pattern(self, jmeno: str, tvary: set[str]) -> re.Pattern[str]:
         jmeno_pat = self._word(jmeno)
-        prijmeni_pat = "|".join(
-            self._word(t) for t in sorted(_prijmeni_tvary(prijmeni, pohlavi), key=len, reverse=True)
-        )
+        prijmeni_pat = "|".join(self._word(t) for t in sorted(tvary, key=len, reverse=True))
+        # Bez lookaheadu na závorku: tu řeší annotate (block_if_paren).
         return re.compile(
-            rf"(?<![\w/]){jmeno_pat}\s+({prijmeni_pat})(?!\s*\()(?![\w/])",
+            rf"(?<![\w/]){jmeno_pat}\s+({prijmeni_pat})(?![\w/])",
             re.UNICODE,
         )
 
@@ -365,20 +377,23 @@ class PoslanecRegistry:
         if not text or not self._rules:
             return text
 
-        matches: list[tuple[int, int, str, str]] = []
+        matches: list[tuple[int, int, str, str | None]] = []
         for rule in self._rules:
             # ~200 regexů na každý kus textu stálo 9–24 s exportu; většina jmen v textu není.
             if rule.needle and rule.needle not in text:
                 continue
             for m in rule.pattern.finditer(text):
-                matches.append((m.start(), m.end(), m.group(0), rule.klub))
+                klub: str | None = rule.klub
+                if rule.block_if_paren and _ZAVORKA_ZA.match(text, m.end()):
+                    klub = None  # strana už je uvedená: jen zablokovat kratší shody
+                matches.append((m.start(), m.end(), m.group(0), klub))
 
         if not matches:
             return text
 
         matches.sort(key=lambda x: (-(x[1] - x[0]), x[0]))
         used: list[tuple[int, int]] = []
-        selected: list[tuple[int, int, str, str]] = []
+        selected: list[tuple[int, int, str, str | None]] = []
         for start, end, label, klub in matches:
             if any(not (end <= s or start >= e) for s, e in used):
                 continue
@@ -387,6 +402,8 @@ class PoslanecRegistry:
 
         out = text
         for start, end, label, klub in sorted(selected, key=lambda x: x[0], reverse=True):
+            if klub is None:
+                continue
             out = out[:start] + f"{label} ({klub})" + out[end:]
         return out
 

@@ -7,6 +7,7 @@ vynechávaly pointa_end, pointa_close a citace3/4.
 ARTICLE_PROSE_FIELDS = (
     "lead",
     "lead_tail",
+    "pointa_sbalit",
     "pointa",
     "pointa_tail",
     "pointa_end",

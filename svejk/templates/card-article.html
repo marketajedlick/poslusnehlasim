@@ -20,6 +20,12 @@
       {% if item.lead_tail %}
       <p class="p">{{ item.lead_tail | glossary }}</p>
       {% endif %}
+      {% if item.pointa_sbalit %}
+      <details class="article-more">
+        <summary>{{ item.pointa_sbalit_label or t.edition.sbalit_label }}</summary>
+        <p class="p p--preline">{{ item.pointa_sbalit | glossary }}</p>
+      </details>
+      {% endif %}
       {% if item.pointa %}
       <p class="p p--preline">{{ item.pointa | glossary }}</p>
       {% endif %}

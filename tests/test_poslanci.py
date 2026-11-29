@@ -33,3 +33,23 @@ def test_klub_k_datu_platnost():
     assert _platne_k("2025-10-04 00", "2026-01-01 00", date(2025, 12, 1))
     assert not _platne_k("2025-10-04 00", "2026-01-01 00", date(2026, 2, 1))
     assert not _platne_k("2026-06-24 00", "", date(2026, 6, 1))
+
+
+def test_krestni_jmeno_neni_prijmeni_jineho_poslance():
+    # „Vojtěch“ je příjmení Adama Vojtěcha (ANO), ale u „Vojtěch Munzar (ODS)“ je to křestní jméno.
+    from datetime import date
+
+    reg = poslanec_registry(date(2026, 11, 24))
+    assert reg.annotate("Vojtěch Munzar (ODS) řekl") == "Vojtěch Munzar (ODS) řekl"
+    assert reg.annotate("Vojtěch Munzar řekl") == "Vojtěch Munzar (ODS) řekl"
+    assert reg.annotate("Adam Vojtěch řekl") == "Adam Vojtěch (ANO) řekl"
+
+
+def test_sklonovany_tvar_neprebije_jine_prijmeni():
+    # 2. pád „Kupec“ (ANO) je „Kupka“, ale Martin Kupka je z ODS.
+    from datetime import date
+
+    reg = poslanec_registry(date(2026, 11, 24))
+    assert reg.annotate("Martin Kupka řekl") == "Martin Kupka (ODS) řekl"
+    assert reg.annotate("Kupka řekl") == "Kupka (ODS) řekl"
+    assert reg.annotate("Martin Kupec řekl") == "Martin Kupec (ANO) řekl"

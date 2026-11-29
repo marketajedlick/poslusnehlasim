@@ -173,6 +173,19 @@ def render_den_markdown(
             lines.extend([item.lead_tail, ""])
         elif item.lead_tail:
             lines.extend([item.lead_tail, ""])
+        if item.pointa_sbalit:
+            label = item.pointa_sbalit_label or load_strings()["edition"]["sbalit_label"]
+            lines.extend(
+                [
+                    '<details class="article-more">',
+                    f"<summary>{label}</summary>",
+                    "",
+                    item.pointa_sbalit,
+                    "",
+                    "</details>",
+                    "",
+                ]
+            )
         if item.pointa:
             lines.extend([item.pointa, ""])
         if item.citace2_text:

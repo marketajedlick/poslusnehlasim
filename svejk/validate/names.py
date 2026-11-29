@@ -16,6 +16,8 @@ TEXT_FIELDS = (
     "nadpis",
     "lead",
     "lead_tail",
+    "pointa_sbalit",
+    "pointa_sbalit_label",
     "pointa",
     "pointa_tail",
     "pointa_end",
