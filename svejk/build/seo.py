@@ -116,6 +116,15 @@ def meta_description(text: str, *, max_len: int = 155) -> str:
     return cut + "…"
 
 
+def steno_meta_description(datum_short: str, topic_titles: list[str], *, max_len: int = 155) -> str:
+    """Meta description steno stránky: datum + témata, aby se stránky navzájem lišily."""
+    titles = [t.strip() for t in topic_titles if t and t.strip()]
+    base = f"Doslovné citace ze Sněmovny k vydání {datum_short}"
+    if not titles:
+        return meta_description(base + ".", max_len=max_len)
+    return meta_description(f"{base}: {'; '.join(titles)}.", max_len=max_len)
+
+
 def publisher_logo_url(site_url: str, base_path: str = "") -> str:
     base = site_url.rstrip("/")
     prefix = f"{base_path.rstrip('/')}/static" if base_path else "/static"
