@@ -6,7 +6,7 @@
  "eyebrow": "Sněmovní tisk 145 · vládní návrh",
  "nazev": "Strop na cenu půjček a přísnější pravidla pro úvěry",
  "nazev_kratky": "Spotřebitelský úvěr",
- "perex": "Novela převádí do českého práva novou evropskou směrnici o spotřebitelských úvěrech. Zavádí strop na to, kolik smí půjčka stát, a míří i na nákupy na splátky zdarma. Sněmovna ji schválila bez jediného hlasu proti a od 1. února 2027 platí jako zákon č. 217/2026 Sb.",
+ "perex": "Novela zavádí strop na cenu spotřebitelských půjček a upravuje také nákupy na splátky zdarma. Převádí do českého práva novou evropskou směrnici o spotřebitelských úvěrech. Byla vyhlášena jako zákon č. 217/2026 Sb. a účinnosti nabude 1. února 2027.",
  "meta": "Novela zákona o spotřebitelském úvěru (tisk 145): strop 48 % RPSN, hlasování ze všech čtení, pozměňovací návrhy a citace vlády i opozice ze stena.",
  "seo_title": "Strop na půjčky, novela o spotřebitelském úvěru: cesta zákona",
  "nazev_oficialni": "Vládní návrh zákona, kterým se mění zákon č. 257/2016 Sb., o spotřebitelském úvěru, ve znění pozdějších předpisů, a další související zákony",
@@ -33,12 +33,12 @@
  "temata": [
   "novela-z-o-spotrebitelskem-uveru"
  ],
- "stav": "Hotovo. Sněmovna novelu schválila 11. 9. 2026 (134 pro, nikdo proti), Senát ji schválil 22. 10. a prezident podepsal 4. 11. Vyšla ve Sbírce jako zákon č. 217/2026 Sb. a účinnost má od 1. 2. 2027.",
+ "stav": "Zákon byl vyhlášen jako č. 217/2026 Sb. Účinnosti nabude 1. 2. 2027.",
  "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
  "zpravodaj": "Vladimír Pikora (Motoristé)",
  "garancni_vybor": "rozpočtový výbor",
  "zneni": {
-  "eyebrow": "Znění na stole",
+  "eyebrow": "Co schválený zákon mění",
   "nadpis": "Co zákon mění",
   "text": "Hlavním důvodem je nová evropská směrnice o spotřebitelských úvěrech. Její pravidla se mají používat od 20. listopadu 2026 a lhůta pro převzetí do českého zákona podle ministryně v září už uplynula. Sněmovna přidala několik změn, hlavně kolem posuzování, jestli člověk na půjčku má, a kolem nákupů na splátky.",
   "body": [
@@ -412,7 +412,7 @@
   },
   {
    "id": "ucinnost",
-   "nazev": "Platí",
+   "nazev": "Vyhlášení a účinnost",
    "kratce": "Účinnost",
    "stav": "ceka",
    "datum": "od 1. 2. 2027",
@@ -430,7 +430,7 @@
    "TOP 09",
    "Piráti"
   ],
-  "shrnuti": "Opozice zákon jako celek podpořila, ve třetím čtení nebyl nikdo proti. Lišila se v detailech. ODS chtěla vyšší strop, aby lidé s horší bonitou nemuseli k lichvářům, a radši původní vládní znění § 87 než kompromis. KDU-ČSL podporovala strop, ale chtěla přísnější pojistky proti řetězení půjček a víc informací pro dlužníky. Piráti a STAN hlídali, aby se neoslabila ochrana lidí, kterým poskytovatel půjčil, i když na to neměli.",
+  "shrnuti": "Opozice zákon podpořila, lišila se však v požadavcích na ochranu dlužníků. ODS chtěla vyšší cenový strop, KDU-ČSL přísnější pojistky proti řetězení půjček a Piráti se STAN ochranu lidí, kterým poskytovatel půjčil navzdory jejich finanční situaci.",
   "argumenty": [
    {
     "titulek": "Nízký strop pošle lidi k lichvářům",
@@ -533,7 +533,7 @@
    "SPD",
    "Motoristé"
   ],
-  "shrnuti": "Ministryně financí Alena Schillerová (ANO) říkala, že zákon hlavně převádí evropskou směrnici a že Česko mělo přísná pravidla už od roku 2016. Strop 48 procent podle ní kopíruje to, co soudy dnes považují za hranici dobrých mravů, takže nejde o revoluci. Neplatnost smlouvy má chránit lidi, kteří na úvěr neměli, a ne ty, kdo splácet mohli a jen hledají chybu v papírech. Koalice ocenila, že se zákon dva roky ladil s trhem, neziskovkami i opozicí. Její poslanci prosadili kompromis k § 87, mírnější pravidla pro mobily na splátky a kratší právo být zapomenut.",
+  "shrnuti": "Ministryně financí Alena Schillerová (ANO) návrh představovala jako převzetí evropských pravidel, které navazuje na dosavadní ochranu spotřebitelů. Koalice prosadila kompromis k neplatnosti úvěrových smluv a mírnější pravidla pro některé nákupy na splátky.",
   "argumenty": [
    {
     "titulek": "Strop podle soudů, ne od stolu",

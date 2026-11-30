@@ -15,7 +15,7 @@
   "temata": [
     "vl-n-z-o-platformove-praci"
   ],
-  "stav": "Druhé čtení skončilo 26. 11. 2026 a lhůta před třetím čtením se zkrátila na sedm dní. Na řadě je třetí čtení s hlasováním o pozměňovacích návrzích. Evropská lhůta pro převzetí směrnice vyprší 2. 12. 2026.",
+  "stav": "Návrh prošel druhým čtením 26. 11. 2026. Čeká na třetí čtení, před kterým byla lhůta zkrácena na sedm dní.",
   "predkladatel": "vláda, ministr práce a sociálních věcí Aleš Juchelka (ANO)",
   "zpravodaj": "Marek Novák (ANO)",
   "garancni_vybor": "výbor pro sociální politiku",
@@ -38,7 +38,7 @@
     "Aleš Juchelka"
   ],
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co návrh mění",
     "nadpis": "Vládní návrh, zatím beze změny",
     "text": "Vláda mluví o minimalistické transpozici: do zákona dává jen to, co požaduje evropská směrnice o zlepšení pracovních podmínek při práci prostřednictvím platforem. Výbory nic nezměnily.",
     "body": [
@@ -280,7 +280,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
       "text": "Zákon nabude platnosti vyhlášením ve Sbírce zákonů. Vláda navrhuje účinnost od 1. 1. 2027. Evropská lhůta pro převzetí směrnice vyprší už 2. 12. 2026."
@@ -297,7 +297,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Opozice není jednotná. Ochranu lidí, kteří pracují přes aplikace, chtějí všichni. STAN a TOP 09 v prvním čtení navrhly zákon zamítnout a Piráti vrátit, hlavně kvůli změně definice závislé práce v souvisejícím tisku 300, která podle nich jde nad rámec Evropy a mohla by oslabit boj se švarcsystémem. KDU-ČSL tisk 301 pochválila, ale varovala před stejnou věcí. Piráti chtějí zákon silnější: větší pokuty, odpovědnost platforem za flotily a práva i pro pracovníky na IČO, kterých je podle nich přes 90 procent. ODS minimalistickou transpozici podporuje.",
+    "shrnuti": "Opozice podporuje ochranu pracovníků, ale liší se v hodnocení návrhu. STAN, TOP 09, Piráti a KDU-ČSL mají výhrady ke změně definice závislé práce v souvisejícím tisku 300; Piráti chtějí širší ochranu, ODS podporuje minimální převzetí směrnice.",
     "argumenty": [
       {
         "titulek": "Kurýr je pro aplikaci číslo",
@@ -407,7 +407,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministr práce Aleš Juchelka (ANO) opakuje, že převzít směrnici je povinnost, ne volba, a že vláda dává do zákona jen nezbytné minimum, aby zbytečně nekomplikovala podnikání. Lidé, kteří pracují přes aplikace, podle něj získají ochranu, kterou dnes nemají: domněnku zaměstnání, důkazní břemeno na straně platformy a lidský dohled nad algoritmy. Švarcsystém podle vlády zůstává nelegální a bude ho hlídat inspekce práce i nový kontrolní tým Kobra 26. Koaliční poslanci odmítají, že by stáli na straně platforem. Zpravodaj Marek Novák (ANO) podal vlastní návrh na přísnější odpovědnost platforem za zprostředkovatele.",
+    "shrnuti": "Ministr práce Aleš Juchelka (ANO) chce převzít nezbytné evropské požadavky bez další zátěže pro podnikání. Podle vlády návrh posílí ochranu pracovníků i dohled nad algoritmy a neoslabí zákaz švarcsystému.",
     "argumenty": [
       {
         "titulek": "Povinnost z Evropy, splněná minimalisticky",

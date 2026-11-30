@@ -40,14 +40,14 @@
         <ol class="zakon-track zakon-track--mini" aria-hidden="true">
           {% for f in z.faze %}<li class="zakon-track-step zakon-track-step--{{ f.stav }}"><span class="zakon-track-dot"></span></li>{% endfor %}
         </ol>
-        {% if z.faze_aktualni %}<p class="zakony-card-now">Teď: {{ z.faze_aktualni }}</p>{% endif %}
+        {% if z.stav %}<p class="zakony-card-now">Teď: {{ z.stav }}</p>{% endif %}
       </a>
     </li>
     {% endfor %}
   </ul>
   {% endfor %}
   {% else %}
-  <p class="zakony-empty">Zatím tu nic není.</p>
+  <p class="zakony-empty">Přehled zákonů připravujeme.</p>
   {% endif %}
 </div>
 {% include "site-footer.html" %}

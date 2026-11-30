@@ -16,7 +16,7 @@
     "s9:novela-z-o-zivotnim-a-existencnim-minimu",
     "s13:novela-z-o-zivotnim-a-existencnim-minimu"
   ],
-  "stav": "Zákon nebyl přijat. Senát ho 4. 3. 2026 zamítl a Sněmovna 24. 3. 2026 zamítnutí nepřehlasovala. Stejné změny životního minima podle Juchelky prošly v tisku 88, který vyšel jako zákon č. 35/2026 Sb.",
+  "stav": "Návrh nebyl přijat. Stejné změny podle předkladatele prošly v širším návrhu, vyhlášeném jako zákon č. 35/2026 Sb.",
   "predkladatel": "poslanec Aleš Juchelka (ANO), ministr práce a sociálních věcí",
   "zpravodaj": "Lucie Šafránková (SPD)",
   "garancni_vybor": "výbor pro sociální politiku",
@@ -39,7 +39,7 @@
     "Aleš Juchelka"
   ],
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co měl návrh změnit",
     "nadpis": "Návrh, který neplatí",
     "text": "Návrh měnil jen data, od kdy mají platit už schválené změny. Sněmovna ho schválila beze změn, ale zákonem se nestal. Stejný obsah prošel v souběžném tisku 88.",
     "body": [
@@ -220,7 +220,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "neprobehlo",
       "text": "Neproběhlo, zákon nevznikl. Stejné změny zákona o životním a existenčním minimu podle Juchelky obsahoval tisk 88, který vyšel jako zákon č. 35/2026 Sb."
@@ -235,7 +235,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministr práce Aleš Juchelka (ANO) podal návrh jako poslanec kvůli časové tísni. Úřady práce podle něj potřebují víc času, aby přechod na nový dávkový systém a úpravy informačních systémů zvládly bez chyb a nemusely změny zavádět dvakrát. Zpravodajka Lucie Šafránková (SPD) mluvila o čistě technické úpravě. Když Senát schválil souběžný širší tisk 88, Juchelka sám požádal, aby Sněmovna tisk 85 nepřijala.",
+    "shrnuti": "Ministr práce Aleš Juchelka (ANO) chtěl úřadům dát více času na změny dávkového systému a informačních systémů. Po schválení širšího návrhu se stejným obsahem v Senátu sám požádal, aby Sněmovna tento návrh nepřijala.",
     "argumenty": [
       {
         "titulek": "Úřady práce se musí nadechnout",
@@ -316,7 +316,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Superdávku připravila minulá vláda, a opozice proto odklad nebrzdila. Nikdo nebyl proti a kluby zrychlené projednání nevetovaly. Využila ale debatu k výhradám: STAN řekl, že odklad je přiznání, že stát není připravený, Piráti upozorňovali, že superdávka je tvrdá k jednočlenným domácnostem, a Marian Jurečka (KDU-ČSL) chtěl systém po vyhodnocení dat doladit. Marek Benda (ODS) odklad označil za trochu alibi a vyčítal ministrovi, že s kluby nejednal. Opozice chtěla, aby velké změny sociálního systému vláda dál probírala s ní.",
+    "shrnuti": "Opozice odklad podpořila a zrychlené projednání neblokovala. Kritizovala ale připravenost státu i některé dopady superdávky a žádala, aby vláda další úpravy projednávala napříč kluby.",
     "argumenty": [
       {
         "titulek": "Odklad ano, ať se systém nezhroutí",

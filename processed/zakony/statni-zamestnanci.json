@@ -18,12 +18,12 @@
     "s34:navrh-zakona-o-statnich-zamestnancich-souvisejic",
     "s35:navrh-zakona-o-statnich-zamestnancich-souvisejic"
   ],
-  "stav": "Platí od 1. 11. 2026 jako zákon č. 195/2026 Sb., doprovodný změnový zákon (tisk 77) vyšel jako č. 197/2026 Sb. Sněmovna u obou přehlasovala nejdřív zamítnutí v Senátu (8. 9.) a pak veto prezidenta (14. 10.).",
+  "stav": "Změny platí od 1. 11. 2026 podle zákona č. 195/2026 Sb. Doprovodný zákon byl vyhlášen jako č. 197/2026 Sb.",
   "predkladatel": "poslanci Radek Vondráček (ANO), Renata Vesecká (Motoristé), Libor Vondráček (SPD) a Zuzana Ožanová (ANO)",
   "zpravodaj": "Karel Haas (ODS)",
   "garancni_vybor": "ústavně-právní výbor",
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený zákon mění",
     "nadpis": "Pracovní smlouva místo služebního poměru",
     "text": "Jde o dva zákony, které spolu stojí a padají. Tisk 76 je samotný zákon o státních zaměstnancích, tisk 77 k němu upravuje navazující zákony. Body níže shrnují, jak návrh popsali předkladatelé a zpravodaj ve Sněmovně.",
     "body": [
@@ -710,7 +710,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "hotovo",
       "datum": "od 1. 11. 2026",
@@ -729,7 +729,7 @@
       "Piráti",
       "Zelení"
     ],
-    "shrnuti": "Opozice tvrdí, že tak velká změna, která se týká desítek tisíc úředníků, měla přijít jako vládní návrh s připomínkovým řízením a posouzením dopadů, ne jako poslanecký návrh, u kterého není jasné, kdo ho napsal. Podle ní zákon oslabuje pojistky proti politickým zásahům, ministři získají větší vliv na lidi v úřadech a nepohodlné odborníky půjde snáz vyhodit. Varovala i před problémy s evropskými penězi a vadily jí přílepky v doprovodném tisku 77. Nejvstřícnější byla ODS: zpravodaj Karel Haas cíl zrušit státní službu označil za legitimní a odmítl řeči o konci demokracie, klub ale zákony kvůli způsobu přijetí nepodpořil. Z opozičních pozměňovacích návrhů prošel jediný.",
+    "shrnuti": "Opozice kritizovala poslaneckou cestu bez připomínkového řízení a varovala před politickými zásahy do úřadů. ODS připouštěla zrušení státní služby jako legitimní cíl, zákony ale kvůli způsobu přijetí nepodpořila.",
     "argumenty": [
       {
         "titulek": "Zkratka přes poslanecký návrh",
@@ -834,7 +834,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Předkladatelé z ANO, SPD a Motoristů tvrdí, že zákon o státní službě po deseti letech narazil na své limity. Odvolávali se na analýzy KPMG, Univerzity Karlovy a Evropské komise, podle kterých je výběr úředníků pomalý a administrativně náročný a stát špatně láká odborníky. Pracovní smlouva má být pružnější než správní rozhodnutí. Podobně podle koalice už léta fungují úředníci obcí a krajů i zaměstnanci samotné Sněmovny. Ochrana úředníků podle předkladatelů zůstává: výpovědní důvody stanoví zákon, je možné se bránit u soudu a pravidla pro členství v politických stranách jsou přísnější. Výtky k poslaneckému návrhu koalice odmítla s tím, že jde o legitimní cestu a zákon prošel všemi čteními, Senátem i vetem. Veto prezidenta Vondráček označil za zbytečné a škodlivé.",
+    "shrnuti": "Předkladatelé z ANO, SPD a Motoristů chtějí zrychlit přijímání odborníků a zjednodušit personální řízení úřadů. Tvrdí, že pracovní smlouvy budou pružnější a ochrana úředníků zůstane zachovaná zákonem i možností obrátit se na soud.",
     "argumenty": [
       {
         "titulek": "Služební zákon narazil na limity",

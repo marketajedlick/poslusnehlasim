@@ -4,21 +4,21 @@
   "obdobi": 2025,
   "tisk": 231,
   "eyebrow": "Sněmovní tisk 231 · vládní návrh",
-  "nazev": "Konec poplatků za Českou televizi a Český rozhlas",
+  "nazev": "Vláda chce zrušit poplatky za Českou televizi a Český rozhlas",
   "nazev_kratky": "Poplatky za ČT a ČRo",
   "perex": "Vláda chce zrušit poplatek za televizi a rozhlas. Českou televizi a Český rozhlas by místo toho platil stát ze svého rozpočtu. Sněmovna návrh pustila dál v sobotu krátce po půl páté ráno.",
-  "meta": "Zrušení televizních a rozhlasových poplatků (tisk 231) krok po kroku: hlasování z 1. čtení, znění návrhu a citace vlády i opozice ze stenozáznamů.",
+  "meta": "Návrh na zrušení televizních a rozhlasových poplatků (tisk 231): co má změnit, kde je projednávání a jak argumentují vláda a opozice.",
   "aktualizovano": "18.11.2026",
   "aktualizovano_iso": "2026-11-18",
   "temata": [
     "novela-z-o-ceske-televizi-a-o-ceskem-rozhlasu"
   ],
-  "stav": "Prošel prvním čtením 24. 10. ráno (rozprava utnuta ve 4.36) a leží ve výboru pro média a kulturu. Premiér 5. 11. připustil, že koalice může přijít s jiným návrhem.",
+  "stav": "Návrh je po prvním čtení ve výboru pro média a kulturu. Premiér 5. 11. připustil, že koalice může předložit jiný návrh.",
   "predkladatel": "vláda, ministr kultury Oto Klempíř (Motoristé)",
   "zpravodaj": "Gabriela Sedláčková (Motoristé)",
   "garancni_vybor": "výbor pro média a kulturu",
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co návrh mění",
     "nadpis": "Vládní návrh, zatím beze změny",
     "text": "Prvním čtením prošel zákon přesně tak, jak ho poslala vláda. V prvním čtení se o obsahu nehlasuje, jen o tom, jestli zákon půjde dál.",
     "body": [
@@ -536,7 +536,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
       "text": "Zákon nabude platnosti vyhlášením ve Sbírce zákonů a účinnosti dnem, který v něm bude stát. Koalice mluvila o penězích pro rok 2027. Opozice (Talíř, Baxa) tvrdí, že od 1. ledna 2027 to koalice nestihne."
@@ -554,7 +554,7 @@
       "Piráti",
       "Zelení"
     ],
-    "shrnuti": "Opozice tvrdí, že když Česká televize a Český rozhlas dostanou peníze ze státního rozpočtu, bude o nich každý rok rozhodovat vláda. Jako varování uváděla Slovensko, kde po zrušení poplatku vláda hned další rok vzala médiím zhruba třetinu peněz. Podle opozice návrh obě média připraví o 1,4 až 1,7 miliardy korun ročně a lidé stejně zaplatí víc, jen přes daně a dluh s úroky. Vadil jí i postup. Koalice zákon bez ohlášení předřadila na začátek jednání, projevy se zkrátily na deset minut a hlasovalo se v sobotu krátce po 4.36, kdy podle opozice ještě 65 přihlášených poslanců nepromluvilo.",
+    "shrnuti": "Opozice varuje, že financování ze státního rozpočtu oslabí nezávislost ČT a ČRo a sníží jejich příjmy. Kritizovala také omezení rozpravy a noční hlasování, před kterým podle ní zůstaly desítky poslanců bez slova.",
     "argumenty": [
       {
         "titulek": "Vláda dostane páku na média",
@@ -702,7 +702,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministr Klempíř řekl, že poplatek za přijímač patří do doby, kdy v kuchyni hrálo jedno rádio. Koalice dodávala, že dnes dopadá i na lidi, kteří mají jen telefon nebo počítač. Českou televizi a Český rozhlas má podle návrhu platit státní rozpočet částkou pevně danou zákonem, kterou vláda nemůže každý rok měnit podle nálady. Ministr kultury Oto Klempíř i další řečníci opakovali, že o výši poplatku rozhodovali politici i dosud a že rozpočtové peníze nezávislost neberou, stejně jako ji neberou soudům nebo NKÚ. Koalice dál slibuje konec upomínek a exekucí kvůli poplatku, úsporu 2 460 korun ročně pro domácnost a úlevu pro firmy. Opakovaně také chtěla, aby hospodaření obou médií kontroloval Nejvyšší kontrolní úřad.",
+    "shrnuti": "Koalice považuje poplatky za zastaralé a slibuje úlevu domácnostem i firmám. Ministr kultury Oto Klempíř tvrdí, že částka stanovená zákonem zajistí médiím předvídatelné financování a jejich nezávislost neohrozí.",
     "argumenty": [
       {
         "titulek": "Poplatek za přístroj nedává smysl",
@@ -823,7 +823,7 @@
     ],
     "citace_nahore": 6
   },
-  "seo_title": "Zrušení poplatků za ČT a ČRo: cesta zákona a hlasování",
+  "seo_title": "Návrh na zrušení poplatků za ČT a ČRo: průběh a hlasování",
   "nazev_oficialni": "Vládní návrh zákona, kterým se mění zákon č. 483/1991 Sb., o České televizi, ve znění pozdějších předpisů, a zákon č. 484/1991 Sb., o Českém rozhlasu, ve znění pozdějších předpisů, a kterým se zrušuje zákon č. 348/2005 Sb., o rozhlasových a televizních poplatcích",
   "typ_predpisu": "vládní návrh zákona",
   "meni_predpisy": [

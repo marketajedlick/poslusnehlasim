@@ -24,7 +24,7 @@
     {% if c.funkce %}<span class="zakon-quote-role">{{ c.funkce }}</span>{% endif %}
   </figcaption>
   {% if c.kontext %}<p class="zakon-quote-ctx">{{ c.kontext }}</p>{% endif %}
-  {% if c.href %}<a class="zakon-quote-src" href="{{ c.href }}" target="_blank" rel="noopener">stenozáznam ↗</a>{% endif %}
+  {% if c.href %}<a class="zakon-quote-src" href="{{ c.href }}" target="_blank" rel="noopener">Záznam jednání ↗</a>{% endif %}
 </figure>
 {%- endmacro -%}
 {%- macro side(s, kind, anchor) -%}
@@ -40,7 +40,7 @@
   </header>
   {% if s.shrnuti %}<p class="zakon-side-summary">{{ s.shrnuti }}</p>{% endif %}
   {% if s.argumenty %}
-  <h3 class="zakon-side-sub">Hlavní argumenty</h3>
+  <h3 class="zakon-side-sub">{{ 'Argumenty opozice' if kind == 'opozice' else 'Argumenty vlády a koalice' }}</h3>
   <ul class="zakon-args">
     {% for a in s.argumenty %}
     <li><strong>{{ a.titulek }}.</strong> {{ a.text }}</li>
@@ -93,7 +93,7 @@
     <h1 class="zakon-title">{{ z.nazev }}</h1>
     {% if z.perex %}<p class="zakon-perex">{{ z.perex }}</p>{% endif %}
 
-    <ol class="zakon-track" aria-label="Kde je zákon teď">
+    <ol class="zakon-track" aria-label="Kde je projednávání">
       {% for f in z.faze %}
       <li class="zakon-track-step zakon-track-step--{{ f.stav }}"{% if f.stav == 'probiha' %} aria-current="step"{% endif %}>
         <a href="#faze-{{ f.id }}"><span class="zakon-track-dot" aria-hidden="true"></span><span class="zakon-track-label">{{ f.kratce | default(f.nazev) }}</span></a>
@@ -125,7 +125,7 @@
 
       {% if z.zneni %}
       <section class="zakon-zneni" aria-labelledby="zneni-h">
-        <p class="zakon-zneni-eyebrow">{{ z.zneni.eyebrow | default('Znění na stole') }}</p>
+        <p class="zakon-zneni-eyebrow">{{ z.zneni.eyebrow | default('Přehled změn') }}</p>
         <h3 class="zakon-zneni-title" id="zneni-h">{{ z.zneni.nadpis }}</h3>
         {% if z.zneni.text %}<p>{{ z.zneni.text }}</p>{% endif %}
         {% if z.zneni.body %}
@@ -157,7 +157,7 @@
               {% for k in f.kroky %}
               <li class="zakon-krok{% if k.dulezite %} zakon-krok--key{% endif %}{% if k.ulice %} zakon-krok--ulice{% endif %}">
                 {% if k.cas or k.datum %}<p class="zakon-krok-time">{{ [k.datum, k.cas] | select | join(' · ') }}{% if k.ulice %} <span class="zakon-krok-tag">Mimo Sněmovnu</span>{% endif %}</p>{% endif %}
-                {% if k.text %}<p class="zakon-krok-text">{{ k.text }}{% if k.steno_href %} <a class="zakon-krok-src" href="{{ k.steno_href }}" target="_blank" rel="noopener">steno ↗</a>{% endif %}{% for zd in k.zdroje or [] %} <a class="zakon-krok-src" href="{{ zd.href }}" target="_blank" rel="noopener">{{ zd.label }} ↗</a>{% endfor %}{% if k.vydani %} <a class="zakon-krok-ed" href="{{ k.vydani.href }}">{{ k.vydani.label | default('Psali jsme →') }}</a>{% endif %}</p>{% endif %}
+                {% if k.text %}<p class="zakon-krok-text">{{ k.text }}{% if k.steno_href %} <a class="zakon-krok-src" href="{{ k.steno_href }}" target="_blank" rel="noopener">Záznam jednání ↗</a>{% endif %}{% for zd in k.zdroje or [] %} <a class="zakon-krok-src" href="{{ zd.href }}" target="_blank" rel="noopener">{{ zd.label }} ↗</a>{% endfor %}{% if k.vydani %} <a class="zakon-krok-ed" href="{{ k.vydani.href }}">{{ k.vydani.label | default('Psali jsme →') }}</a>{% endif %}</p>{% endif %}
                 {% if k.hlasovani %}{{ vote(k.hlasovani) }}{% endif %}
                 {% if k.hlasovani_skupina %}
                 <details class="zakon-vote-group">

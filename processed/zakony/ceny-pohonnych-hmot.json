@@ -35,12 +35,12 @@
   "novela-z-o-cenach-debata-1-cteni",
   "novela-z-o-cenach-2"
  ],
- "stav": "Hotovo. Sněmovna zákon schválila v noci na 15. 4. 2026, Senát ho 22. 4. zamítl a Sněmovna ho 24. 4. přehlasovala 102 hlasy. Prezident podepsal 11. 5., zákon vyšel jako č. 63/2026 Sb.",
+ "stav": "Zákon byl vyhlášen ve Sbírce zákonů jako č. 63/2026 Sb. Vláda získala pravomoc regulovat ceny pohonných hmot nařízením.",
  "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
  "zpravodaj": "Patrik Pařil (ANO)",
  "garancni_vybor": "rozpočtový výbor",
  "zneni": {
-  "eyebrow": "Znění na stole",
+  "eyebrow": "Co schválený zákon mění",
   "nadpis": "Vládní návrh beze změny",
   "text": "Ceny pohonných hmot už reguloval stát i předtím. Ministerstvo financí od 8. dubna stropovalo marže a ceny opatřením obecné povahy. Nový zákon přidává silnější nástroj přímo pro vládu.",
   "body": [
@@ -358,7 +358,7 @@
   },
   {
    "id": "ucinnost",
-   "nazev": "Platí",
+   "nazev": "Vyhlášení a účinnost",
    "kratce": "Účinnost",
    "stav": "hotovo",
    "datum": "vyhlášen 13. 5. 2026",
@@ -376,7 +376,7 @@
    "TOP 09",
    "Piráti"
   ],
-  "shrnuti": "Opozice hlasovala proti. Nevadilo jí, že stát v krizi ceny reguluje, to dělá ministerstvo už teď. Vadilo jí, že vláda dostává trvalý, široce napsaný nástroj na rok a opakovaně, že nařízení nepůjde napadnout u správního soudu a že pumpy nedostanou náhradu, když budou muset prodávat se ztrátou. A vadil jí spěch: systémový zákon podle ní nepatří do legislativní nouze. KDU-ČSL a STAN regulaci za mimořádných okolností připouštěly, chtěly ale kratší lhůty a kontrolu Sněmovny.",
+  "shrnuti": "Opozice odmítala rozsah pravomocí vlády, omezenou možnost soudní obrany a projednání v legislativní nouzi. KDU-ČSL a STAN regulaci v krizi připouštěly, chtěly ale kratší lhůty a kontrolu Sněmovny.",
   "argumenty": [
    {
     "titulek": "Přijdou podnikatelé o soud",
@@ -477,7 +477,7 @@
    "SPD",
    "Motoristé"
   ],
-  "shrnuti": "Ministryně financí Alena Schillerová (ANO) říkala, že konflikt na Blízkém východě vyhnal ceny nafty a benzínu a stát musí mít silný a rychlý nástroj. Opatření ministerstva podle ní na hluboké krize nestačí, proto má ceny nově regulovat vláda nařízením, stejně jako minulá vláda regulovala elektřinu a plyn. Spěch vysvětlovala tím, že standardní cestou by zákon včas neprošel. Soudní ochrana podle ní zůstává u Ústavního soudu a dvanáct měsíců je jen maximum. Opozici vyčítala pokrytectví a politiku trucu. Koalice zákon prosadila ve vládním znění a přehlasovala i Senát.",
+  "shrnuti": "Ministryně financí Alena Schillerová (ANO) hájila zákon jako rychlý nástroj pro hluboké krize, na které podle ní opatření ministerstva nestačí. Tvrdila, že soudní ochrana zůstává zachovaná a dvanáct měsíců regulace je jen maximální lhůta.",
   "argumenty": [
    {
     "titulek": "Nástroj pro hluboké krize",

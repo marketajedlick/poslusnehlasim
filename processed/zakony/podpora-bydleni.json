@@ -16,7 +16,7 @@
     "s12:novela-z-o-podpore-bydleni",
     "s17:novela-z-o-podpore-bydleni"
   ],
-  "stav": "Zákon prošel celou cestou. Sněmovna ho schválila 3. 6. 2026, Senát 9. 7., prezident podepsal 16. 7. a vyšel ve Sbírce zákonů jako č. 129/2026 Sb.",
+  "stav": "Novela byla vyhlášena jako zákon č. 129/2026 Sb. Část agendy podpory bydlení převádí z obcí na úřady práce.",
   "predkladatel": "vláda, ministryně pro místní rozvoj Zuzana Mrázová (ANO)",
   "zpravodaj": "Eva Fialová (ANO)",
   "garancni_vybor": "výbor pro veřejnou správu a regionální rozvoj",
@@ -38,7 +38,7 @@
     "Zuzana Mrázová"
   ],
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený zákon mění",
     "nadpis": "Schválené znění",
     "text": "Vládní návrh byl původně krátký: měl hlavně zúžit, komu kontaktní místa pro bydlení musí radit. Velkou část změn přinesl až pozměňovací návrh zpravodajky Evy Fialové (ANO). Prošlo i několik návrhů opozice, s nimiž ministryně souhlasila.",
     "body": [
@@ -458,7 +458,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "hotovo",
       "datum": "Sbírka zákonů 23. 7. 2026",
@@ -474,7 +474,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministryně Zuzana Mrázová (ANO) říká, že vláda zdědila zákon složitý, drahý a plný duplicit, ve kterém se ztrácejí lidé, obce i stát. Cíle ani stavbu zákona prý nemění a závazky vůči Národnímu plánu obnovy dodrží. Pomoc má podle koalice jít těm nejzranitelnějším, ne komukoli. Úřady práce mají o lidech potřebné údaje, a proto na ně přechází část agendy. SPD původní zákon nepodpořila a novelu ano. Ministryně nakonec souhlasila s několika opozičními návrhy, mimo jiné s mírnějším příjmovým limitem a se zachováním původního okruhu lidí pro poradenství.",
+    "shrnuti": "Ministryně Zuzana Mrázová (ANO) chce podle svých slov zjednodušit složitý a drahý systém a zaměřit pomoc na nejzranitelnější. Přijala také část opozičních úprav, včetně mírnějšího příjmového limitu a zachování původního okruhu lidí pro poradenství.",
     "argumenty": [
       {
         "titulek": "Opravit, ne zrušit",
@@ -578,7 +578,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Zákon o podpoře bydlení připravila minulá vláda a nejhlasitěji ho hájili Piráti a STAN. Podle nich novela škrtá prevenci: poradenství má dostat až ten, komu hrozí ztráta bydlení, a ne každý, kdo se dostane do prvních potíží. Upozorňovali, že bytová nouze stojí veřejné rozpočty asi 4,1 miliardy ročně a že úřady práce jsou přetížené a sociální práci nedělají. Varovali před ohrožením evropských peněz a před obchodníky s chudobou. Ke konci se ale část opozice s koalicí dohodla: návrhy STAN, Pirátů, TOP 09 a jeden návrh KDU-ČSL prošly a zákon nakonec podpořilo víc poslanců, než má koalice.",
+    "shrnuti": "Piráti a STAN hájili původní zákon a varovali před omezením prevence a přetížením úřadů práce. Část opozice se nakonec s koalicí dohodla na změnách a zákon získal podporu i mimo koalici.",
     "argumenty": [
       {
         "titulek": "Konec prevence",
