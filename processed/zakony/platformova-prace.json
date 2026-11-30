@@ -9,8 +9,8 @@
   "perex": "Vláda přepisuje do českého práva evropskou směrnici o práci přes digitální platformy. Kdo pro aplikaci pracuje jako zaměstnanec, má se tak počítat, a když to platforma vidí jinak, bude muset dokázat opak. Algoritmy, které přidělují zakázky, mají být pod lidským dohledem.",
   "meta": "Zákon o platformové práci (tisk 301) krok po kroku: hlasování, pozměňovací návrhy a citace vlády i opozice ze stenozáznamů.",
   "seo_title": "Zákon o platformové práci: cesta zákona a hlasování",
-  "aktualizovano": "29.11.2026",
-  "aktualizovano_iso": "2026-11-29",
+  "aktualizovano": "30.11.2026",
+  "aktualizovano_iso": "2026-11-30",
   "publikovano": "29.11.2026",
   "temata": [
     "vl-n-z-o-platformove-praci"
@@ -243,7 +243,15 @@
           "dulezite": true
         }
       ],
-      "slovnicek": "druhe-cteni"
+      "slovnicek": "druhe-cteni",
+      "vydani": [
+        {
+          "schuze": 37,
+          "datum_unl": "26.11.2026",
+          "slug": "vl-n-z-o-platformove-praci",
+          "label": "Nejsme v divadle (26. 11.)"
+        }
+      ]
     },
     {
       "id": "3-cteni",
