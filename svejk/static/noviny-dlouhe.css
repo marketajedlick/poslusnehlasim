@@ -3,11 +3,16 @@
   --char:#262626;
   --white:#ffffff;
   --orange:#ff4411;
+  /* Tmavší oranžová pro TEXT na krémovém/bílém pozadí (WCAG AA):
+     --orange jako text má jen 3,1:1. Plochy, linky a rámečky zůstávají
+     v původní barvě. Žlutá čísla článků a oranžový kalendářík jsou
+     vědomá výjimka (design). */
+  --orange-text:#b8320b;
   --terra:#cf5a31;
   --yellow:#f4c430;
   --mustard:#e6c25a;
   --red:#c23a2b;
-  --green:#1f8a5b;
+  --green:#177a4f;
   --ink:#6b6355;
   --ink-body:#4a453f;
   --footer:#5f5952;
@@ -456,7 +461,8 @@ button{font:inherit;cursor:pointer}
   color:var(--muted);
 }
 .session-cal-cell.is-ghost{
-  opacity:.35;
+  /* dny sousedního měsíce: skryté (zašedlé by neprošly kontrastem WCAG) */
+  visibility:hidden;
 }
 .session-cal-cell.is-today{
   border-radius:50%;
@@ -553,7 +559,7 @@ button{font:inherit;cursor:pointer}
 }
 .card-orange{
   background:color-mix(in srgb, var(--orange) 82%, var(--yellow));
-  color:var(--white);
+  color:var(--char);
   padding:16px 20px;
   text-align:center;
   border-radius:6px;
@@ -778,7 +784,6 @@ button{font:inherit;cursor:pointer}
   border:2px solid;
   border-radius:4px;
   padding:4px 9px 3px;
-  opacity:.95;
 }
 @media(min-width:1200px){
   .article-num{font-size:108px;line-height:.74}
@@ -793,16 +798,15 @@ button{font:inherit;cursor:pointer}
   }
 }
 .stamp.schvaleno,.stamp.zvoleno{color:var(--green);border-color:var(--green)}
-.stamp.zamiteno,.stamp.odlozeno{color:var(--orange);border-color:var(--orange)}
+.stamp.zamiteno,.stamp.odlozeno{color:var(--orange-text);border-color:var(--orange)}
 .stamp.prvni_cteni{
-  color:var(--orange);
+  color:var(--orange-text);
   border-color:var(--orange);
 }
 .stamp.debata{
-  color:var(--yellow);
+  color:var(--char);
   border-color:var(--yellow);
-  background:transparent;
-  opacity:1;
+  background:var(--yellow);
 }
 .article-body .article-lead{
   font-weight:400;
@@ -846,7 +850,7 @@ button{font:inherit;cursor:pointer}
   line-height:inherit;
   letter-spacing:normal;
   text-transform:none;
-  color:var(--orange);
+  color:var(--orange-text);
 }
 .divider{
   border-top:1px solid var(--border);
@@ -1053,9 +1057,9 @@ a.jazykolam-psp-link{
   font-size:12px;
   font-family:var(--font-sans);
   font-weight:700;
-  color:var(--orange);
+  color:var(--orange-text);
   text-decoration:none;
-  border-bottom:1px solid rgba(255,68,17,.35);
+  border-bottom:1px solid rgba(184,50,11,.35);
   padding-bottom:1px;
   margin-left:6px;
   white-space:nowrap;
@@ -1188,10 +1192,10 @@ a.steno-link .term-term{
   font-size:16px;
 }
 .kuriozita-link{
-  color:var(--orange);
+  color:var(--orange-text);
   font-weight:700;
   text-decoration:none;
-  border-bottom:1px solid rgba(255,68,17,.35);
+  border-bottom:1px solid rgba(184,50,11,.35);
   padding-bottom:1px;
 }
 .correction-row{
@@ -1573,7 +1577,7 @@ a.steno-link .term-term{
   color:var(--ink);
   margin:0 0 7px;
 }
-.sheet-panel.is-share .sheet-kicker{color:var(--orange)}
+.sheet-panel.is-share .sheet-kicker{color:var(--orange-text)}
 .sheet-term{
   font-family:var(--font-serif);
   font-weight:700;
@@ -1725,7 +1729,7 @@ body.static-page{
   font-size:12px;
   letter-spacing:.12em;
   text-transform:uppercase;
-  color:var(--orange);
+  color:var(--orange-text);
   margin-bottom:8px;
 }
 .page-title,
@@ -1759,7 +1763,7 @@ body.static-page{
 }
 .page-head .site-nav{margin-top:16px}
 .page-head--steno .page-title,
-.page-head--steno .steno-title{color:var(--orange)}
+.page-head--steno .steno-title{color:var(--orange-text)}
 .page-head--vyznamenani{
   border-bottom:none;
   padding-bottom:0;
@@ -1811,9 +1815,9 @@ body.static-page{
   font-size:13px;
   letter-spacing:.02em;
   text-transform:none;
-  color:var(--orange);
+  color:var(--orange-text);
   text-decoration:none;
-  border-bottom:1px solid rgba(255,68,17,.35);
+  border-bottom:1px solid rgba(184,50,11,.35);
   padding-bottom:1px;
   white-space:nowrap;
   flex:none;
@@ -1825,9 +1829,9 @@ body.static-page{
   font-size:13px;
   letter-spacing:.02em;
   text-transform:none;
-  color:var(--orange);
+  color:var(--orange-text);
   text-decoration:none;
-  border-bottom:1px solid rgba(255,68,17,.35);
+  border-bottom:1px solid rgba(184,50,11,.35);
   padding-bottom:1px;
   white-space:nowrap;
   flex:none;
@@ -1882,11 +1886,11 @@ body.static-page{
 .archive-chip:hover{
   border-color:var(--orange);
   background:rgba(255,68,17,.08);
-  color:var(--orange);
+  color:var(--orange-text);
 }
 .archive-chip.is-current{
-  border-color:var(--orange);
-  background:var(--orange);
+  border-color:var(--orange-text);
+  background:var(--orange-text);
   color:var(--white);
   pointer-events:none;
 }
@@ -2079,7 +2083,7 @@ h1.edition-day-meta{
   font-weight:700;
 }
 .breadcrumbs-item a{
-  color:var(--orange);
+  color:var(--orange-text);
   text-decoration:none;
   border-bottom:1px solid rgba(255,68,17,.25);
   padding-bottom:1px;
@@ -2136,9 +2140,9 @@ h1.edition-day-meta{
   color:var(--char);
 }
 .soukromi-section a{
-  color:var(--orange);
+  color:var(--orange-text);
   text-decoration:none;
-  border-bottom:1px solid rgba(255,68,17,.35);
+  border-bottom:1px solid rgba(184,50,11,.35);
 }
 .soukromi-section a:hover{border-bottom-color:var(--orange)}
 .soukromi-heading{
@@ -2152,7 +2156,7 @@ h1.edition-day-meta{
 }
 .cookie-settings-btn{
   font:inherit;
-  color:var(--orange);
+  color:var(--orange-text);
   background:none;
   border:none;
   padding:0;
@@ -2197,9 +2201,9 @@ h1.edition-day-meta{
   color:var(--ink-body);
 }
 .cookie-consent-text a{
-  color:var(--orange);
+  color:var(--orange-text);
   text-decoration:none;
-  border-bottom:1px solid rgba(255,68,17,.35);
+  border-bottom:1px solid rgba(184,50,11,.35);
   padding-bottom:1px;
 }
 .cookie-consent-text a:hover{border-bottom-color:var(--orange)}
@@ -2272,7 +2276,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
   font-weight:900;
   font-size:clamp(36px,10vw,52px);
   letter-spacing:.08em;
-  color:var(--orange);
+  color:var(--orange-text);
   line-height:1;
 }
 .notfound-body{text-align:center}
@@ -2406,7 +2410,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
   font-weight:900;
   font-size:24px;
   line-height:1;
-  color:var(--orange);
+  color:var(--orange-text);
   text-align:right;
   white-space:nowrap;
 }
@@ -2426,7 +2430,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
   font-size:8px;
   letter-spacing:.14em;
   text-transform:uppercase;
-  color:var(--orange);
+  color:var(--orange-text);
   line-height:1.15;
   transform:rotate(-3deg);
 }
@@ -2448,9 +2452,9 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
   text-align:center;
 }
 .pivo-pay-note a{
-  color:var(--orange);
+  color:var(--orange-text);
   text-decoration:none;
-  border-bottom:1px solid rgba(255,68,17,.35);
+  border-bottom:1px solid rgba(184,50,11,.35);
 }
 .pivo-pay-note a:hover{border-bottom-color:var(--orange)}
 .pivo-quote{
@@ -2601,7 +2605,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
   font-family:var(--font-serif);
   font-size:18px;
   line-height:1.35;
-  color:var(--orange);
+  color:var(--orange-text);
   text-decoration:underline dotted rgba(232,93,4,.55);
   text-underline-offset:3px;
 }
@@ -2676,7 +2680,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
 .slovnicek-related-link{
   font-family:var(--font-serif);
   font-size:17px;
-  color:var(--orange);
+  color:var(--orange-text);
   text-decoration:underline dotted rgba(232,93,4,.55);
   text-underline-offset:3px;
 }
@@ -2769,7 +2773,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
 .zakon-track-step--probiha a{color:var(--char)}
 .zakon-track-step--probiha .zakon-track-label{background:var(--yellow);padding:1px 4px}
 .zakon-track-step--neprobehlo .zakon-track-dot{border-style:dashed;opacity:.5}
-.zakon-track-step a:hover .zakon-track-label{color:var(--orange)}
+.zakon-track-step a:hover .zakon-track-label{color:var(--orange-text)}
 .zakon-now{
   margin:12px auto 18px;
   font-family:var(--font-serif);font-size:1rem;line-height:1.45;color:var(--ink-body);
@@ -2787,7 +2791,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
 .zakon-meta div{display:flex;gap:6px;align-items:baseline}
 .zakon-meta dt{color:var(--muted);font-weight:500}
 .zakon-meta dd{margin:0;font-weight:700;color:var(--char)}
-.zakon-meta a{color:var(--orange);text-decoration:none}
+.zakon-meta a{color:var(--orange-text);text-decoration:none}
 .zakon-head .site-nav{margin-top:10px}
 
 .zakon-jump{
@@ -2866,7 +2870,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
 }
 .zakon-zneni-eyebrow{
   margin:0 0 4px;font-family:var(--font-sans);font-size:11px;font-weight:800;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--orange);
+  text-transform:uppercase;color:var(--orange-text);
 }
 .zakon-zneni-title{
   margin:0 0 8px;font-family:var(--font-sans);font-weight:900;font-size:20px;line-height:1.15;color:var(--char);
@@ -2874,7 +2878,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
 .zakon-zneni p{margin:0 0 10px}
 .zakon-zneni-list{margin:0 0 10px;padding-left:1.1em}
 .zakon-zneni-list li{margin:0 0 6px}
-.zakon-zneni-list li::marker{color:var(--orange)}
+.zakon-zneni-list li::marker{color:var(--orange-text)}
 .zakon-zneni-changes{
   font-family:var(--font-sans);font-size:13px;color:var(--muted);
   border-top:1px dashed var(--border-strong);padding-top:9px;margin-bottom:0 !important;
@@ -2929,7 +2933,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
 .zakon-faze-links{
   margin:10px 0 0;font-family:var(--font-sans);font-size:13px;color:var(--muted);
 }
-.zakon-faze-links a{color:var(--orange);text-decoration:none;font-weight:700}
+.zakon-faze-links a{color:var(--orange-text);text-decoration:none;font-weight:700}
 
 .zakon-kroky{list-style:none;margin:12px 0 0;padding:0}
 .zakon-krok{
@@ -2937,7 +2941,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
 }
 .zakon-krok:last-child{border-bottom:none;margin-bottom:0}
 .zakon-krok-time{
-  margin:0 0 2px;font-family:var(--font-sans);font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--orange);
+  margin:0 0 2px;font-family:var(--font-sans);font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--orange-text);
 }
 .zakon-krok-text{margin:0 0 6px;font-family:var(--font-serif);font-size:.97rem;line-height:1.5;color:var(--ink-body)}
 .zakon-krok--key .zakon-krok-text{color:var(--char)}
@@ -2975,7 +2979,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
 .zakon-vote-group > summary::-webkit-details-marker,
 .zakon-more > summary::-webkit-details-marker{display:none}
 .zakon-vote-group > summary::before,
-.zakon-more > summary::before{content:"+ ";color:var(--orange)}
+.zakon-more > summary::before{content:"+ ";color:var(--orange-text)}
 .zakon-vote-group[open] > summary::before,
 .zakon-more[open] > summary::before{content:"− "}
 .zakon-note{margin:6px 0 0;font-family:var(--font-serif);font-style:italic;font-size:.9rem;color:var(--muted)}
@@ -3052,7 +3056,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
   transition:transform .15s ease, box-shadow .15s ease;
 }
 .zakony-card-link:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--orange)}
-.zakony-card-eyebrow{margin:0 0 4px;font-family:var(--font-sans);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+.zakony-card-eyebrow{margin:0 0 4px;font-family:var(--font-sans);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-text)}
 .zakony-card-title{margin:0 0 8px;font-family:var(--font-sans);font-weight:900;font-size:22px;line-height:1.1;text-transform:uppercase;color:var(--char)}
 .zakony-card-perex{margin:0 0 14px;font-family:var(--font-serif);font-size:1rem;line-height:1.5;color:var(--ink-body)}
 .zakon-track--mini{margin:0 0 8px;max-width:none}
@@ -3069,11 +3073,11 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
   box-shadow:3px 3px 0 var(--char);
 }
 .zakon-article-link:hover{background:var(--orange);color:var(--white)}
-.zakon-krok-ed{font-family:var(--font-sans);font-size:11.5px;font-weight:700;color:var(--orange);text-decoration:none;white-space:nowrap}
+.zakon-krok-ed{font-family:var(--font-sans);font-size:11.5px;font-weight:700;color:var(--orange-text);text-decoration:none;white-space:nowrap}
 .zakon-krok-ed:hover,.zakon-krok-src:hover,.zakon-quote-src:hover,.zakon-vote-link:hover{text-decoration:underline}
 .zakon-faze-gloss{margin:-2px 0 8px;font-family:var(--font-sans);font-size:12px}
 .zakon-faze-gloss a{color:var(--muted);text-decoration:underline dotted;text-underline-offset:3px}
-.zakon-faze-gloss a:hover{color:var(--orange)}
+.zakon-faze-gloss a:hover{color:var(--orange-text)}
 .zakon-krok-tag{
   display:inline-block;margin-left:6px;padding:0 5px;font-size:10px;font-weight:800;letter-spacing:.08em;
   text-transform:uppercase;color:var(--white);background:var(--char);vertical-align:1px;
@@ -3088,7 +3092,7 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
   list-style:none;padding:6px 0;
 }
 .article-more > summary::-webkit-details-marker{display:none}
-.article-more > summary::before{content:"+ ";color:var(--orange)}
+.article-more > summary::before{content:"+ ";color:var(--orange-text)}
 .article-more[open] > summary::before{content:"− "}
 .article-more > .p{margin-top:10px}
 
