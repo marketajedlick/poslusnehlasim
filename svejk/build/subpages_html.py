@@ -18,7 +18,7 @@ from markupsafe import Markup
 
 from svejk.build.day_content import DenContent, build_den_content, datum_day_month, datum_design
 from svejk.build.io import read_json
-from svejk.build.seo import SITE_NAME, edition_published_iso, site_meta_description
+from svejk.build.seo import SITE_NAME, edition_published_iso, site_meta_description, steno_meta_description
 from svejk.build.steno_sources import steno_sources_href
 from svejk.glossary import slovnicek_anchor, slovnicek_display_term, slovnicek_entries, slovnicek_term_label
 from svejk.build.publish import list_site_editions
@@ -296,7 +296,9 @@ def render_steno_sources_html(
     page_title = st.get("page_title", "Stenoprotokol")
     page_gloss = st.get("page_gloss", "")
     page_explain = st.get("page_explain", "")
-    page_description = page_gloss or page_title
+    page_description = steno_meta_description(
+        f"{d.day}. {d.month}. {d.year}", [b.title for b in blocks]
+    )
     if link_mode == "pages":
         edition_href = edition_pages_href(obdobi, schuze, datum_unl, base_path)
         # Self-referenční canonical — steno je indexovatelné jako vlastní stránka.

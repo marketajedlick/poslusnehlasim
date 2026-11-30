@@ -17,6 +17,7 @@ from svejk.build.seo import (
     slovnicek_term_page_title,
     site_brand_line,
     site_meta_description,
+    steno_meta_description,
     website_json_ld,
     write_llms_txt,
     write_robots_txt,
@@ -455,3 +456,13 @@ def test_sitemap_lastmod_ignores_machine_timezone(tmp_path, monkeypatch) -> None
         time.tzset()
     assert "<lastmod>2026-06-26</lastmod>" in xml
     assert "2026-06-25" not in xml
+
+
+def test_steno_meta_description_unique_per_day() -> None:
+    a = steno_meta_description("15. 4. 2026", ["Pravidla výdajů prošla"])
+    b = steno_meta_description("30. 6. 2026", ["Klimatická krize skončila", "Malá"])
+    assert a == "Doslovné citace ze Sněmovny k vydání 15. 4. 2026: Pravidla výdajů prošla."
+    assert "30. 6. 2026" in b and "Klimatická krize skončila; Malá" in b
+    long = steno_meta_description("1. 1. 2026", ["Velmi dlouhý nadpis tématu"] * 20)
+    assert len(long) <= 155 and long.endswith("…")
+    assert steno_meta_description("1. 1. 2026", []) == "Doslovné citace ze Sněmovny k vydání 1. 1. 2026."
