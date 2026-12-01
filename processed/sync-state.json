@@ -336,12 +336,14 @@
       "count": 209,
       "max_cislo": 209,
       "last_datum": "27.11.2026",
-      "steno_count": 992,
-      "last_steno_poradi": 992,
+      "steno_count": 1155,
+      "last_steno_poradi": 1155,
       "last_steno_datum": "2026-11-27",
-      "synced_at": "2026-11-28T03:14:45.183863+00:00"
+      "synced_at": "2026-12-01T23:44:18.918342+00:00"
     }
   },
-  "updated_at": "2026-12-01T09:48:31.545177+00:00",
-  "last_updated_schuze": []
+  "updated_at": "2026-12-01T23:44:18.918367+00:00",
+  "last_updated_schuze": [
+    37
+  ]
 }
