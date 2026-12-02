@@ -1,11 +1,11 @@
 {
   "obdobi": 2025,
   "unl": {
-    "etag": "6b0e1ac2-359a32",
-    "last_modified": "Tue, 01 Dec 2026 00:54:26 GMT",
-    "content_length": 3512882,
-    "lines": 2911,
-    "fetched_at": "2026-12-01T09:45:51.195760+00:00"
+    "etag": "6b0f6c43-3602e6",
+    "last_modified": "Wed, 02 Dec 2026 00:54:27 GMT",
+    "content_length": 3539686,
+    "lines": 2962,
+    "fetched_at": "2026-12-02T16:37:11.940026+00:00"
   },
   "schuze": {
     "18": {
@@ -333,16 +333,16 @@
       "synced_at": "2026-11-14T01:23:57.673800+00:00"
     },
     "37": {
-      "count": 209,
-      "max_cislo": 209,
-      "last_datum": "27.11.2026",
-      "steno_count": 1155,
-      "last_steno_poradi": 1155,
-      "last_steno_datum": "2026-11-27",
-      "synced_at": "2026-12-01T23:44:18.918342+00:00"
+      "count": 260,
+      "max_cislo": 260,
+      "last_datum": "02.12.2026",
+      "steno_count": 1522,
+      "last_steno_poradi": 1522,
+      "last_steno_datum": "2026-12-01",
+      "synced_at": "2026-12-02T16:46:00.643004+00:00"
     }
   },
-  "updated_at": "2026-12-01T23:44:18.918367+00:00",
+  "updated_at": "2026-12-02T16:46:00.643025+00:00",
   "last_updated_schuze": [
     37
   ]
