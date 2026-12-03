@@ -31,12 +31,12 @@
     "s16:novela-z-o-statni-socialni-podpore",
     "s19:novela-z-o-statni-socialni-podpore"
   ],
-  "stav": "Platí. Sněmovna zákon schválila 15. 5. 2026 (128 pro, nikdo proti), Senát ho schválil 28. 5., prezident podepsal 5. 6. a ve Sbírce zákonů vyšel jako č. 93/2026 Sb.",
+  "stav": "Zákon byl vyhlášen jako č. 93/2026 Sb. Odkládá změny ve vyřizování dávek státní sociální podpory.",
   "predkladatel": "poslanec Aleš Juchelka (ANO), ministr práce a sociálních věcí; spolupředkladatelé Jana Pastuchová a Igor Hendrych (oba ANO)",
   "zpravodaj": "Renata Oulehlová (ANO)",
   "garancni_vybor": "výbor pro sociální politiku",
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený zákon mění",
     "nadpis": "Prošlo, jak bylo navrženo",
     "text": "Zákon nic neruší, jen posouvá termíny. Změny v tom, jak úřady vyřizují dávky státní sociální podpory, měly podle zákonů z minulého volebního období naběhnout k 1. červenci 2026.",
     "body": [
@@ -319,7 +319,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "hotovo",
       "datum": "červen 2026",
@@ -337,7 +337,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Opozice odklad většinou nezpochybňovala a nikdo nehlasoval proti. Lidovci ho podpořili jako úpravu tempa, ne směru, Starostové nevetovali zrychlené projednání kvůli lidem, kteří na dávky čekají. Vadilo jí ale, jak se k odkladu došlo: podle ní ministerstvo místo digitalizace řešilo personální audity, návrh přišel pozdě a ministr pak opozici vyhrožoval, že za kolaps výplat bude moct ona. ODS a TOP 09 proto zrychlené schválení vetovaly. Opozice chtěla zákon využít i k dalším změnám: Piráti k valorizaci rodičovského příspěvku, poslankyně TOP 09, STAN, KDU-ČSL a Pirátů k úpravě rodičovského příspěvku před porodem. Nic z toho neprošlo.",
+    "shrnuti": "Opozice odklad většinou podpořila, kritizovala ale pozdní přípravu a postup ministerstva. ODS a TOP 09 zablokovaly schválení hned v prvním čtení; opoziční návrhy na další úpravy rodičovského příspěvku neprošly.",
     "argumenty": [
       {
         "titulek": "Chyba je v řízení, ne v cíli",
@@ -439,7 +439,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministr práce a sociálních věcí Aleš Juchelka (ANO) opakoval, že jde o čistě technickou věc: nic se neruší, jen posouvá, protože systémy úřadů zaměstnává superdávka. Kdyby termín 1. července 2026 zůstal, hrozil by podle něj legislativní pat, kolaps informačních systémů, zastavení výplaty dávek statisícům lidí a žaloby na stát. Termíny podle koalice nastavila minulá vláda, i když jí odborníci říkali, že se nestihnou, a nová vláda za sto dní jejich práci nedohoní. Zrychlené projednání proto žádala jako pomoc lidem, kteří na dávky čekají. Pozměňovací návrhy opozice k rodičovskému příspěvku ministr nepodpořil.",
+    "shrnuti": "Ministr práce Aleš Juchelka (ANO) označoval odklad za technickou nutnost, protože informační systémy zaměstnává zavádění superdávky. Bez posunu termínů podle něj hrozily výpadky výplaty dávek; další změny rodičovského příspěvku nepodpořil.",
     "argumenty": [
       {
         "titulek": "Technická věc, ne politika",

@@ -34,8 +34,8 @@ from svejk.strings import load_strings
 
 INDEX_TITLE = "Zákony"
 INDEX_GLOSS = (
-    "Jak zákon putuje Sněmovnou: od prvního čtení po podpis. "
-    "Uprostřed co prošlo a v jakém znění, po stranách co k tomu řekla vláda a opozice."
+    "Co mají zákony změnit, koho se týkají a kde je jejich projednávání. "
+    "Přehled změn, hlasování a argumentů vlády i opozice na jednom místě."
 )
 
 

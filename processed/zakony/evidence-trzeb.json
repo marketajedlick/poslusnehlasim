@@ -39,12 +39,12 @@
     "vl-n-z-o-evidenci-trzeb",
     "vl-n-z-o-evidenci-trzeb-2"
   ],
-  "stav": "Zákon platí. Vyšel ve Sbírce zákonů jako č. 180/2026 Sb. Evidence se má podle ministryně financí spustit 1. ledna 2027, první měsíc v pilotním režimu bez pokut.",
+  "stav": "Zákon byl vyhlášen jako č. 180/2026 Sb. Podle ministryně financí má evidence začít 1. 1. 2027, první měsíc bez pokut.",
   "predkladatel": "vláda, místopředsedkyně vlády a ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Vlastimil Hebr (ANO)",
   "garancni_vybor": "rozpočtový výbor",
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený zákon mění",
     "nadpis": "Platí sněmovní znění z 15. července",
     "text": "Senát zákon vrátil se čtyřmi změnami, Sněmovna je odmítla a 9. září setrvala na svém textu. Platí tedy verze, kterou poslanci schválili ve třetím čtení.",
     "body": [
@@ -601,7 +601,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
       "datum": "od 1. 1. 2027 (spuštění evidence)",
@@ -619,30 +619,30 @@
       "STAN",
       "Piráti"
     ],
-    "shrnuti": "ODS a TOP 09 návrat EET odmítají celý. Podle nich má finanční správa kontrolní hlášení a další nástroje a většina plateb už jde kartou, takže evidence je zbytečná a jen projevuje nedůvěru k podnikatelům. Opozice nevěří odhadu výnosu a vadí jí, že stát chce evidovat i platby kartou, které už mají bankovní stopu. Varovala před zneužitím dat a před dopadem na drobné živnostníky, kterým placený režim EET OFF podle ní nepomůže. Kritizovala i to, že k EET vláda přibalila daňové slevy. Piráti řekli, že EET 2.0 přímo neodmítají, ale mají řadu výhrad. Senátní změny opozice uvítala, TOP 09 ale nepodpořila ani senátní verzi.",
+    "shrnuti": "ODS a TOP 09 návrat EET odmítají jako zbytečnou zátěž pro podnikatele. Opozice zpochybňuje odhad výnosu a varuje před sběrem dat i dopady na malé živnostníky; Piráti evidenci přímo neodmítají, mají ale výhrady k její podobě.",
     "argumenty": [
       {
-        "titulek": "Zbytečné, finanční správa vidí i bez EET",
+        "titulek": "Podle opozice má finanční správa dost nástrojů",
         "text": "Finanční správa má kontrolní hlášení a další nástroje. Bezhotovostní platby tvoří podle Jana Skopečka (ODS) 80 až 85 procent hodnoty spotřebitelských plateb, hotovost jen 15 až 20 procent."
       },
       {
-        "titulek": "Karty mají stopu, není třeba je hlásit",
+        "titulek": "Opozice odmítá evidovat platby kartou",
         "text": "Platba kartou zůstává u banky. Opozice se odvolávala na nález Ústavního soudu z roku 2017, který tehdy převody z EET vyřadil. Matěj Ondřej Havel (TOP 09) to nazval digitální duplicitou."
       },
       {
-        "titulek": "Výnos je hausnumero",
+        "titulek": "Opozice zpochybňuje odhad výnosu",
         "text": "Zdeněk Hřib (Piráti) připomněl, že první EET měla vynést 10 miliard za tři roky. Opozice se ptala, kolik bude systém stát státní rozpočet i podnikatele a jaký bude čistý výsledek."
       },
       {
-        "titulek": "Dopadne na nejmenší",
-        "text": "Vedlejší živnostníci nemůžou do paušálního režimu, takže jim EET OFF nepomůže. Senioři nebo maminky s drobným přivýdělkem buď zaplatí systém, nebo skončí. Za výjimku přes EET OFF se navíc platí 1 400 korun měsíčně."
+        "titulek": "Obavy o nejmenší podnikatele",
+        "text": "Opozice upozorňuje, že vedlejší živnostníci nemohou do paušálního režimu, a EET OFF jim proto nepomůže. Obává se, že drobní podnikatelé budou muset platit za systém, nebo činnost ukončí. Za režim EET OFF se navíc platí 1 400 korun měsíčně."
       },
       {
         "titulek": "Data bez pojistek",
         "text": "Stát podle Petra Bendla (ODS) dostane datový rentgen českého podnikání. Opozice chtěla data jen pro daňové účely, záznam přístupů a vysoké pokuty za zneužití. Neprošlo."
       },
       {
-        "titulek": "Daňové dárky přibalené k EET",
+        "titulek": "Spor o připojené daňové úlevy",
         "text": "Spropitné, školkovné, sleva na studenta a nižší DPH na nealko podle opozice nemají s evidencí co dělat a měly se projednat zvlášť. KDU-ČSL vadilo, že školkovné nedosáhne na rodiny, které ho potřebují nejvíc."
       }
     ],
@@ -726,7 +726,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministryně financí Alena Schillerová (ANO) tvrdí, že EET 2.0 narovná podnikání: kdo platí daně poctivě, nemá být v nevýhodě proti tomu, kdo tržby tají. Nová verze je podle ní jednodušší než ta z roku 2016, bez účtenek, s aplikací zdarma a s minimem údajů. Evidovat se má každá platba při osobním kontaktu, ať bankovkou, nebo kartou, protože jinak by se systém dal snadno obejít a finanční správa by přišla o data. Vláda se opírá o podporu Hospodářské komory a dalších svazů a o průzkum STEM, podle kterého EET chce 65 procent lidí. Z výnosu chce vrátit školkovné, slevu na studenta a benefity a pomoct gastronomii. Motoristé EET v programu neměli a přidali se kvůli výjimce pro nejmenší a slibu nezvyšovat daně.",
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) hájí EET jako jednodušší nástroj proti zatajeným tržbám a zdroj peněz na daňové úlevy. Motoristé podporu spojují s výjimkou pro nejmenší podnikatele a slibem nezvyšovat daně.",
     "argumenty": [
       {
         "titulek": "Stejná pravidla pro všechny",
@@ -738,7 +738,7 @@
       },
       {
         "titulek": "Na způsobu placení nezáleží",
-        "text": "Platí se kartou, mobilem, hodinkami i QR kódem. Kdyby se evidovala jen hotovost, systém by od začátku zaostával a obcházel by se přes cizí účty, elektronické peněženky nebo zahraniční platební služby."
+        "text": "Vláda chce evidovat platby při osobním kontaktu bez ohledu na způsob placení. Evidence pouze hotovosti by podle ní umožnila systém obcházet přes cizí účty, elektronické peněženky nebo zahraniční platební služby."
       },
       {
         "titulek": "Peníze bez zvyšování daní",

@@ -4,11 +4,11 @@
   "obdobi": 2025,
   "tisk": 119,
   "eyebrow": "Sněmovní tisk 119 · poslanecký návrh",
-  "nazev": "Penzistům se vrátí státní příspěvky z penzijka",
+  "nazev": "Vrácení státních příspěvků penzistům, kteří ukončili penzijko",
   "nazev_kratky": "Vrácení příspěvků penzistům",
-  "perex": "Od července 2024 nedostávají lidé se starobním důchodem na penzijní spoření státní příspěvek, ale bez sankce ze smlouvy odejít nemohli. Novela je pouští ven a těm, kdo už odešli a o příspěvky přišli, je vrací. Platí jako zákon č. 128/2026 Sb.",
-  "meta": "Vrácení státních příspěvků penzistům v penzijním spoření (tisk 119) krok po kroku: hlasování, pozměňovací návrhy a citace koalice i opozice ze stenozáznamů.",
-  "seo_title": "Penzijko: penzistům se vrátí státní příspěvky, cesta zákona",
+  "perex": "Novela umožňuje lidem se starobním důchodem ukončit penzijní spoření bez sankce. Těm, kteří už odešli a přišli o připsané státní příspěvky, je vrací. Neobnovuje pravidelné státní příspěvky, které penzisté od července 2024 nedostávají.",
+  "meta": "Vrácení ztracených státních příspěvků penzistům po ukončení spoření (tisk 119): co novela mění, jak se o ní hlasovalo a co zaznělo v debatě.",
+  "seo_title": "Vrácení příspěvků penzistům po ukončení penzijka: cesta zákona",
   "nazev_oficialni": "Návrh poslanců Aleny Schillerové, Patrika Nachera, Borise Šťastného, Tomia Okamury a Taťány Malé na vydání zákona, kterým se mění zákon č. 427/2011 Sb., o doplňkovém penzijním spoření, ve znění pozdějších předpisů, a zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů",
   "typ_predpisu": "poslanecký návrh zákona",
   "meni_predpisy": [
@@ -35,14 +35,14 @@
     "s13:novela-z-o-doplnkovem-penzijnim-sporeni",
     "s20:novela-z-o-doplnkovem-penzijnim-sporeni"
   ],
-  "stav": "Platí. Sněmovna novelu schválila 27. 5. 2026, Senát 9. 7., prezident ji podepsal 16. 7. a 23. 7. 2026 vyšla ve Sbírce zákonů jako zákon č. 128/2026 Sb.",
+  "stav": "Novela byla vyhlášena jako zákon č. 128/2026 Sb. O vrácení ztracených příspěvků se žádá u vlastní penzijní společnosti.",
   "predkladatel": "poslanci Alena Schillerová, Patrik Nacher, Taťána Malá (ANO), Boris Šťastný (Motoristé) a Tomio Okamura (SPD)",
   "zpravodaj": "Vladimír Pikora (Motoristé)",
   "garancni_vybor": "rozpočtový výbor",
   "zneni": {
-    "eyebrow": "Znění na stole",
-    "nadpis": "Prošlo tak, jak to poslanci koalice navrhli",
-    "text": "Novela opravuje změnu, kterou prosadila vláda Petra Fialy. Od 1. 7. 2024 lidé s přiznaným starobním důchodem nedostávají na doplňkové penzijní spoření státní příspěvek. Kdo ale neměl za sebou pět let spoření, nemohl ze smlouvy odejít bez ztráty.",
+    "eyebrow": "Co schválený zákon mění",
+    "nadpis": "Odchod bez sankce a vrácení ztracených příspěvků",
+    "text": "Novela mění podmínky odchodu ze spoření. Od 1. 7. 2024 lidé s přiznaným starobním důchodem nedostávají na doplňkové penzijní spoření státní příspěvek. Kdo ale neměl za sebou pět let spoření, nemohl ze smlouvy odejít bez ztráty.",
     "body": [
       "Lidé se starobním důchodem můžou ze spoření odejít bez sankce, i když nemají odspořeno pět let. Podle Aleny Schillerové (ANO) jde asi o 150 000 lidí. Kdo chce, může spořit dál a dál si odečítat příspěvky z daní.",
       "Kdo už odešel a přišel o připsané státní příspěvky, případně o vlastní peníze, dostane je zpět. Na konci roku 2025 to podle Schillerové bylo asi 14 000 lidí, Patrik Nacher (ANO) mluvil o 16 000, z nich asi sto přišlo i o vlastní vklady.",
@@ -293,7 +293,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "hotovo",
       "datum": "Sbírka 23. 7. 2026",
@@ -311,7 +311,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Opozice se rozdělila. STAN a Piráti návrh podpořili a rychlé schválení nevetovali. ODS, TOP 09 a KDU-ČSL veto daly, takže zákon šel výborem. Bránily původní změnu z roku 2024: stát má přispívat na spoření na stáří, ne lidem, kteří už důchod mají. Ústavní soud ji podle nich potvrdil. Uznaly ale, že vznikla skupina uzamčených lidí, kteří nemohli odejít bez ztráty, a odchod bez sankce podpořily. Spor byl hlavně o to, jestli vracet peníze i těm, kdo odešli sami. Piráti chtěli novelu rovnou využít ke snížení poplatků fondů. V závěrečném hlasování byla proti jen sedmička poslanců.",
+    "shrnuti": "Opozice podpořila možnost odejít ze spoření bez sankce, lišila se ale v názoru na vracení peněz lidem, kteří už odešli. STAN a Piráti návrh podpořili od začátku, ODS, TOP 09 a KDU-ČSL zablokovaly zrychlené schválení.",
     "argumenty": [
       {
         "titulek": "Původní změna byla správná",
@@ -415,7 +415,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Návrh podali poslanci všech tří koaličních stran v čele s ministryní financí Alenou Schillerovou (ANO). Koalice tvrdí, že vláda Petra Fialy změnila pravidla u běžících smluv a lidi se starobním důchodem v systému zamkla: kdo odešel, přišel o připsané státní příspěvky, někdy i o vlastní peníze. Patrik Nacher (ANO) to nazval nepřímou retroaktivitou. Stát se podle koalice zachoval jako finanční šmejd, proti kterým sám přijímá zákony. Za obnovení důvěry ve spoření na stáří je podle ní 60 milionů korun nízká cena. Pozměňovací návrhy koalice odmítla, aby lidé dostali peníze co nejdřív. Změny poplatků slíbila ve vládní novele.",
+    "shrnuti": "Koalice chce napravit dopady změny pravidel na penzisty, kteří nemohli spoření ukončit bez ztráty peněz. Vrácení příspěvků podle ní obnoví důvěru ve spoření; další změny odmítla, aby se pomoc nezdržovala.",
     "argumenty": [
       {
         "titulek": "Pravidla se změnila uprostřed hry",

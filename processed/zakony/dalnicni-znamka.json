@@ -17,7 +17,7 @@
     "s30:novela-z-o-pozemnich-komunikacich-eu",
     "s31:novela-z-o-pozemnich-komunikacich"
   ],
-  "stav": "Zákon prošel celou cestou. Sněmovna ho schválila 23. 9. 2026, Senát se jím nezabýval, prezident ho podepsal 4. 11. a vyšel ve Sbírce zákonů jako č. 221/2026 Sb.",
+  "stav": "Zákon byl vyhlášen jako č. 221/2026 Sb. Podle ministra dopravy mají změny začít platit od 1. 1. 2027.",
   "predkladatel": "vláda, ministr dopravy Ivan Bednárik (za SPD)",
   "zpravodaj": "Marek Novák (ANO)",
   "garancni_vybor": "hospodářský výbor",
@@ -39,7 +39,7 @@
     "Ivan Bednárik"
   ],
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený zákon mění",
     "nadpis": "Schválené znění",
     "text": "Zákon je krátký, v původní podobě měl podle Jana Bauera (ODS) tři novelizační body. Sněmovna k němu přidala jednu změnu, 24hodinovou jednodenní známku.",
     "body": [
@@ -350,7 +350,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
       "datum": "Sbírka zákonů 19. 11. 2026",
@@ -366,7 +366,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministr dopravy Ivan Bednárik (za SPD) tvrdí, že známka zdražila příliš rychle: za tři roky z 1 500 na 2 570 Kč. Řidiči osobních aut podle něj nesou větší zátěž než kamiony, kterým mýto za stejnou dobu stouplo o 19 procent. Chybějící peníze chce vybrat na mýtu, hlavně od zahraničních kamionů. O ceně známky má podle koalice rozhodovat politická debata, ne automatický vzorec. Okamura (SPD) a Kolovratník (ANO) připomínali, že koalice tím plní slib. Kolovratník zrušení valorizace navrhoval už v minulém období.",
+    "shrnuti": "Ministr dopravy Ivan Bednárik (za SPD) chce zastavit rychlý růst ceny známek a chybějící peníze získat z mýta, hlavně od zahraničních kamionů. O ceně má podle koalice rozhodovat politická debata, ne automatický vzorec.",
     "argumenty": [
       {
         "titulek": "Známka zdražila o 71 procent",
@@ -468,7 +468,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Opozice tvrdí, že vláda nic nezlevňuje, jen zmrazí cenu, kterou nastavila minulá vláda, a že tím přijde o peníze na dálnice a silnice. Valorizace podle ní zdražovala známku o malé a předvídatelné částky, kolem 120 až 140 Kč ročně. Výpadek se podle opozice zaplatí z rozpočtu, tedy dluhem s úroky, nebo menšími investicemi, a za pár let přijde skokové zdražení. STAN, TOP 09 a KDU-ČSL navíc upozorňovaly, že kraje nedostanou nic na silnice II. a III. třídy. Připomínaly také, že ANO v roce 2023 označovalo známku za 2 300 Kč za zlodějinu.",
+    "shrnuti": "Opozice upozorňovala, že cena známky neklesne a státu budou chybět peníze na silnice a dálnice. Podle ní hrozí menší investice, vyšší dluh nebo pozdější skokové zdražení.",
     "argumenty": [
       {
         "titulek": "Nikdo nic nezlevňuje",

@@ -31,12 +31,12 @@
   "temata": [
     "novela-z-o-socialnich-sluzbach"
   ],
-  "stav": "Platí. Vyšel ve Sbírce zákonů 10. 6. 2026 jako č. 92/2026 Sb. Příspěvek na péči a dávky pro lidi se zdravotním postižením vyřizuje dál úřad práce, převod na správu sociálního zabezpečení je odložen na 1. 6. 2028.",
+  "stav": "Zákon byl vyhlášen jako č. 92/2026 Sb. Převod příspěvku na péči a dávek pro lidi se zdravotním postižením se odkládá na 1. 6. 2028.",
   "predkladatel": "poslanci Aleš Juchelka (ANO), ministr práce a sociálních věcí, a Jana Pastuchová (ANO); za navrhovatele vystupoval i Igor Hendrych (ANO)",
   "zpravodaj": "Renata Oulehlová (ANO)",
   "garancni_vybor": "výbor pro sociální politiku",
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený zákon mění",
     "nadpis": "Schválené znění: odklad o dva roky a vyšší příspěvek na mobilitu",
     "text": "Zákon hlavně posouvá termín jedné změny, kterou schválila minulá Sněmovna. K tomu trvale zvedá příspěvek na mobilitu pro lidi, kteří doma dýchají s pomocí přístroje.",
     "body": [
@@ -291,7 +291,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "hotovo",
       "datum": "10. 6. 2026",
@@ -309,7 +309,7 @@
       "STAN",
       "Piráti"
     ],
-    "shrnuti": "Proti zákonu nehlasoval nikdo z opozice. Uznala, že převod k 1. 7. 2026 se nestihne a že lidé na dávkách nesmí doplatit na nepřipravený systém. Vadilo jí ale, že se odkládá rovnou o dva roky. Exministr Marian Jurečka (KDU-ČSL), za kterého ministerstvo převod chystalo, by pochopil odklad o půl roku nebo o rok. Kluby ODS a TOP 09 vetovaly schválení hned v prvním čtení, STAN veto nedal. KDU-ČSL chtěla zvýšit příspěvek na péči, neprošlo to. Návrh na trvale vyšší příspěvek na mobilitu podepsali poslanci všech opozičních klubů spolu s koalicí.",
+    "shrnuti": "Opozice uznala nutnost odkladu, nesouhlasila ale s jeho délkou a postupem projednání. Zvýšení příspěvku na péči neprosadila; trvale vyšší příspěvek na mobilitu podpořili poslanci všech opozičních klubů spolu s koalicí.",
     "argumenty": [
       {
         "titulek": "Dva roky jsou moc",
@@ -408,7 +408,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministr práce a sociálních věcí Aleš Juchelka (ANO) podal zákon jako poslanec, kvůli časové tísni. Převod agend k 1. 7. 2026 podle koalice nebyl reálný, hrozily nefunkční systémy, delší řízení a ohrožené výplaty. Jana Pastuchová (ANO), která sama posuzuje žádosti o příspěvek na péči, mluvila o nejistotě pracovníků úřadů práce. Získaný čas chce využít na změnu posuzování. Vyšší příspěvek na mobilitu pro lidi na kyslíku podpořila koalice spolu s opozicí, zvýšení příspěvku na péči ministr teď odmítl.",
+    "shrnuti": "Ministr práce Aleš Juchelka (ANO) odklad vysvětluje nepřipravenými systémy a rizikem ohrožení výplat. Koalice chce získaný čas využít k přípravě změn a podpořila vyšší příspěvek na mobilitu, zvýšení příspěvku na péči ale ministr odmítl.",
     "argumenty": [
       {
         "titulek": "Systémy by to nestihly",

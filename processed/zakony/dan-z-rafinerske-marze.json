@@ -4,9 +4,9 @@
   "obdobi": 2025,
   "tisk": 311,
   "eyebrow": "Sněmovní tisk 311 · vládní návrh",
-  "nazev": "Mimořádná daň z nárůstu rafinérské marže",
+  "nazev": "Návrh mimořádné daně z nárůstu rafinérské marže",
   "nazev_kratky": "Daň z rafinérské marže",
-  "perex": "Vláda chce, aby rafinérie odvedly státu polovinu toho, o co jim letos a příští rok narostla marže proti roku 2025. Daň dopadne prakticky na jedinou firmu, ORLEN Unipetrol, a to i zpětně za celý rok 2026. Sněmovna ji schválila 27. listopadu, teď míří do Senátu.",
+  "perex": "Vláda chce, aby rafinérie za roky 2026 a 2027 odvedly státu polovinu nárůstu marže proti roku 2025. Návrh by se týkal prakticky jediné firmy, ORLEN Unipetrol, a vztahoval by se i zpětně na celý rok 2026. Sněmovna ho schválila 27. listopadu, dál ho má projednat Senát.",
   "meta": "Mimořádná daň z rafinérské marže (tisk 311): sazba 50 %, zpětně za rok 2026, hlasování ze všech čtení a citace vlády i opozice ze stenozáznamů.",
   "seo_title": "Daň z rafinérské marže (lex ORLEN): cesta zákona a hlasování",
   "nazev_oficialni": "Vládní návrh zákona, kterým se mění zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů",
@@ -33,12 +33,12 @@
     "novela-z-o-danich-z-prijmu",
     "rafinerska-dan-druhe-kolo-13-listopadu"
   ],
-  "stav": "Sněmovna zákon schválila ve třetím čtení 27. 11. 2026 (89 pro, 41 proti). Žádný pozměňovací návrh neprošel. Další na řadě je Senát.",
+  "stav": "Sněmovna návrh schválila 27. 11. 2026. Dalším krokem je projednání v Senátu.",
   "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Patrik Pařil (ANO)",
   "garancni_vybor": "rozpočtový výbor",
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co návrh mění",
     "nadpis": "Vládní návrh, změnila se jen formulace",
     "text": "Vláda se inspirovala Polskem, které zavedlo šedesátiprocentní daň z mimořádné rafinérské marže. Výnos má státu částečně vrátit peníze za levnější naftu a strop na ceny pohonných hmot.",
     "body": [
@@ -483,7 +483,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
       "text": "Zákon nabude platnosti vyhlášením ve Sbírce zákonů a účinnosti dnem, který v něm stojí. Daň se má platit už za rok 2026, proto ministryně chtěla, aby zákon začal platit ještě před koncem roku. Podle opozice ORLEN avizoval, že se obrátí na Ústavní soud."
@@ -501,7 +501,7 @@
       "Piráti",
       "Zelení"
     ],
-    "shrnuti": "Opozice nebyla jednotná. ODS a TOP 09 daň odmítly v principu: je ušitá na jednu firmu, mění pravidla zpětně za rok, který už skoro skončil, a podle nich poškodí důvěru investorů. STAN princip mimořádného zdanění podpořil, mimořádný zisk podle něj nemá zůstat jen firmě, a chtěl opravit detaily. Piráti chtěli nižší sazbu a víc poplatníků, třeba uhelné elektrárny, Zelení trvalou daň z nadměrných zisků. Zamítnutí v prvním čtení podpořilo jen 26 poslanců.",
+    "shrnuti": "ODS a TOP 09 odmítaly zpětné zdanění zaměřené podle nich na jedinou firmu. STAN mimořádné zdanění podpořil, Piráti chtěli nižší sazbu a širší okruh poplatníků a Zelení trvalou daň z nadměrných zisků.",
     "argumenty": [
       {
         "titulek": "Lex ORLEN",
@@ -605,10 +605,10 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministryně financí Alena Schillerová (ANO) říkala, že rafinériím zisky po ropné krizi spadly do klína a nejsou výsledkem inovací ani lepší práce. Stát mezitím platí miliardy za levnější naftu a strop na ceny paliv, tak ať se na to aspoň zčásti složí ten, kdo na krizi vydělal. Inspirací bylo Polsko a podobné řešení podle ní chystají i další země EU. Zákon je podle ministryně napsaný obecně pro rafinérie a to, že na něj teď připadá jedna firma, je dané trhem. Výtky, že jde o pomstu premiéra, odmítla jako hloupé.",
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) chce, aby se rafinérie podělily o mimořádné výnosy a přispěly na náklady státu spojené s drahými palivy. Odmítá, že zákon míří na konkrétní firmu: jediný současný poplatník je podle ní důsledkem podoby českého trhu.",
     "argumenty": [
       {
-        "titulek": "Zisk bez zásluhy",
+        "titulek": "Podle ministryně mimořádný výnos bez zásluhy",
         "text": "Ropa po krizi zlevňovala rychleji než hotová paliva a marže rafinérií vystoupaly na rekord. Podle vlády to není výsledek efektivity, ale okolností, se kterými firma nemohla počítat."
       },
       {
@@ -624,7 +624,7 @@
         "text": "Polsko zavedlo šedesátiprocentní daň, Německo, Itálie, Španělsko a další žádaly řešení v EU. Ministerstvo podle zpravodaje tvrdí, že nejde o nepřípustnou pravou retroaktivitu, protože povinnost vznikne až po účinnosti zákona."
       },
       {
-        "titulek": "Ceny paliv neporostou",
+        "titulek": "Ministryně neočekává zdražení paliv",
         "text": "Podle vlády domácí výrobce drží v šachu evropský trh a dovoz, který v roce 2025 pokryl asi 42 procent spotřeby nafty."
       }
     ],

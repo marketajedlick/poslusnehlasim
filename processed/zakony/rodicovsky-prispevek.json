@@ -33,12 +33,12 @@
   "s24:novela-z-o-statni-socialni-podpore",
   "s24:novela-z-o-statni-socialni-podpore-2"
  ],
- "stav": "Zákon platí, vyšel ve Sbírce zákonů jako č. 152/2026 Sb. Vyšší rodičovský příspěvek dostanou rodiče dětí narozených nebo převzatých do péče od 1. 1. 2027.",
+ "stav": "Zákon byl vyhlášen jako č. 152/2026 Sb. Vyšší příspěvek se týká dětí narozených nebo převzatých do péče od 1. 1. 2027.",
  "predkladatel": "vláda, ministr práce a sociálních věcí Aleš Juchelka (ANO)",
  "zpravodaj": "Jana Pastuchová (ANO)",
  "garancni_vybor": "výbor pro sociální politiku",
  "zneni": {
-  "eyebrow": "Znění na stole",
+  "eyebrow": "Co schválený zákon mění",
   "nadpis": "Vyšší rodičák a k tomu oprava superdávky",
   "text": "Vláda navrhla jen zvýšení rodičovského příspěvku. Sněmovna do zákona pozměňovacími návrhy ministra Juchelky přidala úpravy superdávky, tedy dávky státní sociální pomoci.",
   "body": [
@@ -417,7 +417,7 @@
   },
   {
    "id": "ucinnost",
-   "nazev": "Platí",
+   "nazev": "Vyhlášení a účinnost",
    "kratce": "Účinnost",
    "stav": "ceka",
    "datum": "od 1. 1. 2027",
@@ -435,7 +435,7 @@
    "TOP 09",
    "Piráti"
   ],
-  "shrnuti": "Opozice zvýšení rodičáku podpořila, v závěrečném hlasování nebyl proti nikdo. Lidovci připomínali, že 400 tisíc měli ve svém balíčku Rodiče+. Vadilo jí, že zákon nemá pravidelnou valorizaci a že vyšší částka platí až pro děti narozené od ledna 2027, takže dítě z prosince 2026 dostane o 50 tisíc méně. Návrhy na valorizaci, dřívější začátek, 420 tisíc nebo zrušení limitu 120 hodin ve školce neprošly. TOP 09 upozorňovala na dluh, ODS (Havránek) valorizaci nepovažuje za cestu k vyšší porodnosti. Úpravy superdávky opozice kromě Pirátů spolupodepsala.",
+  "shrnuti": "Opozice zvýšení podpořila, kritizovala ale chybějící pravidelné navyšování a hranici podle data narození dítěte. Její návrhy na vyšší částku, dřívější začátek a další změny neprošly; ODS navíc zpochybňovala vliv valorizace na porodnost.",
   "argumenty": [
    {
     "titulek": "Chybí valorizace",
@@ -536,7 +536,7 @@
    "SPD",
    "Motoristé"
   ],
-  "shrnuti": "Ministr Juchelka řekl, že zvýšení má zmírnit dopady inflace a plní programové prohlášení vlády, na kterém se ANO, SPD a Motoristé shodli. Opoziční návrhy na jinou částku odmítl předem. Vyšší rodičák jen pro děti narozené od 1. ledna 2027 obhajoval rozpočtem: pro nově narozené to v příštím roce stojí 230 milionů, pro všechny děti by to bylo 7,5 miliardy. Valorizaci podle něj komplikuje, že se rodičák dá čerpat různě rychle a měnit co čtvrt roku. Do zákona koalice přidala úpravy superdávky, které ministr předem probral se všemi kluby.",
+  "shrnuti": "Ministr práce Aleš Juchelka (ANO) chce zvýšením zmírnit dopady inflace a splnit vládní program. Omezení na děti narozené od ledna 2027 vysvětluje náklady rozpočtu; úpravy superdávky předem projednal se všemi kluby.",
   "argumenty": [
    {
     "titulek": "Inflace vzala rodinám peníze",

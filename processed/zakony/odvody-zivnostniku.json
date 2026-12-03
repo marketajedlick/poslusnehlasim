@@ -29,12 +29,12 @@
   "temata": [
     "novela-z-o-pojistnem-na-socialni-zabezpeceni"
   ],
-  "stav": "Platí. Sněmovna zákon schválila 25. 3. 2026, Senát ho 7. 5. zamítl a Sněmovna ho 26. 5. přehlasovala 118 hlasy. Prezident podepsal 5. 6. a zákon vyšel ve Sbírce jako č. 90/2026 Sb.",
+  "stav": "Zákon byl vyhlášen jako č. 90/2026 Sb. Snižuje minimální základ pro sociální pojištění živnostníků ze 40 na 35 procent průměrné mzdy.",
   "predkladatel": "koaliční poslanci v čele s Alenou Schillerovou (ANO), ministryní financí; mezi předkladateli jsou i Andrej Babiš (ANO), Tomio Okamura (SPD), Petr Macinka (Motoristé) a ministr práce Aleš Juchelka (ANO)",
   "zpravodaj": "Jiří Havránek (ODS)",
   "garancni_vybor": "výbor pro sociální politiku (dále rozpočtový výbor)",
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený zákon mění",
     "nadpis": "Zálohy o krok zpátky, rozdíl se vrací",
     "text": "Samotná změna zákona je krátká, podle zpravodaje zabírá asi šest řádků. Sněmovna k ní přidala jen technický pozměňovací návrh, jak vracet peníze zaplacené navíc.",
     "body": [
@@ -387,7 +387,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "hotovo",
       "datum": "červen 2026",
@@ -405,7 +405,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Opozice nebyla jednotná. KDU-ČSL a STAN zablokovaly zrychlené schválení a tvrdily, že nižší odvody dnes znamenají nižší důchody zítra a díru v rozpočtu. Piráti uznali, že zálohy jsou pro drobné živnostníky vysoké, ale chtěli řešení, které rozpočet nestojí tolik, a pomoc pro podnikající rodiče. ODS se k vetu nepřidala a většina jejích poslanců pro zákon hlasovala ve třetím čtení i při přehlasování Senátu. Podle Jana Skopečka (ODS) jde jen o zastavení růstu na 35 procentech, ne o zrušení konsolidačního balíčku.",
+    "shrnuti": "KDU-ČSL a STAN varovaly před nižšími budoucími důchody a výpadkem příjmů rozpočtu. Piráti chtěli cílenější pomoc s menšími náklady, zatímco většina poslanců ODS zákon podpořila.",
     "argumenty": [
       {
         "titulek": "Nižší zálohy, nižší důchod",
@@ -507,7 +507,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Koalice slíbila živnostníkům před volbami nižší odvody a tímto zákonem vrací minimální základ o jeden rok zpátky, na 35 procent průměrné mzdy. Alena Schillerová (ANO) připomínala, že konsolidační balíček zvedl odvody třikrát za sebou, dohromady asi o 50 tisíc korun. Pomoci chce drobným živnostníkům, aby zůstali v legálním podnikání a nešli na úřad práce nebo do šedé ekonomiky. Dopad do rozpočtu podle koalice činí asi 2 miliardy, ne 3,5 až 6, jak tvrdila opozice. Na námitku o nižších důchodech koalice odpovídala, že si živnostník může platit víc dobrovolně nebo spořit jinak. Peníze zaplacené navíc od ledna se vrátí.",
+    "shrnuti": "Koalice chce nižšími odvody ulevit drobným živnostníkům a splnit volební slib. Rozpočtové náklady podle ní budou nižší, než tvrdí opozice, a na důchod si mohou podnikatelé dobrovolně odvádět více nebo spořit jinak.",
     "argumenty": [
       {
         "titulek": "Jen jeden krok zpátky",

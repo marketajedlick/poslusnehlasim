@@ -23,7 +23,7 @@
     "debata-turek-stavebni-zakon",
     "s34:odpoved-na-pisemnou-interpelaci-e-olsakove-na-a-"
   ],
-  "stav": "Platí. Vyšel ve Sbírce zákonů jako č. 215/2026 Sb. Úřad rozvoje území má podle ministryně financí začít fungovat 1. 1. 2027, krajské úřady rozvoje území 1. 1. 2028.",
+  "stav": "Novela byla vyhlášena jako zákon č. 215/2026 Sb. Podle ministryně financí má státní úřad začít fungovat 1. 1. 2027 a krajské úřady 1. 1. 2028.",
   "predkladatel": "poslanci ANO, SPD a Motoristů v čele s Andrejem Babišem (ANO); v jejich zastoupení ministryně pro místní rozvoj Zuzana Mrázová (ANO)",
   "zpravodaj": "Zuzana Ožanová (ANO)",
   "garancni_vybor": "hospodářský výbor",
@@ -46,7 +46,7 @@
     "přehlasování Senátu"
   ],
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený zákon mění",
     "nadpis": "Platí znění Sněmovny, přepsané výborem",
     "text": "Původní poslanecký návrh nahradil komplexní pozměňovací návrh hospodářského výboru na víc než tisíci stranách. Senát zákon zamítl, Sněmovna ho přehlasovala beze změny. Body níže popisují zákon tak, jak ho ve Sněmovně představovala ministryně Mrázová.",
     "body": [
@@ -665,7 +665,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "probiha",
       "datum": "od 1. 1. 2027",
@@ -703,7 +703,7 @@
       "Piráti",
       "Zelení"
     ],
-    "shrnuti": "Opozice se s koalicí shodla, že se v Česku povoluje pomalu. Vadilo jí, jak a co koalice změnila. Obří reformu podala jako poslanecký návrh bez připomínek a bez vyčíslení dopadů, pak ji přepsala komplexním pozměňovacím návrhem na víc než tisíc stran a nakonec mění 55 zákonů. Podle opozice zákon nahrává developerům, oslabuje ochranu památek a přírody a dovoluje radě obce za zavřenými dveřmi povolit odchylku od územního plánu. ODS nebyla proti všemu: Karel Haas chválil jedno řízení i méně stavebních úřadů a prosadil několik svých návrhů. Zákon jako celek ale ODS nepodpořila a při přehlasování stála za Senátem.",
+    "shrnuti": "Opozice podporovala rychlejší povolování, kritizovala ale přípravu reformy a varovala před oslabením ochrany památek a přírody. ODS ocenila část změn a prosadila několik návrhů, zákon jako celek však nepodpořila.",
     "argumenty": [
       {
         "titulek": "Obří změna bez přípravy",
@@ -810,7 +810,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Koalice tvrdí, že stavební řízení po zákonech minulé vlády a nepovedené digitalizaci nefunguje a stavební úřady jsou zahlcené. Novela má podle ní přinést jeden úřad, jedno řízení a jedno povolení: stavební úřady přejdou pod stát, úřad rozhodne i za ostatní dotčené orgány a odvolací úřad už nebude rozhodnutí vracet zpátky. Obce si samy pořídí územní plány a velké bytové stavby jsou veřejným zájmem. Předkladatelé odmítali, že by šlo o zákon bez debaty: navazuje podle nich na zákon Kláry Dostálové a probrali ho se svazy měst, komorami i podnikateli. Senátní zamítnutí podle Mrázové stálo na tom, co v zákoně není.",
+    "shrnuti": "Koalice chce zrychlit povolování pomocí jednoho úřadu, jednoho řízení a jednoho povolení. Tvrdí, že reforma napravuje nefunkční systém a že její podobu projednala s obcemi, profesními komorami i podnikateli.",
     "argumenty": [
       {
         "titulek": "Jeden úřad, jedno povolení",

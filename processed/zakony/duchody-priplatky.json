@@ -4,9 +4,9 @@
   "obdobi": 2025,
   "tisk": 270,
   "eyebrow": "Sněmovní tisk 270 · vládní návrh",
-  "nazev": "Příplatky k důchodu podle věku a víc peněz za práci v důchodu",
+  "nazev": "Návrh příplatků podle věku a vyššího důchodu za další práci",
   "nazev_kratky": "Příplatky k důchodu",
-  "perex": "Vláda chce, aby se důchod sám zvýšil v 80, 85, 90 a 95 letech o 500 korun a ve 100 letech o tisícovku. Kdo pracuje i v důchodu, má si za každý rok práce přilepšit o 1,5 procenta. Výbor k tomu přidal jednorázové 2 000 korun pro důchodce v roce 2027.",
+  "perex": "Vláda navrhuje příplatky k důchodu v 80, 85, 90 a 95 letech po 500 korunách a ve 100 letech 1 000 korun. Pracujícím důchodcům chce za každý rok práce zvýšit procentní výměru důchodu o 1,5 procenta. Výbor navíc doporučil jednorázových 2 000 korun pro důchodce v roce 2027.",
   "meta": "Novela zákona o důchodovém pojištění (tisk 270) krok po kroku: věkové příplatky, práce v důchodu, 2 000 Kč navíc, hlasování a citace ze Sněmovny.",
   "seo_title": "Příplatky k důchodu podle věku (tisk 270): cesta zákona a hlasování",
   "aktualizovano": "29.11.2026",
@@ -16,7 +16,7 @@
     "s31:novela-z-o-duchodovem-pojisteni",
     "s34:novela-z-o-duchodovem-pojisteni"
   ],
-  "stav": "Prošel druhým čtením 4. 11. 2026. Garanční výbor uzavřel projednávání 12. 11. a zákon teď čeká na třetí čtení, kde se rozhodne i o 2 000 korunách navíc.",
+  "stav": "Návrh čeká na třetí čtení. Poslanci rozhodnou také o jednorázových 2 000 korunách pro důchodce.",
   "predkladatel": "vláda, ministr práce a sociálních věcí Aleš Juchelka (ANO)",
   "zpravodaj": "Pavla Pivoňka Vaňková (STAN), ve druhém čtení ji 4. 11. 2026 vystřídala Eliška Olšáková (STAN)",
   "garancni_vybor": "výbor pro sociální politiku",
@@ -37,8 +37,8 @@
     "Aleš Juchelka"
   ],
   "zneni": {
-    "eyebrow": "Znění na stole",
-    "nadpis": "Vládní návrh a dva tisíce od výboru",
+    "eyebrow": "Co návrh mění",
+    "nadpis": "Příplatky podle věku, odměna za práci a návrh jednorázového příspěvku",
     "text": "Návrh má dvě hlavní části: příplatky podle věku a vyšší důchod pro ty, kdo pracují i v penzi. Výbor pro sociální politiku k tomu doporučil jednorázový příspěvek. Definitivně se o všem hlasuje až ve třetím čtení.",
     "body": [
       "Starobní důchod se sám zvýší v 80 letech o 500 korun, v 85, 90 a 95 letech vždy o dalších 500 korun a ve 100 letech o 1 000 korun. Zvýšení platí od měsíce, kdy člověk věku dosáhne.",
@@ -278,7 +278,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
       "text": "Vládní návrh počítá s účinností od 1. ledna 2027. Povinnost zaměstnavatelů hlásit pracující důchodce a technické úpravy mají platit dřív, od prvního dne měsíce po vyhlášení. První zvýšení důchodu za práci má přijít od 1. ledna 2028. Konečné datum stanoví schválený zákon."
@@ -295,7 +295,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Opozice netvrdí, že se seniorům nemá přidávat. Vadí jí, že příplatky podle věku dostane každý bez ohledu na výši důchodu, zdraví nebo to, jestli žije sám. Za miliardy, které to stojí, by podle ní šlo postavit lůžka v domovech, zaplatit terénní pracovníky nebo podpořit rodiny, které pečují doma. Dvě tisícovky pro všechny důchodce označila za předvolební dárek na dluh. Princip vyššího důchodu za práci část opozice uznává, jen se ptá, proč přidávat k slevě na pojistném, která platí teprve od roku 2025, další výhodu. Poslanci TOP 09 a ODS navrhli zákon zamítnout.",
+    "shrnuti": "Opozice chce pomoc více vázat na skutečné potřeby seniorů a investovat také do péče. Část podporuje vyšší důchod za práci, zpochybňuje ale souběh s další úlevou na pojistném; TOP 09 a ODS navrhly zákon zamítnout.",
     "argumenty": [
       {
         "titulek": "Věk neříká, kdo pomoc potřebuje",
@@ -395,7 +395,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Vláda říká, že nejstarší senioři odcházeli do důchodu v jiné mzdové realitě a jejich penze mohou zaostávat za nově přiznanými. Čím déle je člověk v důchodu, tím víc má dostat. Ve vyšším věku navíc rostou výdaje na pomoc, léky a služby, které si senior platí sám. Druhá část má lidi motivovat, aby pracovali co nejdéle: přidaných 1,5 procenta za rok práce zůstane v důchodu napořád. Ministr Juchelka odmítl stavět proti sobě důchody a lůžka v domovech, podle něj je potřeba obojí. Dvě tisícovky koalice hájí jako pomoc na pomůcky, úpravu bytu nebo léky.",
+    "shrnuti": "Vláda chce příplatky podpořit nejstarší seniory, kteří podle ní mají nižší penze a vyšší výdaje na péči. Vyšší důchod za další práci má motivovat k delšímu zaměstnání a jednorázový příspěvek pomoci s mimořádnými výdaji.",
     "argumenty": [
       {
         "titulek": "Nejstarší mají nejnižší důchody",

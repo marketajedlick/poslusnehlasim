@@ -4,11 +4,11 @@
   "obdobi": 2025,
   "tisk": 285,
   "eyebrow": "Sněmovní tisk 285 · vládní návrh",
-  "nazev": "Lepší penzijko: nižší poplatky a vyšší příspěvky pro mladé",
-  "nazev_kratky": "Lepší penzijko",
-  "perex": "Vláda chce zlevnit a zjednodušit doplňkové penzijní spoření. Poplatek za správu fondů dostane strop půl procenta ročně, mladí do 30 let dostanou dvojnásobný státní příspěvek a staré transformované fondy skončí v roce 2036. Sněmovna má za sebou dvě čtení, o 46 pozměňovacích návrzích se teprve bude hlasovat.",
-  "meta": "Lepší penzijko (tisk 285) krok po kroku: strop poplatků 0,5 %, vyšší příspěvky mladým, hlasování a citace vlády i opozice ze Sněmovny.",
-  "seo_title": "Lepší penzijko (tisk 285): cesta zákona a hlasování",
+  "nazev": "Návrh změn penzijka: nižší poplatky a vyšší příspěvky pro mladé",
+  "nazev_kratky": "Reforma penzijka",
+  "perex": "Vláda chce snížit poplatky za správu penzijních fondů na nejvýš půl procenta ročně a zdvojnásobit státní příspěvek mladým do 30 let. Návrh počítá také s ukončením starých transformovaných fondů v roce 2036. O konečné podobě změn Sněmovna teprve rozhodne.",
+  "meta": "Návrh reformy penzijka (tisk 285): strop poplatků 0,5 %, vyšší příspěvky mladým, průběh projednávání a argumenty vlády i opozice.",
+  "seo_title": "Návrh reformy penzijka (tisk 285): změny a hlasování",
   "aktualizovano": "29.11.2026",
   "aktualizovano_iso": "2026-11-29",
   "publikovano": "29.11.2026",
@@ -17,7 +17,7 @@
     "s34:novela-z-o-doplnkovem-penzijnim-sporeni",
     "lepsi-penzijko-druhe-kolo-3-listopadu"
   ],
-  "stav": "Po druhém čtení čeká na závěrečné hlasování. Sněmovna ho zařadila na pátek 27. 11., na řadu ale nepřišel. Schůze pokračuje 1. 12. 2026.",
+  "stav": "Návrh čeká na třetí čtení. Dne 27. 11. se na něj nedostalo; schůze pokračuje 1. 12. 2026.",
   "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Jana Demjanová (ANO), rozpočtový výbor",
   "garancni_vybor": "rozpočtový výbor",
@@ -40,7 +40,7 @@
     "Alena Schillerová"
   ],
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co návrh mění",
     "nadpis": "Vládní návrh, zatím beze změny",
     "text": "Výbory ani Sněmovna zatím nepřijaly žádnou změnu. Návrh podle ministryně Schillerové i zpravodajky Demjanové dělá tohle:",
     "body": [
@@ -339,7 +339,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
       "text": "Zákon nabude platnosti vyhlášením ve Sbírce zákonů. Vláda navrhla účinnost od 1. ledna 2027. Pro případ, že se to nestihne, podali Patrik Pařil (ANO) a Jiří Havránek (ODS) pozměňovací návrhy s přechodným ustanovením."
@@ -356,7 +356,7 @@
       "STAN",
       "Piráti"
     ],
-    "shrnuti": "Tady se koalice s opozicí shodne víc než obvykle. Všechny opoziční kluby řekly, že penzijko míří správným směrem, v prvním čtení nikdo nenavrhl zamítnutí a o výborech se hlasovalo jednomyslně. Opozice ale chtěla jít dál a podala desítky pozměňovacích návrhů. ODS tvrdí, že příliš nízký strop poplatků donutí fondy kupovat nejlevnější místo nejvýnosnějšího. STAN, KDU-ČSL a Piráti chtěli zapojit zaměstnavatele a víc pomoct rodinám a pečujícím. Vadilo jí, že ministryně předem odmítla všechny podstatné změny a spěchá kvůli 1. lednu 2027.",
+    "shrnuti": "Opoziční kluby podporují směr reformy, chtějí ale upravit její podobu. ODS zpochybňuje příliš nízký strop poplatků, STAN, KDU-ČSL a Piráti prosazují větší zapojení zaměstnavatelů a pomoc rodinám a pečujícím.",
     "argumenty": [
       {
         "titulek": "Nejlevnější neznamená nejvýnosnější",
@@ -462,7 +462,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministryně financí Alena Schillerová (ANO) mluví o největší změně penzijního spoření v novodobých dějinách a o své srdeční záležitosti. Tvrdí, že české penzijní společnosti berou jedny z nejvyšších poplatků v OECD a přitom fondy vydělávají nejméně. Stát do spoření ročně dává 18 miliard a ty mají jít klientům, ne na zisky. Za SPD návrh chválil Jan Hrnčíř, za ANO Patrik Nacher. Koalice chce, aby penzijko platilo od 1. ledna 2027. Proto prosadila kratší lhůtu a ministryně odmítá změny, které by návrh podstatně měnily. Opt-out a další úpravy slibuje v další novele.",
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) chce snížit poplatky fondů, aby více peněz zůstalo klientům. Koalice usiluje o účinnost od ledna 2027 a ministryně odmítá zásadní změny, které by podle ní přijetí návrhu zdržely.",
     "argumenty": [
       {
         "titulek": "Poplatky patří k nejvyšším v OECD",

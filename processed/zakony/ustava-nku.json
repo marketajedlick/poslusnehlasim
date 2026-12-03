@@ -15,7 +15,7 @@
   "temata": [
     "novela-ustav-z-ustava-cr"
   ],
-  "stav": "Po druhém čtení čeká od června 2026 na třetí čtení. Koalice ho několikrát zařadila na program, naposledy na pátek 27. 11., Sněmovna se k němu ale zatím nedostala.",
+  "stav": "Návrh od června 2026 čeká na třetí čtení. Dne 27. 11. se k němu Sněmovna znovu nedostala.",
   "predkladatel": "Senát, za něj senátorka Hana Kordová Marvanová",
   "zpravodaj": "Libor Vondráček (SPD)",
   "garancni_vybor": "ústavně-právní výbor",
@@ -37,7 +37,7 @@
     "Hana Kordová Marvanová"
   ],
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co návrh mění",
     "nadpis": "Jedna nová věta v článku 97 Ústavy",
     "text": "Senát poslal záměrně úzký návrh. Mění jen článek 97, který říká, co smí kontrolovat Nejvyšší kontrolní úřad. Výbory doporučily schválit ho beze změn.",
     "body": [
@@ -347,7 +347,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
       "text": "Novela začne platit vyhlášením ve Sbírce zákonů. Den účinnosti stanoví sama, ve Sněmovně nezazněl."
@@ -364,7 +364,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Kontrolu ČT a ČRo Nejvyšším kontrolním úřadem opozice v zásadě chce, měla ji i v programu Fialovy vlády. V Senátu, kde má většinu, návrh podpořila. Teď ale tvrdí, že se situace změnila: koalice chce zrušit poplatky a podle opozice média oslabit. Všechny opoziční kluby proto podepsaly pozměňovací návrh, podle kterého by zákony o ČT a ČRo nešlo změnit bez souhlasu Senátu. STAN řekl, že bez něj novelu nepodpoří. ODS je připravená novelu podpořit, pokud se najde rozumná shoda. Piráti novelu podporují a chtějí ji rozšířit i na státní podniky.",
+    "shrnuti": "Opozice kontrolu ČT a ČRo úřadem NKÚ v zásadě podporuje, chce ale také souhlas Senátu jako pojistku při změnách zákonů o médiích. STAN tím podmiňuje podporu, ODS hledá dohodu a Piráti chtějí kontroly rozšířit i na státní podniky.",
     "argumenty": [
       {
         "titulek": "Kontrola ano, ale ne teď",
@@ -462,7 +462,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Návrh nepřišel od koalice, ale ze Senátu. Koalice ho podporuje, vláda k němu dala souhlasné stanovisko a ministr kultury Oto Klempíř ho v sále podpořil. ČT a ČRo podle koalice hospodaří s miliardami z poplatků a jejich rady nemají na skutečnou kontrolu síly. Opozici koaliční poslanci vyčítají, že kontrolu NKÚ měla Fialova vláda v programu a nesplnila ji a že teď hledá záminky a obstruuje. Tomio Okamura (SPD) novelu označil za první krok ke zrušení poplatků. Koalice má vlastní pozměňovací návrhy, mimo jiné aby NKÚ mohl kontrolovat i zpětně.",
+    "shrnuti": "Koalice podporuje senátní návrh a tvrdí, že rady ČT a ČRo na kontrolu jejich hospodaření nestačí. Opozici vyčítá odkládání změny, kterou dříve sama slibovala; Tomio Okamura (SPD) ji spojuje i s plánem zrušit poplatky.",
     "argumenty": [
       {
         "titulek": "Veřejné peníze pod veřejnou kontrolou",
