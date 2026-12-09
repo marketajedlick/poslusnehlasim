@@ -35,12 +35,12 @@
   "temata": [
     "vl-n-z-kt-se-meni-nektere-z-v-oblasti-verejnych-"
   ],
-  "stav": "Zákon platí. Sněmovna 26. 8. 2026 přehlasovala veto prezidenta a zákon vyšel ve Sbírce jako č. 155/2026 Sb. Opozice ohlásila ústavní stížnost.",
+  "stav": "Zákon byl vyhlášen jako č. 155/2026 Sb. Opozice ohlásila ústavní stížnost.",
   "predkladatel": "vláda, místopředsedkyně vlády a ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Jana Murová (ANO)",
   "garancni_vybor": "rozpočtový výbor",
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený zákon mění",
     "nadpis": "Platí sněmovní znění z 15. května",
     "text": "Senátní změny Sněmovna odmítla, veto prezidenta přehlasovala. Platí tedy verze ze třetího čtení, včetně výjimek, které ministryně přidala ve druhém čtení.",
     "body": [
@@ -553,7 +553,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "hotovo",
       "datum": "28. 8. 2026 (vyhlášení)",
@@ -571,10 +571,10 @@
       "STAN",
       "Piráti"
     ],
-    "shrnuti": "Opozice zákon odmítala jednotně a podepsala společnou oponentní zprávu. Podle ní se novela jen tváří jako převzetí evropských pravidel, ve skutečnosti rozvolňuje rozpočtovou odpovědnost a otevírá cestu k vyšším dluhům. Nejvíc vadilo, že vláda může v bezpečnostní krizi utratit o 10 procent víc, tedy přes 200 miliard, bez hlasování Sněmovny. Výjimky pro obranu a stavby podle opozice jen vyřazují výdaje z limitů, ale dluh zůstává dluhem. Kritizovala i slabší kontrolu Sněmovny, zrušení rezervy důchodového pojištění a zásah do rozpočtů nezávislých institucí. Vadil jí i postup: hlavní výjimky přišly až ve druhém čtení, bez posouzení dopadů, a debata ve třetím čtení i při vetu skončila pevným hlasováním.",
+    "shrnuti": "Opozice návrh jednotně odmítala jako oslabení rozpočtové odpovědnosti a kontroly veřejných výdajů. Kritizovala hlavně výjimky pro obranu, stavby a bezpečnostní krize i jejich přidání až ve druhém čtení.",
     "argumenty": [
       {
-        "titulek": "Převlečené za evropskou směrnici",
+        "titulek": "Opozice kritizuje domácí výjimky",
         "text": "Převzetí evropských pravidel opozice nezpochybňovala. Vadily jí domácí výjimky přibalené k němu. Senát, Národní rozpočtová rada, prezident i nezávislí ekonomové podle ní varovali."
       },
       {
@@ -676,14 +676,14 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministryně financí Alena Schillerová (ANO) tvrdí, že pravidla, která nechala minulá vláda, by na rok 2027 dovolila schodek jen 0,9 procenta HDP a na rok 2028 jen 0,5 procenta, což podle ní nejde splnit bez škrtů v investicích a bezpečnosti. Novela proto podle vlády nic neruší, jen pravidla upravuje tak, aby šel sestavit reálný rozpočet. Výjimka pro obranu existovala už dřív a stavby jsou investice do růstu. Rychlé výdaje v bezpečnostní krizi chtěly podle ministryně bezpečnostní instituce a vyplynuly ze cvičení, část připravovala už minulá vláda. Rezervu důchodového pojištění označila za účetní nesmysl, kvůli kterému by si stát musel půjčovat. Motoristé zákon podpořili, ale Petr Macinka přiznal, že příští rozpočet je pro ně problém.",
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) tvrdí, že dosavadní limity neumožňují sestavit rozpočet bez škrtů v investicích a bezpečnosti. Vláda hájí výjimky jako prostor pro investice a rychlou reakci v krizi; Motoristé zákon podpořili, ale vyjádřili obavy z příštího rozpočtu.",
     "argumenty": [
       {
         "titulek": "Evropská pravidla s prošlou lhůtou",
         "text": "Směrnice EU se měla převzít do konce roku 2025. Česko přechází na hlídání čistých výdajů ve čtyřletém plánu a posiluje Národní rozpočtovou radu."
       },
       {
-        "titulek": "Staré limity nejdou splnit",
+        "titulek": "Podle ministryně jsou dosavadní limity příliš přísné",
         "text": "Podle ministryně skončil rok 2025 schodkem 290,7 miliardy, ale pravidla po minulé vládě by na rok 2028 dovolila schodek jen asi 45 miliard. Bez úprav by stát nemohl investovat."
       },
       {
@@ -695,11 +695,11 @@
         "text": "Bezpečnostní situace se může změnit rychleji, než stihne Sněmovna. Opatření připraví Bezpečnostní rada státu, další podmínky by podle ministryně jen zdržovaly."
       },
       {
-        "titulek": "Důchodová rezerva je účetní trik",
-        "text": "Žádný důchodový účet neexistuje. Převádět přebytek na zvláštní účet znamená si na to půjčit, tedy zvýšit dluh. Důchody stát platí vždy."
+        "titulek": "Ministryně zpochybňuje smysl důchodové rezervy",
+        "text": "Ministryně Schillerová označuje rezervu za účetní nesmysl. Tvrdí, že převod přebytku na zvláštní účet by stát musel financovat půjčkou, a zdůrazňuje, že důchody stát vyplácí i bez něj."
       },
       {
-        "titulek": "Debaty bylo dost",
+        "titulek": "Podle koalice bylo debaty dost",
         "text": "Podle Taťány Malé (ANO) se o zákonu jednalo hodiny v prvním a druhém čtení, šest hodin ve výboru a další hodiny ve třetím čtení. Opozice podle ní obstruovala."
       }
     ],

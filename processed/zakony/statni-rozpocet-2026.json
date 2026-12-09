@@ -30,12 +30,12 @@
     "statni-rozpocet-2026-debata-1-cteni",
     "statni-rozpocet-2026-debata-2-cteni"
   ],
-  "stav": "Schválený a platný. Sněmovna rozpočet schválila 11. 3. 2026 (104 pro, 87 proti), prezident ho podepsal 20. 3. 2026 a vyšel jako zákon č. 38/2026 Sb.",
+  "stav": "Rozpočet byl vyhlášen jako zákon č. 38/2026 Sb. Schválený schodek činí 310 miliard korun.",
   "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Vladimír Pikora (Motoristé), předseda rozpočtového výboru",
   "garancni_vybor": "rozpočtový výbor",
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený zákon mění",
     "nadpis": "Schválený rozpočet: schodek 310 miliard",
     "text": "Rozpočet je jeden zákon s velkými tabulkami. Základní čísla schválila Sněmovna už v prvním čtení a pak se měnit nesměla. Ve druhém a třetím čtení se hlasovalo jen o přesunech peněz mezi kapitolami.",
     "body": [
@@ -509,7 +509,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "hotovo",
       "datum": "vyhlášen 20. 3. 2026",
@@ -527,10 +527,10 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Opozice tvrdí, že rozpočet porušuje zákon o pravidlech rozpočtové odpovědnosti. Opírala se o Národní rozpočtovou radu, podle které je schodek o 64 miliard vyšší, než zákon dovoluje. Vadilo jí, že vláda v době růstu ekonomiky zvyšuje schodek a přitom ubírá 21 miliard armádě. Při třetím čtení opoziční kluby navrhovaly peníze na obranu, bydlení a vědu i úspory. Neprošel žádný jejich návrh. V listopadu 2025 část opozice (TOP 09, ODS) naopak kritizovala, že nová většina vrátila rozpočet odcházející vládě místo toho, aby za něj převzala odpovědnost.",
+    "shrnuti": "Opozice s odkazem na Národní rozpočtovou radu tvrdila, že návrh překračuje zákonný limit schodku. Kritizovala také nižší výdaje na obranu; žádný z jejích pozměňovacích návrhů neprošel.",
     "argumenty": [
       {
-        "titulek": "Rozpočet porušuje zákon",
+        "titulek": "Podle opozice rozpočet porušuje zákon",
         "text": "Zákon o pravidlech rozpočtové odpovědnosti podle opozice dovoloval pro rok 2026 schodek 246 miliard. Návrh se 310 miliardami ho překračuje o 64 miliard. Posoudit to má Národní rozpočtová rada, ne ministerstvo."
       },
       {
@@ -627,11 +627,11 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministryně financí Alena Schillerová (ANO) mluvila o prvním poctivém rozpočtu po čtyřech letech. Fialova vláda podle ní předstírala schodek 286 miliard, ale po započtení chybějících výdajů by byl nejméně 350 miliard. Babišova vláda proto návrh přepracovala: přidala na sociální dávky a dopravní stavby, snížila nadsazené příjmy a ušetřila 11,4 miliardy na provozu. Výsledný schodek 310 miliard je podle koalice z velké části dědictví minulé vlády. Námitku, že rozpočet porušuje zákon, koalice odmítla: výdajové rámce podle ministryně vládu při přepracování nevázaly a evropská pravidla s únikovou doložkou pro obranu dovolují víc. Peníze vzaté armádě podle ní neměly krytí v závazcích.",
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) tvrdila, že přepracovaný rozpočet napravuje chybějící výdaje a nadsazené příjmy návrhu minulé vlády. Koalice odmítala porušení rozpočtových pravidel a výsledný schodek vysvětlovala z velké části zděděnými závazky.",
     "argumenty": [
       {
-        "titulek": "Poctivá čísla místo triků",
-        "text": "Původní návrh podle vlády nadsadil příjmy z pojistného o 9 miliard a z dividend o 12,3 miliardy a chyběly v něm zákonné výdaje. Nový rozpočet má být úplný, pravdivý a reálný."
+        "titulek": "Podle vlády realističtější příjmy a výdaje",
+        "text": "Původní návrh podle vlády nadsadil příjmy z pojistného o 9 miliard a z dividend o 12,3 miliardy a chyběly v něm zákonné výdaje. Přepracovaný rozpočet vláda označuje za úplný a realistický."
       },
       {
         "titulek": "Zalepené díry",

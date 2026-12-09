@@ -15,7 +15,7 @@
   "temata": [
     "s29:vl-n-z-o-vstupu-a-pobytu-cizincu"
   ],
-  "stav": "Zákon prošel celou cestou. Sněmovna ho schválila 11. 9. 2026, Senát 22. 10., prezident podepsal 4. 11. a 9. 11. byl odeslán do Sbírky zákonů. Obecně má platit od 1. 1. 2029.",
+  "stav": "Prezident zákon podepsal a 9. 11. 2026 byl odeslán do Sbírky zákonů. Podle dosavadních podkladů má být obecně účinný od 1. 1. 2029.",
   "predkladatel": "vláda, ministr vnitra Lubomír Metnar (ANO)",
   "zpravodaj": "Robert Králíček (ANO)",
   "garancni_vybor": "výbor pro bezpečnost",
@@ -37,7 +37,7 @@
     "Lubomír Metnar"
   ],
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený návrh mění",
     "nadpis": "Schválené znění, beze změn",
     "text": "Sněmovna schválila zákon tak, jak ho poslala vláda. Jediný pozměňovací návrh, od Pirátů, neprošel. Návrh podle opozice z velké části vychází z tisku 782, který připravila minulá vláda a Sněmovna ho nestihla projednat.",
     "body": [
@@ -235,7 +235,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
       "datum": "obecně od 1. 1. 2029",
@@ -251,7 +251,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministr vnitra Lubomír Metnar (ANO) představil zákon jako důležitý pro bezpečnost. Pravidla pro získání pobytu nerozvolňuje, naopak je zpřesňuje, a pobytová agenda má být rychlejší díky digitalizaci. Zpravodaj Robert Králíček (ANO) mluvil o dlouho očekávané rekodifikaci. SPD zákon označila za první vlaštovku z řady zákonů o migraci. Pirátský pozměňovací návrh o rodinách českých občanů ministr odmítl, protože by podle něj zrušil pojistky, na kterých byla shoda.",
+    "shrnuti": "Ministr vnitra Lubomír Metnar (ANO) hájí zákon jako zpřesnění pobytových pravidel a cestu k rychlejšímu vyřizování žádostí. Pirátský návrh odmítl, protože by podle něj zrušil dohodnuté pojistky.",
     "argumenty": [
       {
         "titulek": "Starý zákon je nepřehledný",
@@ -335,7 +335,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Opozice zákon podpořila, ve třetím čtení nikdo nehlasoval proti. Vít Rakušan (STAN), který vedl ministerstvo vnitra v minulé vládě, připomněl, že návrh vychází z práce jeho ministerstva, a vláda podle něj na ni navázala. Michal Zuna (TOP 09) odhadl, že zákon z 90 procent vychází z tisku 782 z minulého období. Výhrady měla opozice k detailům: Rakušan k dětem narozeným v Česku, Piráti k horšímu postavení rodinných příslušníků českých občanů. Pirátský pozměňovací návrh neprošel.",
+    "shrnuti": "Opozice zákon podpořila a připomínala, že navazuje na práci minulé vlády. Výhrady měla k postavení dětí narozených v Česku a rodin českých občanů; pirátský pozměňovací návrh neprošel.",
     "argumenty": [
       {
         "titulek": "Zákon potřebujeme",

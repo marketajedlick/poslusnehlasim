@@ -15,7 +15,7 @@
   "temata": [
     "novela-z-o-jednacim-radu-ps"
   ],
-  "stav": "Platí. Sněmovna novelu schválila 3. 7. 2026 (110 pro, 12 proti), Senát se jí nezabýval, prezident ji 27. 8. 2026 podepsal a vyšla ve Sbírce jako zákon č. 157/2026 Sb.",
+  "stav": "Novela byla vyhlášena jako zákon č. 157/2026 Sb. Zavádí časové limity pro část vystoupení a možnost určit pevný čas hlasování.",
   "predkladatel": "skupina poslanců: Radek Vondráček (ANO), Andrej Babiš (ANO), Tomio Okamura (SPD), Petr Macinka (Motoristé), Marek Benda (ODS), Taťána Malá (ANO), Radim Fiala (SPD) a Boris Šťastný (Motoristé)",
   "zpravodaj": "Renata Vesecká (Motoristé)",
   "garancni_vybor": "ústavně-právní výbor",
@@ -37,7 +37,7 @@
     "Radek Vondráček"
   ],
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co schválený zákon mění",
     "nadpis": "Schválené znění: limity pro řeči, hlasování na čas, faktické poznámky bez omezení",
     "text": "Novela mění zákon o jednacím řádu Sněmovny z roku 1995. Podle předkladatelů jde o největší změnu pravidel jednání Sněmovny za 30 let. Vyšla jako zákon č. 157/2026 Sb.",
     "body": [
@@ -519,7 +519,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "hotovo",
       "datum": "vyhlášeno 31. 8. 2026",
@@ -544,7 +544,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Opozice nepostupovala jednotně. Marek Benda (ODS) novelu spolupodepsal, protože vychází z návrhu ODS z minulého období a podle něj je vyrovnaná pro koalici i opozici. STAN změnu v zásadě podporoval a vyjednal si ústupky. TOP 09, KDU-ČSL a Piráti hlavně vytýkali, že se pravidla mění uprostřed volebního období. Podle nich si koalice chce usnadnit prosazení sporných zákonů, především o veřejnoprávních médiích. Opozice prosadila, že počet faktických poznámek se omezovat nebude a předseda Sněmovny nebude mít výjimku z limitů. Návrhy na pozdější účinnost a většina dalších opozičních návrhů neprošly. V závěrečném hlasování bylo proti jen 12 poslanců.",
+    "shrnuti": "Marek Benda (ODS) novelu spolupodepsal a STAN změnu v zásadě podporoval. TOP 09, KDU-ČSL a Piráti kritizovali změnu pravidel během volebního období; opozice prosadila zachování neomezeného počtu faktických poznámek.",
     "argumenty": [
       {
         "titulek": "Pravidla se nemají měnit během zápasu",
@@ -654,7 +654,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Novelu předložili poslanci koalice v čele s Radkem Vondráčkem (ANO), podepsal ji i Marek Benda (ODS). Podle předkladatelů jednací řád z roku 1995 počítal se zdravým rozumem a vzájemným respektem, které ve Sněmovně chybí. Jednání se podle nich zasekává na schvalování programu a na dlouhých projevech s přednostním právem. Hlasování na pevný čas, které Ústavní soud označil za postup mimo jednací řád, ale ne v rozporu s Ústavou, chtěli mít výslovně v zákoně. Koalice zdůrazňovala, že s opozicí jednala a ustoupila jí u faktických poznámek i u výjimky pro předsedu Sněmovny. Ne všichni byli nadšení: Jaroslav Foldyna (SPD) řekl, že návrh podpoří, ale má s ním ohromný problém. Lex střízlivost koalici rozdělil, Helena Válková (ANO) ho chtěla podpořit, ministr Boris Šťastný (Motoristé) a Libor Vondráček (SPD) byli proti.",
+    "shrnuti": "Předkladatelé chtějí omezit průtahy při schvalování programu a dlouhých projevech a výslovně upravit hlasování na pevný čas. Koalice zdůrazňovala dohodu s částí opozice, výhrady k návrhu ale zazněly i od Jaroslava Foldyny (SPD).",
     "argumenty": [
       {
         "titulek": "Největší změna za 30 let",

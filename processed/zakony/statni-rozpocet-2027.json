@@ -4,11 +4,11 @@
   "obdobi": 2025,
   "tisk": 324,
   "eyebrow": "Sněmovní tisk 324 · vládní návrh",
-  "nazev": "Státní rozpočet na rok 2027: schodek 386 miliard",
+  "nazev": "Návrh státního rozpočtu na rok 2027: schodek 386 miliard",
   "nazev_kratky": "Rozpočet 2027",
   "perex": "Vláda Andreje Babiše navrhuje na rok 2027 příjmy 2 198,6 miliardy, výdaje 2 584,6 miliardy a schodek 386 miliard korun. Sněmovna tato čísla schválila v prvním čtení 22. 10. 2026. Po druhém čtení rozpočet čeká na závěrečné hlasování.",
   "meta": "Státní rozpočet na rok 2027 (tisk 324) krok po kroku: schodek 386 miliard, hlasování z prvního čtení, druhé čtení a citace vlády i opozice.",
-  "seo_title": "Státní rozpočet 2027: cesta zákona a hlasování",
+  "seo_title": "Návrh státního rozpočtu 2027: projednávání a hlasování",
   "nazev_oficialni": "Vládní návrh zákona o státním rozpočtu České republiky na rok 2027",
   "typ_predpisu": "vládní návrh zákona",
   "klicova_slova": [
@@ -30,12 +30,12 @@
     "rozpocet-2027-prvni-kolo",
     "rozpocet-2027-druhe-kolo-25-listopadu"
   ],
-  "stav": "Po druhém čtení, které skončilo v noci na 26. 11. 2026. Čeká na třetí čtení, kde se hlasuje o pozměňovacích návrzích a o celém rozpočtu.",
+  "stav": "Návrh prošel druhým čtením v noci na 26. 11. 2026. Čeká na závěrečné hlasování o změnách a rozpočtu jako celku.",
   "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Vladimír Pikora (Motoristé), předseda rozpočtového výboru",
   "garancni_vybor": "rozpočtový výbor",
   "zneni": {
-    "eyebrow": "Znění na stole",
+    "eyebrow": "Co návrh mění",
     "nadpis": "Vládní návrh se schodkem 386 miliard",
     "text": "Příjmy, výdaje a schodek schválila Sněmovna v prvním čtení a ty se už nemění. Pozměňovací návrhy můžou jen přesouvat peníze mezi kapitolami. Čísla níže jsou z úvodního slova ministryně financí.",
     "body": [
@@ -290,7 +290,7 @@
     },
     {
       "id": "ucinnost",
-      "nazev": "Platí",
+      "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
       "text": "Rozpočet je na rok 2027. Platit začne vyhlášením ve Sbírce zákonů, den účinnosti stanoví zákon sám. Kdyby nebyl schválený a vyhlášený včas, stát by hospodařil v rozpočtovém provizoriu, jako na začátku roku 2026."
@@ -307,7 +307,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Opozice odmítá schodek 386 miliard v roce, kdy ekonomika roste, inflace je stabilní a nezaměstnanost nízká. Mluvila o krizovém rozpočtu bez krize. Připomínala, že úroky ze státního dluhu mají příští rok stát skoro 130 miliard a že vláda ve svém programu slibovala finance blízko vyrovnané bilance. Opoziční kluby navrhovaly vrátit rozpočet vládě se schodkem od 284 do 310 miliard, Piráti pod 350 miliard. ODS a TOP 09 přinesly vlastní seznamy úspor.",
+    "shrnuti": "Opozice odmítá navržený schodek jako příliš vysoký pro období ekonomického růstu. Kluby navrhovaly jeho snížení, ODS a TOP 09 předložily vlastní seznamy úspor.",
     "argumenty": [
       {
         "titulek": "Krizový rozpočet bez krize",
@@ -406,7 +406,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministryně financí Alena Schillerová (ANO) mluví o rekordně investičním a poctivém rozpočtu bez fixlování a mimorozpočtových půjček. Vyzdvihuje investice 291 miliard, víc peněz pro zdravotnictví, platovou reformu ve veřejné správě a obranu, kde kapitola Ministerstva obrany poprvé sama dosáhne 2 procent HDP. Schodek by si přála nižší, ale za necelý rok podle ní nešlo smazat dědictví minulé vlády. Koalice opakuje, že schodek celých veřejných financí bude podle Evropské komise 3,5 procenta HDP, méně než u sousedů. Spokojenost ale není jednoznačná: Motoristé radost ze schodku nemají a předseda rozpočtového výboru Vladimír Pikora řekl, že spokojený není.",
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) hájí návrh vyššími investicemi a výdaji na zdravotnictví, platy a obranu. Výši schodku spojuje s dědictvím minulé vlády; nespokojenost s ním ale vyjádřili i Motoristé a předseda rozpočtového výboru Vladimír Pikora.",
     "argumenty": [
       {
         "titulek": "Rekordní investice",
@@ -417,7 +417,7 @@
         "text": "Na obranu jde 194,6 miliardy, tedy 2,04 procenta HDP. Samotná kapitola Ministerstva obrany má 190,8 miliardy a podle vlády poprvé sama plní alianční závazek."
       },
       {
-        "titulek": "Poctivá čísla",
+        "titulek": "Podle ministryně realistický rozpočet",
         "text": "Rozpočet podle vlády nemá nadhodnocené příjmy ani podhodnocené výdaje. Predikci příjmů dvakrát posoudil Výbor pro rozpočtové prognózy a označil ji za realistickou."
       },
       {
