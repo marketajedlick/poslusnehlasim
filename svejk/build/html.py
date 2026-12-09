@@ -125,6 +125,7 @@ from svejk.timeline import den_v_tydnu
 _TEMPLATES = Path(__file__).resolve().parent.parent / "templates"
 _STATIC = Path(__file__).resolve().parent.parent / "static"
 _CSS = _STATIC / "noviny-dlouhe.css"
+_STRANKY_CSS = _STATIC / "stranky.css"
 _SATELLITE_CSS = _STATIC / "satellite.css"
 _ADMIN_CSS = _STATIC / "admin.css"
 _FONTS_CSS = _STATIC / "fonts.css"
@@ -257,14 +258,15 @@ def css_asset_version() -> str:
     import hashlib
 
     h = hashlib.sha256()
-    for path in (_CSS, _SATELLITE_CSS, _ADMIN_CSS):
+    for path in (_CSS, _STRANKY_CSS, _SATELLITE_CSS, _ADMIN_CSS):
         if path.is_file():
             h.update(path.read_bytes())
     return h.hexdigest()[:10]
 
 
 def _inline_css_text(*, satellite: bool = False, admin: bool = False) -> str:
-    parts = [_CSS.read_text(encoding="utf-8")]
+    """Základ + stranky.css (nevydáňové stránky), volitelně satellite/admin."""
+    parts = [_CSS.read_text(encoding="utf-8"), _STRANKY_CSS.read_text(encoding="utf-8")]
     if satellite and _SATELLITE_CSS.is_file():
         parts.append(_SATELLITE_CSS.read_text(encoding="utf-8"))
     if admin and _ADMIN_CSS.is_file():
@@ -306,6 +308,44 @@ def fonts_css_inline(fonts_css_href: str) -> str:
     return raw.replace("url('fonts/", f"url('{base}/fonts/").replace(
         'url("fonts/', f'url("{base}/fonts/'
     )
+
+
+@lru_cache(maxsize=8)
+def _min_css_cached(path: str, mtime_ns: int) -> str:
+    from svejk.build.css_min import minify_css
+
+    css = minify_css(Path(path).read_text(encoding="utf-8"))
+    if "</" in css:  # nesmí ukončit <style> v HTML
+        raise ValueError(f"{path}: '</' v CSS nelze vložit do <style>")
+    return css
+
+
+def _min_css(path: Path) -> str:
+    return _min_css_cached(str(path), path.stat().st_mtime_ns)
+
+
+def site_css_inline() -> str:
+    """noviny-dlouhe.css minifikované pro <style> v head.
+
+    Inline místo <link>: odpadá render-blocking request (Lighthouse
+    „Požadavky blokující vykreslení“), za cenu ~13 KB gzip v každém HTML.
+    CSS nemá url() s relativní cestou, takže base_path neřešíme.
+    """
+    return _min_css(_CSS)
+
+
+def stranky_css_inline() -> str:
+    """stranky.css minifikované pro <style> (archiv, zákony, slovníček, pivo…).
+
+    Vydání a titulka ho nenačítají: drží základní CSS pod hranicí
+    Lighthouse „Odstraňte nepoužívané styly CSS“.
+    """
+    return _min_css(_STRANKY_CSS)
+
+
+def satellite_css_inline() -> str:
+    """satellite.css minifikované pro <style> (tabulkové podstránky)."""
+    return _min_css(_SATELLITE_CSS)
 
 
 def _split_paragraphs(text: str) -> list[str]:
@@ -448,6 +488,9 @@ def _jinja_env() -> Environment:
         return Markup(fonts_css_inline(href or ""))
 
     env.filters["fonts_inline"] = _fonts_inline_filter
+    env.globals["site_css_inline"] = lambda: Markup(site_css_inline())
+    env.globals["stranky_css_inline"] = lambda: Markup(stranky_css_inline())
+    env.globals["satellite_css_inline"] = lambda: Markup(satellite_css_inline())
 
     @pass_context
     def _static_js(context, name: str) -> str:
@@ -998,9 +1041,19 @@ def _static_asset_url(site_url: str, base_path: str, name: str) -> str:
     return f"{site_url.rstrip('/')}{prefix}/{name}"
 
 
+@lru_cache(maxsize=1)
+def _ph_fav_version() -> str:
+    import hashlib
+
+    return hashlib.sha256(_PH_FAV.read_bytes()).hexdigest()[:10] if _PH_FAV.is_file() else ""
+
+
 def _ph_fav_href(base_path: str = "") -> str:
+    """Logo Švejka s ?v=hash — /static/* má na Cloudflare roční cache."""
     base = base_path.rstrip("/")
-    return f"{base}/static/ph-fav.svg" if base else "/static/ph-fav.svg"
+    path = f"{base}/static/ph-fav.svg" if base else "/static/ph-fav.svg"
+    version = _ph_fav_version()
+    return f"{path}?v={version}" if version else path
 
 
 def _social_image_asset() -> tuple[str, int, int]:

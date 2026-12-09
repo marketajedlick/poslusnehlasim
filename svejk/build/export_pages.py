@@ -20,6 +20,7 @@ from svejk.build.html import (
     static_css_path,
     static_fonts_css_path,
 )
+from svejk.build.css_min import minify_css
 from svejk.build.static_pages_html import (
     render_archiv_html,
     render_404_html,
@@ -98,6 +99,7 @@ from svejk.paths import SchuzePaths, processed_root
 
 _STATIC = Path(__file__).resolve().parent.parent / "static"
 _CSS = _STATIC / "noviny-dlouhe.css"
+_STRANKY_CSS = _STATIC / "stranky.css"
 _SATELLITE_CSS = _STATIC / "satellite.css"
 _ADMIN_CSS = _STATIC / "admin.css"
 _FONTS_CSS = _STATIC / "fonts.css"
@@ -108,17 +110,19 @@ _OG_SHARE = _STATIC / "og-share.png"
 _SVEJK_TERRA = _STATIC / "svejk-terra.png"
 
 
+def _write_min_css(src: Path, dest: Path) -> None:
+    """Zkopíruje CSS minifikované (Lighthouse „Minifikujte kód CSS“)."""
+    dest.write_text(minify_css(src.read_text(encoding="utf-8")), encoding="utf-8")
+
+
 def sync_static_assets(out_dir: Path) -> None:
     """CSS, fonty a favicon do site/static/ (bez mazání zbytku site/)."""
     out = Path(out_dir)
     static_dir = out / "static"
     static_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(_CSS, static_dir / "noviny-dlouhe.css")
-    if _SATELLITE_CSS.is_file():
-        shutil.copy2(_SATELLITE_CSS, static_dir / "satellite.css")
-    if _ADMIN_CSS.is_file():
-        shutil.copy2(_ADMIN_CSS, static_dir / "admin.css")
-    shutil.copy2(_FONTS_CSS, static_dir / "fonts.css")
+    for css in (_CSS, _STRANKY_CSS, _SATELLITE_CSS, _ADMIN_CSS, _FONTS_CSS):
+        if css.is_file():
+            _write_min_css(css, static_dir / css.name)
     js_src = _STATIC / "js"
     if js_src.is_dir():
         js_dest = static_dir / "js"

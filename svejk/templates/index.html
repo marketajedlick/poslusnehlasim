@@ -5,7 +5,7 @@
 <title>{{ t.brand.name }}</title>
 <meta name="robots" content="noindex" />
 {% include "fonts-links.html" %}
-<link rel="stylesheet" href="{{ css_href }}" />
+<style>{{ site_css_inline() }}{{ stranky_css_inline() }}</style>
 </head>
 <body class="admin-page">
 <div class="admin-wrap">
