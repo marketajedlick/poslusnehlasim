@@ -76,6 +76,8 @@ GitHub Pages posílá na assety `Cache-Control: max-age=14400` (4 h). Lighthouse
 
 HTML stránky nech krátké (GH default / Cloudflare). Po změně fontů bez nového jména souboru: Cloudflare → Caching → Purge `/static/fonts/*`.
 
+Co v `/static/` má `?v=hash` (mění se URL při každé změně obsahu): CSS, JS, `ph-fav.svg`. Bez hashe: fonty, `favicon.png`, `apple-touch-icon.png`, `svejk-terra.png`, loga. Ty se u vracejících se návštěvníků po změně neprojeví až rok — při úpravě je **přejmenuj** (nebo jim přidej `?v=` v buildu), purge na Cloudflare prohlížečovou cache nesmaže.
+
 ## 4. Alternativa: `_headers` (jen Cloudflare Pages)
 
 Soubor [`_headers`](_headers) platí **jen** když hlavní web hostuješ na **Cloudflare Pages**, ne na GitHub Pages. U GH Pages se `_headers` neaplikuje (zůstane jen jako soubor v repu) — cache i security řeš Transform Rules výše.

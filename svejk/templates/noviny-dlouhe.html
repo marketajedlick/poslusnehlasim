@@ -17,7 +17,7 @@
 {% if inline_css %}
 <style>{{ css | safe }}</style>
 {% else %}
-<link rel="stylesheet" href="{{ css_href }}" />
+<style>{{ site_css_inline() }}</style>
 {% endif %}
 </head>
 <body>
