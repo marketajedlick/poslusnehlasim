@@ -1,11 +1,11 @@
 {
   "obdobi": 2025,
   "unl": {
-    "etag": "6b18a6c1-37dd41",
-    "last_modified": "Wed, 09 Dec 2026 00:54:25 GMT",
-    "content_length": 3661121,
-    "lines": 3195,
-    "fetched_at": "2026-12-09T05:21:55.608638+00:00"
+    "etag": "6b19f840-38b793",
+    "last_modified": "Thu, 10 Dec 2026 00:54:24 GMT",
+    "content_length": 3717011,
+    "lines": 3303,
+    "fetched_at": "2026-12-10T09:15:37.734930+00:00"
   },
   "schuze": {
     "18": {
@@ -342,15 +342,27 @@
       "synced_at": "2026-12-05T02:53:56.591124+00:00"
     },
     "38": {
-      "count": 14,
-      "max_cislo": 14,
-      "last_datum": "03.12.2026",
-      "steno_count": 284,
-      "last_steno_poradi": 284,
-      "last_steno_datum": "2026-12-03",
-      "synced_at": "2026-12-05T02:54:16.456648+00:00"
+      "count": 17,
+      "max_cislo": 17,
+      "last_datum": "09.12.2026",
+      "steno_count": 344,
+      "last_steno_poradi": 344,
+      "last_steno_datum": "2026-12-09",
+      "synced_at": "2026-12-10T09:19:20.685258+00:00"
+    },
+    "39": {
+      "count": 105,
+      "max_cislo": 105,
+      "last_datum": "09.12.2026",
+      "steno_count": 333,
+      "last_steno_poradi": 333,
+      "last_steno_datum": "2026-12-09",
+      "synced_at": "2026-12-10T09:24:56.190409+00:00"
     }
   },
-  "updated_at": "2026-12-09T18:48:01.072047+00:00",
-  "last_updated_schuze": []
+  "updated_at": "2026-12-10T09:24:56.190432+00:00",
+  "last_updated_schuze": [
+    38,
+    39
+  ]
 }
