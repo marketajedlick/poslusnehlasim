@@ -39,6 +39,7 @@ from svejk.build.nav import (
     subscribe_pages_href,
     slovnicek_pages_href,
     slovnicek_term_pages_href,
+    jak_vznika_zakon_pages_href,
     soukromi_pages_href,
     vyznamenani_pages_href,
     steno_sources_pages_href,
@@ -686,6 +687,7 @@ def render_slovnicek_term_html(
     tpl = _jinja_env().get_template("slovnicek-pojem.html")
     return tpl.render(
         zakony_priklady=zakony_for_slovnicek(slug, base_path),
+        jak_vznika_zakon_href=jak_vznika_zakon_pages_href(base_path),
         term=term_label,
         answer=answer,
         meta_description=description,

@@ -204,6 +204,10 @@ def zakony_pages_href(base_path: str = "") -> str:
     return _join_href_path(base_path, "/zakony/")
 
 
+def jak_vznika_zakon_pages_href(base_path: str = "") -> str:
+    return _join_href_path(base_path, "/zakony/jak-vznika-zakon/")
+
+
 def zakon_pages_href(slug: str, base_path: str = "") -> str:
     slug = slug.strip("/")
     return _join_href_path(base_path, f"/zakony/{slug}/")

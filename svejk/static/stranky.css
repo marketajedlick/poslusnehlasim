@@ -805,6 +805,17 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
   text-decoration:underline dotted rgba(232,93,4,.55);
   text-underline-offset:3px;
 }
+.slovnicek-related--now{
+  border-left:3px solid var(--orange);
+  background:rgba(232,93,4,.06);
+  padding:12px 14px;
+}
+.slovnicek-related--now .slovnicek-related-list{display:block}
+.slovnicek-related--now .slovnicek-related-list li{margin:0 0 6px}
+.slovnicek-howto{
+  max-width:640px;margin:0 auto 28px;padding:0 2px;
+  font-family:var(--font-sans);font-size:14px;font-weight:700;
+}
 .slovnicek-subscribe{
   max-width:640px;
   margin:8px auto 32px;
@@ -1005,6 +1016,37 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
   border-top:1px dashed var(--border-strong);padding-top:9px;margin-bottom:0 !important;
 }
 
+/* Co to znamená pro vás: dopady zákona po skupinách lidí */
+.zakon-prome{
+  border-left:4px solid var(--orange-text);
+  padding:2px 0 2px 16px;margin:0 0 30px;
+  font-family:var(--font-serif);font-size:1rem;line-height:1.55;color:var(--ink-body);
+}
+.zakon-prome-title{
+  margin:0 0 6px;font-family:var(--font-sans);font-weight:900;font-size:20px;line-height:1.15;color:var(--char);
+}
+.zakon-prome-intro{margin:0 0 10px}
+.zakon-prome-list{list-style:none;margin:0;padding:0}
+.zakon-prome-list li{margin:0 0 10px}
+.zakon-prome-who{
+  display:block;font-family:var(--font-sans);font-size:12px;font-weight:800;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--char);
+}
+.zakon-prome-list a{font-family:var(--font-sans);font-size:14px;font-weight:700;white-space:nowrap}
+
+/* Časté otázky pod průběhem zákona */
+.zakon-faq{
+  margin:8px 0 24px;padding-top:18px;border-top:2px solid var(--char);
+  font-family:var(--font-serif);font-size:1rem;line-height:1.55;color:var(--ink-body);
+}
+.zakon-faq-title{
+  margin:0 0 12px;font-family:var(--font-sans);font-weight:900;font-size:20px;line-height:1.15;color:var(--char);
+}
+.zakon-faq-q{margin:16px 0 4px;font-family:var(--font-sans);font-weight:800;font-size:16px;line-height:1.3;color:var(--char)}
+.zakon-faq-a{margin:0}
+.zakon-faq-more{margin:18px 0 0;font-family:var(--font-sans);font-size:14px;color:var(--muted)}
+.zakon-faq-more a{font-weight:700}
+
 .zakon-faze{list-style:none;margin:0;padding:0;position:relative}
 .zakon-faze-item{position:relative;padding:0 0 30px 38px}
 .zakon-faze-item::before{
@@ -1202,3 +1244,35 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
 .zakony-group-title{margin:34px 0 4px;font-family:var(--font-sans);font-size:15px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--char);border-bottom:3px solid var(--char);padding-bottom:6px}
 .zakony-group-title:first-of-type{margin-top:12px}
 .zakony-group-count{display:inline-block;min-width:1.6em;margin-left:6px;padding:1px 6px;font-size:12px;text-align:center;background:var(--yellow);border:2px solid var(--char)}
+
+/* Jak vzniká zákon (/zakony/jak-vznika-zakon/) */
+.jvz-kroky{list-style:none;margin:8px 0 36px;padding:0;position:relative}
+.jvz-krok{position:relative;display:grid;grid-template-columns:44px 1fr;gap:0 16px;padding:0 0 26px}
+.jvz-krok::before{content:"";position:absolute;left:21px;top:44px;bottom:0;border-left:2px solid var(--char)}
+.jvz-krok:last-child::before{display:none}
+.jvz-krok-num{
+  width:44px;height:44px;display:flex;align-items:center;justify-content:center;
+  background:var(--char);color:var(--white);font-family:var(--font-sans);font-weight:900;font-size:20px;
+}
+.jvz-krok-body{font-family:var(--font-serif);font-size:1rem;line-height:1.55;color:var(--ink-body)}
+.jvz-krok-title{margin:6px 0 2px;font-family:var(--font-sans);font-weight:900;font-size:22px;line-height:1.15;color:var(--char)}
+.jvz-krok-q{margin:0 0 6px;font-family:var(--font-sans);font-size:13px;font-weight:800;letter-spacing:.04em;color:var(--orange-text)}
+.jvz-krok-text{margin:0 0 8px}
+.jvz-krok-pojmy{margin:0 0 8px;font-family:var(--font-sans);font-size:14px;color:var(--muted)}
+.jvz-krok-pojmy a{font-weight:700}
+.jvz-ted{border-left:3px solid var(--orange);background:rgba(232,93,4,.06);padding:8px 12px;margin:6px 0 0}
+.jvz-ted-label{margin:0 0 4px;font-family:var(--font-sans);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--char)}
+.jvz-ted-list{margin:0;padding-left:1.1em;font-family:var(--font-sans);font-size:15px}
+.jvz-ted-list li{margin:0 0 3px}
+.jvz-vyjimky{
+  background:var(--white);border:2px solid var(--char);box-shadow:5px 5px 0 var(--char);
+  padding:18px 20px 8px;margin:0 0 28px;
+  font-family:var(--font-serif);font-size:1rem;line-height:1.55;color:var(--ink-body);
+}
+.jvz-vyjimky-title{margin:0 0 10px;font-family:var(--font-sans);font-weight:900;font-size:22px;color:var(--char)}
+.jvz-vyjimka{margin:0 0 14px}
+.jvz-vyjimka p{margin:0 0 6px}
+.jvz-vyjimka-title{margin:0 0 2px;font-family:var(--font-sans);font-weight:800;font-size:17px;color:var(--char)}
+.jvz-zdroje,.jvz-zpet{font-family:var(--font-sans);font-size:14px;color:var(--muted);margin:0 0 12px}
+.jvz-zpet a{font-weight:700}
+.zakony-howto{margin:0 0 18px;text-align:center;font-family:var(--font-sans);font-size:15px;font-weight:700}

@@ -8,12 +8,16 @@
   "nazev_kratky": "Poplatky za ČT a ČRo",
   "perex": "Vláda chce zrušit poplatek za televizi a rozhlas. Českou televizi a Český rozhlas by místo toho platil stát ze svého rozpočtu. Sněmovna návrh pustila dál v sobotu krátce po půl páté ráno.",
   "meta": "Návrh na zrušení televizních a rozhlasových poplatků (tisk 231): co má změnit, kde je projednávání a jak argumentují vláda a opozice.",
-  "aktualizovano": "18.11.2026",
-  "aktualizovano_iso": "2026-11-18",
+  "aktualizovano": "9.12.2026",
+  "aktualizovano_iso": "2026-12-09",
   "temata": [
     "novela-z-o-ceske-televizi-a-o-ceskem-rozhlasu"
   ],
-  "stav": "Návrh je po prvním čtení ve výboru pro média a kulturu. Premiér 5. 11. připustil, že koalice může předložit jiný návrh.",
+  "about_org": [
+    "Česká televize",
+    "Český rozhlas"
+  ],
+  "stav": "Návrh je po prvním čtení ve výboru pro média a kulturu. Výbor projednávání 30. 10. přerušil, podle pozvánky se k němu vrací 10. 12. Druhé čtení může začít nejdřív 24. 12. 2026.",
   "predkladatel": "vláda, ministr kultury Oto Klempíř (Motoristé)",
   "zpravodaj": "Gabriela Sedláčková (Motoristé)",
   "garancni_vybor": "výbor pro média a kulturu",
@@ -441,7 +445,7 @@
       "kratce": "Výbor",
       "stav": "probiha",
       "datum": "od 24. 10. 2026, lhůta 60 dní",
-      "text": "Výbor má na zákon 60 dní, tedy zhruba do 23. prosince. Delší lhůtu ministr odmítl. Výbor může navrhnout změny, ty se pak hlasují ve třetím čtení. Mezitím se proti zákonu stávkovalo a demonstrovalo.",
+      "text": "Výbor má na zákon 60 dní, tedy zhruba do 23. prosince. Delší lhůtu ministr odmítl. Výbor může navrhnout změny, ty se pak hlasují ve třetím čtení. Mezitím se proti zákonu stávkovalo a demonstrovalo. Výbor 30. 10. projednávání přerušil, podle pozvánky na něj navazuje 10. 12. 2026.",
       "kroky": [
         {
           "datum": "3. 11. 2026",

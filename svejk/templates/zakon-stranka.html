@@ -137,6 +137,18 @@
       </section>
       {% endif %}
 
+      {% if z.pro_me and z.pro_me.body %}
+      <section class="zakon-prome" aria-labelledby="prome-h">
+        <h3 class="zakon-prome-title" id="prome-h">{{ z.pro_me.nadpis | default('Co to znamená pro vás') }}</h3>
+        {% if z.pro_me.text %}<p class="zakon-prome-intro">{{ z.pro_me.text }}</p>{% endif %}
+        <ul class="zakon-prome-list">
+          {% for b in z.pro_me.body %}
+          <li><strong class="zakon-prome-who">{{ b.kdo }}</strong> {{ b.text }}{% if b.odkaz %} <a href="{{ b.odkaz }}">{{ b.odkaz_label | default('Víc →') }}</a>{% endif %}</li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+
       <ol class="zakon-faze">
         {% for f in z.faze %}
         <li class="zakon-faze-item zakon-faze-item--{{ f.stav }}" id="faze-{{ f.id }}">
@@ -181,6 +193,16 @@
         </li>
         {% endfor %}
       </ol>
+      {% if z.faq %}
+      <section class="zakon-faq" id="otazky" aria-labelledby="otazky-h">
+        <h3 class="zakon-faq-title" id="otazky-h">Časté otázky</h3>
+        {% for q in z.faq %}
+        <h4 class="zakon-faq-q">{{ q.otazka }}</h4>
+        <p class="zakon-faq-a">{{ q.odpoved }}</p>
+        {% endfor %}
+        <p class="zakon-faq-more">Jak zákon putuje Sněmovnou krok po kroku: <a href="{{ jak_vznika_zakon_href }}">Jak vzniká zákon →</a></p>
+      </section>
+      {% endif %}
       {% if z.poznamka %}<p class="zakon-note">{{ z.poznamka }}</p>{% endif %}
     </main>
 

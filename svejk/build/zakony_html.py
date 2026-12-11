@@ -18,11 +18,28 @@ from svejk.build.html import (
     static_favicon_paths,
     static_fonts_css_path,
 )
-from svejk.build.nav import soukromi_pages_href, zakony_pages_href
+from svejk.build.jak_vznika import (
+    GLOSS as JAK_GLOSS,
+    KROKY as JAK_KROKY,
+    META as JAK_META,
+    SEO_TITLE as JAK_SEO_TITLE,
+    TITLE as JAK_TITLE,
+    VYJIMKY as JAK_VYJIMKY,
+    jak_vznika_faq,
+    zakony_ve_fazi,
+)
+from svejk.build.nav import (
+    jak_vznika_zakon_pages_href,
+    slovnicek_term_pages_href,
+    soukromi_pages_href,
+    zakon_pages_href,
+    zakony_pages_href,
+)
 from svejk.build.seo import (
     SITE_NAME,
     _home_href,
     breadcrumb_page_ctx,
+    faq_json_ld,
     meta_description,
     page_title_with_brand,
     zakon_json_ld,
@@ -80,6 +97,7 @@ def _common_ctx(
         **static_favicon_paths(base_path),
         "ph_fav_href": _ph_fav_href(base_path),
         "t": load_strings(),
+        "jak_vznika_zakon_href": jak_vznika_zakon_pages_href(base_path),
     }
 
 
@@ -175,6 +193,74 @@ def render_zakon_html(
     )
 
 
+def render_jak_vznika_html(
+    obdobi: int,
+    *,
+    css_href: str | None = None,
+    fonts_css_href: str | None = None,
+    base_path: str = "",
+) -> str:
+    """Průvodce cestou zákona s odkazy na pojmy a zákony, které jsou v dané fázi teď."""
+    cfg = NewsletterConfig.from_env()
+    ctx = _common_ctx(
+        obdobi,
+        canonical_href=jak_vznika_zakon_pages_href(base_path),
+        title=page_title_with_brand(JAK_SEO_TITLE, sep=" · "),
+        description=meta_description(JAK_META),
+        og_type="article",
+        css_href=css_href,
+        fonts_css_href=fonts_css_href,
+        base_path=base_path,
+        closing_seed="zakony/jak-vznika-zakon",
+    )
+    ctx.update(
+        breadcrumb_page_ctx(
+            site_url=cfg.site_url,
+            items=(
+                (SITE_NAME, _home_href(base_path)),
+                (INDEX_TITLE, zakony_pages_href(base_path)),
+                (JAK_TITLE, None),
+            ),
+        )
+    )
+    from svejk.glossary import slovnicek_pages, slovnicek_anchor
+
+    labels = {slovnicek_anchor(t): t for t, _ in slovnicek_pages()}
+
+    def _pojmy(slugs: tuple[str, ...]) -> list[dict[str, str]]:
+        return [
+            {"href": slovnicek_term_pages_href(s, base_path), "label": labels[s]}
+            for s in slugs
+            if s in labels
+        ]
+
+    ted = zakony_ve_fazi(list_zakony(base_path))
+    kroky = [
+        {**k, "pojmy": _pojmy(k["slovnicek"]), "ted": ted.get(k["id"], [])} for k in JAK_KROKY
+    ]
+    vyjimky = [
+        {
+            **v,
+            "pojmy": _pojmy(v["slovnicek"]),
+            "zakon_href": zakon_pages_href(v["zakon"], base_path) if v.get("zakon") else "",
+        }
+        for v in JAK_VYJIMKY
+    ]
+    ctx["schema_json_ld"] = faq_json_ld(url=ctx["canonical_url"], entries=jak_vznika_faq())
+    return (
+        _jinja_env()
+        .get_template("jak-vznika-zakon.html")
+        .render(
+            page_heading=JAK_TITLE,
+            page_intro=JAK_GLOSS,
+            kroky=kroky,
+            vyjimky=vyjimky,
+            zakony_index_href=zakony_pages_href(base_path),
+            **ctx,
+        )
+    )
+
+
 def export_zakony_pages(
     obdobi: int,
     *,
@@ -191,6 +277,14 @@ def export_zakony_pages(
             ),
         )
     ]
+    pages.append(
+        (
+            "zakony/jak-vznika-zakon/index.html",
+            render_jak_vznika_html(
+                obdobi, css_href=css_href, fonts_css_href=fonts_css_href, base_path=base_path
+            ),
+        )
+    )
     for z in list_zakony(base_path):
         pages.append(
             (

@@ -23,6 +23,9 @@ Rozložení stránky: **vlevo opozice · uprostřed průběh a znění · vpravo
 | `vlada`, `opozice` | boční sloupce: `eyebrow`, `nadpis`, `strany[]`, `shrnuti`, `argumenty[{titulek,text}]`, `navrhy[]`, `citace[]`, `citace_nahore` (kolik citací je vidět bez rozbalení, výchozí 6) |
 | `poznamka` | drobná poznámka pod průběhem |
 | `skupina` | volitelně `projednava` / `schvaleno` / `skoncilo` — skupina na rozcestníku `/zakony/`; bez pole se odvodí z fází (vše před účinností hotové = schváleno) |
+| `pro_me` | volitelný box „Co to znamená pro vás“ pod zněním: `nadpis`, `text`, `body[{kdo, text, odkaz?, odkaz_label?}]` — dopady po skupinách lidí (důchodci, studenti…) |
+| `otazky` | volitelně `[{otazka, odpoved}]` — sekce „Časté otázky“ + FAQPage JSON-LD. Bez pole se vytvoří automaticky ze `stav` a textu fáze `ucinnost` |
+| `about_org` | volitelně názvy institucí, o kterých zákon je (do JSON-LD `about`), např. `["Česká televize", "Český rozhlas"]` |
 
 ### `faze[]`
 
@@ -49,3 +52,15 @@ odkaz na psp.cz se doplní z `raw/votes.jsonl`.
 
 `citace` musí být doslovný výňatek ze stenozáznamu daného `steno_id`; když
 nesedí, build vypíše varování. Odkaz „Záznam jednání ↗“ vede na psp.cz.
+
+## Aktuálnost
+
+Po každé schůzi zkontroluj rozpracované zákony:
+
+```bash
+python3 scripts/check_zakony_stale.py
+```
+
+Skript porovná `aktualizovano` s historií tisku na psp.cz a vypíše zákony, u kterých
+se mezitím něco stalo (čtení, Senát, prezident). Běží i denně v `site-health.yml`.
+

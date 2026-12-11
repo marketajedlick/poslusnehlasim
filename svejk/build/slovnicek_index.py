@@ -7,7 +7,7 @@ import re
 from dataclasses import dataclass
 
 from svejk.build.day_content import build_den_content, datum_design
-from svejk.build.glossary_markup import _pattern, strip_glossary_markup
+from svejk.build.glossary_markup import strip_glossary_markup
 from svejk.build.nav import _den_z_index, _edition_headline, edition_pages_href
 from svejk.build.publish import list_site_editions
 from svejk.glossary import slovnicek_entries, slovnicek_term_slug
@@ -39,6 +39,27 @@ def _edition_plain_text(edition) -> str:
 
 
 _HTML_TAG = re.compile(r"<[^>]+>")
+
+
+def _word_stem(word: str, *, max_suffix: int = 4) -> str:
+    """Kmen slova pro hledání skloňovaných tvarů (návrh → návrzích, Senát → Senátu).
+
+    Zkratky (EET, NKÚ) a krátká slova se hledají přesně. Jinak se usekne konec
+    a povolí krátká koncovka; čeština mění hlavně konce slov.
+    """
+    if len(word) < 4 or word.isupper() or not word.isalpha():
+        return re.escape(word)
+    cut = 1 if len(word) <= 5 else 2
+    return re.escape(word[:-cut]) + rf"\w{{0,{max_suffix}}}"
+
+
+def _mention_pattern(term: str) -> re.Pattern[str]:
+    """Vzor pro zmínku pojmu ve vydání včetně skloňovaných tvarů."""
+    words = term.split()
+    # jednoslovné pojmy s kratší koncovkou, ať „schodek“ nenajde „schodiště“
+    max_suffix = 3 if len(words) == 1 else 4
+    body = r"\s+".join(_word_stem(w, max_suffix=max_suffix) for w in words)
+    return re.compile(rf"(?<![\w]){body}(?![\w])", re.IGNORECASE)
 
 
 def _plain(text: str) -> str:
@@ -77,7 +98,7 @@ def build_slovnicek_mentions_data(
     """
     patterns: dict[str, list[re.Pattern[str]]] = {}
     for term, _ in slovnicek_entries():
-        patterns.setdefault(slovnicek_term_slug(term), []).append(_pattern(term))
+        patterns.setdefault(slovnicek_term_slug(term), []).append(_mention_pattern(term))
     index: dict[str, list[SlovnicekMention]] = {slug: [] for slug in patterns}
     seen_hrefs: dict[str, set[str]] = {slug: set() for slug in patterns}
     for edition in reversed(list_site_editions(obdobi)):

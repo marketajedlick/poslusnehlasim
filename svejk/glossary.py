@@ -1920,6 +1920,820 @@ SLOVNICEK_DETAIL: dict[str, dict] = {
         ),
         "related": ("šedá ekonomika", "švarcsystém"),
     },
+    "pozmenovaci-navrh": {
+        "title": "Pozměňovací návrh: co to je a jak se o něm hlasuje",
+        "sections": (
+            (
+                "Co je pozměňovací návrh?",
+                "Je to konkrétní úprava projednávaného zákona. Může z něj něco vypustit, něco "
+                "přidat nebo něco přepsat. Nejde o obecné přání, ale o přesné znění: který "
+                "paragraf se mění a jak má nově vypadat. Dokud o něm Sněmovna nehlasuje, je to "
+                "jen návrh, ne platná změna.",
+            ),
+            (
+                "Kdo může pozměňovací návrh podat a kdy?",
+                "Kterýkoli poslanec, hlavně ve druhém čtení v podrobné rozpravě. Text obvykle "
+                "předem zveřejní v elektronické podobě a v rozpravě se k němu přihlásí. Změny "
+                "může navrhnout i výbor, který zákon projednává, a poslanci můžou své návrhy "
+                "podávat už tam. V prvním čtení se pozměňovací návrhy podávat nedají a ve třetím "
+                "jde jen o opravy chyb a úpravy, které z podaných návrhů vyplývají.",
+            ),
+            (
+                "Jak se o pozměňovacích návrzích hlasuje?",
+                "Až ve třetím čtení. Garanční výbor předtím ke každému návrhu řekne, jestli ho "
+                "doporučuje, a navrhne pořadí hlasování. Sněmovna nejdřív hlasuje o návrzích "
+                "na zamítnutí zákona, pak o jednotlivých pozměňovacích návrzích a nakonec "
+                "o zákonu jako celku. K přijetí návrhu obvykle stačí většina přítomných poslanců.",
+            ),
+            (
+                "Co je přílepek?",
+                "Pozměňovací návrh, který s projednávaným zákonem věcně nesouvisí, třeba změna "
+                "daní schovaná v zákoně o myslivosti. Ústavní soud v roce 2007 rozhodl, že "
+                "takový postup odporuje Ústavě, protože obchází řádné projednání ve třech "
+                "čteních. Poslanci se o přílepky přesto občas pokoušejí.",
+            ),
+        ),
+        "related": ("druhé čtení", "třetí čtení", "garanční výbor", "závěrečné hlasování"),
+    },
+    "garancni-vybor": {
+        "title": "Garanční výbor: co to je a co dělá se zákonem",
+        "sections": (
+            (
+                "Co je garanční výbor?",
+                "Sněmovní výbor, který má konkrétní zákon na starosti od prvního do třetího "
+                "čtení. Určuje ho Sněmovna na konci prvního čtení, obvykle podle tématu: "
+                "státní rozpočet jde do rozpočtového výboru, trestní zákony do ústavně-právního. "
+                "Zákon můžou dostat i další výbory, garanční je ale vždy jen jeden.",
+            ),
+            (
+                "Co garanční výbor se zákonem dělá?",
+                "Po prvním čtení ho projedná, obvykle do 60 dní, a doporučí Sněmovně, jestli ho "
+                "schválit a s jakými změnami. Po druhém čtení se k zákonu vrací: ke každému "
+                "podanému pozměňovacímu návrhu řekne, jestli ho doporučuje, a navrhne pořadí "
+                "hlasování. Ve třetím čtení pak zpravodaj výboru u každého hlasování připomíná, "
+                "jak se k návrhu výbor postavil.",
+            ),
+            (
+                "Musí garanční výbor zákon vždycky projednat?",
+                "Zpravidla ano, ale jsou výjimky. Ve druhém čtení může padnout návrh, aby se "
+                "výbor zákonem po druhém čtení už nezabýval, a Sněmovna pak jde rovnou do třetího "
+                "čtení. Zablokovat to může námitka dvou poslaneckých klubů nebo 20 poslanců. "
+                "Menšina aspoň pětiny členů výboru může navíc sepsat vlastní oponentní zprávu.",
+            ),
+        ),
+        "related": ("první čtení", "druhé čtení", "pozměňovací návrh", "zkrácení lhůty"),
+    },
+    "schodek": {
+        "title": "Schodek rozpočtu: co to je a jak ho stát financuje",
+        "sections": (
+            (
+                "Co je schodek státního rozpočtu?",
+                "Schodek, odborně deficit, je rozdíl mezi tím, co stát za rok utratí, a tím, "
+                "co vybere na daních a dalších příjmech. Když jsou výdaje vyšší, chybějící "
+                "peníze si stát musí půjčit. Opakem schodku je přebytek.",
+            ),
+            (
+                "Jak se schodek financuje?",
+                "Stát vydá státní dluhopisy a půjčí si od bank, fondů i lidí. Schodek se tak "
+                "přičte ke státnímu dluhu a z dluhu se platí úroky, které jsou výdajem dalších "
+                "rozpočtů. Rozpočet na rok 2027 počítá s výdaji na státní dluh skoro 130 miliard "
+                "korun.",
+            ),
+            (
+                "Kdo o schodku rozhoduje?",
+                "Návrh rozpočtu podává vláda a schvaluje ho jen Poslanecká sněmovna, Senát o něm "
+                "nehlasuje. Příjmy, výdaje a schodek Sněmovna schvaluje už v prvním čtení a "
+                "potom je měnit nesmí, pozměňovací návrhy jen přesouvají peníze mezi kapitolami. "
+                "Rozpočet na rok 2027 se schodkem 386 miliard korun Sněmovna schválila 2. 12. 2026.",
+            ),
+            (
+                "Jaký je rozdíl mezi schodkem rozpočtu a schodkem veřejných financí?",
+                "Schodek státního rozpočtu se týká jen státní pokladny. Schodek veřejných financí "
+                "zahrnuje i obce, kraje, zdravotní pojišťovny a další veřejné instituce a sleduje "
+                "ho Evropská unie. Podle evropských pravidel by neměl přesáhnout 3 % HDP.",
+            ),
+        ),
+        "related": ("fiskální pravidla", "rozpočtové brzdy", "první čtení", "pozměňovací návrh"),
+    },
+    "zaverecne-hlasovani": {
+        "title": "Závěrečné hlasování: jak Sněmovna schvaluje zákon",
+        "sections": (
+            (
+                "Co je závěrečné hlasování?",
+                "Poslední hlasování o zákonu ve Sněmovně, kterým končí třetí čtení. Předsedající "
+                "se ptá, jestli Sněmovna vyslovuje souhlas s návrhem zákona ve znění přijatých "
+                "pozměňovacích návrhů. Předtím se hlasuje o případných návrzích na zamítnutí "
+                "a o jednotlivých pozměňovacích návrzích.",
+            ),
+            (
+                "Kolik hlasů zákon v závěrečném hlasování potřebuje?",
+                "Sněmovna se může usnášet, když je v sále aspoň třetina poslanců, tedy 67. "
+                "Běžný zákon potřebuje souhlas většiny přítomných, při plném sále tedy 101 hlasů, "
+                "při poloprázdném méně. Ústavní zákon potřebuje aspoň 120 hlasů bez ohledu na "
+                "počet přítomných. Každý poslanec může hned po hlasování vznést námitku, třeba "
+                "kvůli chybě hlasovacího zařízení, a Sněmovna pak může hlasování zopakovat.",
+            ),
+            (
+                "Co se děje po závěrečném hlasování?",
+                "Schválený zákon jde do Senátu, který na něj má 30 dní, a potom k prezidentovi. "
+                "Výjimkou je státní rozpočet, ten Senát neprojednává. Platit začne zákon až "
+                "vyhlášením ve Sbírce zákonů a účinný je od data, které v něm stojí.",
+            ),
+        ),
+        "related": ("třetí čtení", "pozměňovací návrh", "Senát", "veto prezidenta"),
+    },
+    "veto-prezidenta": {
+        "title": "Veto prezidenta: kdy prezident vrací zákon a co dál",
+        "sections": (
+            (
+                "Co je veto prezidenta?",
+                "Prezident může zákon, který prošel Sněmovnou a Senátem, místo podpisu vrátit "
+                "Sněmovně. Musí to udělat do 15 dnů od chvíle, kdy mu byl zákon postoupen, "
+                "a připojit odůvodnění. Ústavní zákony vetovat nesmí.",
+            ),
+            (
+                "Jak Sněmovna veto prezidenta přehlasuje?",
+                "O vráceném zákonu hlasuje Sněmovna znovu, nejdřív 10 dní po jeho doručení "
+                "poslancům. Pozměňovací návrhy už nejsou přípustné a Senát znovu nehlasuje. "
+                "Když pro zákon zvedne ruku aspoň 101 poslanců, tedy nadpoloviční většina všech, "
+                "zákon se vyhlásí, jinak přijat nebyl. Takhle Sněmovna v roce 2026 přehlasovala "
+                "například veto prezidenta Petra Pavla k volnějším rozpočtovým pravidlům.",
+            ),
+            (
+                "Co když prezident zákon nevrátí ani nepodepíše?",
+                "Zákon se po uplynutí 15 dnů vyhlásí i bez jeho podpisu. Prezident ho tedy "
+                "nemůže zastavit tím, že ho nechá ležet. Veto je jen odkladné: zákon zdrží a vrátí "
+                "do debaty, ale když za ním stojí 101 poslanců, platit začne.",
+            ),
+        ),
+        "related": ("veto", "veto Senátu", "závěrečné hlasování", "Senát"),
+    },
+    "veto-senatu": {
+        "title": "Veto Senátu: zamítnutí, vrácení a přehlasování zákona",
+        "sections": (
+            (
+                "Co může Senát se zákonem udělat?",
+                "Na zákon schválený Sněmovnou má Senát 30 dní. Může ho schválit, zamítnout, nebo "
+                "vrátit Sněmovně s pozměňovacími návrhy. Když se do 30 dní nevyjádří, nebo "
+                "usnesením řekne, že se jím nechce zabývat, platí, že je zákon přijat. Vetem "
+                "Senátu se běžně myslí zamítnutí nebo vrácení.",
+            ),
+            (
+                "Jak Sněmovna přehlasuje zamítnutí v Senátu?",
+                "Zamítnutý zákon dostane Sněmovna znovu, nejdřív 10 dní po doručení poslancům. "
+                "Projde, když pro něj hlasuje nadpoloviční většina všech poslanců, tedy aspoň 101. "
+                "Měnit ho už nemůže, hlasuje o stejném znění, které poslala Senátu.",
+            ),
+            (
+                "Co když Senát vrátí zákon s pozměňovacími návrhy?",
+                "Sněmovna nejdřív hlasuje o senátní verzi a ke schválení jí stačí většina "
+                "přítomných poslanců. Když senátní verzi odmítne, hlasuje o své původní verzi "
+                "a potřebuje aspoň 101 hlasů. Když neprojde ani jedna, zákon padá.",
+            ),
+            (
+                "Kdy Senát přehlasovat nejde?",
+                "U ústavních zákonů a u zákonů, které musí schválit obě komory, například "
+                "volebních. Tam má Senát skutečné právo veta. O státním rozpočtu naopak Senát "
+                "vůbec nehlasuje.",
+            ),
+        ),
+        "related": ("Senát", "veto", "veto prezidenta", "třetí čtení"),
+    },
+    "senat": {
+        "title": "Senát ČR: co dělá a jak se podílí na zákonech",
+        "sections": (
+            (
+                "Co je Senát?",
+                "Senát je horní komora Parlamentu České republiky. Má 81 senátorů volených na "
+                "6 let v jednomandátových obvodech, každé 2 roky se volí třetina z nich. Senátorem "
+                "může být občan, kterému je aspoň 40 let. Na rozdíl od Sněmovny Senát nejde rozpustit.",
+            ),
+            (
+                "Jakou roli má Senát u zákonů?",
+                "Zákon schválený Sněmovnou putuje do Senátu, který má 30 dní. Může ho schválit, "
+                "zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. U běžných zákonů má "
+                "poslední slovo Sněmovna, která ho může přehlasovat 101 hlasy, ústavní a volební "
+                "zákony ale bez Senátu neprojdou. Státní rozpočet Senát neprojednává.",
+            ),
+            (
+                "Co dalšího Senát dělá?",
+                "Dává souhlas se jmenováním soudců Ústavního soudu, které navrhuje prezident, "
+                "a schvaluje důležité mezinárodní smlouvy. Může sám navrhovat zákony. Když je "
+                "Sněmovna rozpuštěná, může na návrh vlády přijímat zákonná opatření, která pak "
+                "musí potvrdit nová Sněmovna. Vláda se ale Senátu nezodpovídá, důvěru jí "
+                "vyslovuje jen Sněmovna.",
+            ),
+        ),
+        "related": ("veto Senátu", "veto", "ratifikace", "Rada ČT"),
+    },
+    "zkraceni-lhuty": {
+        "title": "Zkrácení lhůty: jak Sněmovna zrychlí projednání zákona",
+        "sections": (
+            (
+                "Jaké lhůty se dají zkrátit?",
+                "Hlavně dvě. Výbory mají po prvním čtení na projednání zákona 60 dní a Sněmovna "
+                "jim tuhle lhůtu může zkrátit. Třetí čtení může začít nejdřív 14 dní poté, co "
+                "poslanci dostanou souhrn pozměňovacích návrhů z druhého čtení, a i tuhle lhůtu "
+                "jde zkrátit.",
+            ),
+            (
+                "O kolik se lhůty dají zkrátit?",
+                "Lhůtu pro výbory může Sněmovna zkrátit až o 30 dní. O víc jen tehdy, když proti "
+                "tomu nevznesou námitku dva poslanecké kluby nebo 50 poslanců. Lhůtu před třetím "
+                "čtením lze zkrátit nejvýš na 7 dní a návrh musí zaznít ve druhém čtení "
+                "v podrobné rozpravě. Ještě rychlejší postup umožňuje jen legislativní nouze.",
+            ),
+            (
+                "Proč se lhůty zkracují?",
+                "Aby zákon stihl platit k určitému datu, typicky od 1. ledna, nebo aby Česko "
+                "stihlo evropský termín. Opozice zkracování často kritizuje, protože ubírá čas na "
+                "čtení návrhů a přípravu změn. Například u zákona o platformové práci zkrátila "
+                "Sněmovna v listopadu 2026 lhůtu před třetím čtením na 7 dní.",
+            ),
+        ),
+        "related": ("první čtení", "třetí čtení", "garanční výbor", "legislativní nouze"),
+    },
+    "legislativni-nouze": {
+        "title": "Legislativní nouze: kdy se zákon schvaluje zrychleně",
+        "sections": (
+            (
+                "Kdy se smí legislativní nouze vyhlásit?",
+                "Jen za mimořádných okolností: když jsou zásadně ohrožena základní práva "
+                "a svobody občanů nebo bezpečnost státu, nebo když státu hrozí značné hospodářské "
+                "škody. Vyhlašuje ji předseda Sněmovny na návrh vlády, a to na určitou dobu. "
+                "Sněmovna ji může zrušit nebo zkrátit a na každé schůzi posuzuje, jestli důvody "
+                "trvají.",
+            ),
+            (
+                "Jak se zákon v legislativní nouzi projednává?",
+                "Vláda požádá, aby konkrétní vládní návrh šel do zkráceného jednání, a rozhodne "
+                "o tom předseda Sněmovny. První čtení odpadá, výbor dostane pevnou lhůtu a "
+                "Sněmovna může vynechat obecnou rozpravu a omezit projevy až na 5 minut. Třetí "
+                "čtení může přijít hned po druhém a neplatí ani obvyklé desetidenní lhůty po "
+                "vrácení zákona Senátem nebo prezidentem.",
+            ),
+            (
+                "Může se legislativní nouze zneužít?",
+                "Může, a proto ji hlídá Ústavní soud. V roce 2011 zrušil část úsporného balíčku, "
+                "který Sněmovna schválila v legislativní nouzi bez skutečně mimořádných důvodů. "
+                "Využila ji třeba při covidu nebo v roce 2022 u zákonů pro "
+                "uprchlíky z Ukrajiny.",
+            ),
+        ),
+        "related": ("zkrácení lhůty", "první čtení", "obstrukce", "Senát"),
+    },
+    "proceduralni-navrh": {
+        "title": "Procedurální návrh: co to je a jak se o něm hlasuje",
+        "sections": (
+            (
+                "Co je procedurální návrh?",
+                "Návrh, který neřeší obsah zákona, ale postup jednání. Typicky jde o změnu "
+                "pořadu schůze, přerušení bodu, sloučení rozpravy, omezení délky projevů nebo "
+                "o to, aby se hlasovalo v určený čas. Poslanec ho může přednést i jako faktickou "
+                "poznámku.",
+            ),
+            (
+                "Jak se o procedurálním návrhu hlasuje?",
+                "Většinou hned a bez rozpravy, aby se o postupu nedebatovalo déle než o věci "
+                "samé. Stačí většina přítomných poslanců. Když je výsledek zjevný, nemusí se "
+                "hlasy přesně sčítat, stačí ale jediný poslanec, který přesné sečtení chce.",
+            ),
+            (
+                "Proč se kolem procedurálních návrhů vedou spory?",
+                "Protože pořad a čas rozhodují, o čem se vůbec bude hlasovat. Opozice je používá "
+                "ke zdržování, koalice k prosazení svých bodů nebo k omezení řečnické doby. Od "
+                "září 2026 mají návrhy na změnu pořadu časový limit: na začátku schůze 5 minut, "
+                "u poslanců s přednostním právem 30 minut, během schůze 2 a 10 minut.",
+            ),
+        ),
+        "related": ("obstrukce", "přerušení schůze", "mimořádná schůze", "usnesení"),
+    },
+    "preruseni-schuze": {
+        "sections": (
+            (
+                "Co znamená přerušení schůze?",
+                "Schůze Sněmovny se zastaví a pokračuje později, klidně za několik týdnů. Body, "
+                "které se nestihly, zůstávají na pořadu a jednání o nich naváže tam, kde skončilo. "
+                "Proto se pod číslem jedné schůze někdy jedná i několik měsíců.",
+            ),
+            (
+                "Kdo může přerušení schůze navrhnout?",
+                "Předseda poslaneckého klubu nebo předsedající. Sněmovna o tom pak rozhodne "
+                "hlasováním bez rozpravy. Přerušit projednávání jednoho bodu může navrhnout "
+                "kterýkoli poslanec, třeba aby se k podanému návrhu nejdřív vyjádřil výbor.",
+            ),
+            (
+                "Je přerušení schůze totéž co přestávka?",
+                "Ne. Přestávka je krátká pauza během jednacího dne, třeba na poradu poslaneckého "
+                "klubu. Přerušení znamená, že schůze pokračuje až jindy. Obojí se dá použít i ke "
+                "zdržování jednání.",
+            ),
+        ),
+        "related": ("procedurální návrh", "obstrukce", "mimořádná schůze"),
+    },
+    "mimoradna-schuze": {
+        "sections": (
+            (
+                "Co je mimořádná schůze?",
+                "Schůze Sněmovny, kterou si vyžádají sami poslanci mimo běžný harmonogram. Jednací "
+                "řád jí neříká mimořádná, mluví o schůzi svolané na žádost poslanců. Žádost musí "
+                "podepsat aspoň pětina všech poslanců, tedy 40, a musí v ní být navržený program.",
+            ),
+            (
+                "Do kdy musí předseda Sněmovny schůzi svolat?",
+                "Nejpozději do 10 dní od doručení žádosti, poslanci musí být vyrozuměni aspoň "
+                "5 dní předem. Mimořádné schůze nejčastěji iniciuje opozice, aby dostala na "
+                "program téma, které vláda řešit nechce. Umí to ale i koalice, například v květnu "
+                "2026 kvůli sjezdu landsmanšaftu v Brně.",
+            ),
+            (
+                "Proč mimořádné schůze často skončí hned na začátku?",
+                "Program schůze svolané na žádost poslanců nejde měnit ani doplňovat, Sněmovna "
+                "o něm jen hlasuje. Když ho většina neschválí, schůze končí, aniž by se o věci "
+                "jednalo. Nic neprojde ani tehdy, když v sále není aspoň 67 poslanců, protože bez "
+                "nich Sněmovna nemůže hlasovat.",
+            ),
+        ),
+        "related": ("opozice", "procedurální návrh", "přerušení schůze", "usnesení"),
+    },
+    "opravneny-zajem": {
+        "sections": (
+            (
+                "Co znamená oprávněný zájem?",
+                "Věcný a doložitelný důvod, proč potřebujete přístup k nějakým údajům. Pouhá "
+                "zvědavost nestačí. Úřad pak zvažuje, jestli váš důvod převáží ochranu soukromí "
+                "lidí, o které jde. Pojem používá řada zákonů, od přístupu do rejstříků až po "
+                "ochranu osobních údajů.",
+            ),
+            (
+                "Kde se oprávněný zájem řeší ve Sněmovně?",
+                "Hlavně u evidence skutečných majitelů firem. Soudní dvůr EU v roce 2022 rozhodl, "
+                "že volný přístup kohokoli do ní příliš zasahuje do soukromí, a Česko veřejný "
+                "náhled v prosinci 2025 zavřelo. Novela zákona z roku 2026 počítá s tím, že se "
+                "k údajům dostane jen ten, kdo oprávněný zájem prokáže. Evropská pravidla mezi "
+                "takové lidi počítají například novináře nebo organizace, které se zabývají bojem "
+                "proti praní špinavých peněz.",
+            ),
+            (
+                "Je to totéž co oprávněný zájem v GDPR?",
+                "Slovo je stejné, situace jiná. V GDPR je oprávněný zájem jeden z důvodů, proč "
+                "smí firma nebo úřad zpracovávat osobní údaje i bez souhlasu, třeba kamerou "
+                "chránit svůj majetek. U rejstříků jde o opačnou stranu: vy musíte doložit, proč "
+                "chcete údaje vidět.",
+            ),
+        ),
+        "related": ("skutečný majitel",),
+    },
+    "skutecny-majitel": {
+        "title": "Skutečný majitel: co to je a kdo vidí evidenci",
+        "sections": (
+            (
+                "Kdo je skutečný majitel?",
+                "Člověk, který firmu nebo jinou právnickou osobu skutečně ovládá nebo z ní má "
+                "hlavní prospěch. Nemusí být zapsaný jako společník ani jednatel, často stojí "
+                "za řetězem dalších firem nebo za svěřenským fondem. Zákon předpokládá, že "
+                "skutečným majitelem je typicky ten, kdo má víc než 25 % hlasů nebo podílu na zisku.",
+            ),
+            (
+                "Co je evidence skutečných majitelů?",
+                "Rejstřík, kam firmy musí zapsat, kdo je skutečně ovládá. Vedou ho soudy "
+                "a technicky ho spravuje Ministerstvo spravedlnosti. Slouží hlavně proti praní "
+                "špinavých peněz, daňovým únikům a střetu zájmů. Kdo se nezapíše, riskuje pokutu "
+                "a potíže u veřejných zakázek nebo dotací.",
+            ),
+            (
+                "Proč se skutečný majitel řeší v politice?",
+                "Protože ukazuje, kdo opravdu stojí za firmami, které dostávají veřejné peníze, "
+                "včetně politiků. Evidence byla dřív z velké části veřejná, Soudní dvůr EU ale "
+                "v roce 2022 rozhodl, že volný přístup kohokoli příliš zasahuje do soukromí. Česko "
+                "veřejný náhled zavřelo v prosinci 2025 a kdo k údajům smí, řeší Sněmovna "
+                "v novele zákona.",
+            ),
+        ),
+        "related": ("oprávněný zájem",),
+    },
+    "duvera-vlade": {
+        "title": "Důvěra vládě: kdy o ni vláda žádá a kolik hlasů potřebuje",
+        "sections": (
+            (
+                "Kdy vláda žádá o důvěru?",
+                "Každá nová vláda musí do 30 dnů od jmenování předstoupit před Sněmovnu "
+                "a požádat o vyslovení důvěry. O důvěru může vláda požádat i později, když chce "
+                "ukázat, že má většinu za sebou. Může ji dokonce spojit s vládním návrhem zákona "
+                "a chtít, aby ho Sněmovna projednala do 3 měsíců.",
+            ),
+            (
+                "Kolik hlasů vláda potřebuje?",
+                "Stačí nadpoloviční většina přítomných poslanců. Hlasuje se podle jmen: "
+                "předsedající čte jména poslanců a každý nahlas odpoví, jestli je pro, proti, "
+                "nebo se zdržuje.",
+            ),
+            (
+                "Co když vláda důvěru nezíská?",
+                "Musí podat demisi a vládne dál v demisi, dokud nevznikne nová. Když neuspěje "
+                "ani druhá vláda, jmenuje prezident premiéra na návrh předsedy Sněmovny, a když "
+                "neuspěje ani ta třetí, může prezident Sněmovnu rozpustit. Důvěru nezískala "
+                "například první vláda Andreje Babiše v lednu 2018.",
+            ),
+        ),
+        "related": ("nedůvěra vládě", "koalice", "opozice"),
+    },
+    "neduvera-vlade": {
+        "title": "Vyslovení nedůvěry vládě: kolik hlasů je potřeba",
+        "sections": (
+            (
+                "Kdo může návrh na vyslovení nedůvěry podat?",
+                "Písemně aspoň 50 poslanců. Předseda Sněmovny pak musí neprodleně svolat schůzi, "
+                "na které se o návrhu jedná. Opozice tím často spíš vynutí dlouhou debatu "
+                "o vládě, než že by čekala úspěch.",
+            ),
+            (
+                "Kolik hlasů je k vyslovení nedůvěry potřeba?",
+                "Nadpoloviční většina všech poslanců, tedy aspoň 101, bez ohledu na to, kolik "
+                "jich je v sále. Hlasuje se podle jmen, takže je veřejně vidět, jak se kdo "
+                "rozhodl. Pokud se nerozpadne vládní většina, nedůvěra neprojde.",
+            ),
+            (
+                "Co se stane, když nedůvěra projde?",
+                "Vláda musí podat demisi a prezident ji přijme. Do jmenování nové vlády vládne "
+                "v demisi. V historii Česka uspěl návrh na nedůvěru jen jednou, v březnu 2009 "
+                "proti vládě Mirka Topolánka, uprostřed českého předsednictví EU.",
+            ),
+        ),
+        "related": ("důvěra vládě", "opozice", "koalice", "interpelace"),
+    },
+    "koalice": {
+        "sections": (
+            (
+                "Co je vládní koalice?",
+                "Spojení stran, které se dohodnou, že spolu sestaví vládu a budou ji ve Sněmovně "
+                "podporovat. Potřebují k tomu většinu, tedy aspoň 101 poslanců z 200. Podmínky "
+                "spolupráce si obvykle sepíšou v koaliční smlouvě a plány vlády v programovém "
+                "prohlášení.",
+            ),
+            (
+                "Kdo tvoří koalici v Poslanecké sněmovně?",
+                "Po volbách v roce 2025 vládu Andreje Babiše tvoří ANO, SPD a Motoristé. "
+                "Ve volbách získali dohromady 108 mandátů ze 200. V opozici jsou ODS, STAN, "
+                "KDU-ČSL, TOP 09 a Piráti.",
+            ),
+            (
+                "Proč koalice hlasuje společně?",
+                "Většina zákonů a usnesení projde jen tehdy, když koaliční poslanci hlasují "
+                "jednotně. Spory se proto řeší hlavně za zavřenými dveřmi, třeba na koaliční "
+                "radě. Když koalice většinu ztratí, vládě hrozí vyslovení nedůvěry.",
+            ),
+        ),
+        "related": ("opozice", "důvěra vládě", "nedůvěra vládě"),
+    },
+    "opozice": {
+        "sections": (
+            (
+                "Co je opozice?",
+                "Strany ve Sněmovně, které nejsou ve vládě ani ji nepodporují. Jejich úkolem je "
+                "vládu kontrolovat, kritizovat a nabízet jiná řešení. Po volbách v roce 2025 jsou "
+                "v opozici ODS, STAN, KDU-ČSL, TOP 09 a Piráti.",
+            ),
+            (
+                "Jaké nástroje má opozice ve Sněmovně?",
+                "Může klást otázky ministrům v interpelacích, svolat mimořádnou schůzi (stačí "
+                "40 poslanců) nebo podat návrh na nedůvěru vládě (stačí 50). Dva poslanecké "
+                "kluby nebo 50 poslanců můžou zablokovat některé zrychlené postupy, třeba "
+                "schválení zákona už v prvním čtení. Pětina členů výboru může sepsat oponentní "
+                "zprávu.",
+            ),
+            (
+                "Proč opozice zdržuje?",
+                "Protože nemá většinu, a hlasováním proto zákony zastavit nemůže. Zbývá jí čas: "
+                "dlouhé projevy, procedurální návrhy a spory o program, kterým se říká obstrukce. "
+                "Od září 2026 platí pro část vystoupení časové limity a většina může určit, kdy "
+                "se bude hlasovat.",
+            ),
+        ),
+        "related": ("koalice", "obstrukce", "interpelace", "nedůvěra vládě"),
+    },
+    "rozpoctove-brzdy": {
+        "title": "Rozpočtové brzdy: dluhová brzda a výdajové rámce",
+        "sections": (
+            (
+                "Co jsou rozpočtové brzdy?",
+                "Pravidla ze zákona o pravidlech rozpočtové odpovědnosti z roku 2017, která mají "
+                "bránit tomu, aby se stát zadlužoval bez omezení. Hlavní jsou dvě: dluhová brzda "
+                "a výdajový rámec, tedy strop, kolik smí stát v daném roce utratit.",
+            ),
+            (
+                "Jak funguje dluhová brzda?",
+                "Hlídá poměr veřejného dluhu k HDP. Když dosáhne 55 %, musí vláda předložit "
+                "rozpočet, který vede k udržitelným veřejným financím, a obce, kraje "
+                "i zdravotní pojišťovny musí mít vyrovnané rozpočty. V nouzovém stavu, stavu "
+                "ohrožení státu nebo válečném stavu se tato opatření neuplatní.",
+            ),
+            (
+                "Kdo rozpočtové brzdy hlídá?",
+                "Nezávislá Národní rozpočtová rada, která hodnotí, jestli vláda pravidla "
+                "dodržuje, a podává o tom zprávu vládě i Sněmovně. Pravidla ale mění sami "
+                "politici: novela z roku 2026 vyřadila z limitů část výdajů na obranu a na velké "
+                "dopravní a energetické stavby.",
+            ),
+        ),
+        "related": ("fiskální pravidla", "schodek"),
+    },
+    "fiskalni-pravidla": {
+        "title": "Fiskální pravidla: co to je a proč je stát má",
+        "sections": (
+            (
+                "Co jsou fiskální pravidla?",
+                "Pravidla, která omezují, kolik smí stát utrácet a jak moc se smí zadlužit. "
+                "Mají zabránit tomu, aby vlády rozdávaly na dluh a účet nechávaly dalším. Část "
+                "pravidel je česká, část evropská.",
+            ),
+            (
+                "Jaká fiskální pravidla platí v Česku?",
+                "Česká stojí v zákoně o pravidlech rozpočtové odpovědnosti: dluhová brzda na "
+                "55 % HDP a výdajový rámec, tedy strop výdajů státního rozpočtu a státních fondů. "
+                "Evropská pravidla sledují hlavně schodek veřejných financí do 3 % HDP a dluh do "
+                "60 % HDP. Od roku 2026 Česko přebírá nová evropská pravidla, podle kterých se "
+                "místo ročního schodku hlídá hlavně růst výdajů podle víceletého plánu.",
+            ),
+            (
+                "Co když vláda fiskální pravidla poruší?",
+                "Česká pravidla nemají pokuty, porušení hlavně veřejně pojmenuje Národní "
+                "rozpočtová rada a politicky ho nese vláda. Evropská unie může proti zemi "
+                "s příliš vysokým schodkem zahájit řízení o nadměrném schodku. Česko v něm bylo "
+                "naposledy v letech 2009 až 2014.",
+            ),
+        ),
+        "related": ("rozpočtové brzdy", "schodek"),
+    },
+    "seda-ekonomika": {
+        "sections": (
+            (
+                "Co je šedá ekonomika?",
+                "Činnost, která je sama o sobě legální, ale tají se před státem, aby se neplatily "
+                "daně a odvody. Typicky jde o tržby bez účtenky, práci načerno, výplaty bokem "
+                "nebo švarcsystém. Od černé ekonomiky, třeba obchodu s drogami, se liší tím, že "
+                "samotné zboží nebo služba zakázané nejsou.",
+            ),
+            (
+                "Jak velká šedá ekonomika je?",
+                "Přesně to nikdo neví, protože ji z principu nikdo neeviduje. Statistici ji "
+                "odhadují a část dopočítávají do HDP. Odhady se liší podle metody, a proto se "
+                "politici o čísla často přou.",
+            ),
+            (
+                "Jak stát šedou ekonomiku omezuje?",
+                "Hlavně tím, že vidí víc plateb: kontrolním hlášením k DPH, limitem pro platby "
+                "v hotovosti 270 000 Kč za den a evidencí tržeb, která se od ledna 2027 vrací jako "
+                "EET 2.0. Dalším nástrojem jsou kontroly inspekce práce.",
+            ),
+        ),
+        "related": ("EET", "švarcsystém", "závislá práce"),
+    },
+    "svarcsystem": {
+        "title": "Švarcsystém: co to je a proč je nelegální",
+        "sections": (
+            (
+                "Co je švarcsystém?",
+                "Situace, kdy člověk pracuje jako zaměstnanec, ale firma s ním místo pracovní "
+                "smlouvy uzavře obchodní vztah jako s živnostníkem. Firma ušetří na odvodech "
+                "a nemusí dodržovat zákoník práce. Název má po jihlavském podnikateli Miroslavu "
+                "Švarcovi, který tenhle model rozšířil na začátku 90. let.",
+            ),
+            (
+                "Proč je švarcsystém nelegální?",
+                "Závislá práce se podle zákona smí vykonávat jen v pracovním poměru nebo na "
+                "dohodu. Když práce nese znaky zaměstnání, jde o nelegální práci, i když si to "
+                "obě strany přejí. Pokutu od inspekce práce může dostat firma i pracovník, "
+                "firma výrazně vyšší.",
+            ),
+            (
+                "Co pro pracovníka švarcsystém znamená?",
+                "Na první pohled víc peněz na ruku, protože živnostník platí nižší odvody. "
+                "Zároveň ale nemá placenou dovolenou, náhradu mzdy při nemoci, výpovědní dobu "
+                "ani odstupné, a nižší odvody znamenají i nižší důchod. U kurýrů a řidičů "
+                "z aplikací mají nová pravidla pro platformovou práci počítat s tím, že jde "
+                "o zaměstnance, dokud platforma nedokáže opak.",
+            ),
+        ),
+        "related": ("závislá práce", "šedá ekonomika", "EET"),
+    },
+    "zavisla-prace": {
+        "sections": (
+            (
+                "Co je závislá práce?",
+                "Zákoník práce ji popisuje jako práci ve vztahu nadřízenosti a podřízenosti, "
+                "kterou člověk vykonává jménem zaměstnavatele, podle jeho pokynů a osobně. Dělá se "
+                "za mzdu nebo plat, na náklady a odpovědnost zaměstnavatele a v pracovní době "
+                "na jeho pracovišti, případně jinde, kde se dohodnou.",
+            ),
+            (
+                "Proč na tom záleží?",
+                "Závislá práce se smí dělat jen v pracovním poměru nebo na dohodu o provedení "
+                "práce či o pracovní činnosti. Kdo ji dělá na živnostenský list, je ve "
+                "švarcsystému. Od toho se odvíjí nárok na dovolenou, minimální mzdu, ochranu "
+                "před výpovědí i odvody.",
+            ),
+            (
+                "Jak se to týká práce přes aplikace?",
+                "Evropská směrnice o platformové práci zavádí domněnku: když práce přes aplikaci "
+                "nese znaky závislé práce, považuje se pracovník za zaměstnance. Platforma, která "
+                "to vidí jinak, musí dokázat, že jde o obchodní vztah. Česko tato pravidla "
+                "přebírá zákonem, který Sněmovna projednávala na podzim 2026.",
+            ),
+        ),
+        "related": ("švarcsystém", "šedá ekonomika"),
+    },
+    "usneseni": {
+        "sections": (
+            (
+                "Co je usnesení Sněmovny?",
+                "Formální rozhodnutí Sněmovny, které není zákonem. Usnesením Sněmovna schvaluje "
+                "svůj program, volí členy různých rad, vyslovuje důvěru vládě, souhlasí "
+                "s mezinárodními smlouvami nebo zřizuje vyšetřovací komise. Usnesením je i "
+                "vyjádření postoje, třeba k události v zahraničí.",
+            ),
+            (
+                "Je usnesení závazné?",
+                "Záleží na typu. Usnesení o pořadu, o volbě nebo o nedůvěře vládě mají přímé "
+                "důsledky. Politická usnesení, kterými Sněmovna něco odsuzuje nebo vládu k něčemu "
+                "vyzývá, ale nikoho právně nezavazují a lidem nemění práva ani povinnosti.",
+            ),
+            (
+                "Kolik hlasů usnesení potřebuje?",
+                "Obvykle většinu přítomných poslanců, přičemž v sále jich musí být aspoň 67. "
+                "Některá usnesení potřebují víc: nedůvěra vládě nebo souhlas s vysláním vojáků "
+                "do zahraničí aspoň 101 hlasů, souhlas se smlouvou, která přenáší pravomoci na "
+                "mezinárodní organizaci, 120 hlasů.",
+            ),
+        ),
+        "related": ("ratifikace", "procedurální návrh", "nedůvěra vládě", "landsmanšaft"),
+    },
+    "dozimetr": {
+        "title": "Kauza Dozimetr: o co jde a jak ji řeší Sněmovna",
+        "sections": (
+            (
+                "O co v kauze Dozimetr jde?",
+                "Je to korupční kauza kolem Dopravního podniku hlavního města Prahy a dalších "
+                "městských firem. Policie ji odhalila v červnu 2022, podle vyšetřovatelů šlo "
+                "o úplatky a ovlivňování zakázek. Politicky dopadla hlavně na hnutí STAN: ministr "
+                "školství Petr Gazdík rezignoval kvůli kontaktům s jedním z obviněných.",
+            ),
+            (
+                "V jaké fázi kauza je?",
+                "Státní zastupitelství podalo obžalobu a od roku 2025 kauzu projednává soud. "
+                "Dokud soud nerozhodne pravomocně, platí pro obžalované presumpce neviny.",
+            ),
+            (
+                "Jak se Dozimetrem zabývá Sněmovna?",
+                "V březnu 2026 zřídila vyšetřovací komisi, kterou navrhl Jindřich Rajchl (SPD), "
+                "poměrem 89 hlasů ku 15. Komise nemůže nikoho odsoudit, o vině rozhoduje jen soud. "
+                "Ve Sněmovně se kauza vrací i v politických sporech, třeba o únik informací "
+                "z komise.",
+            ),
+        ),
+        "related": ("usnesení", "opozice"),
+    },
+    "nku": {
+        "title": "NKÚ: co je Nejvyšší kontrolní úřad a co kontroluje",
+        "sections": (
+            (
+                "Co dělá Nejvyšší kontrolní úřad?",
+                "NKÚ je nezávislý úřad zřízený Ústavou, který kontroluje hospodaření se státním "
+                "majetkem a s penězi ze státního rozpočtu, včetně evropských dotací. Prověřuje "
+                "ministerstva, úřady a další státní instituce. Prezidenta a viceprezidenta NKÚ "
+                "jmenuje prezident republiky na návrh Sněmovny na 9 let.",
+            ),
+            (
+                "Co se stane, když NKÚ najde chybu?",
+                "NKÚ nemůže nikoho pokutovat ani trestat. Svá zjištění zveřejní v kontrolním "
+                "závěru, který projednává vláda a ve Sněmovně kontrolní výbor. Když narazí na "
+                "podezření z trestného činu, může podat trestní oznámení.",
+            ),
+            (
+                "Koho NKÚ kontrolovat nesmí?",
+                "Obce a kraje u jejich vlastních peněz ani firmy s účastí státu, pokud nejde "
+                "o peníze ze státního rozpočtu. K rozšíření pravomocí je potřeba změnit Ústavu "
+                "a dřívější pokusy neprošly Senátem. V roce 2026 Sněmovna projednává ústavní "
+                "novelu, která by NKÚ dovolila kontrolovat Českou televizi a Český rozhlas.",
+            ),
+        ),
+        "related": ("schodek", "Rada ČT"),
+    },
+    "vzp": {
+        "title": "VZP: co je Všeobecná zdravotní pojišťovna",
+        "sections": (
+            (
+                "Co je VZP?",
+                "Všeobecná zdravotní pojišťovna České republiky je největší zdravotní "
+                "pojišťovna v Česku, pojištěná je u ní víc než polovina obyvatel. Vybírá "
+                "zdravotní pojištění a platí z něj nemocnicím, lékařům a lékárnám péči svých "
+                "pojištěnců. Na rozdíl od ostatních, zaměstnaneckých pojišťoven má vlastní zákon.",
+            ),
+            (
+                "Jak do VZP mluví Sněmovna?",
+                "Zdravotně pojistný plán, účetní závěrku a výroční zprávu VZP schvaluje na návrh "
+                "vlády Poslanecká sněmovna. Ve správní radě sedí 30 lidí: 20 volí Sněmovna podle "
+                "síly stran a 10 jmenuje vláda. Správní rada jmenuje a odvolává ředitele.",
+            ),
+            (
+                "Kdo platí zdravotní pojištění za děti a důchodce?",
+                "Stát. Za takzvané státní pojištěnce, například děti, studenty, důchodce nebo "
+                "rodiče na rodičovské, posílá pojišťovnám platbu ze státního rozpočtu. "
+                "V rozpočtu na rok 2027 jde o 174,2 miliardy korun.",
+            ),
+        ),
+        "related": ("schodek",),
+    },
+    "landsmansaft": {
+        "sections": (
+            (
+                "Co je landsmanšaft?",
+                "Slovo pochází z němčiny, Landsmannschaft znamená krajanské sdružení. V češtině "
+                "se jím myslí hlavně Sudetoněmecké krajanské sdružení, organizace sudetských "
+                "Němců vysídlených z Československa po druhé světové válce a jejich potomků. "
+                "Sídlí v Mnichově a každý rok pořádá sjezd, takzvaný Sudetoněmecký den.",
+            ),
+            (
+                "Proč landsmanšaft řeší Sněmovna?",
+                "Vysídlení a Benešovy dekrety jsou v české politice dlouho citlivé téma. "
+                "Landsmanšaft v roce 2015 vyškrtl ze stanov požadavek na navrácení majetku "
+                "a vlasti, část politiků mu ale dál nedůvěřuje. V květnu 2026 Sněmovna přijala "
+                "usnesení proti sjezdu landsmanšaftu v Brně.",
+            ),
+        ),
+        "related": ("usnesení", "mimořádná schůze"),
+    },
+    "firemni-dluhopis": {
+        "sections": (
+            (
+                "Jak firemní dluhopis funguje?",
+                "Firma vydá dluhopisy a investoři jí za ně půjčí peníze. Firma pak pravidelně "
+                "vyplácí úrok, kterému se říká kupón, a ke dni splatnosti vrátí půjčenou částku. "
+                "Čím vyšší úrok nabízí, tím větší je obvykle riziko, že peníze nevrátí.",
+            ),
+            (
+                "Jsou peníze ve firemních dluhopisech chráněné?",
+                "Ne tak jako na bankovním účtu. Vklady v bance kryje pojištění, firemní dluhopisy "
+                "ne, a když firma zkrachuje, investor často dostane zpátky jen zlomek nebo nic. "
+                "Schválení prospektu Českou národní bankou neznamená, že ČNB prověřila, jestli "
+                "firma dluh splatí, a novela zákona o podnikání na kapitálovém trhu z roku 2026 "
+                "počítá s tím, že to u dluhopisů bude stát výslovně.",
+            ),
+        ),
+        "related": ("schodek",),
+    },
+    "rafinerska-marze": {
+        "sections": (
+            (
+                "Co je rafinérská marže?",
+                "Rozdíl mezi tím, za kolik rafinérie prodá benzin, naftu a další výrobky z ropy, "
+                "a tím, kolik ji stála ropa. Z marže rafinérie platí provoz, energie a mzdy, "
+                "zbytek je zisk. Když paliva zdraží víc než ropa, marže roste.",
+            ),
+            (
+                "Proč se o rafinérské marži mluví ve Sněmovně?",
+                "Vláda Andreje Babiše navrhla mimořádnou daň ve výši 50 % z nárůstu marže proti "
+                "roku 2025, a to za roky 2026 a 2027. Sněmovna ji schválila v listopadu 2026. "
+                "Týkat se má prakticky jen ORLEN Unipetrolu, který provozuje rafinérie "
+                "v Litvínově a Kralupech nad Vltavou.",
+            ),
+            (
+                "Kolik má daň z rafinérské marže vynést?",
+                "Ministerstvo financí odhaduje výnos za rok 2026 zhruba na 5,5 miliardy korun "
+                "a samo upozorňuje, že jde o odhad. Peníze mají státu částečně vrátit výdaje na "
+                "levnější naftu a strop cen pohonných hmot. Za rok 2026 se daň platí i zpětně, "
+                "přestože zákon přichází až na jeho konci.",
+            ),
+        ),
+        "related": ("schodek",),
+    },
+    "rada-ct": {
+        "title": "Rada ČT: kdo ji volí a co dělá",
+        "sections": (
+            (
+                "Co dělá Rada ČT?",
+                "Rada České televize je orgán, kterým veřejnost kontroluje Českou televizi. "
+                "Jmenuje a odvolává generálního ředitele, schvaluje rozpočet a dohlíží na "
+                "hospodaření i na to, jestli ČT plní veřejnou službu. Do výroby a vysílání "
+                "jednotlivých pořadů ale přímo zasahovat nesmí.",
+            ),
+            (
+                "Kdo volí členy Rady ČT?",
+                "Rada má 18 členů s šestiletým funkčním obdobím. Od novely z roku 2025 jich "
+                "12 volí Poslanecká sněmovna a 6 Senát, dřív volila celou radu Sněmovna. "
+                "Kandidáty navrhují organizace zastupující kulturní, regionální, sociální, "
+                "vědecké a další zájmy, které existují aspoň 10 let.",
+            ),
+            (
+                "Proč je volba Rady ČT politická?",
+                "Členy vybírají poslanci a senátoři, takže složení rady ovlivňuje aktuální "
+                "většina. Rada pak volí generálního ředitele, k jehož odvolání potřebuje aspoň "
+                "12 hlasů. Poslanci proto o kandidátech často vedou ostré spory, jako v červnu "
+                "2026, kdy Sněmovna obsazovala šest volných míst.",
+            ),
+        ),
+        "related": ("NKÚ", "Senát"),
+    },
 }
 
 
@@ -2114,8 +2928,8 @@ SLOVNICEK_META: dict[str, str] = {
         "Sněmovna."
     ),
     "rada-ct": (
-        "Rada ČT dohlíží na Českou televizi a vybírá její vedení. Všech 15 členů rady "
-        "volí Poslanecká sněmovna. Co Rada ČT dělá a kdy ji poslanci naposledy řešili."
+        "Rada ČT dohlíží na Českou televizi a vybírá její vedení. Z 18 členů rady "
+        "volí 12 Sněmovna a 6 Senát. Co Rada ČT dělá a kdy ji poslanci naposledy řešili."
     ),
 }
 

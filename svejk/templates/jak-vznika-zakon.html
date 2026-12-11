@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+{% include "head-noviny.html" %}
+<title>{{ title }}</title>
+<meta name="description" content="{{ meta_description }}" />
+<link rel="canonical" href="{{ canonical_url }}" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+{% include "og-meta.html" %}
+{% include "breadcrumb-jsonld.html" %}
+{% if schema_json_ld %}
+<script type="application/ld+json">{{ schema_json_ld | tojson }}</script>
+{% endif %}
+{% include "fonts-links.html" %}
+<style>{{ site_css_inline() }}{{ stranky_css_inline() }}</style>
+</head>
+<body class="static-page archiv-page jvz-page">
+{% include "skip-link.html" %}
+<div class="archiv-wrap" id="main-content">
+  {% include "breadcrumbs.html" %}
+  {% set page_title = page_heading %}
+  {% set page_gloss = page_intro %}
+  {% include "page-head.html" %}
+
+  <ol class="jvz-kroky">
+    {% for k in kroky %}
+    <li class="jvz-krok" id="{{ k.id }}">
+      <span class="jvz-krok-num" aria-hidden="true">{{ loop.index }}</span>
+      <div class="jvz-krok-body">
+        <h2 class="jvz-krok-title">{{ k.nazev }}</h2>
+        <p class="jvz-krok-q">{{ k.otazka }}</p>
+        <p class="jvz-krok-text">{{ k.text }}</p>
+        {% if k.pojmy %}
+        <p class="jvz-krok-pojmy">Ve slovníčku:
+          {% for p in k.pojmy %}<a href="{{ p.href }}">{{ p.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
+        </p>
+        {% endif %}
+        {% if k.ted %}
+        <div class="jvz-ted">
+          <p class="jvz-ted-label">Teď v této fázi</p>
+          <ul class="jvz-ted-list">
+            {% for z in k.ted %}<li><a href="{{ z.href }}">{{ z.label }}</a></li>{% endfor %}
+          </ul>
+        </div>
+        {% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+
+  <section class="jvz-vyjimky" aria-labelledby="vyjimky-h">
+    <h2 class="jvz-vyjimky-title" id="vyjimky-h">Kdy to jde jinak</h2>
+    {% for v in vyjimky %}
+    <div class="jvz-vyjimka">
+      <h3 class="jvz-vyjimka-title">{{ v.nazev }}</h3>
+      <p class="jvz-krok-q">{{ v.otazka }}</p>
+      <p>{{ v.text }}</p>
+      <p class="jvz-krok-pojmy">
+        {% for p in v.pojmy %}<a href="{{ p.href }}">Co je {{ p.label }}? →</a>{% if not loop.last or v.zakon_href %} · {% endif %}{% endfor %}
+        {% if v.zakon_href %}<a href="{{ v.zakon_href }}">{{ v.zakon_label }}</a>{% endif %}
+      </p>
+    </div>
+    {% endfor %}
+  </section>
+
+  <p class="jvz-zdroje">Podle Ústavy ČR, jednacího řádu Sněmovny a zákona o Sbírce zákonů. Lhůty a výjimky jsou zjednodušené, přesné znění najdete na <a href="https://www.psp.cz/sqw/hp.sqw?k=173" target="_blank" rel="noopener">psp.cz ↗</a>.</p>
+  <p class="jvz-zpet"><a href="{{ zakony_index_href }}">Všechny sledované zákony →</a></p>
+</div>
+{% include "site-footer.html" %}
+{% include "cookie-consent.html" %}
+</body>
+</html>

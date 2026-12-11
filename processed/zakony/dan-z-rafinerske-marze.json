@@ -26,14 +26,14 @@
     "sněmovní tisk 311",
     "Alena Schillerová"
   ],
-  "aktualizovano": "30.11.2026",
-  "aktualizovano_iso": "2026-11-30",
+  "aktualizovano": "9.12.2026",
+  "aktualizovano_iso": "2026-12-09",
   "publikovano": "29.11.2026",
   "temata": [
     "novela-z-o-danich-z-prijmu",
     "rafinerska-dan-druhe-kolo-13-listopadu"
   ],
-  "stav": "Sněmovna návrh schválila 27. 11. 2026. Dalším krokem je projednání v Senátu.",
+  "stav": "Sněmovna návrh schválila 27. 11. 2026. Senát ho dostal 1. 12. a rozhodnout může do 31. 12. 2026.",
   "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Patrik Pařil (ANO)",
   "garancni_vybor": "rozpočtový výbor",
@@ -469,8 +469,9 @@
       "nazev": "Senát",
       "kratce": "Senát",
       "stav": "probiha",
-      "text": "Senát má 30 dní. Může zákon schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
-      "slovnicek": "senat"
+      "text": "Senát zákon dostal 1. 12. 2026 a má 30 dní, do 31. 12. 2026. Může zákon schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
+      "slovnicek": "senat",
+      "datum": "od 1. 12. 2026"
     },
     {
       "id": "prezident",

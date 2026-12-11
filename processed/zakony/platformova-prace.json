@@ -9,13 +9,13 @@
   "perex": "Vláda přepisuje do českého práva evropskou směrnici o práci přes digitální platformy. Kdo pro aplikaci pracuje jako zaměstnanec, má se tak počítat, a když to platforma vidí jinak, bude muset dokázat opak. Algoritmy, které přidělují zakázky, mají být pod lidským dohledem.",
   "meta": "Zákon o platformové práci (tisk 301) krok po kroku: hlasování, pozměňovací návrhy a citace vlády i opozice ze stenozáznamů.",
   "seo_title": "Zákon o platformové práci: cesta zákona a hlasování",
-  "aktualizovano": "30.11.2026",
-  "aktualizovano_iso": "2026-11-30",
+  "aktualizovano": "9.12.2026",
+  "aktualizovano_iso": "2026-12-09",
   "publikovano": "29.11.2026",
   "temata": [
     "vl-n-z-o-platformove-praci"
   ],
-  "stav": "Návrh prošel druhým čtením 26. 11. 2026. Čeká na třetí čtení, před kterým byla lhůta zkrácena na sedm dní.",
+  "stav": "Návrh prošel druhým čtením 26. 11. 2026. Garanční výbor návrhy posoudil 1. 12. a třetí čtení může začít od 4. 12. 2026. Do 9. 12. se k němu Sněmovna nedostala.",
   "predkladatel": "vláda, ministr práce a sociálních věcí Aleš Juchelka (ANO)",
   "zpravodaj": "Marek Novák (ANO)",
   "garancni_vybor": "výbor pro sociální politiku",
@@ -259,7 +259,8 @@
       "kratce": "3. čtení",
       "stav": "probiha",
       "text": "Hlasuje se o pozměňovacích návrzích a pak o zákonu jako celku. Stačí většina přítomných poslanců. Díky zkrácené lhůtě se může hlasovat zhruba týden po druhém čtení.",
-      "slovnicek": "treti-cteni"
+      "slovnicek": "treti-cteni",
+      "datum": "možné od 4. 12. 2026"
     },
     {
       "id": "senat",
