@@ -4,19 +4,20 @@
   "obdobi": 2025,
   "tisk": 270,
   "eyebrow": "Sněmovní tisk 270 · vládní návrh",
-  "nazev": "Návrh příplatků podle věku a vyššího důchodu za další práci",
+  "nazev": "Příplatky k důchodu podle věku, víc za práci v důchodu a 2 000 Kč navíc",
   "nazev_kratky": "Příplatky k důchodu",
-  "perex": "Vláda navrhuje příplatky k důchodu v 80, 85, 90 a 95 letech po 500 korunách a ve 100 letech 1 000 korun. Pracujícím důchodcům chce za každý rok práce zvýšit procentní výměru důchodu o 1,5 procenta. Výbor navíc doporučil jednorázových 2 000 korun pro důchodce v roce 2027.",
-  "meta": "Novela zákona o důchodovém pojištění (tisk 270) krok po kroku: věkové příplatky, práce v důchodu, 2 000 Kč navíc, hlasování a citace ze Sněmovny.",
-  "seo_title": "Příplatky k důchodu podle věku (tisk 270): cesta zákona a hlasování",
-  "aktualizovano": "29.11.2026",
-  "aktualizovano_iso": "2026-11-29",
+  "perex": "Důchod se sám zvýší v 80, 85, 90 a 95 letech o 500 korun a ve 100 letech o 1 000 korun. Pracujícím důchodcům se za každý rok práce zvýší o 1,5 procenta a každý důchodce dostane v roce 2027 jednorázově 2 000 korun. Sněmovna zákon schválila 2. 12. 2026, teď je v Senátu.",
+  "meta": "Novela zákona o důchodovém pojištění (tisk 270): příplatky podle věku, vyšší důchod za práci, jednorázových 2 000 Kč. Sněmovna schválila 2. 12. 2026, kdy to začne platit a jak se hlasovalo.",
+  "seo_title": "Příplatky k důchodu podle věku a 2 000 Kč pro důchodce (tisk 270)",
+  "aktualizovano": "9.12.2026",
+  "aktualizovano_iso": "2026-12-09",
   "publikovano": "29.11.2026",
   "temata": [
     "s31:novela-z-o-duchodovem-pojisteni",
-    "s34:novela-z-o-duchodovem-pojisteni"
+    "s34:novela-z-o-duchodovem-pojisteni",
+    "s37:novela-z-o-duchodovem-pojisteni"
   ],
-  "stav": "Návrh čeká na třetí čtení. Poslanci rozhodnou také o jednorázových 2 000 korunách pro důchodce.",
+  "stav": "Sněmovna zákon schválila 2. 12. 2026 i s jednorázovými 2 000 korunami pro důchodce, pro bylo 96 poslanců, proti 64. Senát ho dostal 3. 12. a rozhodnout může do 2. 1. 2027.",
   "predkladatel": "vláda, ministr práce a sociálních věcí Aleš Juchelka (ANO)",
   "zpravodaj": "Pavla Pivoňka Vaňková (STAN), ve druhém čtení ji 4. 11. 2026 vystřídala Eliška Olšáková (STAN)",
   "garancni_vybor": "výbor pro sociální politiku",
@@ -38,8 +39,8 @@
   ],
   "zneni": {
     "eyebrow": "Co návrh mění",
-    "nadpis": "Příplatky podle věku, odměna za práci a návrh jednorázového příspěvku",
-    "text": "Návrh má dvě hlavní části: příplatky podle věku a vyšší důchod pro ty, kdo pracují i v penzi. Výbor pro sociální politiku k tomu doporučil jednorázový příspěvek. Definitivně se o všem hlasuje až ve třetím čtení.",
+    "nadpis": "Příplatky podle věku, odměna za práci a 2 000 korun navíc",
+    "text": "Zákon má dvě hlavní části: příplatky podle věku a vyšší důchod pro ty, kdo pracují i v penzi. Sněmovna k tomu ve třetím čtení schválila jednorázový příspěvek 2 000 korun.",
     "body": [
       "Starobní důchod se sám zvýší v 80 letech o 500 korun, v 85, 90 a 95 letech vždy o dalších 500 korun a ve 100 letech o 1 000 korun. Zvýšení platí od měsíce, kdy člověk věku dosáhne.",
       "Dnes zákon zvyšuje důchod v 85 letech o 1 000 korun a ve 100 letech o dalších 2 000 korun (připomněla Pavla Pivoňka Vaňková, STAN).",
@@ -48,7 +49,7 @@
       "Důchody do ciziny půjde vyplácet i v cizí měně, náklady na směnu ponese příjemce. Podle vlády jde jen o uzákonění dnešní praxe.",
       "Podle důvodové zprávy, jak ji shrnula zpravodajka, stojí balík v roce 2027 asi 2,6 miliardy korun navíc na důchodech a přinese asi 300 milionů na pojistném. Do roku 2060 mají roční výdaje navíc vystoupat těsně pod 60 miliard."
     ],
-    "zmeny": "Výbor pro sociální politiku 14. 10. 2026 přijal jediný z osmi pozměňovacích návrhů: ministr Juchelka chce v roce 2027 vyplatit jednorázově 2 000 korun každému, kdo pobírá důchod přiznaný před 1. 1. 2027. Peníze přijdou samy, bez žádosti. Podle Elišky Olšákové (STAN) to stojí 5,9 miliardy. Ve druhém čtení přibyly další návrhy z koalice i opozice. Rozhodne se o nich ve třetím čtení."
+    "zmeny": "Ve třetím čtení 2. 12. prošlo jednorázových 2 000 korun pro každého, kdo pobírá důchod přiznaný před 1. 1. 2027. Peníze přijdou samy, bez žádosti. Hlasovalo se o nich dvakrát, protože ministr Juchelka (ANO) měl u vlastního návrhu na výpisu „zdržel se“. Prošly i návrhy Jany Pastuchové (ANO), podle kterého se důchody dál vyplácejí v klouzavých měsících, a Miloslava Janulíka (ANO), podle kterého se výchovné dál zvyšuje s důchody. Návrhy KDU-ČSL, mimo jiné miliarda ročně na sociální služby, neprošly."
   },
   "faze": [
     {
@@ -255,17 +256,77 @@
       "id": "3-cteni",
       "nazev": "Třetí čtení",
       "kratce": "3. čtení",
-      "stav": "probiha",
-      "text": "Podle historie tisku garanční výbor 12. 11. 2026 projednávání ukončil. Ve třetím čtení se hlasuje o návrzích, včetně 2 000 korun pro důchodce, a pak o zákonu jako celku. Stačí většina přítomných poslanců. Vláda chce zákon vyhlásit ještě do konce roku 2026.",
-      "slovnicek": "treti-cteni"
+      "stav": "hotovo",
+      "text": "Marek Výborný (KDU-ČSL) chtěl důchody odložit na pátek, aby měl rozpočet celý den. To neprošlo. Marian Jurečka (KDU-ČSL) mluvil skoro deset tisíc slov, ministr Aleš Juchelka (ANO) mu vyčetl, že byl čtyři roky ministrem práce a nic z toho neudělal. V poledne se hlasovalo.",
+      "slovnicek": "treti-cteni",
+      "datum": "2. 12. 2026",
+      "schuze": 37,
+      "vysledek": "Prošlo. Sněmovna zákon schválila, 96 hlasů pro, 64 proti.",
+      "kroky": [
+        {
+          "datum": "2. 12.",
+          "cas": "",
+          "text": "Marian Jurečka (KDU-ČSL) kritizoval příplatek podle narozenin bez ohledu na výši důchodu, bydlení a zdraví.",
+          "steno_id": "2025_37_01533"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Ministr Juchelka (ANO) zopakoval, co zákon dělá: pětistovka v 80, 85, 90 a 95 letech, tisícovka ve 100 letech a vyšší důchody pro pracující seniory.",
+          "steno_id": "2025_37_01537"
+        },
+        {
+          "datum": "",
+          "cas": "12:07",
+          "text": "Jednorázových 2 000 korun pro důchodce prošlo podruhé, protože ministr Juchelka první hlasování zpochybnil.",
+          "steno_id": "2025_37_01581",
+          "hlasovani": {
+            "cislo": 268,
+            "co": "Jednorázový příspěvek 2 000 korun všem důchodcům (návrh výboru pro sociální politiku).",
+            "kdo_navrhl": "výbor pro sociální politiku"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Miliarda na sociální služby od KDU-ČSL dostala víc hlasů pro než proti, ale neprošla. Potřebovala většinu přihlášených poslanců.",
+          "steno_id": "2025_37_01571",
+          "hlasovani": {
+            "cislo": 266,
+            "co": "Mimořádná investiční podpora sociálních služeb, nejméně miliarda v roce 2027.",
+            "kdo_navrhl": "Marian Jurečka (KDU-ČSL)"
+          }
+        },
+        {
+          "datum": "",
+          "cas": "12:18",
+          "text": "Sněmovna schválila zákon jako celek.",
+          "dulezite": true,
+          "steno_id": "2025_37_01615",
+          "hlasovani": {
+            "cislo": 282,
+            "co": "Schválit novelu zákona o důchodovém pojištění jako celek.",
+            "kdo_navrhl": "vláda"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 37,
+          "datum_unl": "02.12.2026",
+          "slug": "novela-z-o-duchodovem-pojisteni",
+          "label": "Rychlá a racionální rozprava (2. 12.)"
+        }
+      ]
     },
     {
       "id": "senat",
       "nazev": "Senát",
       "kratce": "Senát",
-      "stav": "ceka",
-      "text": "Senát má 30 dní. Může zákon schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
-      "slovnicek": "senat"
+      "stav": "probiha",
+      "text": "Senát zákon dostal 3. 12. 2026 a má 30 dní, do 2. 1. 2027. Může ho schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
+      "slovnicek": "senat",
+      "datum": "od 3. 12. 2026"
     },
     {
       "id": "prezident",

@@ -4,11 +4,11 @@
   "obdobi": 2025,
   "tisk": 324,
   "eyebrow": "Sněmovní tisk 324 · vládní návrh",
-  "nazev": "Návrh státního rozpočtu na rok 2027: schodek 386 miliard",
+  "nazev": "Státní rozpočet na rok 2027: schválený schodek 386 miliard",
   "nazev_kratky": "Rozpočet 2027",
-  "perex": "Vláda Andreje Babiše navrhuje na rok 2027 příjmy 2 198,6 miliardy, výdaje 2 584,6 miliardy a schodek 386 miliard korun. Sněmovna tato čísla schválila v prvním čtení 22. 10. 2026. Po druhém čtení rozpočet čeká na závěrečné hlasování.",
-  "meta": "Státní rozpočet na rok 2027 (tisk 324) krok po kroku: schodek 386 miliard, hlasování z prvního čtení, druhé čtení a citace vlády i opozice.",
-  "seo_title": "Návrh státního rozpočtu 2027: projednávání a hlasování",
+  "perex": "Sněmovna 2. 12. 2026 schválila rozpočet na rok 2027: příjmy 2 198,6 miliardy, výdaje 2 584,6 miliardy a schodek 386 miliard korun. Senát o rozpočtu nehlasuje, od 9. 12. ho má k podpisu prezident.",
+  "meta": "Státní rozpočet 2027 (tisk 324) schválen se schodkem 386 miliard. Co v něm je, co to znamená pro důchodce, studenty a zaměstnance státu, jak se hlasovalo a co říkala vláda i opozice.",
+  "seo_title": "Státní rozpočet 2027 schválen: schodek 386 miliard a hlasování",
   "nazev_oficialni": "Vládní návrh zákona o státním rozpočtu České republiky na rok 2027",
   "typ_predpisu": "vládní návrh zákona",
   "klicova_slova": [
@@ -20,24 +20,29 @@
     "reforma odměňování",
     "slevy z jízdného",
     "Národní rozpočtová rada",
-    "sněmovní tisk 324"
+    "sněmovní tisk 324",
+    "rozpočet 2027 schválen",
+    "slevy z jízdného 75 procent",
+    "co znamená rozpočet 2027 pro mě"
   ],
-  "aktualizovano": "29.11.2026",
-  "aktualizovano_iso": "2026-11-29",
+  "aktualizovano": "9.12.2026",
+  "aktualizovano_iso": "2026-12-09",
   "publikovano": "29.11.2026",
   "temata": [
     "vl-n-z-o-statnim-rozpoctu-cr-na-rok-2027",
     "rozpocet-2027-prvni-kolo",
-    "rozpocet-2027-druhe-kolo-25-listopadu"
+    "rozpocet-2027-druhe-kolo-25-listopadu",
+    "rozpocet-2027-treti-kolo-2-prosince",
+    "rozpocet-2027-komu-to-bereme-2-prosince"
   ],
-  "stav": "Návrh prošel druhým čtením v noci na 26. 11. 2026. Čeká na závěrečné hlasování o změnách a rozpočtu jako celku.",
+  "stav": "Sněmovna rozpočet schválila 2. 12. 2026, pro bylo 104 poslanců, proti 88. Senát o rozpočtu nehlasuje. Prezident ho dostal k podpisu 9. 12. 2026.",
   "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Vladimír Pikora (Motoristé), předseda rozpočtového výboru",
   "garancni_vybor": "rozpočtový výbor",
   "zneni": {
-    "eyebrow": "Co návrh mění",
-    "nadpis": "Vládní návrh se schodkem 386 miliard",
-    "text": "Příjmy, výdaje a schodek schválila Sněmovna v prvním čtení a ty se už nemění. Pozměňovací návrhy můžou jen přesouvat peníze mezi kapitolami. Čísla níže jsou z úvodního slova ministryně financí.",
+    "eyebrow": "Co rozpočet obsahuje",
+    "nadpis": "Schválený rozpočet se schodkem 386 miliard",
+    "text": "Příjmy, výdaje a schodek schválila Sněmovna už v prvním čtení a pak se neměnily. Ve třetím čtení se jen přesouvalo mezi kapitolami. Čísla níže jsou z úvodního slova ministryně financí.",
     "body": [
       "Příjmy 2 198,6 miliardy korun, výdaje 2 584,6 miliardy korun, schodek 386 miliard korun. Na rok 2026 byl schválený schodek 310 miliard.",
       "Investice 291 miliard korun. Národní kapitálové výdaje 226,9 miliardy, o 48,8 miliardy víc než letos.",
@@ -46,8 +51,62 @@
       "Na důchody 762,8 miliardy. Průměrný důchod se od ledna 2027 zvýší o 304 Kč.",
       "Stát zaplatí za své pojištěnce 174,2 miliardy, o 16,5 miliardy víc. Výdaje na státní dluh budou skoro 130 miliard, o 20 miliard víc."
     ],
-    "zmeny": "Zatím nic schváleného. Rozpočtový výbor 11. 11. doporučil jediný pozměňovací návrh: přesun 452 milionů uvnitř kapitoly Ministerstva zemědělství, z toho 432 milionů na boj se suchem a 20 milionů na vodní záchrannou službu. Ve druhém čtení poslanci načetli další návrhy. Mezi nimi je návrh Andreje Babiše přidat 1,6 miliardy na slevy z jízdného pro studenty a seniory (zpět na 75 procent od 1. 7. 2027) a vzít je z výdajů na důchody. Hlasovat se o všem bude ve třetím čtení."
+    "zmeny": "Ve třetím čtení 2. 12. prošly jen koaliční pozměňovací návrhy. Mezi nimi 1 572 milionů na sport a 1,6 miliardy na slevy z jízdného pro studenty a seniory, které se od 1. 7. 2027 vrátí na 75 procent. Peníze na jízdné se vzaly z výdajů na důchody. Opozice podle Věry Kovářové (STAN) předložila přes 130 návrhů a neprošel ani jeden, ani peníze pro krizové linky. Celkové příjmy, výdaje ani schodek se nezměnily."
   },
+  "pro_me": {
+    "nadpis": "Co to znamená pro vás",
+    "text": "Rozpočet je zákon o tom, kolik stát příští rok vybere a utratí. Tohle z něj dopadne na lidi přímo:",
+    "body": [
+      {
+        "kdo": "Důchodci",
+        "text": "Průměrný důchod se od ledna 2027 zvýší o 304 Kč. Na důchody jde 762,8 miliardy. Jednorázových 2 000 korun pro důchodce řeší jiný zákon, ten je teď v Senátu.",
+        "odkaz": "/zakony/duchody-priplatky/",
+        "odkaz_label": "Příplatky k důchodu a 2 000 Kč →"
+      },
+      {
+        "kdo": "Studenti a senioři",
+        "text": "Sleva z jízdného ve vlacích a autobusech se od 1. 7. 2027 vrátí na 75 procent. Stojí to 1,6 miliardy, vzatých z výdajů na důchody."
+      },
+      {
+        "kdo": "Zaměstnanci státu",
+        "text": "Reforma odměňování ve veřejné správě stojí 34 miliard. Průměrný plat placený ze státního rozpočtu má vzrůst o 3 709 Kč na 58 130 Kč."
+      },
+      {
+        "kdo": "Pacienti",
+        "text": "Za děti, studenty, důchodce a další státní pojištěnce pošle stát pojišťovnám 174,2 miliardy, o 16,5 miliardy víc.",
+        "odkaz": "/zakony/zdravotni-pojisteni-platba-statu/",
+        "odkaz_label": "Platba státu za pojištěnce →"
+      },
+      {
+        "kdo": "Všichni daňoví poplatníci",
+        "text": "Stát si půjčí 386 miliard. Na úroky ze státního dluhu půjde skoro 130 miliard, o 20 miliard víc než letos.",
+        "odkaz": "/slovnicek/schodek/",
+        "odkaz_label": "Co je schodek? →"
+      }
+    ]
+  },
+  "otazky": [
+    {
+      "otazka": "Kolik je schodek státního rozpočtu na rok 2027?",
+      "odpoved": "386 miliard korun. Příjmy jsou 2 198,6 miliardy a výdaje 2 584,6 miliardy. Na rok 2026 byl schválený schodek 310 miliard."
+    },
+    {
+      "otazka": "Kdy Sněmovna rozpočet 2027 schválila?",
+      "odpoved": "Ve třetím čtení 2. 12. 2026 večer. Pro bylo 104 poslanců, proti 88. Základní čísla, tedy příjmy, výdaje a schodek, schválila už v prvním čtení 22. 10. 2026."
+    },
+    {
+      "otazka": "Hlasuje o rozpočtu Senát?",
+      "odpoved": "Ne. Zákon o státním rozpočtu schvaluje jen Poslanecká sněmovna. Po třetím čtení jde rovnou k prezidentovi, který ho dostal 9. 12. 2026 a má na podpis 15 dní."
+    },
+    {
+      "otazka": "Co se stane, když rozpočet nezačne platit od 1. ledna?",
+      "odpoved": "Stát by hospodařil v rozpočtovém provizoriu: každý měsíc smí utratit nanejvýš dvanáctinu výdajů z předchozího roku. Tak to bylo na začátku roku 2026."
+    },
+    {
+      "otazka": "Co rozpočet 2027 znamená pro důchodce a studenty?",
+      "odpoved": "Průměrný důchod se od ledna zvýší o 304 Kč. Studenti a senioři budou mít od 1. 7. 2027 znovu slevu 75 procent na jízdné, Sněmovna na ni přesunula 1,6 miliardy z výdajů na důchody."
+    }
+  ],
   "faze": [
     {
       "id": "navrh",
@@ -267,9 +326,69 @@
       "id": "3-cteni",
       "nazev": "Třetí čtení",
       "kratce": "3. čtení",
-      "stav": "probiha",
-      "text": "Hlasuje se o pozměňovacích návrzích, tedy o přesunech mezi kapitolami, a pak o rozpočtu jako celku. Stanovisko k návrhům říká jen ministryně financí. Termín zatím nebyl vyhlášen, Jan Jakob (TOP 09) 25. 11. mluvil o rozhodnutí za týden.",
-      "slovnicek": "treti-cteni"
+      "stav": "hotovo",
+      "text": "Celý den se debatovalo, hlasovat se začalo před devátou večer. Ministryně financí řekla, že žádný opoziční návrh nepodpoří, protože je to koaliční dohoda. Pak se hlasovalo o přesunech mezi kapitolami a nakonec o rozpočtu jako celku.",
+      "slovnicek": "treti-cteni",
+      "datum": "2. 12. 2026",
+      "schuze": 37,
+      "vysledek": "Prošlo. Sněmovna rozpočet schválila, 104 hlasů pro, 88 proti. Z opozičních návrhů neprošel žádný.",
+      "kroky": [
+        {
+          "datum": "2. 12.",
+          "cas": "",
+          "text": "Alena Schillerová (ANO) připomněla, že deset pozměňovacích návrhů vzniklo v koalici, a práci vlády shrnula slovy „nekecáme a makáme“.",
+          "steno_id": "2025_37_01618"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Matěj Ondřej Havel (TOP 09) ukázal asi dvoumetrovou účtenku s úsporami 96 miliard, které TOP 09 navrhovala.",
+          "steno_id": "2025_37_01633"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Expremiér Petr Fiala (ODS) spočítal, že i kdyby se na dluh zaplatily všechny investice, chybí asi 95 miliard na běžné výdaje.",
+          "steno_id": "2025_37_01731"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Věra Kovářová (STAN) prosila koalici, ať podpoří aspoň jeden z více než 130 opozičních návrhů, třeba peníze pro krizové linky. Premiér Andrej Babiš (ANO) se z lavice ptal, komu se to vezme.",
+          "steno_id": "2025_37_01755"
+        },
+        {
+          "datum": "",
+          "cas": "",
+          "text": "Schillerová odmítla všechny opoziční návrhy: je to dohoda v rámci koalice a s krizovými linkami se podle ní v rozpočtu počítá.",
+          "steno_id": "2025_37_01759"
+        },
+        {
+          "datum": "",
+          "cas": "22:15",
+          "text": "Sněmovna schválila rozpočet na rok 2027 jako celek.",
+          "dulezite": true,
+          "hlasovani": {
+            "cislo": 428,
+            "co": "Schválit zákon o státním rozpočtu na rok 2027 jako celek.",
+            "kdo_navrhl": "vláda"
+          }
+        }
+      ],
+      "vydani": [
+        {
+          "schuze": 37,
+          "datum_unl": "02.12.2026",
+          "slug": "rozpocet-2027-treti-kolo-2-prosince",
+          "label": "Krizový rozpočet bez krize (2. 12.)"
+        },
+        {
+          "schuze": 37,
+          "datum_unl": "02.12.2026",
+          "slug": "rozpocet-2027-komu-to-bereme-2-prosince",
+          "label": "Komu to bereme? (2. 12.)"
+        }
+      ]
     },
     {
       "id": "senat",
@@ -283,10 +402,11 @@
       "id": "prezident",
       "nazev": "Prezident",
       "kratce": "Prezident",
-      "stav": "ceka",
-      "text": "Prezident má 15 dní. Zákon podepíše, nebo ho vrátí. Veto může Sněmovna přehlasovat 101 hlasy.",
+      "stav": "probiha",
+      "text": "Prezident dostal rozpočet k podpisu 9. 12. 2026. Má 15 dní: podepíše ho, nebo ho vrátí. Veto může Sněmovna přehlasovat 101 hlasy.",
       "slovnicek": "veto-prezidenta",
-      "slovnicek_label": "Co je veto prezidenta? →"
+      "slovnicek_label": "Co je veto prezidenta? →",
+      "datum": "od 9. 12. 2026"
     },
     {
       "id": "ucinnost",
@@ -307,7 +427,7 @@
       "TOP 09",
       "Piráti"
     ],
-    "shrnuti": "Opozice odmítá navržený schodek jako příliš vysoký pro období ekonomického růstu. Kluby navrhovaly jeho snížení, ODS a TOP 09 předložily vlastní seznamy úspor.",
+    "shrnuti": "Opozice odmítla schodek jako příliš vysoký pro období ekonomického růstu. Kluby navrhovaly jeho snížení, ODS a TOP 09 předložily vlastní seznamy úspor. Ve třetím čtení neprošel žádný opoziční návrh.",
     "argumenty": [
       {
         "titulek": "Krizový rozpočet bez krize",
@@ -335,9 +455,26 @@
       "1. čtení: vrátit rozpočet se schodkem 290 miliard, případně 310 miliard (Jan Jakob, Michal Zuna, TOP 09)",
       "1. čtení: schodek nejvýš 290 miliard (Věra Kovářová za opoziční členy rozpočtového výboru)",
       "1. čtení: snížit schodek pod 350 miliard, víc na obecní bydlení, koleje a vysoké školy (Vendula Svobodová, Piráti)",
-      "2. čtení: balík rozpočtově neutrálních přesunů STAN, mimo jiné 409 milionů pro BIS a 12 miliard navíc na obranu (Lucie Sedmihradská, Josef Flek)"
+      "2. čtení: balík rozpočtově neutrálních přesunů STAN, mimo jiné 409 milionů pro BIS a 12 miliard navíc na obranu (Lucie Sedmihradská, Josef Flek)",
+      "3. čtení: přes 130 pozměňovacích návrhů, mimo jiné úspory 96 miliard (TOP 09) a peníze pro krizové linky (Věra Kovářová, STAN). Neprošel žádný."
     ],
     "citace": [
+      {
+        "steno_id": "2025_37_01731",
+        "jmeno": "Petr Fiala",
+        "strana": "ODS",
+        "funkce": "",
+        "citace": "Vysvětlete lidem, proč si v rostoucí ekonomice chcete půjčovat přes miliardu korun denně, a zkuste to prosím tentokrát bez mého jména!",
+        "kontext": "Ve třetím čtení 2. 12. 2026."
+      },
+      {
+        "steno_id": "2025_37_01753",
+        "jmeno": "Věra Kovářová",
+        "strana": "STAN",
+        "funkce": "místopředsedkyně Sněmovny",
+        "citace": "Opozice předložila přes 130 pozměňovacích návrhů. A já se tedy ptám, opravdu si myslíte, že mezi nimi nebyl ani jeden, který by stál za to, aby byl podpořen?",
+        "kontext": "Před hlasováním ve třetím čtení."
+      },
       {
         "steno_id": "2025_34_01785",
         "jmeno": "Jan Skopeček",
@@ -406,7 +543,7 @@
       "SPD",
       "Motoristé"
     ],
-    "shrnuti": "Ministryně financí Alena Schillerová (ANO) hájí návrh vyššími investicemi a výdaji na zdravotnictví, platy a obranu. Výši schodku spojuje s dědictvím minulé vlády; nespokojenost s ním ale vyjádřili i Motoristé a předseda rozpočtového výboru Vladimír Pikora.",
+    "shrnuti": "Ministryně financí Alena Schillerová (ANO) hájila rozpočet vyššími investicemi a výdaji na zdravotnictví, platy a obranu. Výši schodku spojovala s dědictvím minulé vlády; nespokojenost s ním ale vyjádřili i Motoristé a předseda rozpočtového výboru Vladimír Pikora.",
     "argumenty": [
       {
         "titulek": "Rekordní investice",
@@ -438,6 +575,22 @@
       "20 milionů navíc Úřadu pro ochranu osobních údajů (Andrej Babiš)"
     ],
     "citace": [
+      {
+        "steno_id": "2025_37_01761",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "Že bude mít rozpočet, který je rekordně investiční, vrací zdravotnictví z červených čísel do stability",
+        "kontext": "Závěrečné slovo ve třetím čtení 2. 12. 2026."
+      },
+      {
+        "steno_id": "2025_37_01759",
+        "jmeno": "Alena Schillerová",
+        "strana": "ANO",
+        "funkce": "ministryně financí",
+        "citace": "ale nepodpořím žádný z pozměňovacích návrhů. Je to i dohoda v rámci koalice",
+        "kontext": "K opozičním pozměňovacím návrhům."
+      },
       {
         "steno_id": "2025_34_01243",
         "jmeno": "Alena Schillerová",

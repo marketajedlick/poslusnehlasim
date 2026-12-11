@@ -217,7 +217,30 @@ def load_zakon(path: Path, *, base_path: str = "") -> dict[str, Any]:
     z["faze_celkem"] = len(z["faze"])
     current = next((f for f in z["faze"] if f.get("stav") == "probiha"), None)
     z["faze_aktualni"] = current.get("nazev", "") if current else ""
+    z["faq"] = zakon_faq(z)
     return z
+
+
+def zakon_faq(z: dict[str, Any]) -> list[dict[str, str]]:
+    """Časté otázky ke stránce zákona: ruční `otazky`, jinak odvozené ze stavu a účinnosti.
+
+    Jdou do viditelné sekce i do FAQPage JSON-LD (obsah musí být na stránce vidět).
+    """
+    rucni = [
+        {"otazka": o["otazka"].strip(), "odpoved": o["odpoved"].strip()}
+        for o in z.get("otazky") or []
+        if (o.get("otazka") or "").strip() and (o.get("odpoved") or "").strip()
+    ]
+    if rucni:
+        return rucni
+    out: list[dict[str, str]] = []
+    if z.get("stav"):
+        out.append({"otazka": "Kde je zákon teď?", "odpoved": z["stav"]})
+    ucinnost = next((f for f in z.get("faze") or [] if f.get("id") == "ucinnost"), None)
+    if ucinnost and ucinnost.get("text") and ucinnost.get("stav") != "neprobehlo":
+        otazka = "Od kdy zákon platí?" if ucinnost.get("stav") == "hotovo" else "Od kdy bude zákon platit?"
+        out.append({"otazka": otazka, "odpoved": ucinnost["text"]})
+    return out
 
 
 SKUPINY = (
@@ -291,21 +314,47 @@ def _topic_index() -> dict[str, tuple[str, str]]:
     return idx
 
 
-def zakony_for_slovnicek(term_slug: str, base_path: str = "") -> list[dict[str, str]]:
-    """Zákony, na jejichž stránce je fáze s odkazem na daný pojem slovníčku."""
-    out = []
+# Pojmy, které nemají ve fázích vlastní odkaz, ale patří k určité fázi:
+# o pozměňovacích návrzích se hlasuje ve třetím čtení, podávají se ve druhém.
+FAZE_PRO_POJEM: dict[str, tuple[str, ...]] = {
+    "pozmenovaci-navrh": ("3-cteni", "2-cteni"),
+    "zaverecne-hlasovani": ("3-cteni",),
+}
+
+PRIKLADY_LIMIT = 6
+
+
+def zakony_for_slovnicek(term_slug: str, base_path: str = "") -> list[dict[str, Any]]:
+    """Zákony, na jejichž stránce je fáze s odkazem na daný pojem slovníčku.
+
+    Zákony, které jsou v té fázi právě teď (`aktualni`), jdou první a všechny;
+    ostatních (hotové, čekající) je nejvýš `PRIKLADY_LIMIT`.
+    """
+    implicit = FAZE_PRO_POJEM.get(term_slug, ())
+    aktualni: list[dict[str, Any]] = []
+    ostatni: list[dict[str, Any]] = []
     for z in list_zakony(base_path):
         faze = next((f for f in z["faze"] if f.get("slovnicek") == term_slug), None)
-        if faze:
-            out.append(
-                {
-                    "href": f"{z['href']}#faze-{faze['id']}",
-                    "label": z.get("nazev", ""),
-                    "faze": faze.get("nazev", ""),
-                    "stav": faze.get("stav_label", ""),
-                }
+        if faze is None and implicit:
+            # v pořadí FAZE_PRO_POJEM (u pozměňovacích návrhů nejdřív třetí čtení)
+            kandidati = sorted(
+                (f for f in z["faze"] if f.get("id") in implicit),
+                key=lambda f: implicit.index(f["id"]),
             )
-    return out
+            faze = next((f for f in kandidati if f.get("stav") == "probiha"), None) or next(
+                (f for f in kandidati if f.get("stav") == "hotovo"), None
+            )
+        if not faze:
+            continue
+        row = {
+            "href": f"{z['href']}#faze-{faze['id']}",
+            "label": z.get("nazev", ""),
+            "faze": faze.get("nazev", ""),
+            "stav": faze.get("stav_label", ""),
+            "aktualni": faze.get("stav") == "probiha",
+        }
+        (aktualni if row["aktualni"] else ostatni).append(row)
+    return aktualni + ostatni[:PRIKLADY_LIMIT]
 
 
 def zakon_for_topic(

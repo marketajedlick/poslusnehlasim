@@ -9,13 +9,18 @@
   "perex": "Senát navrhl doplnit do Ústavy jednu větu: Nejvyšší kontrolní úřad bude smět kontrolovat hospodaření České televize a Českého rozhlasu. Návrh prošel ve Sněmovně prvním i druhým čtením, ve třetím bude potřebovat 120 hlasů. Opozice podmiňuje podporu pojistkou pro zákony o médiích.",
   "meta": "Novela Ústavy (tisk 47), která pouští NKÚ do ČT a ČRo, krok po kroku: hlasování, pozměňovací návrhy a citace koalice i opozice ze stenozáznamů.",
   "seo_title": "NKÚ a kontrola ČT a ČRo: novela Ústavy krok po kroku",
-  "aktualizovano": "29.11.2026",
-  "aktualizovano_iso": "2026-11-29",
+  "aktualizovano": "9.12.2026",
+  "aktualizovano_iso": "2026-12-09",
   "publikovano": "29.11.2026",
   "temata": [
     "novela-ustav-z-ustava-cr"
   ],
-  "stav": "Návrh od června 2026 čeká na třetí čtení. Dne 27. 11. se k němu Sněmovna znovu nedostala.",
+  "about_org": [
+    "Česká televize",
+    "Český rozhlas",
+    "Nejvyšší kontrolní úřad"
+  ],
+  "stav": "Návrh od června 2026 čeká na třetí čtení. Koalice ho zařadila na program 37. schůze i 39. schůze, která začala 9. 12. 2026.",
   "predkladatel": "Senát, za něj senátorka Hana Kordová Marvanová",
   "zpravodaj": "Libor Vondráček (SPD)",
   "garancni_vybor": "ústavně-právní výbor",

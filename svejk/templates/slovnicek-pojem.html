@@ -42,16 +42,29 @@
   </p>
   {% endif %}
 
-  {% if zakony_priklady %}
-  <nav class="slovnicek-related" aria-label="Příklad z praxe">
-    <h2 class="slovnicek-related-title">Příklad z praxe</h2>
+  {% set priklady_ted = zakony_priklady | selectattr('aktualni') | list %}
+  {% set priklady_jinde = zakony_priklady | rejectattr('aktualni') | list %}
+  {% if priklady_ted %}
+  <nav class="slovnicek-related slovnicek-related--now" aria-label="Právě teď ve Sněmovně">
+    <h2 class="slovnicek-related-title">Právě teď ve Sněmovně</h2>
     <ul class="slovnicek-related-list">
-      {% for row in zakony_priklady %}
+      {% for row in priklady_ted %}
       <li><a class="slovnicek-related-link" href="{{ row.href }}">{{ row.label }}: {{ row.faze | lower }}</a></li>
       {% endfor %}
     </ul>
   </nav>
   {% endif %}
+  {% if priklady_jinde %}
+  <nav class="slovnicek-related" aria-label="Příklad z praxe">
+    <h2 class="slovnicek-related-title">Příklad z praxe</h2>
+    <ul class="slovnicek-related-list">
+      {% for row in priklady_jinde %}
+      <li><a class="slovnicek-related-link" href="{{ row.href }}">{{ row.label }}: {{ row.faze | lower }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  {% endif %}
+  <p class="slovnicek-howto"><a href="{{ jak_vznika_zakon_href }}">Jak vzniká zákon: celá cesta krok po kroku →</a></p>
 
   {% if related %}
   <nav class="slovnicek-related" aria-label="{{ t.glossary_term.related_heading }}">

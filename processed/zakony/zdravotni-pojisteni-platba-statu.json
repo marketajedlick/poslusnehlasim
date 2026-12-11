@@ -6,17 +6,17 @@
   "eyebrow": "Sněmovní tisk 235 · vládní návrh",
   "nazev": "Stát má pojišťovnám poslat víc za děti, studenty a důchodce",
   "nazev_kratky": "Platba státu za pojištěnce",
-  "perex": "Za děti, studenty, důchodce a další státní pojištěnce platí zdravotní pojištění stát. Vláda chtěla platbu na rok 2027 mimořádně zvýšit zhruba o 21 miliard korun, Sněmovna nakonec schválila 13 miliard. Senát zákon schválil, teď je na řadě prezident.",
+  "perex": "Za děti, studenty, důchodce a další státní pojištěnce platí zdravotní pojištění stát. Vláda chtěla platbu na rok 2027 mimořádně zvýšit zhruba o 21 miliard korun, Sněmovna nakonec schválila 13 miliard. Senát zákon schválil a prezident ho 7. 12. 2026 podepsal.",
   "meta": "Platba státu za státní pojištěnce (tisk 235) krok po kroku: proč se 21 miliard změnilo na 13, hlasování a citace vlády i opozice ze stenozáznamů.",
   "seo_title": "Platba státu za státní pojištěnce (tisk 235): cesta zákona a hlasování",
-  "aktualizovano": "29.11.2026",
-  "aktualizovano_iso": "2026-11-29",
+  "aktualizovano": "9.12.2026",
+  "aktualizovano_iso": "2026-12-09",
   "publikovano": "29.11.2026",
   "temata": [
     "s26:novela-z-o-pojistnem-na-verejne-zdr-pojisteni",
     "s34:novela-z-o-pojistnem-na-verejne-zdr-pojisteni"
   ],
-  "stav": "Senát návrh schválil 26. 11. 2026. Čeká na podpis prezidenta.",
+  "stav": "Prezident zákon podepsal 7. 12. 2026. Teď čeká na vyhlášení ve Sbírce zákonů.",
   "predkladatel": "vláda, ministr zdravotnictví Adam Vojtěch (ANO)",
   "zpravodaj": "Jiří Mašek (ANO), ve 2. čtení ho zastoupil Kamal Farhan (ANO)",
   "garancni_vybor": "výbor pro zdravotnictví",
@@ -374,16 +374,17 @@
       "id": "prezident",
       "nazev": "Prezident",
       "kratce": "Prezident",
-      "stav": "probiha",
-      "text": "Prezident má na podpis 15 dní od chvíle, kdy mu je zákon postoupen. Zákon podepíše, nebo ho vrátí. Veto může Sněmovna přehlasovat 101 hlasy.",
+      "stav": "hotovo",
+      "text": "Prezident zákon dostal 30. 11. 2026 a podepsal ho 7. 12. 2026.",
       "slovnicek": "veto-prezidenta",
-      "slovnicek_label": "Co je veto prezidenta? →"
+      "slovnicek_label": "Co je veto prezidenta? →",
+      "datum": "7. 12. 2026"
     },
     {
       "id": "ucinnost",
       "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
-      "stav": "ceka",
+      "stav": "probiha",
       "text": "Zákon začne platit vyhlášením ve Sbírce zákonů. Vláda navrhla účinnost od 1. ledna 2027, aby s penězi mohly pojišťovny počítat už v plánech na příští rok."
     }
   ],

@@ -48,3 +48,7 @@ jobs:
             exit 1
           fi
 
+      - name: Zákony nezaostávají za psp.cz
+        run: |
+          # Stránka zákona je zastaralá, když má tisk na psp.cz novější událost než pole „aktualizovano“.
+          python3 scripts/check_zakony_stale.py

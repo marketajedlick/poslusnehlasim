@@ -19,6 +19,7 @@ from svejk.build.nav import (
     recnici_pages_href,
     slovnicek_pages_href,
     zakony_pages_href,
+    jak_vznika_zakon_pages_href,
     slovnicek_term_pages_href,
     soukromi_pages_href,
     smlouvy_pages_href,
@@ -626,8 +627,7 @@ def zakon_json_ld(
         "image": [logo],
         "about": [
             {"@id": legislation_id},
-            {"@type": "Organization", "name": "Česká televize"},
-            {"@type": "Organization", "name": "Český rozhlas"},
+            *({"@type": "Organization", "name": n} for n in zakon.get("about_org") or []),
             {"@type": "GovernmentOrganization", "name": "Poslanecká sněmovna Parlamentu České republiky"},
         ],
         "mentions": list(speakers.values()),
@@ -639,7 +639,23 @@ def zakon_json_ld(
         article["datePublished"] = published
     if modified:
         article["dateModified"] = modified
-    return {"@context": "https://schema.org", "@graph": [article, legislation]}
+    graph: list[dict] = [article, legislation]
+    if zakon.get("faq"):
+        graph.append(
+            {
+                "@type": "FAQPage",
+                "@id": f"{url}#otazky",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": q["otazka"],
+                        "acceptedAnswer": {"@type": "Answer", "text": q["odpoved"]},
+                    }
+                    for q in zakon["faq"]
+                ],
+            }
+        )
+    return {"@context": "https://schema.org", "@graph": graph}
 
 
 def zakony_index_json_ld(zakony: list[dict], *, url: str, site_url: str, name: str, description: str) -> dict:
@@ -1055,6 +1071,7 @@ def write_sitemap_xml(
         zakony = list_zakony(base_path)
         if zakony:
             add_url(f"{base}{zakony_pages_href(base_path)}", last)
+            add_url(f"{base}{jak_vznika_zakon_pages_href(base_path)}", last)
         for z in zakony:
             add_url(f"{base}{z['href']}", _zakon_lastmod(z, last))
         add_url(f"{base}{podminky_pages_href(base_path)}", last)
@@ -1127,6 +1144,7 @@ Stenoprotokoly a výsledky hlasování z veřejných open dat Poslanecké sněmo
 - [Archiv vydání]({archiv_href}): všechna vydání podle data
 - [Švejkův slovníček]({slovnicek_href}): parlamentní pojmy lidsky
 - [Zákony]({base}{zakony_pages_href(base_path)}): celá cesta vybraných zákonů Sněmovnou, hlasování a co k nim řekla vláda a opozice
+- [Jak vzniká zákon]({base}{jak_vznika_zakon_pages_href(base_path)}): cesta zákona od návrhu přes tři čtení, Senát a prezidenta po účinnost
 {zakony_links}- [RSS kanál nových vydání]({base}/feed.xml): odběr nových vydání
 - [Mapa webu]({base}/sitemap.xml): všechna vydání
 - [Podrobný index pro AI]({base}/llms-full.txt): seznam vydání s popisky

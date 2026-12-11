@@ -6,9 +6,9 @@
   "eyebrow": "Sněmovní tisk 189 · vládní návrh",
   "nazev": "Návrat elektronické evidence tržeb (EET 2.0)",
   "nazev_kratky": "Evidence tržeb (EET 2.0)",
-  "perex": "Vláda vrací elektronickou evidenci tržeb, tentokrát bez povinných účtenek. Evidovat se mají platby při osobním kontaktu se zákazníkem, hotovostí i kartou. K zákonu je přibalený daňový balíček: školkovné, sleva na studenta, spropitné bez daně a nižší DPH na nealko v restauracích.",
-  "meta": "Návrat EET (tisk 189) krok po kroku: hlasování ze všech čtení, senátní změny, které Sněmovna přehlasovala, znění zákona a citace vlády i opozice.",
-  "seo_title": "Návrat EET 2.0: cesta zákona o evidenci tržeb a hlasování",
+  "perex": "Od 1. ledna 2027 se vrací elektronická evidence tržeb, tentokrát bez povinných účtenek. Evidují se platby při osobním kontaktu se zákazníkem, hotovostí i kartou. K zákonu je přibalený daňový balíček: školkovné, sleva na studenta, spropitné bez daně a nižší DPH na nealko v restauracích.",
+  "meta": "EET 2.0 (zákon č. 180/2026 Sb.) od 1. 1. 2027: koho se týká, co se eviduje, účtenky, EET OFF pro paušalisty, daňový balíček a jak se o zákonu hlasovalo.",
+  "seo_title": "EET 2.0 od 1. 1. 2027: koho se týká, co se eviduje a jak se hlasovalo",
   "nazev_oficialni": "Vládní návrh zákona o evidenci tržeb a o změně některých dalších zákonů",
   "typ_predpisu": "vládní návrh zákona",
   "meni_predpisy": [
@@ -29,7 +29,9 @@
     "spropitné",
     "DPH na nealkoholické nápoje",
     "sněmovní tisk 189",
-    "Alena Schillerová"
+    "Alena Schillerová",
+    "EET 2.0 od kdy",
+    "EET koho se týká"
   ],
   "aktualizovano": "29.11.2026",
   "aktualizovano_iso": "2026-11-29",
@@ -65,9 +67,7 @@
       "kratce": "Návrh",
       "stav": "hotovo",
       "datum": "11. 5. 2026",
-      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně zákon o nové evidenci tržeb, kterou sama nazývá EET 2.0. Předkládá ministryně financí Alena Schillerová (ANO). První EET začala platit v roce 2016, zrušená byla v roce 2022. Organizační výbor 14. 5. doporučil jako garanční rozpočtový výbor.",
-      "slovnicek": "eet",
-      "slovnicek_label": "Co je EET? →"
+      "text": "Vláda Andreje Babiše (ANO, SPD, Motoristé) poslala Sněmovně zákon o nové evidenci tržeb, kterou sama nazývá EET 2.0. Předkládá ministryně financí Alena Schillerová (ANO). První EET začala platit v roce 2016, zrušená byla v roce 2022. Organizační výbor 14. 5. doporučil jako garanční rozpočtový výbor."
     },
     {
       "id": "1-cteni",
@@ -605,7 +605,9 @@
       "kratce": "Účinnost",
       "stav": "ceka",
       "datum": "od 1. 1. 2027 (spuštění evidence)",
-      "text": "Zákon vyšel ve Sbírce zákonů jako č. 180/2026 Sb. Ministryně Schillerová ve Sněmovně mluvila o spuštění evidence 1. ledna 2027, první měsíc má běžet pilotní režim bez pokut. Přesné dny účinnosti jednotlivých částí stanoví zákon."
+      "text": "Zákon vyšel ve Sbírce zákonů jako č. 180/2026 Sb. Ministryně Schillerová ve Sněmovně mluvila o spuštění evidence 1. ledna 2027, první měsíc má běžet pilotní režim bez pokut. Přesné dny účinnosti jednotlivých částí stanoví zákon.",
+      "slovnicek": "eet",
+      "slovnicek_label": "Co je EET? →"
     }
   ],
   "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Hlasování z prvního čtení (174 až 179) proběhla v noci a v našich datech stenozáznamu chybí, jejich obsah je podle stenozáznamu na psp.cz. Čísla u hlasování vedou na psp.cz.",
@@ -825,5 +827,31 @@
       }
     ],
     "citace_nahore": 6
-  }
+  },
+  "otazky": [
+    {
+      "otazka": "Od kdy platí EET 2.0?",
+      "odpoved": "Zákon vyšel ve Sbírce zákonů jako č. 180/2026 Sb. Evidence má podle ministryně financí začít 1. 1. 2027 a první měsíc běžet bez pokut."
+    },
+    {
+      "otazka": "Koho se EET týká?",
+      "odpoved": "Podnikatelů, kteří berou peníze při osobním kontaktu se zákazníkem: hotově, kartou, QR kódem, mobilem nebo hodinkami. Převody mezi účty a faktury placené na dálku se neevidují. Spolky, dobrovolní hasiči nebo pořadatelé vesnických zábav evidovat nemusí, pokud nepodnikají."
+    },
+    {
+      "otazka": "Musí se zase tisknout účtenky?",
+      "odpoved": "Ne. Účtenky se tisknout nemusí a není potřeba ani tiskárna. Nejmenším podnikatelům dá stát zdarma aplikaci do mobilu, tabletu nebo počítače."
+    },
+    {
+      "otazka": "Co je EET OFF?",
+      "odpoved": "Paušalisté v prvním pásmu s příjmy do 1 milionu korun se můžou z evidence vyvázat. Místo stokoruny pak platí daň 1 500 korun měsíčně a k tomu odvody."
+    },
+    {
+      "otazka": "Eviduje se i platba kartou?",
+      "odpoved": "Ano. Návrhy vyjmout platby kartou ve Sněmovně neprošly. Senát totéž navrhl znovu, Sněmovna ale 9. 9. 2026 setrvala na svém znění 104 hlasy."
+    },
+    {
+      "otazka": "Co stát z evidence uvidí?",
+      "odpoved": "Jen celkovou částku, místo a čas tržby. Co kdo koupil a kdo nakupoval, se neeviduje."
+    }
+  ]
 }
