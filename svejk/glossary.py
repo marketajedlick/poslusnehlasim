@@ -2452,8 +2452,8 @@ SLOVNICEK_DETAIL: dict[str, dict] = {
                 "Česká stojí v zákoně o pravidlech rozpočtové odpovědnosti: dluhová brzda na "
                 "55 % HDP a výdajový rámec, tedy strop výdajů státního rozpočtu a státních fondů. "
                 "Evropská pravidla sledují hlavně schodek veřejných financí do 3 % HDP a dluh do "
-                "60 % HDP. Od roku 2026 Česko přebírá nová evropská pravidla, podle kterých se "
-                "místo ročního schodku hlídá hlavně růst výdajů podle víceletého plánu.",
+                "60 % HDP. Podle nových evropských pravidel z roku 2024 se místo ročního schodku "
+                "hlídá hlavně růst výdajů podle víceletého plánu.",
             ),
             (
                 "Co když vláda fiskální pravidla poruší?",
