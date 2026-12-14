@@ -6,18 +6,18 @@
   "eyebrow": "Sněmovní tisk 285 · vládní návrh",
   "nazev": "Návrh změn penzijka: nižší poplatky a vyšší příspěvky pro mladé",
   "nazev_kratky": "Reforma penzijka",
-  "perex": "Vláda chce snížit poplatky za správu penzijních fondů na nejvýš půl procenta ročně a zdvojnásobit státní příspěvek mladým do 30 let. Návrh počítá také s ukončením starých transformovaných fondů v roce 2036. O konečné podobě změn Sněmovna teprve rozhodne.",
+  "perex": "Vláda chce snížit poplatky za správu penzijních fondů na nejvýš půl procenta ročně a zdvojnásobit státní příspěvek mladým do 30 let. Návrh počítá také s ukončením starých transformovaných fondů v roce 2036. Sněmovna návrh schválila 9. prosince se třemi změnami, teď ho projedná Senát.",
   "meta": "Návrh reformy penzijka (tisk 285): strop poplatků 0,5 %, vyšší příspěvky mladým, průběh projednávání a argumenty vlády i opozice.",
   "seo_title": "Návrh reformy penzijka (tisk 285): změny a hlasování",
-  "aktualizovano": "9.12.2026",
-  "aktualizovano_iso": "2026-12-09",
+  "aktualizovano": "14.12.2026",
+  "aktualizovano_iso": "2026-12-14",
   "publikovano": "29.11.2026",
   "temata": [
     "s31:novela-z-o-doplnkovem-penzijnim-sporeni",
     "s34:novela-z-o-doplnkovem-penzijnim-sporeni",
     "lepsi-penzijko-druhe-kolo-3-listopadu"
   ],
-  "stav": "Návrh čeká na třetí čtení. Je na programu 37. schůze, Sněmovna se k němu ale do 9. 12. 2026 nedostala.",
+  "stav": "Sněmovna návrh schválila 9. 12. 2026. Senát ho dostal 11. 12. a rozhodnout může do 10. 1. 2027.",
   "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Jana Demjanová (ANO), rozpočtový výbor",
   "garancni_vybor": "rozpočtový výbor",
@@ -41,8 +41,8 @@
   ],
   "zneni": {
     "eyebrow": "Co návrh mění",
-    "nadpis": "Vládní návrh, zatím beze změny",
-    "text": "Výbory ani Sněmovna zatím nepřijaly žádnou změnu. Návrh podle ministryně Schillerové i zpravodajky Demjanové dělá tohle:",
+    "nadpis": "Vládní návrh se třemi změnami",
+    "text": "Sněmovna přijala jen tři pozměňovací návrhy, všechny s podporou ministryně, a posunula účinnost. Návrh podle ministryně Schillerové i zpravodajky Demjanové dělá tohle:",
     "body": [
       "Poplatek za správu fondu bude nejvýš 0,5 procenta ročně a poplatek za zhodnocení zmizí. Platí pro všechny fondy kromě alternativního, kde zůstává 2,5 procenta za správu a 25 procent ze zhodnocení.",
       "Lidé do 30 let dostanou státní příspěvek 40 procent vlastního vkladu místo dnešních 20 procent. Dětem do 18 let stát přispěje už od vkladu 100 korun měsíčně, ne až od 500.",
@@ -51,7 +51,7 @@
       "Staré penzijní připojištění (transformované fondy) skončí 31. 12. 2036. Kdo nic neudělá, přejde do konzervativního fondu nového penzijka.",
       "Státní rozpočet má podle ministryně v roce 2028 stát zhruba o 1,1 miliardy víc, nejvýš o 1,6 miliardy."
     ],
-    "zmeny": "Rozpočtový výbor (18 návrhů) ani hospodářský výbor (6 návrhů) nepřijaly žádnou změnu. Ve druhém čtení padlo 46 pozměňovacích návrhů, hlasovat se o nich bude až ve třetím čtení. Mezi nimi je i koaliční návrh, který lidem do 36 let zvyšuje odpočet úroků z hypotéky od základu daně až o 50 000 korun ročně. Ministryně předem dala záporné stanovisko ke všem návrhům, které by penzijko podstatně měnily nebo rozšiřovaly."
+    "zmeny": "Výbory nepřijaly žádnou změnu. Ve třetím čtení 9. 12. Sněmovna hlasovala o pozměňovacích návrzích z druhého čtení a prošly jen tři, které podpořila ministryně: vyšší odpočet úroků z hypotéky pro lidi do 36 let (návrh K, až o 50 000 korun ročně navíc), technické úpravy alternativního fondu a přechodné ustanovení k poplatkům v roce 2027 (návrh E, Patrik Pařil, ANO) a vyšší limit pro alternativní fond ve strategii životního cyklu, 15 místo 10 procent (návrh A1 ve variantě II, Vojtěch Munzar, ODS). Ostatní návrhy opozice padly, nejtěsněji návrh Jiřího Havránka (ODS) o strategii životního cyklu pro nové příspěvky do transformovaných fondů, 67 hlasy proti 68. Zákon nestihne platit od 1. ledna 2027, proto se posunula i účinnost."
   },
   "faze": [
     {
@@ -285,9 +285,9 @@
       "id": "3-cteni",
       "nazev": "Třetí čtení",
       "kratce": "3. čtení",
-      "stav": "probiha",
-      "datum": "na programu 37. schůze",
-      "text": "Hlasuje se o pozměňovacích návrzích a pak o zákonu jako celku. Stačí většina přítomných poslanců. Ministryně slíbila, že před hlasováním návrhy rozdělí do skupin a ke každé řekne své stanovisko.",
+      "stav": "hotovo",
+      "datum": "9. 12. 2026",
+      "text": "Opozice reformu podpořila, ale chtěla ji rozšířit: o převody mezi penzijkem a DIP, povinné příspěvky zaměstnavatelů, vyšší podporu rodin nebo víc investic do alternativních fondů. Ministryně podpořila jen tři pozměňovací návrhy a prošly právě tyhle tři. Hlasovalo se padesátkrát za necelou půlhodinu.",
       "kroky": [
         {
           "datum": "12. 11. 2026",
@@ -316,17 +316,412 @@
           "text": "Na penzijko nedošlo. Sněmovna ve třetím čtení stihla jen daňovou novelu (tisk 311) a ve 14.06 schůzi přerušila do úterý 1. 12. 2026.",
           "steno_id": "2025_37_00992",
           "dulezite": true
+        },
+        {
+          "datum": "9. 12. 2026",
+          "text": "Schillerová řekla, že ze 46 pozměňovacích návrhů podpoří tři: koaliční odpočet úroků z hypotéky pro mladé, technické úpravy Patrika Pařila (ANO) a návrh Vojtěcha Munzara (ODS) zvednout podíl alternativního fondu ve strategii životního cyklu z 10 na 15 procent. Ke všem ostatním dala záporné stanovisko. Automatické zapojení zaměstnanců chce dál řešit v pracovní skupině napříč stranami.",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039034.htm",
+              "label": "Záznam jednání, část 1"
+            },
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039035.htm",
+              "label": "Záznam jednání, část 2"
+            }
+          ],
+          "dulezite": true
+        },
+        {
+          "text": "Pavla Pivoňka Vaňková (STAN) vyčítala ministryni, že na návrhy opozice podle ní nebyl čas, zatímco na odpočet úroků z hypoték se prostor našel. Vojtěch Munzar (ODS) varoval, že strop poplatků dotlačí fondy k nejlevnějším investicím.",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039035.htm",
+              "label": "Záznam jednání, část 1"
+            },
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039036.htm",
+              "label": "Záznam jednání, část 2"
+            }
+          ]
+        },
+        {
+          "text": "Zpravodajka Jana Demjanová (ANO) načetla technickou opravu a posun účinnosti: zákon má platit od prvního dne měsíce po vyhlášení, změny státního příspěvku a strategie životního cyklu od začátku následujícího čtvrtletí.",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039038.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "cas": "15:22",
+          "text": "Prošla technická oprava i posun účinnosti.",
+          "hlasovani": {
+            "cislo": 56,
+            "co": "Účinnost od prvního dne měsíce po vyhlášení.",
+            "kdo_navrhl": "Jana Demjanová (ANO)",
+            "navrhla": true
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 54,
+              "co": "Procedura hlasování."
+            },
+            {
+              "cislo": 55,
+              "co": "Legislativně technická oprava.",
+              "kdo_navrhl": "Jana Demjanová (ANO)",
+              "navrhla": true
+            }
+          ],
+          "skupina_label": "Předtím",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039039.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "cas": "15:24",
+          "text": "Prošel návrh ODS na vyšší limit pro alternativní fond ve strategii životního cyklu, 15 místo 10 procent. Varianty s 20 procenty předtím padly.",
+          "hlasovani": {
+            "cislo": 59,
+            "co": "A1, varianta II: alternativní fond ve strategii životního cyklu 15 procent.",
+            "kdo_navrhl": "Vojtěch Munzar (ODS)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 57,
+              "co": "G4: alternativní fond ve strategii životního cyklu 20 procent a zvláštní limit na úplatu.",
+              "kdo_navrhl": "Hana Ančincová (Piráti)",
+              "navrhla": true
+            },
+            {
+              "cislo": 58,
+              "co": "A1, varianta I: alternativní fond ve strategii životního cyklu 20 procent.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            }
+          ],
+          "skupina_label": "Předtím padlo",
+          "dulezite": true,
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039039.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "cas": "15:25",
+          "text": "Padly návrhy opozice na poplatky: náklady na nákup investic mimo strop a zachování odměny za zhodnocení. Neprošel ani vyšší daňový odpočet na spoření na stáří.",
+          "hlasovani": {
+            "cislo": 64,
+            "co": "J4: odměna za zhodnocení až 10 procent.",
+            "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)",
+            "navrhla": true
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 60,
+              "co": "A2: alternativní fond si smí půjčit až 49 procent.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 61,
+              "co": "A3: penzijní společnosti smějí kupovat jednotky alternativního fondu.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 62,
+              "co": "B4: náklady na investování mimo limit na úplatu.",
+              "kdo_navrhl": "Jiří Havránek (ODS)"
+            },
+            {
+              "cislo": 63,
+              "co": "A4: náklady na investování mimo limit na úplatu.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 65,
+              "co": "A5: odměna za zhodnocení nad reposazbu zvýšenou o 1 procentní bod.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 66,
+              "co": "B3: odměna za zhodnocení nad inflaci.",
+              "kdo_navrhl": "Jiří Havránek (ODS)"
+            },
+            {
+              "cislo": 67,
+              "co": "A6: daňový odpočet na spoření na stáří až 60 000 korun ročně.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            }
+          ],
+          "skupina_label": "Všechna hlasování",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039039.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "cas": "15:30",
+          "text": "Prošel koaliční odpočet úroků z hypotéky pro lidi do 36 let. Variantu ODS bez věkové hranice Sněmovna těsně předtím odmítla.",
+          "hlasovani": {
+            "cislo": 69,
+            "co": "K: vyšší odpočet úroků z hypotéky pro lidi do 36 let.",
+            "kdo_navrhl": "Alena Schillerová (ANO) a další",
+            "navrhla": true
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 68,
+              "co": "A7: vyšší odpočet úroků z hypotéky bez věkové hranice.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            }
+          ],
+          "skupina_label": "Předtím",
+          "dulezite": true,
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039040.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "cas": "15:32",
+          "text": "Padly všechny ostatní návrhy opozice: převody mezi penzijkem a DIP, povinné příspěvky zaměstnavatelů, automatické penzijko, bitcoin v DIP, vyšší příspěvky rodinám i dřívější konec transformovaných fondů. Nejtěsnější poměr měl návrh Jiřího Havránka (ODS), 67 pro a 68 proti.",
+          "hlasovani": {
+            "cislo": 73,
+            "co": "B6: strategie životního cyklu i pro nové příspěvky do transformovaných fondů.",
+            "kdo_navrhl": "Jiří Havránek (ODS)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 70,
+              "co": "A8: převod peněz mezi manželi a partnery.",
+              "kdo_navrhl": "Vojtěch Munzar (ODS)"
+            },
+            {
+              "cislo": 71,
+              "co": "B1: běžné fondy smějí investovat do sociální a zdravotní infrastruktury.",
+              "kdo_navrhl": "Jiří Havránek (ODS)"
+            },
+            {
+              "cislo": 72,
+              "co": "B2: přechodné období pro strategii životního cyklu.",
+              "kdo_navrhl": "Jiří Havránek (ODS)"
+            },
+            {
+              "cislo": 74,
+              "co": "B7: bitcoin v dlouhodobém investičním produktu.",
+              "kdo_navrhl": "Jiří Havránek (ODS), Michal Zuna (TOP 09)"
+            },
+            {
+              "cislo": 75,
+              "co": "C1: informace pro klienty před koncem transformovaných fondů.",
+              "kdo_navrhl": "Michal Zuna (TOP 09)"
+            },
+            {
+              "cislo": 76,
+              "co": "H6: individuální informace o konci transformovaných fondů.",
+              "kdo_navrhl": "Marian Jurečka, Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 77,
+              "co": "C2: srovnání jednorázového vyrovnání a penze.",
+              "kdo_navrhl": "Michal Zuna (TOP 09)"
+            },
+            {
+              "cislo": 78,
+              "co": "C3: informace před částečným výběrem.",
+              "kdo_navrhl": "Michal Zuna (TOP 09)"
+            },
+            {
+              "cislo": 79,
+              "co": "D: vyšší státní příspěvek na mateřské a rodičovské.",
+              "kdo_navrhl": "Marie Kršková (KDU-ČSL)",
+              "navrhla": true
+            },
+            {
+              "cislo": 81,
+              "co": "F1: státní příspěvek o 50 korun měsíčně vyšší za vyživované dítě.",
+              "kdo_navrhl": "Petr Hladík (KDU-ČSL)"
+            },
+            {
+              "cislo": 82,
+              "co": "F2: státní příspěvek o 100 korun měsíčně vyšší za vyživované dítě.",
+              "kdo_navrhl": "Petr Hladík (KDU-ČSL)"
+            },
+            {
+              "cislo": 83,
+              "co": "G1: jednorázový státní příspěvek při prvním vstupu do penzijka nebo DIP.",
+              "kdo_navrhl": "Hana Ančincová (Piráti)",
+              "navrhla": true
+            },
+            {
+              "cislo": 84,
+              "co": "G2: zaměstnavatel povinně dorovná vklad zaměstnance.",
+              "kdo_navrhl": "Hana Ančincová (Piráti)",
+              "navrhla": true
+            },
+            {
+              "cislo": 85,
+              "co": "I3: automatické spoření zaměstnanců se srážkou ze mzdy a příspěvkem zaměstnavatele.",
+              "kdo_navrhl": "Jan Papajanovský (STAN)"
+            },
+            {
+              "cislo": 86,
+              "co": "J5: zaměstnavatel povinně dorovná vklad zaměstnance.",
+              "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)",
+              "navrhla": true
+            },
+            {
+              "cislo": 87,
+              "co": "G3: běžné fondy smějí investovat do soukromého kapitálu a sociální péče.",
+              "kdo_navrhl": "Hana Ančincová (Piráti)",
+              "navrhla": true
+            },
+            {
+              "cislo": 88,
+              "co": "G5: převody mezi penzijkem a DIP.",
+              "kdo_navrhl": "Hana Ančincová (Piráti)",
+              "navrhla": true
+            },
+            {
+              "cislo": 89,
+              "co": "G6: převody mezi penzijkem a DIP se zvláštním režimem pro jednorázový příspěvek.",
+              "kdo_navrhl": "Hana Ančincová (Piráti)",
+              "navrhla": true
+            },
+            {
+              "cislo": 90,
+              "co": "H1: doplatit vlastní vklady za dobu péče.",
+              "kdo_navrhl": "Marian Jurečka, Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 91,
+              "co": "H2: jednotný formulář pro informování zaměstnanců.",
+              "kdo_navrhl": "Marian Jurečka, Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 92,
+              "co": "H3: částečný výběr při rodinné události do 45 let.",
+              "kdo_navrhl": "Marian Jurečka, Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 93,
+              "co": "H4: omezit jednorázové vyrovnání u smluv od roku 2030.",
+              "kdo_navrhl": "Marian Jurečka, Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 94,
+              "co": "H5: přísnější informační povinnosti.",
+              "kdo_navrhl": "Marian Jurečka, Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 95,
+              "co": "H7: běžné fondy smějí investovat do nemovitostí pro sociální služby a dlouhodobou péči.",
+              "kdo_navrhl": "Marian Jurečka, Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 96,
+              "co": "H8: dobrovolná úplata za nadvýnos.",
+              "kdo_navrhl": "Marian Jurečka, Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 97,
+              "co": "H9: automatické penzijko s možností odmítnout.",
+              "kdo_navrhl": "Marian Jurečka, Benjamin Činčila (KDU-ČSL)"
+            },
+            {
+              "cislo": 98,
+              "co": "I1: konec transformovaných fondů už v roce 2030.",
+              "kdo_navrhl": "Jan Papajanovský (STAN)"
+            },
+            {
+              "cislo": 99,
+              "co": "I2: automaticky převést klienty transformovaných fondů do strategie životního cyklu.",
+              "kdo_navrhl": "Jan Papajanovský (STAN)"
+            },
+            {
+              "cislo": 100,
+              "co": "J1: započítat dobu spoření mezi penzijkem a DIP.",
+              "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)",
+              "navrhla": true
+            },
+            {
+              "cislo": 101,
+              "co": "J2: převody mezi penzijkem a DIP.",
+              "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)",
+              "navrhla": true
+            },
+            {
+              "cislo": 102,
+              "co": "J3: vyšší státní příspěvek pro mladé v prvním roce spoření.",
+              "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)",
+              "navrhla": true
+            }
+          ],
+          "skupina_label": "Všechna další hlasování",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039040.htm",
+              "label": "Záznam jednání, část 1"
+            },
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039041.htm",
+              "label": "Záznam jednání, část 2"
+            }
+          ]
+        },
+        {
+          "cas": "15:36",
+          "text": "Prošly technické úpravy alternativního fondu a přechodné ustanovení k výpočtu poplatků v roce 2027.",
+          "hlasovani": {
+            "cislo": 80,
+            "co": "E: technické úpravy alternativního fondu a úplaty v roce 2027.",
+            "kdo_navrhl": "Patrik Pařil (ANO)"
+          },
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039040.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "cas": "15:49",
+          "text": "Sněmovna zákon schválila, proti byli tři poslanci. Ministryně pak pozvala ty, kdo hlasovali pro, na meloun do předsálí. Meloun se stal symbolem kampaně Lepší penzijko.",
+          "hlasovani": {
+            "cislo": 103,
+            "co": "Zákon jako celek."
+          },
+          "dulezite": true,
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039042.htm",
+              "label": "Záznam jednání"
+            }
+          ]
         }
       ],
-      "slovnicek": "treti-cteni"
+      "slovnicek": "treti-cteni",
+      "schuze": 39,
+      "vysledek": "Schváleno 132 hlasy proti 3. Prošly tři pozměňovací návrhy, které podpořila ministryně."
     },
     {
       "id": "senat",
       "nazev": "Senát",
       "kratce": "Senát",
-      "stav": "ceka",
-      "text": "Senát má 30 dní. Může zákon schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
-      "slovnicek": "senat"
+      "stav": "probiha",
+      "text": "Senát zákon dostal 11. 12. 2026 a má 30 dní, do 10. 1. 2027. Může zákon schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
+      "slovnicek": "senat",
+      "datum": "od 11. 12. 2026"
     },
     {
       "id": "prezident",
@@ -342,10 +737,10 @@
       "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
-      "text": "Zákon nabude platnosti vyhlášením ve Sbírce zákonů. Vláda navrhla účinnost od 1. ledna 2027. Pro případ, že se to nestihne, podali Patrik Pařil (ANO) a Jiří Havránek (ODS) pozměňovací návrhy s přechodným ustanovením."
+      "text": "Zákon nabude platnosti vyhlášením ve Sbírce zákonů. Vláda chtěla účinnost od 1. ledna 2027, to se už nestihne. Sněmovna proto schválila, že zákon začne platit prvním dnem měsíce po vyhlášení. Změny státního příspěvku a strategie životního cyklu až prvním dnem čtvrtletí po vyhlášení."
     }
   ],
-  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Neplést s tiskem 119, poslaneckou novelou téhož zákona, podle které se penzistům vrací státní příspěvky (vyšla jako zákon č. 128/2026 Sb.).",
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Stenozáznam třetího čtení z 9. 12. je zatím neautorizovaný. Neplést s tiskem 119, poslaneckou novelou téhož zákona, podle které se penzistům vrací státní příspěvky (vyšla jako zákon č. 128/2026 Sb.).",
   "opozice": {
     "eyebrow": "Opozice",
     "nadpis": "Co říká opozice",
@@ -385,7 +780,7 @@
     ],
     "navrhy": [
       "zvýšit daňovou podporu spoření na stáří ze 48 000 na 60 000 korun ročně a odpočet úroků z hypotéky bez věkové hranice (Vojtěch Munzar, ODS)",
-      "vyšší podíl alternativních fondů, poplatek za výkon nad měřítkem ČNB, investice do zdravotní a sociální infrastruktury, tříměsíční přechodné období (Munzar, Havránek, ODS)",
+      "vyšší podíl alternativních fondů, poplatek za výkon nad měřítkem ČNB, investice do zdravotní a sociální infrastruktury, tříměsíční přechodné období (Munzar, Havránek, ODS); prošel jen limit 15 procent pro alternativní fond ve strategii životního cyklu",
       "automaticky přesunout lidi z transformovaných fondů do strategie životního cyklu s možností odmítnout (Jiří Havránek, ODS; podobně Lucie Sedmihradská, STAN)",
       "bitcoin přímo v dlouhodobém investičním produktu (Michal Zuna, Jan Jakob, TOP 09, Jiří Havránek, ODS, Benjamin Činčila, KDU-ČSL)",
       "povinné srozumitelné informace pro klienty před koncem starých fondů, před výplatou a před částečným výběrem (Jan Jakob, TOP 09)",
@@ -491,8 +886,8 @@
     ],
     "navrhy": [
       "zkrátit lhůtu pro výbory na 30 dní (Alena Schillerová, ANO); prošlo",
-      "vyšší odpočet úroků z hypotéky pro lidi do 36 let, pozměňovací návrh č. 2163 (Andrej Babiš, Alena Schillerová, Boris Šťastný, Vladimír Pikora, Tomio Okamura, Radim Fiala)",
-      "technické úpravy alternativních fondů a přechodné ustanovení, pozměňovací návrh č. 2206 (Patrik Pařil, ANO)"
+      "vyšší odpočet úroků z hypotéky pro lidi do 36 let, pozměňovací návrh č. 2163 (Andrej Babiš, Alena Schillerová, Boris Šťastný, Vladimír Pikora, Tomio Okamura, Radim Fiala); prošlo",
+      "technické úpravy alternativních fondů a přechodné ustanovení, pozměňovací návrh č. 2206 (Patrik Pařil, ANO); prošlo"
     ],
     "citace": [
       {
