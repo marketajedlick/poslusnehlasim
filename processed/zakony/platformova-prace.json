@@ -6,16 +6,16 @@
   "eyebrow": "Sněmovní tisk 301 · vládní návrh",
   "nazev": "Pravidla pro kurýry a řidiče, kterým práci přiděluje aplikace",
   "nazev_kratky": "Platformová práce",
-  "perex": "Vláda přepisuje do českého práva evropskou směrnici o práci přes digitální platformy. Kdo pro aplikaci pracuje jako zaměstnanec, má se tak počítat, a když to platforma vidí jinak, bude muset dokázat opak. Algoritmy, které přidělují zakázky, mají být pod lidským dohledem.",
+  "perex": "Vláda přepisuje do českého práva evropskou směrnici o práci přes digitální platformy. Kdo pro aplikaci pracuje jako zaměstnanec, má se tak počítat, a když to platforma vidí jinak, bude muset dokázat opak. Algoritmy, které přidělují zakázky, mají být pod lidským dohledem. Sněmovna zákon schválila 9. prosince, teď ho projedná Senát.",
   "meta": "Zákon o platformové práci (tisk 301) krok po kroku: hlasování, pozměňovací návrhy a citace vlády i opozice ze stenozáznamů.",
   "seo_title": "Zákon o platformové práci: cesta zákona a hlasování",
-  "aktualizovano": "9.12.2026",
-  "aktualizovano_iso": "2026-12-09",
+  "aktualizovano": "14.12.2026",
+  "aktualizovano_iso": "2026-12-14",
   "publikovano": "29.11.2026",
   "temata": [
     "vl-n-z-o-platformove-praci"
   ],
-  "stav": "Návrh prošel druhým čtením 26. 11. 2026. Garanční výbor návrhy posoudil 1. 12. a třetí čtení může začít od 4. 12. 2026. Do 9. 12. se k němu Sněmovna nedostala.",
+  "stav": "Sněmovna návrh schválila 9. 12. 2026. Senát ho dostal 10. 12. a rozhodnout může do 9. 1. 2027.",
   "predkladatel": "vláda, ministr práce a sociálních věcí Aleš Juchelka (ANO)",
   "zpravodaj": "Marek Novák (ANO)",
   "garancni_vybor": "výbor pro sociální politiku",
@@ -39,17 +39,17 @@
   ],
   "zneni": {
     "eyebrow": "Co návrh mění",
-    "nadpis": "Vládní návrh, zatím beze změny",
-    "text": "Vláda mluví o minimalistické transpozici: do zákona dává jen to, co požaduje evropská směrnice o zlepšení pracovních podmínek při práci prostřednictvím platforem. Výbory nic nezměnily.",
+    "nadpis": "Vládní návrh se dvěma změnami",
+    "text": "Vláda mluví o minimalistické transpozici: do zákona dává jen to, co požaduje evropská směrnice o zlepšení pracovních podmínek při práci prostřednictvím platforem. Výbory nic nezměnily, Sněmovna přijala dva návrhy zpravodaje a posunula účinnost.",
     "body": [
       "Když práce přes aplikaci nese znaky závislé práce, platí, že jde o zaměstnance. Platforma, která to vidí jinak, musí dokázat, že jde o obchodní vztah.",
       "Platformy budou evidované a stát bude mít lepší možnost kontrolovat i ty zahraniční.",
       "Automatizované systémy, které přidělují a hodnotí práci, smějí zpracovávat osobní údaje jen omezeně. Pracovník má vědět, jak fungují, a u důležitých rozhodnutí musí být lidský dohled a přezkum.",
       "Platformy musí poskytovat informace o platformové práci úřadům a zástupcům zaměstnanců.",
       "Za porušení povinností zavádí zákon nové přestupky.",
-      "Účinnost vláda navrhuje od 1. 1. 2027."
+      "Zákon má platit od prvního dne měsíce po vyhlášení. Vláda původně chtěla 1. 1. 2027."
     ],
-    "zmeny": "Hospodářský výbor doporučil zákon schválit bez změn, výbor pro sociální politiku usnesení nepřijal. Pozměňovací návrhy padly až ve druhém čtení 26. 11. a hlasovat se o nich bude ve třetím čtení. Nejspornější věc, novou definici závislé práce, obsahuje související tisk 300. Podle Pavly Pivoňka Vaňkové (STAN) ministr 25. 11. večer oznámil, že od ní ustoupí."
+    "zmeny": "Hospodářský výbor doporučil zákon schválit bez změn, výbor pro sociální politiku usnesení nepřijal. Ve třetím čtení 9. 12. prošly jen dva návrhy zpravodaje Marka Nováka (ANO), oba s podporou ministra. Platforma se zprostí odpovědnosti za zprostředkovatele, když prokáže, že postupovala s náležitou péčí. A komunikaci mezi pracovníky smí zajistit přes službu třetí strany, aniž by odpovídala za její obsah. Podle Pirátů první z nich oslabuje odpovědnost platforem za flotily. Padly všechny návrhy opozice, včetně společné odpovědnosti platformy a zprostředkovatele. Novou definici závislé práce Sněmovna týž den v souvisejícím tisku 300 nepřijala: prošel ministrův návrh, který zachovává tu dnešní."
   },
   "faze": [
     {
@@ -257,18 +257,244 @@
       "id": "3-cteni",
       "nazev": "Třetí čtení",
       "kratce": "3. čtení",
-      "stav": "probiha",
-      "text": "Hlasuje se o pozměňovacích návrzích a pak o zákonu jako celku. Stačí většina přítomných poslanců. Díky zkrácené lhůtě se může hlasovat zhruba týden po druhém čtení.",
+      "stav": "hotovo",
+      "text": "Opozice znovu kritizovala, že zákon je minimalistický a že platformy nebudou odpovídat za flotily, přes které pracuje většina kurýrů. Zpravodaj Marek Novák (ANO) odmítl, že by jeho návrh vznikl na objednávku platforem. Hlasovalo se čtrnáctkrát za deset minut.",
       "slovnicek": "treti-cteni",
-      "datum": "možné od 4. 12. 2026"
+      "datum": "9. 12. 2026",
+      "schuze": 39,
+      "vysledek": "Schváleno 131 hlasy, nikdo nebyl proti. Prošly dva návrhy zpravodaje a posun účinnosti.",
+      "kroky": [
+        {
+          "datum": "9. 12. 2026",
+          "cas": "12:58",
+          "text": "Ještě před platformovým zákonem Sněmovna v souvisejícím tisku 300 přijala ministrův návrh, který zachovává dnešní definici závislé práce. Novelu zákoníku práce pak schválila 83 hlasy proti 64.",
+          "hlasovani": {
+            "cislo": 8,
+            "co": "Tisk 300, A2: zachovat dnešní definici závislé práce.",
+            "kdo_navrhl": "Aleš Juchelka (ANO)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 39,
+              "co": "Tisk 300 jako celek."
+            }
+          ],
+          "skupina_label": "Potom",
+          "dulezite": true,
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039024.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "text": "Ministr Aleš Juchelka (ANO) připomněl, že evropská lhůta pro převzetí směrnice uplynula 2. 12., a načetl legislativně technické úpravy: zákon má platit od prvního dne měsíce po vyhlášení, ne od 1. 1. 2027.",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039027.htm",
+              "label": "Záznam jednání, část 1"
+            },
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039028.htm",
+              "label": "Záznam jednání, část 2"
+            }
+          ]
+        },
+        {
+          "text": "Hana Ančincová (Piráti) přivítala, že vláda od nové definice závislé práce ustoupila. Varovala ale, že po přijetí návrhu zpravodaje bude platformě ke zproštění odpovědnosti stačit náležitá péče.",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039028.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "text": "Irena Ferčíková Konečná (Piráti) označila flotily za nové agentury práce a zpravodaje Nováka se ptala, kdo mu návrh podstrčil. Novák odpověděl, že ho podal z vlastní iniciativy a jen zviditelnil pravidlo, které už stojí v zákoně o odpovědnosti za přestupky.",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039028.htm",
+              "label": "Záznam jednání, část 1"
+            },
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039030.htm",
+              "label": "Záznam jednání, část 2"
+            }
+          ]
+        },
+        {
+          "text": "Eliška Olšáková (STAN) žádala podporu návrhů na společnou odpovědnost platformy a zprostředkovatele, pokuty podle obratu a důkladnější posuzování závislé práce.",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039031.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "cas": "14:15",
+          "text": "Prošel posun účinnosti.",
+          "hlasovani": {
+            "cislo": 41,
+            "co": "Legislativně technické úpravy a účinnost od prvního dne měsíce po vyhlášení.",
+            "kdo_navrhl": "Aleš Juchelka (ANO)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 40,
+              "co": "Procedura hlasování."
+            }
+          ],
+          "skupina_label": "Předtím",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039032.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "cas": "14:17",
+          "text": "Padly návrhy, které měnily definici platformy a domněnku pracovního poměru. Upřesnění definice podpořilo 69 poslanců proti 67, většina přítomných to ale nebyla.",
+          "hlasovani": {
+            "cislo": 43,
+            "co": "C: organizace práce nesmí být jen podružnou složkou služby.",
+            "kdo_navrhl": "Monika Brzesková (KDU-ČSL) a další",
+            "navrhla": true
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 42,
+              "co": "A1: platformou je i ten, kdo práci jen zprostředkuje nebo usnadní.",
+              "kdo_navrhl": "Irena Ferčíková Konečná (Piráti)",
+              "navrhla": true
+            },
+            {
+              "cislo": 44,
+              "co": "A2: do konce kontroly platí domněnka pracovního poměru.",
+              "kdo_navrhl": "Irena Ferčíková Konečná (Piráti)",
+              "navrhla": true
+            }
+          ],
+          "skupina_label": "Další hlasování",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039032.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "cas": "14:18",
+          "text": "Neprošla společná odpovědnost platformy a zprostředkovatele. Pro bylo 70 poslanců, proti 63, ke schválení ale chyběla většina přítomných.",
+          "hlasovani": {
+            "cislo": 46,
+            "co": "A3 a D3: platforma a zprostředkovatel odpovídají společně a nerozdílně.",
+            "kdo_navrhl": "Irena Ferčíková Konečná (Piráti), Pavla Pivoňka Vaňková (STAN)",
+            "navrhla": true
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 47,
+              "co": "A4: práva zástupců zaměstnanců i pro zástupce platformových pracovníků.",
+              "kdo_navrhl": "Irena Ferčíková Konečná (Piráti)",
+              "navrhla": true
+            }
+          ],
+          "skupina_label": "Hned potom",
+          "dulezite": true,
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039032.htm",
+              "label": "Záznam jednání, část 1"
+            },
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039033.htm",
+              "label": "Záznam jednání, část 2"
+            }
+          ]
+        },
+        {
+          "cas": "14:20",
+          "text": "Prošly oba návrhy zpravodaje. Platforma se zprostí odpovědnosti za zprostředkovatele, když prokáže, že postupovala s náležitou péčí.",
+          "hlasovani": {
+            "cislo": 48,
+            "co": "B1: platforma se může zprostit odpovědnosti za zprostředkovatele.",
+            "kdo_navrhl": "Marek Novák (ANO)"
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 49,
+              "co": "B2: komunikace mezi pracovníky přes službu třetí strany.",
+              "kdo_navrhl": "Marek Novák (ANO)"
+            }
+          ],
+          "skupina_label": "Druhý návrh zpravodaje",
+          "dulezite": true,
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039033.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "cas": "14:21",
+          "text": "Padly vyšší pokuty podle obratu i návrh, který měnil posuzování domněnky pracovního poměru.",
+          "hlasovani": {
+            "cislo": 50,
+            "co": "D1: pokuty až 1 nebo 2 procenta ročního obratu.",
+            "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)",
+            "navrhla": true
+          },
+          "hlasovani_skupina": [
+            {
+              "cislo": 51,
+              "co": "A5: pokuty až 2 procenta ročního obratu.",
+              "kdo_navrhl": "Irena Ferčíková Konečná (Piráti)",
+              "navrhla": true
+            },
+            {
+              "cislo": 52,
+              "co": "D2: vypustit § 9 odst. 3 o zvláštních předpisech při posuzování domněnky.",
+              "kdo_navrhl": "Pavla Pivoňka Vaňková (STAN)",
+              "navrhla": true
+            }
+          ],
+          "skupina_label": "Další hlasování",
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039033.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        },
+        {
+          "cas": "14:24",
+          "text": "Sněmovna zákon schválila. Nikdo nebyl proti.",
+          "hlasovani": {
+            "cislo": 53,
+            "co": "Zákon jako celek."
+          },
+          "dulezite": true,
+          "zdroje": [
+            {
+              "href": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039033.htm",
+              "label": "Záznam jednání"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "senat",
       "nazev": "Senát",
       "kratce": "Senát",
-      "stav": "ceka",
-      "text": "Senát má 30 dní. Může zákon schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
-      "slovnicek": "senat"
+      "stav": "probiha",
+      "text": "Senát zákon dostal 10. 12. 2026 a má 30 dní, do 9. 1. 2027. Může zákon schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
+      "slovnicek": "senat",
+      "datum": "od 10. 12. 2026"
     },
     {
       "id": "prezident",
@@ -284,10 +510,10 @@
       "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
-      "text": "Zákon nabude platnosti vyhlášením ve Sbírce zákonů. Vláda navrhuje účinnost od 1. 1. 2027. Evropská lhůta pro převzetí směrnice vyprší už 2. 12. 2026."
+      "text": "Zákon nabude platnosti vyhlášením ve Sbírce zákonů a účinnosti prvním dnem měsíce po vyhlášení. Vláda původně chtěla 1. 1. 2027, kvůli délce projednávání to Sněmovna na návrh ministra změnila. Evropská lhůta pro převzetí směrnice vypršela 2. 12. 2026."
     }
   ],
-  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Stenozáznam z konce druhého čtení 26. 11. zatím není zveřejněný, popis hlasování 162 vychází z historie tisku na psp.cz.",
+  "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Stenozáznam z konce druhého čtení 26. 11. zatím není zveřejněný, popis hlasování 162 vychází z historie tisku na psp.cz. Stenozáznam třetího čtení z 9. 12. je zatím neautorizovaný.",
   "opozice": {
     "eyebrow": "Opozice",
     "nadpis": "Co říká opozice",
@@ -437,7 +663,8 @@
     ],
     "navrhy": [
       "zkrátit lhůtu pro výbory z 60 na 30 dní a lhůtu před třetím čtením na 7 dní (Aleš Juchelka)",
-      "jasnější odpovědnost platformy za zprostředkovatele a komunikace mezi pracovníky přes třetí stranu (Marek Novák)"
+      "jasnější odpovědnost platformy za zprostředkovatele a komunikace mezi pracovníky přes třetí stranu (Marek Novák); prošlo",
+      "účinnost od prvního dne měsíce po vyhlášení místo 1. 1. 2027 (Aleš Juchelka); prošlo"
     ],
     "citace": [
       {
