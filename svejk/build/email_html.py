@@ -394,6 +394,7 @@ def render_doi_email_html(
             f"{doi['quote_key']} {doi['quote_body']}",
             "",
             doi["plain_cta"],
+            doi["link_validity"],
             "",
             doi["inbox_tip"],
             "",
