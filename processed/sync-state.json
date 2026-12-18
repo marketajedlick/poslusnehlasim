@@ -336,10 +336,10 @@
       "count": 585,
       "max_cislo": 585,
       "last_datum": "16.12.2026",
-      "steno_count": 3032,
-      "last_steno_poradi": 3032,
-      "last_steno_datum": "2026-12-16",
-      "synced_at": "2026-12-17T01:54:00.717599+00:00"
+      "steno_count": 3431,
+      "last_steno_poradi": 3431,
+      "last_steno_datum": "2026-12-17",
+      "synced_at": "2026-12-18T00:26:58.177351+00:00"
     },
     "38": {
       "count": 17,
@@ -369,6 +369,8 @@
       "synced_at": "2026-12-16T01:13:09.659685+00:00"
     }
   },
-  "updated_at": "2026-12-17T11:33:50.382188+00:00",
-  "last_updated_schuze": []
+  "updated_at": "2026-12-18T00:26:59.800150+00:00",
+  "last_updated_schuze": [
+    37
+  ]
 }
