@@ -6,7 +6,7 @@
   "eyebrow": "Sněmovní tisk 324 · vládní návrh",
   "nazev": "Státní rozpočet na rok 2027: schválený schodek 386 miliard",
   "nazev_kratky": "Rozpočet 2027",
-  "perex": "Sněmovna 2. 12. 2026 schválila rozpočet na rok 2027: příjmy 2 198,6 miliardy, výdaje 2 584,6 miliardy a schodek 386 miliard korun. Senát o rozpočtu nehlasuje, od 9. 12. ho má k podpisu prezident.",
+  "perex": "Sněmovna 2. 12. 2026 schválila rozpočet na rok 2027: příjmy 2 198,6 miliardy, výdaje 2 584,6 miliardy a schodek 386 miliard korun. Senát o rozpočtu nehlasuje, prezident ho podepsal 17. 12.",
   "meta": "Státní rozpočet 2027 (tisk 324) schválen se schodkem 386 miliard. Co v něm je, co to znamená pro důchodce, studenty a zaměstnance státu, jak se hlasovalo a co říkala vláda i opozice.",
   "seo_title": "Státní rozpočet 2027 schválen: schodek 386 miliard a hlasování",
   "nazev_oficialni": "Vládní návrh zákona o státním rozpočtu České republiky na rok 2027",
@@ -25,8 +25,8 @@
     "slevy z jízdného 75 procent",
     "co znamená rozpočet 2027 pro mě"
   ],
-  "aktualizovano": "9.12.2026",
-  "aktualizovano_iso": "2026-12-09",
+  "aktualizovano": "19.12.2026",
+  "aktualizovano_iso": "2026-12-19",
   "publikovano": "29.11.2026",
   "temata": [
     "vl-n-z-o-statnim-rozpoctu-cr-na-rok-2027",
@@ -35,7 +35,7 @@
     "rozpocet-2027-treti-kolo-2-prosince",
     "rozpocet-2027-komu-to-bereme-2-prosince"
   ],
-  "stav": "Sněmovna rozpočet schválila 2. 12. 2026, pro bylo 104 poslanců, proti 88. Senát o rozpočtu nehlasuje. Prezident ho dostal k podpisu 9. 12. 2026.",
+  "stav": "Sněmovna rozpočet schválila 2. 12. 2026, pro bylo 104 poslanců, proti 88. Senát o rozpočtu nehlasuje. Prezident ho podepsal 17. 12. 2026, teď ho čeká vyhlášení ve Sbírce zákonů.",
   "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Vladimír Pikora (Motoristé), předseda rozpočtového výboru",
   "garancni_vybor": "rozpočtový výbor",
@@ -59,7 +59,7 @@
     "body": [
       {
         "kdo": "Důchodci",
-        "text": "Průměrný důchod se od ledna 2027 zvýší o 304 Kč. Na důchody jde 762,8 miliardy. Jednorázových 2 000 korun pro důchodce řeší jiný zákon, ten je teď v Senátu.",
+        "text": "Průměrný důchod se od ledna 2027 zvýší o 304 Kč. Na důchody jde 762,8 miliardy. Jednorázových 2 000 korun pro důchodce řeší jiný zákon. Senát je z něj 16. 12. vyškrtl, rozhodne znovu Sněmovna.",
         "odkaz": "/zakony/duchody-priplatky/",
         "odkaz_label": "Příplatky k důchodu a 2 000 Kč →"
       },
@@ -96,7 +96,7 @@
     },
     {
       "otazka": "Hlasuje o rozpočtu Senát?",
-      "odpoved": "Ne. Zákon o státním rozpočtu schvaluje jen Poslanecká sněmovna. Po třetím čtení jde rovnou k prezidentovi, který ho dostal 9. 12. 2026 a má na podpis 15 dní."
+      "odpoved": "Ne. Zákon o státním rozpočtu schvaluje jen Poslanecká sněmovna. Po třetím čtení jde rovnou k prezidentovi, který ho dostal 9. 12. 2026 a podepsal 17. 12. 2026."
     },
     {
       "otazka": "Co se stane, když rozpočet nezačne platit od 1. ledna?",
@@ -402,11 +402,12 @@
       "id": "prezident",
       "nazev": "Prezident",
       "kratce": "Prezident",
-      "stav": "probiha",
-      "text": "Prezident dostal rozpočet k podpisu 9. 12. 2026. Má 15 dní: podepíše ho, nebo ho vrátí. Veto může Sněmovna přehlasovat 101 hlasy.",
+      "stav": "hotovo",
+      "text": "Prezident dostal rozpočet k podpisu 9. 12. 2026 a 17. 12. ho podepsal. Nevetoval ho.",
       "slovnicek": "veto-prezidenta",
       "slovnicek_label": "Co je veto prezidenta? →",
-      "datum": "od 9. 12. 2026"
+      "datum": "9. až 17. 12. 2026",
+      "vysledek": "Podepsal."
     },
     {
       "id": "ucinnost",
