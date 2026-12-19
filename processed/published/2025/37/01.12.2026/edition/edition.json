@@ -1,0 +1,62 @@
+{
+  "key": "2025/37/01.12.2026",
+  "obdobi": 2025,
+  "schuze": 37,
+  "datum_unl": "01.12.2026",
+  "iso": "2026-12-01",
+  "state": "approved",
+  "topic_slugs": [
+    "novela-z-o-navykovych-latkach-eu",
+    "novela-z-trestni-zakonik-2",
+    "novela-z-skolsky-zakon"
+  ],
+  "recommended_slugs": [
+    "novela-z-o-navykovych-latkach-eu",
+    "novela-z-trestni-zakonik-2",
+    "novela-z-skolsky-zakon"
+  ],
+  "rejected_slugs": [],
+  "brief_path": "editions/2026-12-01/brief.md",
+  "feedback": [],
+  "metrics": {
+    "state": "stale",
+    "stale": true,
+    "link_phrase_coverage": {
+      "total": 26,
+      "linked": 26,
+      "percent": 100.0,
+      "missing": []
+    },
+    "citace_in_steno": {
+      "checked": 26,
+      "ok": 26,
+      "percent": 100.0,
+      "bad": []
+    },
+    "party_labels": {
+      "errors": 0,
+      "warns": 0,
+      "by_code": {},
+      "items": []
+    },
+    "generic_topic_count": 0,
+    "steno_passages": 28,
+    "steno_missing_article_phrase": 1,
+    "jazykolam_duplicates": [],
+    "shared_topics": {},
+    "ok": true,
+    "errors": []
+  },
+  "inputs": {
+    "votes_count": 479,
+    "votes_max_cislo": 479,
+    "steno_count": 2004,
+    "steno_last_poradi": 2004,
+    "topics_built_at": "2026-12-08T14:03:52.244804+00:00",
+    "fingerprint": "3eab4916676af486"
+  },
+  "published_at": null,
+  "snapshot_dir": null,
+  "supersedes": null,
+  "approved_hash": "cbec3c7f282792cd"
+}

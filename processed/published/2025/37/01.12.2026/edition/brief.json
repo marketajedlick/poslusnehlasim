@@ -1,0 +1,129 @@
+{
+  "datum_unl": "01.12.2026",
+  "iso": "2026-12-01",
+  "recommended": [
+    {
+      "slug": "novela-z-o-navykovych-latkach-eu",
+      "nazev": "Novela z. o návykových látkách - EU",
+      "score": 69,
+      "meta": {
+        "priorita": 3,
+        "signaly": {
+          "proti_max": 81,
+          "pritomno_min": 136,
+          "jednomyslne": false,
+          "spor": true,
+          "prazdny_sal": true
+        },
+        "steno_slov": 24257,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "Stále velmi silný hluk v sále.",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_37_01471",
+          "citace": "(Stále velmi silný hluk v sále.)"
+        },
+        {
+          "text": "(Stále velmi silný hluk v sále.) Já bych poprosil poslance a poslankyně, abychom se vrátili k tomu klidu, který tady panoval při projednávání předchozího návrhu, a jak pan ministr Vojtěch, tak paní ministryně Schillerová měli prostor na to, aby vás seznámili s těmito právními normami.",
+          "source": "steno",
+          "steno_id": "2025_37_01471",
+          "citace": "(Stále velmi silný hluk v sále.) Já bych poprosil poslance a poslankyně, abychom se vrátili k tomu klidu, který tady panoval při projednávání předchozího návrhu, a jak pan ministr Vojtěch, tak paní mi"
+        },
+        {
+          "text": "167/1998 Sb., o návykových látkách a o změně některých dalších zákonů, ve znění pozdějších předpisů, a některé další zákony/sněmovní tisk 321/ – prvé čtení Z pověření vlády předložený návrh postupně uvedou ministr zdravotnictví Adam Vojtěch a místopředsedkyně vlády a ministryně financí Alena Schillerová.",
+          "source": "steno",
+          "steno_id": "2025_37_01471",
+          "citace": "167/1998 Sb., o návykových látkách a o změně některých dalších zákonů, ve znění pozdějších předpisů, a některé další zákony/sněmovní tisk 321/ – prvé čtení Z pověření vlády předložený návrh postupně u"
+        },
+        {
+          "text": "Návrh proto zvyšuje věkovou hranici pro legální nakládání s psychomodulačními látkami z 18 na 21 let a zakazuje jejich prodej prostřednictvím prostředků komunikace na dálku.",
+          "source": "steno",
+          "steno_id": "2025_37_01472",
+          "citace": "Návrh proto zvyšuje věkovou hranici pro legální nakládání s psychomodulačními látkami z 18 na 21 let a zakazuje jejich prodej prostřednictvím prostředků komunikace na dálku."
+        }
+      ]
+    },
+    {
+      "slug": "novela-z-trestni-zakonik-2",
+      "nazev": "Novela z. - trestní zákoník",
+      "score": 39,
+      "meta": {
+        "priorita": 2,
+        "signaly": {
+          "proti_max": 0,
+          "pritomno_min": 179,
+          "jednomyslne": true,
+          "spor": false,
+          "prazdny_sal": false
+        },
+        "steno_slov": 15017,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "18.Návrh poslanců Taťány Malé, Andreje Babiše, Borise Šťastného a Tomia Okamury na vydání zákona, kterým se mění zákon č.",
+          "source": "steno",
+          "steno_id": "2025_37_01396",
+          "citace": "18.Návrh poslanců Taťány Malé, Andreje Babiše, Borise Šťastného a Tomia Okamury na vydání zákona, kterým se mění zákon č."
+        },
+        {
+          "text": "40/2009 Sb., trestní zákoník, ve znění pozdějších předpisů/sněmovní tisk 216/ – druhé čtení Opakovaně jsme to přerušili 24.",
+          "source": "steno",
+          "steno_id": "2025_37_01396",
+          "citace": "40/2009 Sb., trestní zákoník, ve znění pozdějších předpisů/sněmovní tisk 216/ – druhé čtení Opakovaně jsme to přerušili 24."
+        },
+        {
+          "text": "Připomínám, že návrh jsme v prvním čtení přikázali k projednání ústavně-právnímu výboru jako výboru garančnímu.",
+          "source": "steno",
+          "steno_id": "2025_37_01396",
+          "citace": "Připomínám, že návrh jsme v prvním čtení přikázali k projednání ústavně-právnímu výboru jako výboru garančnímu."
+        },
+        {
+          "text": "Velký hluk v sále.",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_37_01397",
+          "citace": "(Velký hluk v sále.)"
+        }
+      ]
+    },
+    {
+      "slug": "novela-z-skolsky-zakon",
+      "nazev": "Novela z. - školský zákon",
+      "score": 22,
+      "meta": {
+        "priorita": 0,
+        "signaly": {
+          "proti_max": 58,
+          "pritomno_min": 121,
+          "jednomyslne": false,
+          "spor": true,
+          "prazdny_sal": true
+        },
+        "steno_slov": 0,
+        "pocet_fakty": 0,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": []
+    }
+  ],
+  "rejected": [],
+  "day_stats": {
+    "pocet_hlas_zakon": 3,
+    "proslo_vote": 3,
+    "zamitnuto_vote": 0,
+    "spor_o_porad": true,
+    "calendar_isos": [
+      "2026-12-01",
+      "2026-12-02"
+    ]
+  }
+}

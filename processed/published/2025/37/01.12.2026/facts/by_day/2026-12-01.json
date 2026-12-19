@@ -1,0 +1,39 @@
+{
+  "datum": "01.12.2026",
+  "den": "úterý",
+  "topic_slugs": [
+    "novela-z-o-navykovych-latkach-eu",
+    "novela-z-trestni-zakonik-2"
+  ],
+  "stats": {
+    "pocet_hlas": 1,
+    "minuty": 665,
+    "end_cas": "01:12",
+    "proslo": 1,
+    "zamitnuto": 0,
+    "spor_o_porad": true,
+    "dlouha_debata": true
+  },
+  "steno_zdroje": true,
+  "nwl_predmet": "Kratom od jednadvaceti, třetí pivo proti vůli",
+  "dnesni_ucet": "Kratom od jednadvaceti, bez e-shopů a s novou daní: návrh přežil první kolo.\nK trestu za drogy v pití poslanci přibalili opravy pravidel pro práci s dětmi.",
+  "zaver": "že koalice chce kratom prodávat až od jednadvaceti a opravy dětského certifikátu posílá dál se zákonem proti drogám v pití.",
+  "vysledek": [
+    "* zákon o kratomu a syntetických drogách: přežil první kolo, zamítnutí ani vrácení vládě neprošlo, výbory mají jen třicet dní",
+    "* nový trestný čin za drogy v pití a opravy dětského certifikátu: druhé kolo skončilo, závěrečné hlasování může přijít za sedm dní",
+    "* změna školského zákona o asistentech pedagoga: v jednu ráno přežila první kolo, jde do školského výboru"
+  ],
+  "board_left_label": "prošlo",
+  "board_right_label": "padlo",
+  "jazykolam": {
+    "text": "Já se omlouvám, už to neudělám, musíte odpustit starému muži. Ale na druhou stranu já jsem byl v životě tolikrát pitomec a obávám se, ještě mnohokrát budu.",
+    "autor": "Vlastimil Válek (TOP 09)",
+    "steno_id": "2025_37_01514"
+  },
+  "slovnicek": [
+    "První čtení",
+    "Druhé čtení",
+    "Zkrácení lhůty",
+    "Garanční výbor"
+  ]
+}
