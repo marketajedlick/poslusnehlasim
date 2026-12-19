@@ -1,0 +1,129 @@
+{
+  "slug": "novela-z-o-navykovych-latkach-eu",
+  "nazev": "Novela z. o návykových látkách - EU",
+  "datum": "01.12.2026",
+  "verdikt": "prvni_cteni",
+  "predmet_lidsky": "kdo, kde a za kolik si smí legálně koupit kratom a jak stát zakročí proti syntetickým drogám nastříkaným na technické konopí",
+  "koho": [
+    "Koho se to týká? Lidí od osmnácti do jednadvaceti, kteří by si kratom už legálně nekoupili, všech, kdo ho dnes objednávají přes internet, a prodejců, kteří budou platit novou daň."
+  ],
+  "fakty": [
+    {
+      "text": "Vojtěch: věk z 18 na 21 let, zákaz prodeje na dálku.",
+      "source": "steno",
+      "steno_id": "2025_37_01472",
+      "citace": "Návrh proto zvyšuje věkovou hranici pro legální nakládání s psychomodulačními látkami z 18 na 21 let a zakazuje jejich prodej prostřednictvím prostředků komunikace na dálku.",
+      "link_phrase": "zvednout z osmnácti na jednadvacet let"
+    },
+    {
+      "text": "Vojtěch: zákon řeší i syntetické kanabinoidy na technickém konopí.",
+      "source": "steno",
+      "steno_id": "2025_37_01496",
+      "citace": "nastříkávání těchto syntických kanabinoidů na ty vrcholíky technického konopí",
+      "link_phrase": "zákaz nastřikování technického konopí"
+    },
+    {
+      "text": "Schillerová: spotřební daň na kratom, ve světě ojedinělá.",
+      "source": "steno",
+      "steno_id": "2025_37_01474",
+      "citace": "Bude se jednat o neharmonizovanou spotřební daň, ve světě ojedinělou.",
+      "link_phrase": "daň ve světě ojedinělou"
+    },
+    {
+      "text": "Šebelová: ojedinělá je naše stávající úprava.",
+      "source": "steno",
+      "steno_id": "2025_37_01478",
+      "citace": "Opravdu novela zákona, co my jsme připravili, opravdu je ve světě ojedinělá. Opravdu taková právní úprava na světě není.",
+      "link_phrase": "ministryni vrátila její slova"
+    },
+    {
+      "text": "Šebelová navrhuje zamítnutí.",
+      "source": "steno",
+      "steno_id": "2025_37_01478",
+      "citace": "Takže za prvé, dávám návrh na zamítnutí tohoto návrhu zákona.",
+      "link_phrase": "Navrhla zákon zamítnout"
+    },
+    {
+      "text": "Vojtěch: kdo zamítá, nechce řešit syntetické drogy.",
+      "source": "steno",
+      "steno_id": "2025_37_01496",
+      "citace": "Takže pokud to navrhujete zamítnout, tak to nechcete řešit.",
+      "link_phrase": "nechce řešit ani syntetické drogy"
+    },
+    {
+      "text": "Mašek: mladý muž ze záchranky, v toxikologii kratom.",
+      "source": "steno",
+      "steno_id": "2025_37_01482",
+      "citace": "A právě tam toxikologie prokázala kratom ve velkém množství.",
+      "link_phrase": "toxikologie našla v krvi kratom"
+    },
+    {
+      "text": "Kasal: zlatý kratom je přece rostlina.",
+      "source": "steno",
+      "steno_id": "2025_37_01498",
+      "citace": "že mu pořídil zlatý kratom a že mi ještě říkal: to je rostlina, pane doktore",
+      "link_phrase": "zlatý kratom je přece rostlina, pane doktore"
+    },
+    {
+      "text": "Zajíčková: současný zákon ještě nedostal šanci.",
+      "source": "steno",
+      "steno_id": "2025_37_01504",
+      "citace": "My jsme vlastně tomu vůbec nedali šanci, aby se to nějak usadilo",
+      "link_phrase": "současnému zákonu nikdo nedal šanci se usadit"
+    },
+    {
+      "text": "Šebelová: úprava nefunguje ani rok a už se mění.",
+      "source": "steno",
+      "steno_id": "2025_37_01478",
+      "citace": "A v podstatě, aniž by fungovala rok, tak najednou má docházet ke změnám.",
+      "link_phrase": "ještě neplatí ani rok"
+    },
+    {
+      "text": "Schillerová: výnos 0,5 miliardy v prvním roce.",
+      "source": "steno",
+      "steno_id": "2025_37_01474",
+      "citace": "by tyto změny měly mít v prvním roce náběhu opatření za následek dodatečný daňový výnos 0,5 miliardy korun",
+      "link_phrase": "v prvním roce půl miliardy korun"
+    },
+    {
+      "text": "Trojan: nejde především o příjmy.",
+      "source": "steno",
+      "steno_id": "2025_37_01476",
+      "citace": "Smyslem těchto změn není především získat další příjmy do státního rozpočtu",
+      "link_phrase": "o příjmy do rozpočtu tu především nejde"
+    },
+    {
+      "text": "Hlasování 250: návrh Šebelové na zamítnutí neprošel (53 pro, 81 proti).",
+      "source": "votes",
+      "cislo_hlasovani": 250,
+      "citace": "Novela z. o návykových látkách - EU",
+      "link_phrase": "Zamítnutí ani vrácení vládě neprošlo"
+    },
+    {
+      "text": "Hlasování 258: lhůta pro výbory zkrácena o 30 dnů na 30 dnů (80 pro, 55 proti).",
+      "source": "votes",
+      "cislo_hlasovani": 258,
+      "citace": "Novela z. o návykových látkách - EU",
+      "link_phrase": "zkrátila lhůtu na třicet dní"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 1,
+  "nadpis": "Rostlina,\npane doktore",
+  "pocet_hlasovani": 9,
+  "proslo": true,
+  "signaly": {
+    "proti_max": 81,
+    "pritomno_min": 136,
+    "jednomyslne": false,
+    "spor": true,
+    "prazdny_sal": true
+  },
+  "steno_slov": 24257,
+  "lead": "Kratom se smí prodávat jen dospělým a jen s povolením. Od letoška ho zákon řadí mezi takzvané psychomodulační látky, tedy látky s účinky na psychiku, jejichž prodej stát reguluje. Vláda teď chce věkovou hranici zvednout z osmnácti na jednadvacet let, zakázat prodej přes internet a přidat spotřební daň. Ministryně financí Alena Schillerová (ANO) ji představila jako daň ve světě ojedinělou. Ministr zdravotnictví Adam Vojtěch (ANO) do stejného zákona přibalil zákaz nastřikování technického konopí syntetickými kanabinoidy.",
+  "pointa": "Michaela Šebelová (STAN) stávající pravidla pro kratom v minulém volebním období spolupsala a ministryni vrátila její slova: ve světě ojedinělá je hlavně ta současná úprava, která ještě neplatí ani rok. Navrhla zákon zamítnout. Ministr Vojtěch jí odpověděl, že kdo chce zákon zamítnout, nechce řešit ani syntetické drogy.\n\nKoalice přinesla příběhy z praxe. Jiří Mašek (ANO) přečetl příspěvek kolegy ze záchranky o šestadvacetiletém muži, kterého nezachránili a u kterého toxikologie našla v krvi kratom. David Kasal (ANO), který otrávené děti sám přijímá, citoval kamaráda jednoho z nich: zlatý kratom je přece rostlina, pane doktore. Renáta Zajíčková (ODS) odpověděla, že současnému zákonu nikdo nedal šanci se usadit.\n\nZamítnutí ani vrácení vládě neprošlo. Zákon přežil první kolo a míří do zdravotního, rozpočtového a školského výboru. Koalice jim zkrátila lhůtu na třicet dní.\n\nPoslušně podotýkám, že ministryně financí od nové daně čeká v prvním roce půl miliardy korun. Zpravodaj Václav Trojan (ANO) přitom ujistil, že o příjmy do rozpočtu tu především nejde.",
+  "mean": "Podle návrhu by kratom kupovali jen lidé od jednadvaceti let v kamenných prodejnách. Cenu má zvýšit nová daň a vyšší DPH. Zákon přežil první kolo, výbory na něj mají třicet dní.",
+  "citace_text": "A každý, kdo podá dítěti kratom, tak já bych ho s dovolením bacil lopatou po hlavě, protože tohle skutečně se dělat nemá a nemá se kratom za žádných okolností podávat dítěti.",
+  "citace_autor": "Štěpán Slovák (ODS)",
+  "steno_id": "2025_37_01516"
+}
