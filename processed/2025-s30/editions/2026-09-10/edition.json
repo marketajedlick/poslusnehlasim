@@ -21,7 +21,7 @@
   "brief_path": "editions/2026-09-10/brief.md",
   "feedback": [],
   "metrics": {
-    "state": "stale",
+    "state": "published",
     "stale": true,
     "link_phrase_coverage": {
       "total": 16,
@@ -31,12 +31,9 @@
     },
     "citace_in_steno": {
       "checked": 16,
-      "ok": 14,
-      "percent": 87.5,
-      "bad": [
-        "odpoved-na-pisemnou-interpelaci-p-hladika-na-p-m[0]",
-        "odpoved-na-pisemnou-interpelaci-p-hladika-na-p-m[2]"
-      ]
+      "ok": 16,
+      "percent": 100.0,
+      "bad": []
     },
     "party_labels": {
       "errors": 0,
@@ -44,14 +41,15 @@
       "by_code": {},
       "items": []
     },
-    "generic_topic_count": 3,
+    "generic_topic_count": 0,
     "steno_passages": 18,
     "steno_missing_article_phrase": 1,
-    "ok": false,
-    "errors": [
-      "citace nejsou doslovně ve stenozáznamu",
-      "slabá témata: novela-z-o-pozemnich-komunikacich-eu, odpoved-na-pisemnou-interpelaci-i-fercikove-kone, odpoved-na-pisemnou-interpelaci-p-hladika-na-p-m"
-    ]
+    "jazykolam_duplicates": [
+      "Pak mě asi fakt neposloucháte nebo neumím česky"
+    ],
+    "shared_topics": {},
+    "ok": true,
+    "errors": []
   },
   "inputs": {
     "votes_count": 59,
@@ -76,7 +74,7 @@
     ],
     "caption": "/Users/marketa/Desktop/poslusne_hlasim/processed/2025-s30/editions/2026-09-10/assets/caption.txt"
   },
-  "republished_at": "2026-11-29T20:45:48.147023+00:00",
+  "republished_at": "2026-12-14T12:04:40.197420+00:00",
   "revisions": [
     {
       "at": "2026-10-28T09:58:28.059316+00:00",
@@ -87,7 +85,17 @@
       "at": "2026-11-29T20:45:48.147246+00:00",
       "reason": "Oprava: ministr dopravy Ivan Bednárik je ministrem za SPD, ne za ANO.",
       "content_hash": "d44fcdf14b3af9be"
+    },
+    {
+      "at": "2026-12-14T12:04:31.305333+00:00",
+      "reason": "Oprava strany u Ireny Ferčíkové Konečné: Piráti, ne SPD (citace, úvod i pointa; ověřeno v datech PSP k 10. 9. 2026).",
+      "content_hash": "8d1fdc08f7cda487"
+    },
+    {
+      "at": "2026-12-14T12:04:40.197559+00:00",
+      "reason": "Oprava strany u Ireny Ferčíkové Konečné: Piráti, ne SPD (citace, úvod, pointa i výsledek dne; ověřeno v datech PSP k 10. 9. 2026).",
+      "content_hash": "c408a325a7796864"
     }
   ],
-  "published_hash": "d44fcdf14b3af9be"
+  "published_hash": "c408a325a7796864"
 }
