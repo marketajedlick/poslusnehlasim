@@ -15,6 +15,12 @@ from typing import Iterator
 
 from psp.hlidac import HlidacClient, StenoRecord
 
+
+def _search_words(text: str) -> list[str]:
+    """Slova textu bez interpunkce a uvozovek, malými písmeny."""
+    return re.findall(r"\w+", unicodedata.normalize("NFKC", text or "").lower())
+
+
 _USER_AGENT = "poslusnehlasim/1.0"
 _CHARSET = "windows-1250"
 
@@ -420,13 +426,38 @@ class PspStenoFetcher:
 
     @staticmethod
     def _citace_in_text(haystack: str, needle: str) -> bool:
+        """Je citace v textu? Porovnává slova, ne interpunkci.
+
+        Citace z Hlídače se od textu PSP liší čárkou, pomlčkou nebo uvozovkami
+        („neudělím.“ × „neudělím, ale“). Krátký začátek citace (např. „vážené
+        kolegyně, vážení“) ale nestačí: našel by se o pár stránek dřív.
+        """
         if not haystack or not needle:
             return False
         if needle in haystack:
             return True
-        for n in (80, 60, 40, 24):
-            chunk = needle[:n].strip()
-            if len(chunk) >= 16 and chunk in haystack:
+        words = _search_words(needle)
+        if not words:
+            return False
+        text = f" {' '.join(_search_words(haystack))} "
+        if f" {' '.join(words)} " in text:
+            return True
+        # Citace se vynechávkou: každá delší část musí na stránce být.
+        parts = [_search_words(p) for p in re.split(r"…|\.\.\.", needle)]
+        parts = [p for p in parts if len(p) >= 3]
+        if len(parts) > 1 and all(f" {' '.join(p)} " in text for p in parts):
+            return True
+        # Drobně upravená citace: většina čtveřic slov sedí.
+        if len(words) >= 6:
+            grams = [f" {' '.join(words[i : i + 4])} " for i in range(len(words) - 3)]
+            if sum(g in text for g in grams) / len(grams) >= 0.7:
+                return True
+        # Citace s jiným koncem: shoda aspoň prvních 10 slov.
+        if len(words) >= 10 and f" {' '.join(words[:10])} " in text:
+            return True
+        # Citace přes konec stránky: text končí jejím začátkem (aspoň 5 slov).
+        for k in range(len(words) - 1, 4, -1):
+            if text.endswith(f" {' '.join(words[:k])} "):
                 return True
         return False
 
@@ -552,12 +583,40 @@ class PspStenoFetcher:
             )
             if page_anchor:
                 return f"{page_url}#{page_anchor}"
-            return self._url_with_text_fragment(page_url, citace)
+            page_text = self._page_plain_text(html_text) if html_text else ""
+            return self._url_with_text_fragment(page_url, citace, page_text=page_text)
         return base
 
     @staticmethod
-    def _url_with_text_fragment(url: str, citace: str) -> str:
+    def _page_span_for_citace(page_text: str, citace: str, *, max_words: int = 12) -> str:
+        """Úsek textu PSP, který odpovídá začátku citace, v přesném znění stránky.
+
+        Prohlížeč hledá #:~:text= doslova, takže čárka navíc nebo jiná pomlčka
+        v citaci by zvýraznění rozbila. Vezme prvních až 12 slov citace, která
+        na stránce jdou po sobě (aspoň 4), a vrátí je i s interpunkcí PSP.
+        """
+        words = _search_words(citace)
+        if len(words) < 4 or not page_text:
+            return ""
+        flat = unicodedata.normalize("NFKC", page_text)
+        tokens = list(re.finditer(r"\w+", flat))
+        low = [t.group(0).lower() for t in tokens]
+        for start in range(0, max(1, len(words) - 3)):
+            want = words[start : start + max_words]
+            for n in range(len(want), 3, -1):
+                seq = want[:n]
+                for i in range(len(low) - n + 1):
+                    if low[i : i + n] == seq:
+                        span = flat[tokens[i].start() : tokens[i + n - 1].end()]
+                        return re.sub(r"\s+", " ", span)
+        return ""
+
+    @staticmethod
+    def _url_with_text_fragment(url: str, citace: str, *, page_text: str = "") -> str:
         """Stránka bez kotvy rN: prohlížeč sjedí na větu. Starší prohlížeč otevře aspoň tu stránku."""
+        snippet = PspStenoFetcher._page_span_for_citace(page_text, citace)
+        if snippet:
+            return f"{url}#:~:text={urllib.parse.quote(snippet)}"
         snippet = re.sub(r"\s+", " ", citace or "").strip().strip("„“\"")
         if len(snippet) > 80:
             snippet = snippet[:80].rsplit(" ", 1)[0]

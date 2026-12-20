@@ -6,6 +6,10 @@ jen odkaz na začátek projevu a ten se natrvalo uložil do psp_url_cache.json.
 Skript stáhne aktuální seznam stránek a takové záznamy dohledá znovu. Nenalezené
 nechá být: stará hodnota (začátek projevu) není horší než to, co by dal build bez ní.
 
+S --all ověří znovu všechny záznamy, nejen ty mimo seznam stránek. Hodí se, když PSP
+po autorizaci stenoprotokol přečísluje (kotva #rN pak ukazuje na sousední projev) nebo
+když se změní hledání citací v psp/steno_web.py.
+
 Bez --apply jen vypíše, co by změnil. Volitelně čísla schůzí: fix_stale_psp_url_cache.py 34 33
 """
 from __future__ import annotations
@@ -40,7 +44,7 @@ def _schuze_list(only: set[int]) -> list[int]:
     return sorted(out)
 
 
-def fix_schuze(schuze: int, *, apply: bool) -> tuple[int, int, int]:
+def fix_schuze(schuze: int, *, apply: bool, recheck_all: bool = False) -> tuple[int, int, int]:
     paths = SchuzePaths.create(OBDOBI, schuze)
     index_path = _psp_index_path(paths)
     cache_path = _psp_url_cache_path(paths)
@@ -53,7 +57,11 @@ def fix_schuze(schuze: int, *, apply: bool) -> tuple[int, int, int]:
         for k, v in resolved.items()
         # Klíče bez verze (starší formát) lookup nečte, nechat být.
         if k.startswith(f"{_PSP_URL_CACHE_VERSION}|")
-        and (k.split("|")[1] not in old_pages or v.split("#", 1)[0] not in old_pages)
+        and (
+            recheck_all
+            or k.split("|")[1] not in old_pages
+            or v.split("#", 1)[0] not in old_pages
+        )
     }
     if not stale:
         return 0, 0, 0
@@ -86,9 +94,10 @@ def fix_schuze(schuze: int, *, apply: bool) -> tuple[int, int, int]:
 
 def main(argv: list[str]) -> int:
     apply = "--apply" in argv
+    recheck_all = "--all" in argv
     only = {int(a) for a in argv if a.isdigit()}
     for schuze in _schuze_list(only):
-        total, fixed, kept = fix_schuze(schuze, apply=apply)
+        total, fixed, kept = fix_schuze(schuze, apply=apply, recheck_all=recheck_all)
         if total:
             print(f"s{schuze}: {total} podezřelých, {fixed} ověřeno, {kept} ponecháno")
     if not apply:
