@@ -220,6 +220,7 @@ def run_publish_check(obdobi: int) -> dict:
     ]
     from svejk.edition.freeze import (
         check_approved_not_published,
+        check_missing_steno_refs,
         check_published_drift,
         check_shared_topic_slugs,
     )
@@ -227,8 +228,9 @@ def run_publish_check(obdobi: int) -> dict:
     drift = check_published_drift(obdobi)
     shared = check_shared_topic_slugs(obdobi)
     bypassed = check_approved_not_published(obdobi)
+    missing_refs = check_missing_steno_refs(obdobi)
     gate_ok = (not items and not held_items) or not publish_gate_enabled()
-    ok = gate_ok and not drift and not shared and not bypassed
+    ok = gate_ok and not drift and not shared and not bypassed and not missing_refs
     return {
         "obdobi": obdobi,
         "gate_enabled": publish_gate_enabled(),
@@ -241,5 +243,6 @@ def run_publish_check(obdobi: int) -> dict:
         "published_drift": drift,
         "shared_topic_slugs": shared,
         "approved_not_published": bypassed,
+        "missing_steno_refs": missing_refs,
         "ok": ok,
     }

@@ -138,6 +138,64 @@ def check_shared_topic_slugs(obdobi: int) -> list[dict[str, Any]]:
     return items
 
 
+def _steno_ids(node: Any) -> set[str]:
+    if isinstance(node, dict):
+        out = {node["steno_id"]} if isinstance(node.get("steno_id"), str) and node["steno_id"] else set()
+        for v in node.values():
+            out |= _steno_ids(v)
+        return out
+    if isinstance(node, list):
+        out: set[str] = set()
+        for v in node:
+            out |= _steno_ids(v)
+        return out
+    return set()
+
+
+def check_missing_steno_refs(obdobi: int) -> list[dict[str, Any]]:
+    """Citace publikovaného vydání, které nejsou v aligned/steno_refs.json.
+
+    CI nemá raw/steno.jsonl (není v gitu) a stránku zdrojů staví ze steno_refs.json.
+    Když se při publikaci zapomene commitnout aktualizovaný steno_refs.json, web
+    vydání vyjde bez jmen řečníků, okolí citací a odkazů na stenoprotokol PSP.
+    """
+    from svejk.build.steno_sources import _sitting_of_steno
+
+    refs_cache: dict[tuple[int, int], set[str] | None] = {}
+
+    def _refs(sitting: tuple[int, int]) -> set[str] | None:
+        if sitting not in refs_cache:
+            path = SchuzePaths.create(*sitting).aligned / "steno_refs.json"
+            refs_cache[sitting] = set(read_json(path)) if path.is_file() else None
+        return refs_cache[sitting]
+
+    items: list[dict[str, Any]] = []
+    for paths, iso, doc in _published_docs(obdobi):
+        missing: set[str] = set()
+        for path in edition_fact_files(paths, iso).values():
+            if not path.is_file():
+                continue
+            for steno_id in _steno_ids(read_json(path)):
+                sitting = _sitting_of_steno(steno_id) or (paths.obdobi, paths.schuze)
+                refs = _refs(sitting)
+                if refs is not None and steno_id not in refs:
+                    missing.add(steno_id)
+        if missing:
+            sittings = sorted(
+                {_sitting_of_steno(i) or (paths.obdobi, paths.schuze) for i in missing}
+            )
+            files = ", ".join(f"processed/{o}-s{n}/aligned/steno_refs.json" for o, n in sittings)
+            items.append(
+                {
+                    "key": doc.get("key") or iso,
+                    "steno_ids": sorted(missing)[:10],
+                    "count": len(missing),
+                    "hint": f"Commitni aktualizovaný {files} (vzniká při compose z raw/steno.jsonl).",
+                }
+            )
+    return items
+
+
 def check_approved_not_published(obdobi: int) -> list[str]:
     """Klíč v approved, ale vydání neprošlo edition publish (obchází gate)."""
     from svejk.build.publish import load_approved_keys

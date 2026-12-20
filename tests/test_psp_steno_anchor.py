@@ -57,3 +57,51 @@ def test_anchor_for_citace_in_page_keeps_default_when_missing():
         default="r4",
     )
     assert anchor == "r4"
+
+
+def test_citace_matches_despite_punctuation():
+    # Hlídač: „neudělím.“, PSP: „neudělím, ale…“; čárka × pomlčka.
+    n = PspStenoFetcher._norm_search
+    page = n("Tu výjimku jim neudělím, ale zároveň považuji za důležité říct. "
+             "Já jsem se snažil – respektive moji kolegové – obejít všechny.")
+    assert PspStenoFetcher._citace_in_text(page, n("Tu výjimku jim neudělím."))
+    assert PspStenoFetcher._citace_in_text(
+        page, n("Já jsem se snažil, respektive moji kolegové, obejít všechny.")
+    )
+
+
+def test_citace_short_common_prefix_is_not_enough():
+    # Dřív stačilo prvních 24 znaků → odkaz na jinou stránku se stejným oslovením.
+    n = PspStenoFetcher._norm_search
+    page = n("Vážené kolegyně, vážení kolegové, dovolte mi krátkou poznámku k pořadu.")
+    assert not PspStenoFetcher._citace_in_text(
+        page, n("Vážené kolegyně, vážení kolegové, zkuste se probudit. Dejte si třeba facku.")
+    )
+
+
+def test_anchor_prefers_speech_with_citace_over_speaker_default():
+    html = """
+    <p><b><a id="r2">Poslanec Marian Jurečka</a></b>: Uklidním vás, nemám ambice.</p>
+    <p><b><a id="r8">Poslanec Marian Jurečka</a></b>: Tam máte novou funkci „pauza“,
+    kterou jste nám dneska představil jako převratnou novinku.</p>
+    """
+    fetcher = PspStenoFetcher(rate_limit_s=0)
+    anchor = fetcher._anchor_for_citace_in_page(
+        html,
+        "A máte novou funkci PAUZA, kterou jste nám dneska představil jako převratnou novinku?",
+        default="r2",
+    )
+    assert anchor == "r8"
+
+
+def test_text_fragment_uses_exact_psp_wording():
+    page = "Poslanec X: Já jsem se snažil – respektive moji kolegové, kteří to připravovali."
+    url = PspStenoFetcher._url_with_text_fragment(
+        "https://www.psp.cz/s.htm",
+        "Já jsem se snažil, respektive moji kolegové, kteří to připravovali",
+        page_text=page,
+    )
+    assert url.endswith(
+        "#:~:text=J%C3%A1%20jsem%20se%20sna%C5%BEil%20%E2%80%93%20respektive%20moji%20"
+        "kolegov%C3%A9%2C%20kte%C5%99%C3%AD%20to%20p%C5%99ipravovali"
+    )
