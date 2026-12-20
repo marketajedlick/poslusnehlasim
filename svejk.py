@@ -287,6 +287,12 @@ def cmd_publish_check(args: argparse.Namespace) -> int:
             )
         for key in result.get("approved_not_published") or []:
             print(f"  approved bez edition publish: {key}", file=sys.stderr)
+        for item in result.get("missing_steno_refs") or []:
+            print(
+                f"  citace bez steno_refs: {item['key']} ({item['count']}×, "
+                f"např. {item['steno_ids'][0]})\n    → {item['hint']}",
+                file=sys.stderr,
+            )
         return 1
     print("Publish gate: OK.", file=sys.stderr)
     return 0
