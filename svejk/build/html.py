@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any
 
 from jinja2 import Environment, FileSystemLoader, pass_context, select_autoescape
-from markupsafe import Markup
+from markupsafe import Markup, escape
 
 from svejk.build.day_content import DenContent, build_den_content, datum_day_month, datum_design
 from svejk.build.io import read_json
@@ -353,6 +353,33 @@ def _split_paragraphs(text: str) -> list[str]:
     return [p for p in parts if p]
 
 
+_EMAIL_BLOCK_TAG = re.compile(r"<(ul|ol|div|table|blockquote|p|h[1-6])\b", re.I)
+
+
+def _email_paragraphs(text: str, style: str = "") -> Markup:
+    """Text s odstavci oddělenými prázdným řádkem → samostatné bloky pro e-mail.
+
+    Na webu drží odstavce CSS `white-space: pre-line`; e-mailové klienty ho
+    neznají, takže by se `\\n\\n` uvnitř jednoho <p> slilo do jednoho odstavce.
+    Jednotlivý `\\n` se převede na <br>. Kus s blokovým HTML (např. <ul>) jde do
+    <div>, aby nevzniklo nevalidní <p><ul>.
+    """
+    if not text:
+        return Markup("")
+    style_attr = f' style="{escape(style)}"' if style else ""
+    out = []
+    for chunk in re.split(r"\n\s*\n", str(text).strip()):
+        chunk = chunk.strip()
+        if not chunk:
+            continue
+        if _EMAIL_BLOCK_TAG.search(chunk):
+            out.append(f'<div class="p"{style_attr}>{chunk}</div>')
+        else:
+            body = re.sub(r"\s*\n\s*", "<br>", chunk)
+            out.append(f'<p class="p"{style_attr}>{body}</p>')
+    return Markup("\n".join(out))
+
+
 def _abs_href(href: str, site_url: str | None) -> str:
     if not site_url or not href or href.startswith(("http://", "https://", "mailto:")):
         return href
@@ -449,6 +476,7 @@ def _jinja_env() -> Environment:
         autoescape=select_autoescape(["html"]),
     )
     env.filters["split_paragraphs"] = _split_paragraphs
+    env.filters["email_paras"] = _email_paragraphs
 
     @pass_context
     def _glossary_filter(context, text: str) -> Markup:
