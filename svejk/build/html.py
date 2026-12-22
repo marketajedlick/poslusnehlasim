@@ -353,6 +353,12 @@ def _split_paragraphs(text: str) -> list[str]:
     return [p for p in parts if p]
 
 
+def _blank_line_paragraphs(text: str) -> list[str]:
+    """Odstavce oddělené prázdným řádkem (\\n\\n) → seznam; bez nich jeden odstavec."""
+    parts = re.split(r"\n\s*\n", (text or "").strip())
+    return [p.strip() for p in parts if p.strip()]
+
+
 _EMAIL_BLOCK_TAG = re.compile(r"<(ul|ol|div|table|blockquote|p|h[1-6])\b", re.I)
 
 
@@ -476,6 +482,7 @@ def _jinja_env() -> Environment:
         autoescape=select_autoescape(["html"]),
     )
     env.filters["split_paragraphs"] = _split_paragraphs
+    env.filters["blank_paras"] = _blank_line_paragraphs
     env.filters["email_paras"] = _email_paragraphs
 
     @pass_context

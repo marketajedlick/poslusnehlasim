@@ -10,7 +10,7 @@
       <span class="stamp stamp--mobile {{ item.verdikt }}">{{ item.stamp }}</span>
     </header>
     <div class="article-body">
-      <div class="p article-lead">{{ item.lead | glossary }}</div>
+      {% for para in item.lead | blank_paras %}<div class="p article-lead">{{ para | glossary }}</div>{% endfor %}
       {% if item.citace_text %}
       {% include "card-citace.html" %}
       {% endif %}
