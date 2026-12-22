@@ -1,0 +1,61 @@
+{
+  "slug": "rozpocet-2027-treti-kolo-2-prosince",
+  "nazev": "Vládní návrh zákona o státním rozpočtu České republiky na rok 2027, třetí čtení",
+  "datum": "02.12.2026",
+  "verdikt": "schvaleno",
+  "predmet_lidsky": "rozpočtu státu na rok 2027 se schodkem 386 miliard, o kterém Sněmovna ve středu hlasovala naposledy",
+  "koho": [
+    "Koho se to týká? Všech daňových poplatníků, studentů a seniorů se slevou na jízdné, sportovních oddílů i těch, kdo budou dluh jednou splácet."
+  ],
+  "publikovat": true,
+  "priorita": 1,
+  "nadpis": "Krizový rozpočet\nbez krize",
+  "lead": "Stát má příští rok utratit o tři sta osmdesát šest miliard korun víc, než vybere. Rozpočet pak prošel hlasy koalice. Na levnější jízdné pro studenty a seniory se přesouvá miliarda šest set milionů korun z rozpočtové rezervy na výplatu důchodů.",
+  "pointa": "Ministryně financí Alena Schillerová (ANO) oznámila, že nepodpoří žádný opoziční návrh. Neprošel ani přídavek na krizové linky. S krizovými linkami se prý v rozpočtu počítá.",
+  "pointa_tail": "",
+  "pointa_end": "",
+  "mean": "Rozpočet čeká na podpis prezidenta, Senát o něm nehlasuje.",
+  "citace_text": "Pane premiére, za levnější jízdenku si zásluhy připíšete rád, tak se stejně ochotně přihlaste i k účtu za své sliby.",
+  "citace_autor": "Petr Fiala (ODS)",
+  "steno_id": "2025_37_01731",
+  "pocet_hlasovani": 148,
+  "proslo": true,
+  "signaly": {
+    "proti_max": 118,
+    "pritomno_min": 146,
+    "jednomyslne": false,
+    "spor": true,
+    "prazdny_sal": true
+  },
+  "steno_slov": 58004,
+  "fakty": [
+    {
+      "text": "Fiala: jízdné z rezervy na důchody, 1,6 miliardy.",
+      "source": "steno",
+      "steno_id": "2025_37_01731",
+      "citace": "Andrej Babiš jim slíbil slevu 75 procent a peníze na ni našel – našel je v rezervě na důchody. Stačí tady ve Sněmovně přesunout 1,6 miliardy korun a pan premiér může před kamery.",
+      "link_phrase": "levnější jízdné pro studenty a seniory"
+    },
+    {
+      "text": "Hlasování 428: Sněmovna vyslovila souhlas se zákonem o státním rozpočtu na rok 2027 jako celkem (104 pro, 88 proti).",
+      "source": "votes",
+      "cislo_hlasovani": 428,
+      "citace": "Vl.n.z. o státním rozpočtu ČR na rok 2027",
+      "link_phrase": "Rozpočet pak prošel hlasy koalice"
+    },
+    {
+      "text": "Schillerová: nepodpořím žádný, koaliční dohoda.",
+      "source": "steno",
+      "steno_id": "2025_37_01759",
+      "citace": "ale nepodpořím žádný z pozměňovacích návrhů. Je to i dohoda v rámci koalice",
+      "link_phrase": "nepodpoří žádný opoziční návrh"
+    },
+    {
+      "text": "Schillerová: s krizovými linkami se počítá.",
+      "source": "steno",
+      "steno_id": "2025_37_01759",
+      "citace": "I ty krizové linky... Nesedí tady teď bohužel můj ctěný kolega, ministr práce a sociálních věcí. S tím se v rozpočtu počítá.",
+      "link_phrase": "S krizovými linkami se prý v rozpočtu počítá"
+    }
+  ]
+}

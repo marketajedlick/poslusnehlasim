@@ -1,0 +1,75 @@
+{
+  "slug": "novela-z-o-duchodovem-pojisteni",
+  "nazev": "Novela z. o důchodovém pojištění",
+  "datum": "02.12.2026",
+  "verdikt": "schvaleno",
+  "predmet_lidsky": "důchodech nejstarších a pracujících seniorů, včetně jednorázových dvou tisíc korun pro každého důchodce",
+  "koho": [
+    "Koho se to týká? Všech důchodců, kteří dostanou jednorázové dva tisíce, lidí nad osmdesát let, pracujících seniorů a rodičů, kterým se do důchodu počítá péče o děti."
+  ],
+  "fakty": [
+    {
+      "text": "Juchelka: pětistovka v 80, 85, 90, 95, tisícovka ve 100.",
+      "source": "steno",
+      "steno_id": "2025_37_01537",
+      "citace": "od 80 let chceme ocenit seniory ve vysokém věku a to pětistovkou měsíčně, po dosažení 80, 85, 90 a 95 let, ve 100 letech pak o dalších tisíc korun",
+      "link_phrase": "pětistovku navíc"
+    },
+    {
+      "text": "Juchelka: vyšší důchody pro pracující seniory.",
+      "source": "steno",
+      "steno_id": "2025_37_01537",
+      "citace": "Druhou změnu, tak to jsou vyšší důchody pro pracující seniory.",
+      "link_phrase": "tomu se penze zvedne"
+    },
+    {
+      "text": "Pivoňka Vaňková: jednorázový příspěvek 2 000 všem důchodcům.",
+      "source": "steno",
+      "steno_id": "2025_37_01568",
+      "citace": "který navrhuje jednorázový příspěvek ve výši 2 000 korun všem důchodcům.",
+      "link_phrase": "jednorázově dva tisíce korun"
+    },
+    {
+      "text": "Zákon jako celek schválen.",
+      "source": "steno",
+      "steno_id": "2025_37_01615",
+      "citace": "Konstatuji tedy, že s návrhem zákona jsme vyslovili souhlas.",
+      "link_phrase": "Sněmovna změny důchodů schválila"
+    },
+    {
+      "text": "Janulíkův návrh zachovává zvyšování výchovného spolu s důchody; přijat v hlasování 275.",
+      "source": "steno",
+      "steno_id": "2025_37_01596",
+      "citace": "Jde o pozměňovací návrh Miloslava Janulíka, který ruší vynětí výchovného z valorizace důchodů.",
+      "link_phrase": "Výchovné, tedy příplatek za vychované děti, se má dál zvyšovat spolu s důchody"
+    },
+    {
+      "text": "Návrh G9 na mimořádnou investiční podporu sociálních služeb nejméně miliardou v roce 2027 nebyl přijat.",
+      "source": "steno",
+      "steno_id": "2025_37_01571",
+      "citace": "V hlasování číslo 266 bylo přihlášeno 174 poslanců, pro 79, proti 69. Návrh nebyl přijat.",
+      "link_phrase": "Lidovecký návrh přidat příští rok nejméně miliardu na investice do sociálních služeb neprošel"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 2,
+  "nadpis": "Důchodci dostanou\npřidáno",
+  "pocet_hlasovani": 20,
+  "proslo": true,
+  "signaly": {
+    "proti_max": 96,
+    "pritomno_min": 171,
+    "jednomyslne": false,
+    "spor": true,
+    "prazdny_sal": false
+  },
+  "steno_slov": 22084,
+  "lead": "Sněmovna schválila jednorázově dva tisíce korun pro každého důchodce. Nejstarší senioři mají dostat pětistovku navíc v osmdesáti, pětaosmdesáti, devadesáti a pětadevadesáti letech, ve sto tisícovku. Kdo pracuje i v důchodu, tomu se penze zvedne. Výchovné, tedy příplatek za vychované děti, se má dál zvyšovat spolu s důchody.",
+  "pointa": "Sněmovna změny důchodů schválila. Zákon míří do Senátu. Lidovecký návrh přidat příští rok nejméně miliardu na investice do sociálních služeb neprošel.",
+  "pointa_tail": "",
+  "pointa_end": "",
+  "mean": "Změny důchodů ještě musí projít Senátem.",
+  "citace_text": "Tak tam mám na sjetině, že jsem se zdržel, a hlasoval jsem pro. Zpochybňuji hlasování.",
+  "citace_autor": "Aleš Juchelka (ANO)",
+  "steno_id": "2025_37_01572"
+}

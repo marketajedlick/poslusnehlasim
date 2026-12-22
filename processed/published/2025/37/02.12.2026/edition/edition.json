@@ -1,0 +1,68 @@
+{
+  "key": "2025/37/02.12.2026",
+  "obdobi": 2025,
+  "schuze": 37,
+  "datum_unl": "02.12.2026",
+  "iso": "2026-12-02",
+  "state": "approved",
+  "topic_slugs": [
+    "rozpocet-2027-treti-kolo-2-prosince",
+    "novela-z-o-duchodovem-pojisteni"
+  ],
+  "recommended_slugs": [
+    "vl-n-z-o-statnim-rozpoctu-cr-na-rok-2027",
+    "novela-z-o-duchodovem-pojisteni",
+    "dotacni-programy-zemedelstvi-pro-rok-2027"
+  ],
+  "rejected_slugs": [
+    "navrh-rozpoctu-sfa-na-rok-2027",
+    "navrh-rozpoctu-szif-na-rok-2027",
+    "rozpocet-sfzp-na-rok-2027",
+    "navrh-rozpoctu-sfpi-na-rok-2027",
+    "rozpocet-sfdi-na-rok-2027",
+    "strednedoby-vyhled-statniho-rozpoctu-cr-na-leta-"
+  ],
+  "brief_path": "editions/2026-12-02/brief.md",
+  "feedback": [],
+  "metrics": {
+    "state": "stale",
+    "stale": true,
+    "link_phrase_coverage": {
+      "total": 9,
+      "linked": 9,
+      "percent": 100.0,
+      "missing": []
+    },
+    "citace_in_steno": {
+      "checked": 9,
+      "ok": 9,
+      "percent": 100.0,
+      "bad": []
+    },
+    "party_labels": {
+      "errors": 0,
+      "warns": 0,
+      "by_code": {},
+      "items": []
+    },
+    "generic_topic_count": 0,
+    "steno_passages": 12,
+    "steno_missing_article_phrase": 2,
+    "jazykolam_duplicates": [],
+    "shared_topics": {},
+    "ok": true,
+    "errors": []
+  },
+  "inputs": {
+    "votes_count": 479,
+    "votes_max_cislo": 479,
+    "steno_count": 2004,
+    "steno_last_poradi": 2004,
+    "topics_built_at": "2026-12-08T14:03:52.244804+00:00",
+    "fingerprint": "3eab4916676af486"
+  },
+  "published_at": null,
+  "snapshot_dir": null,
+  "supersedes": null,
+  "approved_hash": "0227fd1d78c81f4b"
+}

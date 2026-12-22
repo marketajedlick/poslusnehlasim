@@ -1,0 +1,37 @@
+{
+  "datum": "02.12.2026",
+  "den": "středa",
+  "topic_slugs": [
+    "rozpocet-2027-treti-kolo-2-prosince",
+    "novela-z-o-duchodovem-pojisteni"
+  ],
+  "stats": {
+    "pocet_hlas": 9,
+    "minuty": 962,
+    "end_cas": "01:06",
+    "proslo": 2,
+    "zamitnuto": 0,
+    "spor_o_porad": true,
+    "dlouha_debata": true
+  },
+  "steno_zdroje": true,
+  "nwl_predmet": "Rozpočet prošel, důchodci mají dostat přidáno",
+  "dnesni_ucet": "Rozpočet prošel, opoziční přídavek na krizové linky ne.\nDůchodci mají dostat dva tisíce, nejstarší a pracující i vyšší penzi.",
+  "zaver": "že koalice schválila rozpočet bez jediné opoziční úpravy a důchodcům přidala jednorázové dva tisíce i vyšší penze pro nejstarší a pracující.",
+  "vysledek": [
+    "* rozpočet: k prezidentovi",
+    "* důchody: do Senátu"
+  ],
+  "board_left_label": "prošlo",
+  "board_right_label": "padlo",
+  "jazykolam": {
+    "text": "Kdyby se výmluvy na mou vládu počítaly mezi příjmy státního rozpočtu, hospodařil by Andrej Babiš s přebytkem.",
+    "autor": "Petr Fiala (ODS)",
+    "steno_id": "2025_37_01731"
+  },
+  "slovnicek": [
+    "Schodek",
+    "Třetí čtení",
+    "Pozměňovací návrh"
+  ]
+}
