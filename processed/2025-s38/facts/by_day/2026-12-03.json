@@ -1,0 +1,39 @@
+{
+  "datum": "03.12.2026",
+  "den": "čtvrtek",
+  "topic_slugs": [
+    "novela-z-o-dani-z-pridane-hodnoty",
+    "reklama-kojenecka-vyziva-3-prosince",
+    "novela-z-o-mezinarodni-spolupraci-pri-sprave-dan"
+  ],
+  "stats": {
+    "pocet_hlas": 9,
+    "minuty": 587,
+    "end_cas": "18:55",
+    "proslo": 0,
+    "zamitnuto": 0,
+    "spor_o_porad": false,
+    "dlouha_debata": true
+  },
+  "steno_zdroje": true,
+  "nwl_predmet": "Daň na autobusy čeká na slib, kojení spojilo ANO s Piráty",
+  "dnesni_ucet": "ANO a Piráti spolu chtějí omezit reklamu na umělé mléko.\nDaň na autobusy čeká na slib ministryně, data o kryptu půjdou na jedno místo.",
+  "zaver": "že reklama na umělé mléko sblížila ANO s Piráty, zatímco autobusy, televize i krypto čekají na závěrečné hlasování.",
+  "vysledek": [
+    "* reklama na umělé mléko: čeká na závěrečné hlasování",
+    "* DPH na dopravu, ČT a ČRo: čeká na závěrečné hlasování",
+    "* data o kryptu: čeká na závěrečné hlasování"
+  ],
+  "board_left_label": "prošlo",
+  "board_right_label": "padlo",
+  "jazykolam": {
+    "text": "Už jsem vám to vysvětloval asi dvacetkrát, že to, co říkáte, není pravda, tak vám to můžu vysvětlit podvacátéprvní.",
+    "autor": "Petr Hladík (KDU-ČSL)",
+    "steno_id": "2025_38_00040"
+  },
+  "slovnicek": [
+    "Druhé čtení",
+    "Pozměňovací návrh",
+    "Třetí čtení"
+  ]
+}

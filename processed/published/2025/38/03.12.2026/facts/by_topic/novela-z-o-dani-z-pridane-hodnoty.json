@@ -1,0 +1,89 @@
+{
+  "slug": "novela-z-o-dani-z-pridane-hodnoty",
+  "nazev": "Novela z. o dani z přidané hodnoty",
+  "datum": "03.12.2026",
+  "verdikt": "debata",
+  "predmet_lidsky": "kdo bude od roku 2028 platit DPH navíc: Česká televize s Českým rozhlasem a města s kraji, které doplácejí autobusy a vlaky",
+  "koho": [
+    "Koho se to týká? Každého, kdo jezdí autobusem nebo vlakem placeným krajem či obcí, a diváků a posluchačů veřejnoprávních médií."
+  ],
+  "fakty": [
+    {
+      "text": "Filipovičová: víc peněz bez jediného spoje navíc.",
+      "source": "steno",
+      "steno_id": "2025_38_00091",
+      "citace": "Za stejný rozsah veřejné dopravy by tak města a kraje mohly zaplatit podstatně více peněz, aniž by přibyl jediný autobusový nebo vlakový spoj.",
+      "link_phrase": "aniž by přibyl jediný autobus nebo vlak"
+    },
+    {
+      "text": "Filipovičová: kraje a Praha 6,5 až 11,5 mld.",
+      "source": "steno",
+      "steno_id": "2025_38_00091",
+      "citace": "se možné finanční dopady jen na kraje a hlavní město Prahu pohybují mezi 6,5 a 11,5 miliardy korun",
+      "link_phrase": "šest a půl až jedenáct a půl miliardy korun"
+    },
+    {
+      "text": "Filipovičová: vyšší jízdné nebo méně spojů.",
+      "source": "steno",
+      "steno_id": "2025_38_00091",
+      "citace": "V konečném důsledku mohou zvýšené náklady pocítit také samotní občané, a to prostřednictvím vyššího jízdného nebo omezení dopravních spojů.",
+      "link_phrase": "dražších jízdenkách nebo prořídlých spojích"
+    },
+    {
+      "text": "Sedmihradská: zvláštní režim odpočtu do konce 2027.",
+      "source": "steno",
+      "steno_id": "2025_38_00089",
+      "citace": "Naposledy se tak stalo zákonem č. 461/2024, který prodloužil možnost používat dosavadní pravidla až do konce roku 2027.",
+      "link_phrase": "končí zvláštní pravidla pro odečet DPH"
+    },
+    {
+      "text": "Sedmihradská: ČT a ČRo přes půl miliardy ročně.",
+      "source": "steno",
+      "steno_id": "2025_38_00089",
+      "citace": "Podle odhadů České televize a Českého rozhlasu by ukončení současného režimu odpočtu daně z přidané hodnoty mohlo znamenat dodatečné náklady v souhrnné výši přes 0,5 miliardy korun ročně.",
+      "link_phrase": "přes půl miliardy korun ročně navíc"
+    },
+    {
+      "text": "Schillerová: ČT a ČRo v tomto tisku nepodpoří.",
+      "source": "steno",
+      "steno_id": "2025_38_00099",
+      "citace": "takže vám otevřeně říkám, že v souvislosti s tímto tiskem nic takového nepodpořím",
+      "link_phrase": "v tomhle zákoně nepodpoří"
+    },
+    {
+      "text": "Schillerová: zavedla to minulá vláda.",
+      "source": "steno",
+      "steno_id": "2025_38_00099",
+      "citace": "Kdo to zavedl? Byla to minulá vláda.",
+      "link_phrase": "zavedla minulá vláda"
+    },
+    {
+      "text": "Papajanovský: všech 63 poslanců ANO hlasovalo pro.",
+      "source": "steno",
+      "steno_id": "2025_38_00101",
+      "citace": "že všech 63 přítomných poslanců hnutí ANO tehdy hlasovalo pro tu novelu",
+      "link_phrase": "všech šedesát tři přítomných poslanců ANO"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 1,
+  "nadpis": "DPH na autobusy\nčeká na slib",
+  "pocet_hlasovani": 1,
+  "proslo": false,
+  "signaly": {
+    "proti_max": 19,
+    "pritomno_min": 98,
+    "jednomyslne": false,
+    "spor": true,
+    "prazdny_sal": true
+  },
+  "steno_slov": 5984,
+  "lead": "Města a kraje doplácejí dopravcům rozdíl mezi tím, kolik stojí provoz autobusů a vlaků, a tím, kolik vybere jízdné. Od roku 2028 se z těch doplatků může začít platit DPH. Za stejné spoje by tak zaplatily víc, aniž by přibyl jediný autobus nebo vlak. Jen u krajů a Prahy jde podle Jany Filipovičové (KDU-ČSL) o šest a půl až jedenáct a půl miliardy korun. Lidé by to mohli poznat na dražších jízdenkách nebo prořídlých spojích. České televizi a Českému rozhlasu zase koncem roku 2027 končí zvláštní pravidla pro odečet DPH, a mohly by tak platit přes půl miliardy korun ročně navíc. Opozice chtěla obojí odložit do roku 2030. Ministryně financí Alena Schillerová (ANO) to v tomhle zákoně nepodpoří.",
+  "pointa": "Daň na dopravu podle ministryně zavedla minulá vláda. Jan Papajanovský (STAN) jí připomněl, že pro ni tehdy hlasovalo všech šedesát tři přítomných poslanců ANO.",
+  "pointa_tail": "",
+  "pointa_end": "",
+  "mean": "Závěrečné hlasování může přijít už za týden, Sněmovna zkrátila lhůtu na sedm dní. Daň na dopravu chce ministryně řešit samostatným balíčkem.",
+  "citace_text": "Nebojte, já to vyřeším. Nevyřeším to v této novele. To je implementační novela, takže nevyřeším, ale chystám balíček a já to vyřeším.",
+  "citace_autor": "Alena Schillerová (ANO)",
+  "steno_id": "2025_38_00099"
+}

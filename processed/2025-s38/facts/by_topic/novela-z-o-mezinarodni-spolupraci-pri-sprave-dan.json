@@ -1,0 +1,82 @@
+{
+  "slug": "novela-z-o-mezinarodni-spolupraci-pri-sprave-dan",
+  "nazev": "Novela z. o mezinárodní spolupráci při správě daní",
+  "datum": "03.12.2026",
+  "verdikt": "debata",
+  "predmet_lidsky": "jak stát uloží a ohlídá údaje o tom, kdo kupuje kryptoměny, za kolik a kde bydlí",
+  "koho": [
+    "Koho se to týká? Statisíců lidí, kteří v Česku kupují kryptoměny přes burzy a směnárny. Ty budou jejich obchody hlásit finanční správě a ta je bude vyměňovat s dalšími státy."
+  ],
+  "fakty": [
+    {
+      "text": "Zuna: data na jednom místě.",
+      "source": "steno",
+      "steno_id": "2025_38_00123",
+      "citace": "a ty se budou koncentrovat na jednom místě, v databázi v rukou státu, v rukou daňové správy.",
+      "link_phrase": "skončí na jednom místě u finanční správy"
+    },
+    {
+      "text": "Zuna: francouzská úřednice prodávala data.",
+      "source": "steno",
+      "steno_id": "2025_38_00123",
+      "citace": "Tam došlo v roce 2024 ke zneužití, kdy ta zaměstnankyně zneužila svůj oprávněný přístup k citlivým údajům v databázi, ve které potom vyhledávala a následně prodávala informace o majetných držitelích kryptoaktiv.",
+      "link_phrase": "vyhledávala a prodávala informace o bohatých majitelích kryptoměn"
+    },
+    {
+      "text": "Havránek: amputace prstu.",
+      "source": "steno",
+      "steno_id": "2025_38_00128",
+      "citace": "kdy dokonce došlo k amputaci prstu",
+      "link_phrase": "došlo i na amputaci prstu"
+    },
+    {
+      "text": "Schillerová: zabezpečeno a logováno.",
+      "source": "steno",
+      "steno_id": "2025_38_00130",
+      "citace": "To je tak zabezpečeno a tak logováno.",
+      "link_phrase": "nikdy nebyl zjištěn případ zneužití ani úniku dat"
+    },
+    {
+      "text": "Schillerová: 10 let jako celý daňový spis.",
+      "source": "steno",
+      "steno_id": "2025_38_00130",
+      "citace": "My máme 10 let, tak logicky to necháme tak, jak to máme ve všech ostatních částech daňového spisu, daňového řízení.",
+      "link_phrase": "deset let jako zbytek daňového spisu"
+    },
+    {
+      "text": "Sedmihradská: NKÚ, data se nevyužívala.",
+      "source": "steno",
+      "steno_id": "2025_38_00126",
+      "citace": "je skutečnost, že Finanční správa podle stanoviska NKÚ získané údaje systematicky nevyužívala.",
+      "link_phrase": "systematicky nevyužívala"
+    },
+    {
+      "text": "Sedmihradská: zabezpečení výměny stálo přes 64 mil.",
+      "source": "steno",
+      "steno_id": "2025_38_00126",
+      "citace": "To vše za situace, kdy organizační a technické zabezpečení výměny informací stálo více než 64 milionů korun.",
+      "link_phrase": "přes šedesát čtyři miliony korun"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 2,
+  "nadpis": "Krypto v jednom\nhrníčku",
+  "pocet_hlasovani": 1,
+  "proslo": false,
+  "signaly": {
+    "proti_max": 15,
+    "pritomno_min": 113,
+    "jednomyslne": false,
+    "spor": true,
+    "prazdny_sal": true
+  },
+  "steno_slov": 7895,
+  "lead": "Burzy a směnárny mají finanční správě každý rok hlásit, kdo u nich kupuje a prodává kryptoměny a za kolik. Stát z toho má lépe vybírat daně a údaje sdílet s dalšími státy. Jména, adresy i obchody ale skončí na jednom místě u finanční správy a dá se z nich odhadnout, kolik kdo má. Michal Zuna (TOP 09) připomněl Francii, kde úřednice daňové správy vyhledávala a prodávala informace o bohatých majitelích kryptoměn. Na ty se tam podle Jiřího Havránka (ODS) útočí i fyzicky, došlo i na amputaci prstu. Zunův návrh proto chce data rozdělit do několika databází, aby zloděj nikdy nedostal všechno najednou.",
+  "pointa": "Ministryně Schillerová ujistila, že u finanční správy nikdy nebyl zjištěn případ zneužití ani úniku dat. Údaje chce držet deset let jako zbytek daňového spisu, Evropa žádá aspoň pět. Podle NKÚ ale finanční správa systematicky nevyužívala ani údaje z dřívější výměny o příjmech z internetových platforem, ačkoli jen zabezpečení té výměny stálo přes šedesát čtyři miliony korun.",
+  "pointa_tail": "",
+  "pointa_end": "",
+  "mean": "Závěrečné hlasování může přijít už za týden. Evropská pravidla mělo Česko převzít už letos v lednu.",
+  "citace_text": "To znamená, že – my tomu říkáme více hrníčků – aby vše nebylo v jednom hrníčku",
+  "citace_autor": "Michal Zuna (TOP 09)",
+  "steno_id": "2025_38_00123"
+}

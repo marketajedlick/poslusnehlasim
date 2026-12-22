@@ -1,0 +1,82 @@
+{
+  "key": "2025/38/03.12.2026",
+  "obdobi": 2025,
+  "schuze": 38,
+  "datum_unl": "03.12.2026",
+  "iso": "2026-12-03",
+  "state": "published",
+  "topic_slugs": [
+    "novela-z-o-dani-z-pridane-hodnoty",
+    "novela-z-o-mezinarodni-spolupraci-pri-sprave-dan",
+    "vl-n-z-o-uhlikovem-vyrovnani"
+  ],
+  "recommended_slugs": [
+    "novela-z-o-dani-z-pridane-hodnoty",
+    "novela-z-o-mezinarodni-spolupraci-pri-sprave-dan",
+    "vl-n-z-o-uhlikovem-vyrovnani"
+  ],
+  "rejected_slugs": [
+    "novela-z-o-civilnim-letectvi",
+    "novela-z-o-elektronizaci-zdravotnictvi",
+    "novela-z-o-ochrane-verejneho-zdravi",
+    "novela-z-o-technickych-pozadavcich-na-vyrobky",
+    "novela-z-obcansky-zakonik",
+    "novela-z-o-ucetnictvi"
+  ],
+  "brief_path": "editions/2026-12-03/brief.md",
+  "feedback": [],
+  "metrics": {
+    "state": "stale",
+    "stale": true,
+    "link_phrase_coverage": {
+      "total": 21,
+      "linked": 21,
+      "percent": 100.0,
+      "missing": []
+    },
+    "citace_in_steno": {
+      "checked": 21,
+      "ok": 21,
+      "percent": 100.0,
+      "bad": []
+    },
+    "party_labels": {
+      "errors": 0,
+      "warns": 0,
+      "by_code": {},
+      "items": []
+    },
+    "generic_topic_count": 0,
+    "steno_passages": 25,
+    "steno_missing_article_phrase": 3,
+    "jazykolam_duplicates": [],
+    "shared_topics": {},
+    "ok": true,
+    "errors": []
+  },
+  "inputs": {
+    "votes_count": 14,
+    "votes_max_cislo": 14,
+    "steno_count": 284,
+    "steno_last_poradi": 284,
+    "topics_built_at": "2026-12-08T10:18:09.616149+00:00",
+    "fingerprint": "5265b96799af523f"
+  },
+  "published_at": "2026-12-22T11:16:06.044141+00:00",
+  "snapshot_dir": "published/2025/38/03.12.2026",
+  "supersedes": null,
+  "approved_hash": "440c5858dbfe145d",
+  "published_hash": "440c5858dbfe145d",
+  "assets": {
+    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/vancouver/.context/tmp/publish-dec02/processed/2025-s38/editions/2026-12-03/assets/2026-12-03.png",
+    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/vancouver/.context/tmp/publish-dec02/processed/2025-s38/editions/2026-12-03/assets/2026-12-03.png",
+    "carousel": [
+      "01-ucet.png",
+      "carousel/02-citace.png",
+      "carousel/03-citace.png",
+      "carousel/04-citace.png",
+      "carousel/05-skore.png"
+    ],
+    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/vancouver/.context/tmp/publish-dec02/processed/2025-s38/editions/2026-12-03/assets/caption.txt"
+  }
+}

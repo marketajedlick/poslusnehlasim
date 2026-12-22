@@ -1,0 +1,21 @@
+{
+  "obdobi": 2025,
+  "schuze": 38,
+  "steps": {
+    "fetch": {
+      "done": true,
+      "votes": 14,
+      "steno": 284,
+      "steno_refreshed": 0,
+      "steno_refresh_queries": 47,
+      "hlidac_token_used": true,
+      "psp_steno_used": false,
+      "fetched_at": "2026-12-08T10:18:01.263654+00:00"
+    },
+    "align": {
+      "done": true,
+      "topics": 11
+    }
+  },
+  "built_at": "2026-12-14T11:36:38.630997+00:00"
+}

@@ -200,7 +200,7 @@ class PspStenoFetcher:
         s = re.sub(r"</p>\s*<p[^>]*>", "\n", s, flags=re.I)
         s = re.sub(r"<[^>]+>", "", s)
         s = html.unescape(s)
-        s = s.replace("\xa0", " ")
+        s = s.replace("\xa0", " ").replace("\u2060", "")
         s = re.sub(r"[ \t]+", " ", s)
         s = re.sub(r"\n{3,}", "\n\n", s)
         return s.strip()
@@ -392,6 +392,8 @@ class PspStenoFetcher:
     @staticmethod
     def _norm_search(text: str) -> str:
         s = unicodedata.normalize("NFKC", text or "")
+        # PSP dává k pomlčkám neviditelné word joinery (U+2060); citace je nemá.
+        s = s.replace("\u2060", "")
         s = re.sub(r"\s+", " ", s).strip().lower()
         return s
 
@@ -399,7 +401,9 @@ class PspStenoFetcher:
         """Text na začátku stránky před první kotvou projevu (pokračování z minulé stránky)."""
         first = _ANCHOR_START.search(html_text)
         if not first:
-            return ""
+            # Celá stránka je pokračováním jednoho dlouhého projevu (bez nové kotvy).
+            text = self._page_plain_text(html_text)
+            return text if "(pokračuje" in text[:300].lower() else ""
         start = self._body_start(html_text)
         if start >= first.start():
             return ""

@@ -25,7 +25,7 @@
   "brief_path": "editions/2026-12-02/brief.md",
   "feedback": [],
   "metrics": {
-    "state": "stale",
+    "state": "published",
     "stale": true,
     "link_phrase_coverage": {
       "total": 9,
@@ -65,7 +65,7 @@
   "snapshot_dir": "published/2025/37/02.12.2026",
   "supersedes": null,
   "approved_hash": "0227fd1d78c81f4b",
-  "published_hash": "0227fd1d78c81f4b",
+  "published_hash": "ac97b46110a51da5",
   "assets": {
     "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/vancouver/.context/tmp/publish-dec02/processed/2025-s37/editions/2026-12-02/assets/2026-12-02.png",
     "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/vancouver/.context/tmp/publish-dec02/processed/2025-s37/editions/2026-12-02/assets/2026-12-02.png",
@@ -76,5 +76,13 @@
       "carousel/05-skore.png"
     ],
     "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/vancouver/.context/tmp/publish-dec02/processed/2025-s37/editions/2026-12-02/assets/caption.txt"
-  }
+  },
+  "republished_at": "2026-12-22T11:16:08.014660+00:00",
+  "revisions": [
+    {
+      "at": "2026-12-22T11:16:08.015899+00:00",
+      "reason": "Stenozáznam: věta o zamítnuté miliardě na sociální služby nově odkazuje na popis návrhu G9, ne jen na výsledek hlasování",
+      "content_hash": "ac97b46110a51da5"
+    }
+  ]
 }

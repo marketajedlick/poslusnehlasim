@@ -1,0 +1,187 @@
+{
+  "datum_unl": "03.12.2026",
+  "iso": "2026-12-03",
+  "recommended": [
+    {
+      "slug": "novela-z-o-dani-z-pridane-hodnoty",
+      "nazev": "Novela z. o dani z přidané hodnoty",
+      "score": 69,
+      "meta": {
+        "priorita": 3,
+        "signaly": {
+          "proti_max": 19,
+          "pritomno_min": 98,
+          "jednomyslne": false,
+          "spor": true,
+          "prazdny_sal": true
+        },
+        "steno_slov": 5984,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "Náš pozměňovací návrh je poměrně jednoduchý: navrhujeme prodloužit do konce roku 2030 současný zvláštní režim výpočtu poměrného nároku na odpočet daně z přidané hodnoty, které mohou Česká televize a Český rozhlas využívat.",
+          "source": "steno",
+          "steno_id": "2025_38_00089",
+          "citace": "Náš pozměňovací návrh je poměrně jednoduchý: navrhujeme prodloužit do konce roku 2030 současný zvláštní režim výpočtu poměrného nároku na odpočet daně z přidané hodnoty, které mohou Česká televize a Č"
+        },
+        {
+          "text": "Jedná se o to, že vláda chce tím citovaným návrhem zrušit televizní a rozhlasové poplatky a nahradit je příspěvky ze státního rozpočtu, Ty částky jsou navrženy na úrovni poplatkových příjmů z roku 2024 a pro obě instituce to znamená snížení příjmů dohromady téměř o 1,4 miliardy korun ročně.",
+          "source": "steno",
+          "steno_id": "2025_38_00089",
+          "citace": "Jedná se o to, že vláda chce tím citovaným návrhem zrušit televizní a rozhlasové poplatky a nahradit je příspěvky ze státního rozpočtu, Ty částky jsou navrženy na úrovni poplatkových příjmů z roku 202"
+        },
+        {
+          "text": "ledna 2028 by se tak bez další legislativní změny na Českou televizi a Český rozhlas začala plně vztahovat obecná pravidla zákona o dani z přidané hodnoty pro stanovení nároku na odpočet.",
+          "source": "steno",
+          "steno_id": "2025_38_00089",
+          "citace": "ledna 2028 by se tak bez další legislativní změny na Českou televizi a Český rozhlas začala plně vztahovat obecná pravidla zákona o dani z přidané hodnoty pro stanovení nároku na odpočet."
+        },
+        {
+          "text": "odvedou?",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_38_00093",
+          "citace": "(odvedou?)"
+        }
+      ]
+    },
+    {
+      "slug": "novela-z-o-mezinarodni-spolupraci-pri-sprave-dan",
+      "nazev": "Novela z. o mezinárodní spolupráci při správě daní",
+      "score": 69,
+      "meta": {
+        "priorita": 3,
+        "signaly": {
+          "proti_max": 15,
+          "pritomno_min": 113,
+          "jednomyslne": false,
+          "spor": true,
+          "prazdny_sal": true
+        },
+        "steno_slov": 7895,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "Tam došlo v roce 2024 ke zneužití, kdy ta zaměstnankyně zneužila svůj oprávněný přístup k citlivým údajům v databázi, ve které potom vyhledávala a následně prodávala informace o majetných držitelích krypto aktiv.",
+          "source": "steno",
+          "steno_id": "2025_38_00123",
+          "citace": "Tam došlo v roce 2024 ke zneužití, kdy ta zaměstnankyně zneužila svůj oprávněný přístup k citlivým údajům v databázi, ve které potom vyhledávala a následně prodávala informace o majetných držitelích k"
+        },
+        {
+          "text": "Další bezpečnostní incident se stal v lednu letošního roku, kdy došlo k úniku údajů přibližně 50 000 uživatelů francouzské služby Waltio(?), která zpracovává právě daňové podklady pro držitele krypto aktiv.",
+          "source": "steno",
+          "steno_id": "2025_38_00123",
+          "citace": "Další bezpečnostní incident se stal v lednu letošního roku, kdy došlo k úniku údajů přibližně 50 000 uživatelů francouzské služby Waltio(?), která zpracovává právě daňové podklady pro držitele krypto "
+        },
+        {
+          "text": "Tím dochází i k částečnému řekněme degold platingu, kde vlastně bez tohoto, tak by ty údaje tam byly 10 let, což je zase zbytečně dlouho s ohledem na ta rizika.",
+          "source": "steno",
+          "steno_id": "2025_38_00123",
+          "citace": "Tím dochází i k částečnému řekněme degold platingu, kde vlastně bez tohoto, tak by ty údaje tam byly 10 let, což je zase zbytečně dlouho s ohledem na ta rizika."
+        },
+        {
+          "text": "Jednání přerušeno v 15.02 hodin.",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_38_00124",
+          "citace": "(Jednání přerušeno v 15.02 hodin.)"
+        }
+      ]
+    },
+    {
+      "slug": "vl-n-z-o-uhlikovem-vyrovnani",
+      "nazev": "Vl.n.z. o uhlíkovém vyrovnání",
+      "score": 69,
+      "meta": {
+        "priorita": 3,
+        "signaly": {
+          "proti_max": 15,
+          "pritomno_min": 106,
+          "jednomyslne": false,
+          "spor": true,
+          "prazdny_sal": true
+        },
+        "steno_slov": 16346,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "zdůrazňuje",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_38_00026",
+          "citace": "(zdůrazňuje)"
+        },
+        {
+          "text": "Tedy vážený pane předsedající, vážené kolegyně a kolegové, vážení členové vlády, předstupuji před vás u příležitosti projednávání sněmovního tisku číslo 114, který představuje vládní návrh zákona o některých pravidlech pro mechanismus uhlíkového vyrovnání na hranicích.",
+          "source": "steno",
+          "steno_id": "2025_38_00026",
+          "citace": "Tedy vážený pane předsedající, vážené kolegyně a kolegové, vážení členové vlády, předstupuji před vás u příležitosti projednávání sněmovního tisku číslo 114, který představuje vládní návrh zákona o ně"
+        },
+        {
+          "text": "Proto jsem tedy v parlamentním systému podal pozměňovací návrh, který je evidován jako sněmovní dokument 2646, který tyto nesmyslné vládní bariéry odstraňuje.",
+          "source": "steno",
+          "steno_id": "2025_38_00026",
+          "citace": "Proto jsem tedy v parlamentním systému podal pozměňovací návrh, který je evidován jako sněmovní dokument 2646, který tyto nesmyslné vládní bariéry odstraňuje."
+        },
+        {
+          "text": "spojené",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_38_00028",
+          "citace": "(spojené)"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "slug": "novela-z-o-civilnim-letectvi",
+      "score": 54,
+      "reason": "mimo top 3 pro den"
+    },
+    {
+      "slug": "novela-z-o-elektronizaci-zdravotnictvi",
+      "score": 54,
+      "reason": "mimo top 3 pro den"
+    },
+    {
+      "slug": "novela-z-o-ochrane-verejneho-zdravi",
+      "score": 54,
+      "reason": "mimo top 3 pro den"
+    },
+    {
+      "slug": "novela-z-o-technickych-pozadavcich-na-vyrobky",
+      "score": 54,
+      "reason": "mimo top 3 pro den"
+    },
+    {
+      "slug": "novela-z-obcansky-zakonik",
+      "score": 54,
+      "reason": "mimo top 3 pro den"
+    },
+    {
+      "slug": "novela-z-o-ucetnictvi",
+      "score": 22,
+      "reason": "mimo top 3 pro den"
+    }
+  ],
+  "day_stats": {
+    "pocet_hlas_zakon": 9,
+    "proslo_vote": 9,
+    "zamitnuto_vote": 0,
+    "spor_o_porad": false,
+    "calendar_isos": [
+      "2026-12-03",
+      "2026-12-04"
+    ]
+  }
+}

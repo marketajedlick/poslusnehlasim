@@ -1,0 +1,49 @@
+{
+  "slug": "vl-n-z-o-uhlikovem-vyrovnani",
+  "nazev": "Vl.n.z. o uhlíkovém vyrovnání",
+  "datum": "03.12.2026",
+  "verdikt": "debata",
+  "predmet_lidsky": "Dávka státní sociální pomoci, pomoc lidem v nouzi.",
+  "koho": [],
+  "fakty": [
+    {
+      "text": "zdůrazňuje",
+      "source": "steno",
+      "kind": "scene",
+      "steno_id": "2025_38_00026",
+      "citace": "(zdůrazňuje)"
+    },
+    {
+      "text": "Tedy vážený pane předsedající, vážené kolegyně a kolegové, vážení členové vlády, předstupuji před vás u příležitosti projednávání sněmovního tisku číslo 114, který představuje vládní návrh zákona o některých pravidlech pro mechanismus uhlíkového vyrovnání na hranicích.",
+      "source": "steno",
+      "steno_id": "2025_38_00026",
+      "citace": "Tedy vážený pane předsedající, vážené kolegyně a kolegové, vážení členové vlády, předstupuji před vás u příležitosti projednávání sněmovního tisku číslo 114, který představuje vládní návrh zákona o ně"
+    },
+    {
+      "text": "Proto jsem tedy v parlamentním systému podal pozměňovací návrh, který je evidován jako sněmovní dokument 2646, který tyto nesmyslné vládní bariéry odstraňuje.",
+      "source": "steno",
+      "steno_id": "2025_38_00026",
+      "citace": "Proto jsem tedy v parlamentním systému podal pozměňovací návrh, který je evidován jako sněmovní dokument 2646, který tyto nesmyslné vládní bariéry odstraňuje."
+    },
+    {
+      "text": "spojené",
+      "source": "steno",
+      "kind": "scene",
+      "steno_id": "2025_38_00028",
+      "citace": "(spojené)"
+    }
+  ],
+  "publikovat": false,
+  "priorita": 3,
+  "nadpis": "Prošlo to",
+  "pocet_hlasovani": 3,
+  "proslo": false,
+  "signaly": {
+    "proti_max": 15,
+    "pritomno_min": 106,
+    "jednomyslne": false,
+    "spor": true,
+    "prazdny_sal": true
+  },
+  "steno_slov": 16346
+}
