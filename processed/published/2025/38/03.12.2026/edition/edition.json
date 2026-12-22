@@ -4,11 +4,11 @@
   "schuze": 38,
   "datum_unl": "03.12.2026",
   "iso": "2026-12-03",
-  "state": "approved",
+  "state": "published",
   "topic_slugs": [
     "novela-z-o-dani-z-pridane-hodnoty",
-    "novela-z-o-mezinarodni-spolupraci-pri-sprave-dan",
-    "vl-n-z-o-uhlikovem-vyrovnani"
+    "reklama-kojenecka-vyziva-3-prosince",
+    "novela-z-o-mezinarodni-spolupraci-pri-sprave-dan"
   ],
   "recommended_slugs": [
     "novela-z-o-dani-z-pridane-hodnoty",
@@ -26,7 +26,7 @@
   "brief_path": "editions/2026-12-03/brief.md",
   "feedback": [],
   "metrics": {
-    "state": "stale",
+    "state": "published",
     "stale": true,
     "link_phrase_coverage": {
       "total": 21,
@@ -62,8 +62,29 @@
     "topics_built_at": "2026-12-08T10:18:09.616149+00:00",
     "fingerprint": "5265b96799af523f"
   },
-  "published_at": null,
-  "snapshot_dir": null,
+  "published_at": "2026-12-22T11:16:06.044141+00:00",
+  "snapshot_dir": "published/2025/38/03.12.2026",
   "supersedes": null,
-  "approved_hash": "440c5858dbfe145d"
+  "approved_hash": "440c5858dbfe145d",
+  "published_hash": "a3e8d3f6db3c772e",
+  "assets": {
+    "og": "/Users/marketa/conductor/workspaces/poslusne_hlasim/vancouver/.context/tmp/publish-dec02/processed/2025-s38/editions/2026-12-03/assets/2026-12-03.png",
+    "share": "/Users/marketa/conductor/workspaces/poslusne_hlasim/vancouver/.context/tmp/publish-dec02/processed/2025-s38/editions/2026-12-03/assets/2026-12-03.png",
+    "carousel": [
+      "01-ucet.png",
+      "carousel/02-citace.png",
+      "carousel/03-citace.png",
+      "carousel/04-citace.png",
+      "carousel/05-skore.png"
+    ],
+    "caption": "/Users/marketa/conductor/workspaces/poslusne_hlasim/vancouver/.context/tmp/publish-dec02/processed/2025-s38/editions/2026-12-03/assets/caption.txt"
+  },
+  "republished_at": "2026-12-22T11:53:42.052140+00:00",
+  "revisions": [
+    {
+      "at": "2026-12-22T11:53:42.052425+00:00",
+      "reason": "Srozumitelnější nadpis článku o DPH na dopravu",
+      "content_hash": "a3e8d3f6db3c772e"
+    }
+  ]
 }
