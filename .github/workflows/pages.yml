@@ -104,7 +104,7 @@ jobs:
           git commit -m "newsletter: aktualizace stavu po notify [skip ci]"
           # Build a sync můžou pushnout současně: před push dorovnat main (jiné soubory → bez konfliktu).
           for attempt in 1 2 3 4 5; do
-            if git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
               break
             fi
             git rebase --abort 2>/dev/null || true
@@ -186,7 +186,7 @@ jobs:
           git commit -m "newsletter: slack state po deployi [skip ci]"
           # Build a sync můžou pushnout současně: před push dorovnat main (jiné soubory → bez konfliktu).
           for attempt in 1 2 3 4 5; do
-            if git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
               break
             fi
             git rebase --abort 2>/dev/null || true
