@@ -6,7 +6,7 @@
   "eyebrow": "Sněmovní tisk 311 · vládní návrh",
   "nazev": "Návrh mimořádné daně z nárůstu rafinérské marže",
   "nazev_kratky": "Daň z rafinérské marže",
-  "perex": "Vláda chce, aby rafinérie za roky 2026 a 2027 odvedly státu polovinu nárůstu marže proti roku 2025. Návrh by se týkal prakticky jediné firmy, ORLEN Unipetrol, a vztahoval by se i zpětně na celý rok 2026. Sněmovna ho schválila 27. listopadu, dál ho má projednat Senát.",
+  "perex": "Vláda chce, aby rafinérie za roky 2026 a 2027 odvedly státu polovinu nárůstu marže proti roku 2025. Návrh by se týkal prakticky jediné firmy, ORLEN Unipetrol, a vztahoval by se i zpětně na celý rok 2026. Sněmovna ho schválila 27. listopadu, Senát ho 16. prosince vrátil s upraveným výpočtem daně. O konečné podobě rozhodne znovu Sněmovna.",
   "meta": "Mimořádná daň z rafinérské marže (tisk 311): sazba 50 %, zpětně za rok 2026, hlasování ze všech čtení a citace vlády i opozice ze stenozáznamů.",
   "seo_title": "Daň z rafinérské marže (lex ORLEN): cesta zákona a hlasování",
   "nazev_oficialni": "Vládní návrh zákona, kterým se mění zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů",
@@ -26,20 +26,20 @@
     "sněmovní tisk 311",
     "Alena Schillerová"
   ],
-  "aktualizovano": "9.12.2026",
-  "aktualizovano_iso": "2026-12-09",
+  "aktualizovano": "23.12.2026",
+  "aktualizovano_iso": "2026-12-23",
   "publikovano": "29.11.2026",
   "temata": [
     "novela-z-o-danich-z-prijmu",
     "rafinerska-dan-druhe-kolo-13-listopadu"
   ],
-  "stav": "Sněmovna návrh schválila 27. 11. 2026. Senát ho dostal 1. 12. a rozhodnout může do 31. 12. 2026.",
+  "stav": "Senát 16. 12. 2026 vrátil zákon Sněmovně s upraveným výpočtem daně: platila by se až z nárůstu marže nad 20 procent. Sazbu 50 procent ani zpětné zdanění roku 2026 neměnil. Sněmovna o senátní verzi může jednat nejdřív 1. 1. 2027.",
   "predkladatel": "vláda, ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Patrik Pařil (ANO)",
   "garancni_vybor": "rozpočtový výbor",
   "zneni": {
     "eyebrow": "Co návrh mění",
-    "nadpis": "Vládní návrh, změnila se jen formulace",
+    "nadpis": "Vládní návrh, Senát chce jiný výpočet",
     "text": "Vláda se inspirovala Polskem, které zavedlo šedesátiprocentní daň z mimořádné rafinérské marže. Výnos má státu částečně vrátit peníze za levnější naftu a strop na ceny pohonných hmot.",
     "body": [
       "Daň platí firma ze skupiny s obratem nad 2 miliardy korun ročně, která má z rafinérské činnosti aspoň 50 milionů ročně. V Česku to je prakticky jen ORLEN Unipetrol, který provozuje rafinérie v Litvínově a Kralupech nad Vltavou.",
@@ -49,7 +49,7 @@
       "Ministerstvo počítá s výnosem zhruba 5,5 miliardy korun za rok 2026, samo ho označuje za odhad.",
       "Výnos jde celý státu, obce a kraje se o něj nedělí. Firma si daň může odečíst jako náklad u běžné daně z příjmů."
     ],
-    "zmeny": "Prošla jen legislativně technická úprava přechodného ustanovení: místo „použije již za zdaňovací období započaté“ stojí „použijí od zdaňovacího období započatého“. Všech 29 pozměňovacích návrhů z druhého čtení Sněmovna odmítla, včetně nižší sazby, rozšíření na uhelné elektrárny a trvalé daně z nadměrných zisků. Den účinnosti ve Sněmovně konkrétně nezazněl, ministryně chtěla, aby zákon platil ještě před koncem roku 2026."
+    "zmeny": "Prošla jen legislativně technická úprava přechodného ustanovení: místo „použije již za zdaňovací období započaté“ stojí „použijí od zdaňovacího období započatého“. Všech 29 pozměňovacích návrhů z druhého čtení Sněmovna odmítla, včetně nižší sazby, rozšíření na uhelné elektrárny a trvalé daně z nadměrných zisků. Senát 16. 12. změnil výpočet: daň by se platila až z nárůstu marže nad 20 procent proti roku 2025 a od marže by se kromě ropy odečetly i další náklady, třeba na jiné suroviny, přepravu, skladování a povinnosti podle zákona o ochraně ovzduší. Započítaly by se i výnosy a náklady z derivátových obchodů."
   },
   "faze": [
     {
@@ -468,10 +468,21 @@
       "id": "senat",
       "nazev": "Senát",
       "kratce": "Senát",
-      "stav": "probiha",
-      "text": "Senát zákon dostal 1. 12. 2026 a má 30 dní, do 31. 12. 2026. Může zákon schválit, zamítnout, vrátit se změnami, nebo nechat lhůtu uplynout. Senátní verzi může Sněmovna přijmout prostou většinou. Setrvat na své verzi nebo přehlasovat zamítnutí může jen 101 hlasy.",
+      "stav": "hotovo",
+      "text": "Senát dostal zákon 1. prosince a 16. prosince ho vrátil Sněmovně s upraveným výpočtem daně. Zdanil by se až nárůst marže nad 20 procent proti roku 2025 a do výpočtu by šly i další náklady než jen ropa. Sazbu 50 procent, zdaňovaná období 2026 a 2027 ani okruh poplatníků Senát nezměnil. Senátní verzi mají ve Sněmovně obhájit senátoři Jan Paparega, Tomáš Goláň a Ondřej Lochman.",
       "slovnicek": "senat",
-      "datum": "od 1. 12. 2026"
+      "datum": "1. až 16. 12. 2026",
+      "vysledek": "Vrátil se změnami: daň až z nárůstu marže nad 20 procent (usnesení Senátu č. 52)."
+    },
+    {
+      "id": "senat-vratka",
+      "nazev": "Sněmovna o senátních změnách",
+      "kratce": "Vratka",
+      "stav": "ceka",
+      "datum": "nejdřív 1. 1. 2027",
+      "text": "Sněmovna dostala senátní verzi 21. 12. (tisk 311/6) a jednat o ní může nejdřív 1. 1. 2027. Nejdřív hlasuje o verzi Senátu, té stačí prostá většina přítomných poslanců. Když neprojde, může Sněmovna setrvat na své verzi, potřebuje ale 101 hlasů. Když nedostane ani ty, zákon neprojde.",
+      "slovnicek": "veto-senatu",
+      "slovnicek_label": "Co je veto Senátu? →"
     },
     {
       "id": "prezident",
@@ -487,7 +498,7 @@
       "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
       "stav": "ceka",
-      "text": "Zákon nabude platnosti vyhlášením ve Sbírce zákonů a účinnosti dnem, který v něm stojí. Daň se má platit už za rok 2026, proto ministryně chtěla, aby zákon začal platit ještě před koncem roku. Podle opozice ORLEN avizoval, že se obrátí na Ústavní soud."
+      "text": "Zákon má začít platit den po vyhlášení ve Sbírce zákonů. Ministryně chtěla, aby to bylo ještě v roce 2026, to se ale po vrácení Senátem nestihne. Daň se přesto má platit už za rok 2026. Podle opozice ORLEN avizoval, že se obrátí na Ústavní soud."
     }
   ],
   "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz.",
