@@ -1,0 +1,106 @@
+{
+  "slug": "debata-porad-s37-4-prosince",
+  "nazev": "Debata o pořadu schůze",
+  "datum": "04.12.2026",
+  "verdikt": "debata",
+  "spor_o_porad": true,
+  "publikovat": true,
+  "priorita": 3,
+  "pocet_hlasovani": 6,
+  "proslo": false,
+  "nadpis": "Agroferte,\nvrať sto milionů",
+  "predmet_lidsky": "o čem se bude v pátek jednat: tři závěrečná hlasování proti opozičním bodům od Agrofertu po superdávku",
+  "koho": [
+    "Koho se to týká? Každého, kdo čekal, že Sněmovna probere superdávku, Agrofert nebo zavřené obchody o svátcích. Pořad rozhoduje, o čem se vůbec mluví."
+  ],
+  "lead": "V pátek ráno se znovu rozhodovalo, o čem poslanci vůbec smějí jednat. Opozice přinesla celou řadu návrhů, od Agrofertu a sta milionů za toastovou linku přes nefunkční superdávku po kratom. Svůj bod měla i koalice: Jindřich Rajchl (SPD) navrhl probrat únik informací z vyšetřovací komise Dozimetr. Předsedkyně klubu ANO Taťána Malá všechny nové body zablokovala vetem, prý kvůli času. Zůstala tři závěrečná hlasování: pravidla pro Ukrajince, získávání elektronických důkazů ze zahraničí a tresty za neplacení alimentů.",
+  "pointa": "Opozice se přitom neshodla ani sama se sebou. Jan Bureš (ODS) chtěl zrušit zákon, který zavírá velké obchody o některých svátcích. Marek Výborný (KDU-ČSL) ho naopak chtěl rozšířit na všech dvanáct státních svátků. Shodli se jen v tom, že lidé v tom teď mají zmatek.\n\nVendula Svobodová (Piráti) svůj bod pojmenovala Agroferte, vrať sto milionů, které ti nepatří. Dotaci, kterou stát přestal vymáhat, podle ní zaplatili daňoví poplatníci z každého rohlíku, litru benzínu a piva. Matěj Hlavatý (STAN) chtěl slyšet ministra obrany k prověrkám jeho náměstků. Jeden z nich, Radovan Vích (SPD), novinářům řekl, že tady žádná hybridní válka není.",
+  "pointa_sbalit": "<strong>Co se na program nedostalo</strong>\n- Vojtěch Munzar (ODS): premiér měl vysvětlit, jak vyjednává o novém rozpočtu EU.\n- Pavla Pivoňka Vaňková (STAN) a Ivan Bartoš (Piráti): odvolaní šéfové digitalizace na ministerstvu práce a superdávka, na kterou podle Pivoňka Vaňkové čeká skoro sto tisíc lidí. Bartoš bod nazval slovy premiéra, Totálně zpackaná digitalizace.\n- Vendula Svobodová (Piráti): dotace pro Agrofert na toastovou linku, kterou stát přestal vymáhat kvůli promlčení.\n- Matěj Hlavatý (STAN): bezpečnostní prověrky náměstků ministra obrany.\n- Barbora Pipášová (Piráti): kratom. Poslanci v úterý šest hodin řešili, jak ho prodávat, a den nato se dozvěděli o žádosti ministerstva na úplný zákaz.\n- Pavel Karpíšek a Martin Baxa (ODS): stavební úřady před další částí stavebního zákona a hlubinné úložiště jaderného odpadu.\n- Olga Richterová (Piráti): rodinný balíček, DPH šest procent na základní potraviny a odměna obcím za dokončené byty.\n- Jan Bureš (ODS) a Marek Výborný (KDU-ČSL): zrušit, nebo rozšířit zavírání obchodů o svátcích.\n- Jindřich Rajchl (SPD): únik informací z vyšetřovací komise Dozimetr.\n\nŽádný z návrhů se na program nedostal. Nové body zastavilo veto ANO, přeházení stávajících bodů neprošlo hlasováním.\n\n<strong>Co se na program dostalo</strong>\nNic nového. Zůstala tři závěrečná hlasování: přísnější pravidla pro Ukrajince, evropské příkazy k elektronickým důkazům a trest za neplacení alimentů. Všechny tři zákony prošly. U důkazů ministr spravedlnosti Jeroným Tejc sám uznal, že tisk není příliš zajímavý.",
+  "pointa_sbalit_label": "Co se na program dostalo a co ne",
+  "pointa_tail": "",
+  "pointa_end": "",
+  "mean": "O programu pátku rozhodla koalice: nové body zastavila vetem. Poslanci zůstali u tří závěrečných hlasování.",
+  "citace_text": "Moc ráda bych si o některých bodech, které tady načetla koalice i opozice, povídala, ale s ohledem na časové důvody a na to, že je potřeba projednat třetí čtení, vznáším veto na nově zařazené body.",
+  "citace_autor": "Taťána Malá (ANO)",
+  "steno_id": "2025_37_01834",
+  "signaly": {
+    "proti_max": 85,
+    "pritomno_min": 139,
+    "jednomyslne": false,
+    "spor": true,
+    "prazdny_sal": false
+  },
+  "steno_slov": 4113,
+  "fakty": [
+    {
+      "text": "Malá (ANO): veto na všechny nově zařazené body.",
+      "source": "steno",
+      "steno_id": "2025_37_01834",
+      "citace": "s ohledem na časové důvody a na to, že je potřeba projednat třetí čtení, vznáším veto na nově zařazené body.",
+      "link_phrase": "prý kvůli času"
+    },
+    {
+      "text": "Rajchl (SPD): nový bod o úniku z komise Dozimetr.",
+      "source": "steno",
+      "steno_id": "2025_37_01832",
+      "citace": "já navrhuji zařazení nového bodu programu na dnešní schůzi a to je Únik informací z vyšetřovací komise Dozimetr.",
+      "link_phrase": "únik informací z vyšetřovací komise Dozimetr"
+    },
+    {
+      "text": "Svobodová (Piráti): bod Agroferte, vrať sto milionů.",
+      "source": "steno",
+      "steno_id": "2025_37_01826",
+      "citace": "já bych ráda navrhla dneska jako první bod programu bod s názvem Agroferte, vrať 100 milionů, které ti nepatří.",
+      "link_phrase": "Agroferte, vrať sto milionů, které ti nepatří"
+    },
+    {
+      "text": "Svobodová: zaplatili to daňoví poplatníci.",
+      "source": "steno",
+      "steno_id": "2025_37_01826",
+      "citace": "Ti je zaplatili z každého koupeného rohlíku, z každého prodaného litru benzínu, z každého vypitého piva.",
+      "link_phrase": "z každého rohlíku, litru benzínu a piva"
+    },
+    {
+      "text": "Pivoňka Vaňková (STAN): superdávka nefunguje.",
+      "source": "steno",
+      "steno_id": "2025_37_01812",
+      "citace": "Superdávka bohužel aktuálně funkční není, proces digitalizace dotažen není.",
+      "link_phrase": "nefunkční superdávku"
+    },
+    {
+      "text": "Pipášová (Piráti): šest hodin o prodeji kratomu, den nato žádost o zákaz.",
+      "source": "steno",
+      "steno_id": "2025_37_01822",
+      "citace": "v úterý jsme 6 hodin projednávali podmínky prodeje kratomu, abychom se o den později dozvěděli, že z ministerstva byla podána žádost na úplný zákaz kratomu.",
+      "link_phrase": "po kratom"
+    },
+    {
+      "text": "Bureš (ODS): zrušit zákon o zavřených obchodech.",
+      "source": "steno",
+      "steno_id": "2025_37_01814",
+      "citace": "aby tenhle nesmyslný a ostudný zákon byl zrušen",
+      "link_phrase": "chtěl zrušit zákon, který zavírá velké obchody"
+    },
+    {
+      "text": "Výborný (KDU-ČSL): zavírat o všech dvanácti svátcích.",
+      "source": "steno",
+      "steno_id": "2025_37_01818",
+      "citace": "Proto jsme nakonec s mými kolegy předložili návrh, aby se tento věcný faktický problém vyřešil tím, že se to rozšíří prostě na všech 12 státních svátků.",
+      "link_phrase": "na všech dvanáct státních svátků"
+    },
+    {
+      "text": "Výborný: velké zmatky pro všechny.",
+      "source": "steno",
+      "steno_id": "2025_37_01818",
+      "citace": "takže tu působí velké zmatky pro všechny – těmi provozovateli počínaje a zákazníky, spotřebiteli konče.",
+      "link_phrase": "lidé v tom teď mají zmatek"
+    },
+    {
+      "text": "Hlavatý (STAN) cituje náměstka Vícha.",
+      "source": "steno",
+      "steno_id": "2025_37_01828",
+      "citace": "A na otázku, která se týkala také hybridních hrozeb, odpověděl: Tady žádná hybridní válka není.",
+      "link_phrase": "tady žádná hybridní válka není"
+    }
+  ]
+}

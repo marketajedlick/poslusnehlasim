@@ -1,0 +1,42 @@
+{
+  "datum": "04.12.2026",
+  "den": "pátek",
+  "topic_slugs": [
+    "novela-z-trestni-zakonik",
+    "novela-z-o-nekt-opatr-v-souv-s-ozbrojenym-konfli",
+    "debata-porad-s37-4-prosince"
+  ],
+  "stats": {
+    "pocet_hlas": 3,
+    "minuty": 271,
+    "end_cas": "14:12",
+    "proslo": 3,
+    "zamitnuto": 0,
+    "spor_o_porad": true,
+    "dlouha_debata": true
+  },
+  "steno_zdroje": true,
+  "nwl_predmet": "Trest za alimenty, do bytu pro pas",
+  "dnesni_ucet": "Sněmovna schválila trest za neplacení alimentů i bez nouze dítěte, Haasovy tabulky ji nepřesvědčily.\nZpřísnila pravidla pro Ukrajince a policii dovolila hledat pas v bytě vyhošťovaného cizince bez soudce.",
+  "zaver": "že Sněmovna zpřísnila pravidla pro Ukrajince i tresty za neplacení alimentů.",
+  "vysledek": [
+    "* trest za úmyslné neplacení alimentů i bez nouze dítěte: závěrečné hlasování prošlo, zákon jde do Senátu",
+    "* pozdější promlčení sexuálních činů na dětech a nepromlčitelná promyšlená vražda: přilepené k zákonu o alimentech, prošly",
+    "* přísnější pravidla pro Ukrajince s dočasnou ochranou: závěrečné hlasování prošlo, zákon jde do Senátu",
+    "* souhlas ministerstva zahraničí pro vstup ruských diplomatů z jiných zemí Schengenu: neprošel"
+  ],
+  "board_left_label": "prošlo",
+  "board_right_label": "padlo",
+  "jazykolam": {
+    "text": "A to jsou mé dva pozměňovací návrhy, které shodou okolností jsou označeny písmenem H jako Honza Berki, byť teda mám radši to oslovení Jan, tak bych příště poprosil o písmeno J.",
+    "autor": "Jan Berki (STAN)",
+    "steno_id": "2025_37_01943"
+  },
+  "slovnicek": [
+    "Třetí čtení",
+    "Pozměňovací návrh",
+    "Veto",
+    "Superdávka",
+    "Dozimetr"
+  ]
+}

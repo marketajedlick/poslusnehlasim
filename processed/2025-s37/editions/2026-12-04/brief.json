@@ -1,0 +1,156 @@
+{
+  "datum_unl": "04.12.2026",
+  "iso": "2026-12-04",
+  "recommended": [
+    {
+      "slug": "novela-z-trestni-zakonik",
+      "nazev": "Novela z. - trestní zákoník",
+      "score": 69,
+      "meta": {
+        "priorita": 3,
+        "signaly": {
+          "proti_max": 72,
+          "pritomno_min": 126,
+          "jednomyslne": false,
+          "spor": true,
+          "prazdny_sal": true
+        },
+        "steno_slov": 17291,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "zákon o obětech trestných činů",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_37_01928",
+          "citace": "(zákon o obětech trestných činů)"
+        },
+        {
+          "text": "45/2013 Sb., o obětech trestných činů a o změně některých zákonů (zákon o obětech trestných činů), ve znění pozdějších předpisů/sněmovní tisk 115/ – třetí čtení Prosím, aby místo u stolku zpravodajů zaujala za navrhovatele poslankyně Helena Válková – tak se i stalo – a zpravodaj garančního výboru pan poslanec Karel Dvo",
+          "source": "steno",
+          "steno_id": "2025_37_01928",
+          "citace": "45/2013 Sb., o obětech trestných činů a o změně některých zákonů (zákon o obětech trestných činů), ve znění pozdějších předpisů/sněmovní tisk 115/ – třetí čtení Prosím, aby místo u stolku zpravodajů z"
+        },
+        {
+          "text": "144.Návrh poslanců Andreje Babiše, Taťány Malé, Radka Vondráčka, Heleny Válkové, Borise Šťastného a Radima Fialy na vydání zákona, kterým se mění zákon č.",
+          "source": "steno",
+          "steno_id": "2025_37_01928",
+          "citace": "144.Návrh poslanců Andreje Babiše, Taťány Malé, Radka Vondráčka, Heleny Válkové, Borise Šťastného a Radima Fialy na vydání zákona, kterým se mění zákon č."
+        },
+        {
+          "text": "Hledí do pléna.",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_37_01930",
+          "citace": "(Hledí do pléna.)"
+        }
+      ]
+    },
+    {
+      "slug": "novela-z-o-nekt-opatr-v-souv-s-ozbrojenym-konfli",
+      "nazev": "Novela z. o někt. opatř. v souv. s ozbrojeným konfliktem - Ukrajina -",
+      "score": 60,
+      "meta": {
+        "priorita": 3,
+        "signaly": {
+          "proti_max": 87,
+          "pritomno_min": 155,
+          "jednomyslne": false,
+          "spor": true,
+          "prazdny_sal": true
+        },
+        "steno_slov": 759,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "Ťukání karet o lavice jako žádost o odhlášení.",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_37_01874",
+          "citace": "(Ťukání karet o lavice jako žádost o odhlášení.)"
+        },
+        {
+          "text": "(Zpravodaj mimo mikrofon: Mám tu proceduru načíst celou, nebo už jen jednotlivé pozměňováky?) Teď už všichni vědí, teď jsme schválili tu proceduru, není potřeba ji načítat.",
+          "source": "steno",
+          "steno_id": "2025_37_01874",
+          "citace": "(Zpravodaj mimo mikrofon: Mám tu proceduru načíst celou, nebo už jen jednotlivé pozměňováky?) Teď už všichni vědí, teď jsme schválili tu proceduru, není potřeba ji načítat."
+        },
+        {
+          "text": "(Ťukání karet o lavice jako žádost o odhlášení.) Na to jsem úplně zapomněl.",
+          "source": "steno",
+          "steno_id": "2025_37_01874",
+          "citace": "(Ťukání karet o lavice jako žádost o odhlášení.) Na to jsem úplně zapomněl."
+        },
+        {
+          "text": "Já bych chtěla říct k hlasování 451, mám pro, ale zdržela jsem se.",
+          "source": "steno",
+          "steno_id": "2025_37_01877",
+          "citace": "Já bych chtěla říct k hlasování 451, mám pro, ale zdržela jsem se."
+        }
+      ]
+    },
+    {
+      "slug": "novela-z-o-mezinarodni-justicni-spolupraci-ve-ve",
+      "nazev": "Novela z. o mezinárodní justiční spolupráci ve věcech trestních - EU",
+      "score": 54,
+      "meta": {
+        "priorita": 3,
+        "signaly": {
+          "proti_max": 0,
+          "pritomno_min": 151,
+          "jednomyslne": true,
+          "spor": false,
+          "prazdny_sal": true
+        },
+        "steno_slov": 1999,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "Ministr: Ano.",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_37_01911",
+          "citace": "(Ministr: Ano.)"
+        },
+        {
+          "text": "Pozměňovací návrhy jsou uvedeny ve sněmovním tisku 46/2, který vám byl doručen 24.",
+          "source": "steno",
+          "steno_id": "2025_37_01911",
+          "citace": "Pozměňovací návrhy jsou uvedeny ve sněmovním tisku 46/2, který vám byl doručen 24."
+        },
+        {
+          "text": "104/2013 Sb., o mezinárodní justiční spolupráci ve věcech trestních, ve znění pozdějších předpisů/sněmovní tisk 46/ – třetí čtení Prosím, aby místo u stolku zpravodajů zaujal za navrhovatele ministr spravedlnosti Jeroným Tejc a zpravodaj garančního výboru – což je ústavně-právní výbor – poslanec František Bureš.",
+          "source": "steno",
+          "steno_id": "2025_37_01911",
+          "citace": "104/2013 Sb., o mezinárodní justiční spolupráci ve věcech trestních, ve znění pozdějších předpisů/sněmovní tisk 46/ – třetí čtení Prosím, aby místo u stolku zpravodajů zaujal za navrhovatele ministr s"
+        },
+        {
+          "text": "Protože to nařízení je přímo účinné a musí se podle něj postupovat už od 18.",
+          "source": "steno",
+          "steno_id": "2025_37_01912",
+          "citace": "Protože to nařízení je přímo účinné a musí se podle něj postupovat už od 18."
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "day_stats": {
+    "pocet_hlas_zakon": 3,
+    "proslo_vote": 3,
+    "zamitnuto_vote": 0,
+    "spor_o_porad": true,
+    "calendar_isos": [
+      "2026-12-04",
+      "2026-12-05"
+    ]
+  }
+}

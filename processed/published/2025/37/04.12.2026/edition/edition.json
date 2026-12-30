@@ -1,0 +1,62 @@
+{
+  "key": "2025/37/04.12.2026",
+  "obdobi": 2025,
+  "schuze": 37,
+  "datum_unl": "04.12.2026",
+  "iso": "2026-12-04",
+  "state": "approved",
+  "topic_slugs": [
+    "novela-z-trestni-zakonik",
+    "novela-z-o-nekt-opatr-v-souv-s-ozbrojenym-konfli",
+    "novela-z-o-mezinarodni-justicni-spolupraci-ve-ve"
+  ],
+  "recommended_slugs": [
+    "novela-z-trestni-zakonik",
+    "novela-z-o-nekt-opatr-v-souv-s-ozbrojenym-konfli",
+    "novela-z-o-mezinarodni-justicni-spolupraci-ve-ve"
+  ],
+  "rejected_slugs": [],
+  "brief_path": "editions/2026-12-04/brief.md",
+  "feedback": [],
+  "metrics": {
+    "state": "stale",
+    "stale": true,
+    "link_phrase_coverage": {
+      "total": 38,
+      "linked": 38,
+      "percent": 100.0,
+      "missing": []
+    },
+    "citace_in_steno": {
+      "checked": 38,
+      "ok": 38,
+      "percent": 100.0,
+      "bad": []
+    },
+    "party_labels": {
+      "errors": 0,
+      "warns": 0,
+      "by_code": {},
+      "items": []
+    },
+    "generic_topic_count": 0,
+    "steno_passages": 39,
+    "steno_missing_article_phrase": 0,
+    "jazykolam_duplicates": [],
+    "shared_topics": {},
+    "ok": true,
+    "errors": []
+  },
+  "inputs": {
+    "votes_count": 479,
+    "votes_max_cislo": 479,
+    "steno_count": 2004,
+    "steno_last_poradi": 2004,
+    "topics_built_at": "2026-12-08T14:03:52.244804+00:00",
+    "fingerprint": "3eab4916676af486"
+  },
+  "published_at": null,
+  "snapshot_dir": null,
+  "supersedes": null,
+  "approved_hash": "2b6fe416f77268fa"
+}
