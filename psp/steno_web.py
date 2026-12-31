@@ -54,6 +54,8 @@ _SPEAKER_PREFIXES = (
     "Předseda vlády ČR ",
     "Místopředseda PSP ",
     "Mistopredseda PSP ",
+    "Místopředsedkyně PSP ",
+    "Předsedkyně PSP ",
     "Poslanec ",
     "Poslankyně ",
     "Poslankyne ",
