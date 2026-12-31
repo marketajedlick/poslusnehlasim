@@ -1,0 +1,117 @@
+{
+  "slug": "vl-n-z-o-platformove-praci",
+  "nazev": "Vládní návrh zákona o platformové práci, třetí čtení",
+  "datum": "09.12.2026",
+  "verdikt": "schvaleno",
+  "predmet_lidsky": "pravidlech pro kurýry a řidiče, kterým práci přiděluje aplikace",
+  "koho": [
+    "Koho se to týká? Lidí, kteří přes aplikaci vozí jídlo, zákazníky nebo nákupy, a firem, které jim práci přidělují."
+  ],
+  "fakty": [
+    {
+      "text": "Ančincová: domněnka pracovního poměru.",
+      "source": "steno",
+      "steno_id": "2025_39_00167",
+      "citace": "Když vás platforma řídí a kontroluje na ní, aby dokázala, že nejste zaměstnanec.",
+      "link_phrase": "kdy je kurýr z aplikace zaměstnanec"
+    },
+    {
+      "text": "Ančincová: lidé musí vědět, podle čeho je systém hodnotí.",
+      "source": "steno",
+      "steno_id": "2025_39_00167",
+      "citace": "Lidé musí vědět, podle čeho je systém hodnotí, žádné vypnutí účtů bez lidského přezkumu.",
+      "link_phrase": "podle čeho ho řídí algoritmus"
+    },
+    {
+      "text": "Závěrečné hlasování: schváleno bez hlasu proti.",
+      "source": "steno",
+      "steno_id": "2025_39_00210",
+      "citace": "Hlasování číslo 53, přihlášeno 160 poslanců, pro 130, proti nikdo. Konstatuji, že s návrhem zákona byl vysloven souhlas.",
+      "link_phrase": "bez jediného hlasu proti"
+    },
+    {
+      "text": "Ferčíková Konečná: flotily jsou nové agentury práce.",
+      "source": "steno",
+      "steno_id": "2025_39_00171",
+      "citace": "Ale uvědomte si, že flotily jsou nové agentury práce.",
+      "link_phrase": "nové agentury práce"
+    },
+    {
+      "text": "Ferčíková Konečná: flotily kšeftují s licencemi.",
+      "source": "steno",
+      "steno_id": "2025_39_00171",
+      "citace": "v Česku tyhle flotily kšeftují s licencemi.",
+      "link_phrase": "kšeftují s licencemi"
+    },
+    {
+      "text": "A3 a D3 solidární odpovědnost: víc pro než proti, zamítnuto.",
+      "source": "steno",
+      "steno_id": "2025_39_00198",
+      "citace": "Hlasování číslo 46, přihlášeno 160 poslanců, pro 70, proti 63. Návrh byl zamítnut.",
+      "link_phrase": "dostal víc hlasů pro než proti"
+    },
+    {
+      "text": "Olšáková: B1 umožňuje platformě zprostit se odpovědnosti.",
+      "source": "steno",
+      "steno_id": "2025_39_00183",
+      "citace": "umožňuje platformě zprostit se odpovědnosti za plnění povinností zprostředkovatele.",
+      "link_phrase": "zbaví odpovědnosti za povinnosti prostředníka"
+    },
+    {
+      "text": "Ferčíková Konečná: kdo vám to podstrčil.",
+      "source": "steno",
+      "steno_id": "2025_39_00171",
+      "citace": "Prostřednictvím pana předsedajícího, pane Nováku, já vůbec nechápu, co se děje a kdo s vámi komunikoval a kdo vám tenhleten pozměňovací návrh probůh podstrčil!",
+      "link_phrase": "kdo mu ji podstrčil"
+    },
+    {
+      "text": "Novák: obviněn, že je zlobbován.",
+      "source": "steno",
+      "steno_id": "2025_39_00177",
+      "citace": "byl jsem tady obviněn, že jsem zlobbován, to pěkně děkuju, paní kolegyně, možná byste někdy mohla více vážit slova.",
+      "link_phrase": "Novák odmítl, že by byl zlobbovaný"
+    },
+    {
+      "text": "Novák: dostudujte si to.",
+      "source": "steno",
+      "steno_id": "2025_39_00177",
+      "citace": "že budete tak šikovná dostudujete si to, pořádně se na to podíváte",
+      "link_phrase": "ať si to dostuduje"
+    },
+    {
+      "text": "Vondráček cituje Reagana.",
+      "source": "steno",
+      "steno_id": "2025_39_00179",
+      "citace": "Když se něco hýbe, zreguluj to. Když se to stále hýbe, zdaň to. Když se to přestane hýbat, začni to dotovat.",
+      "link_phrase": "citátem Ronalda Reagana"
+    },
+    {
+      "text": "B1 Novák: přijato s osmdesáti jedna hlasy ze sto šedesáti přítomných.",
+      "source": "steno",
+      "steno_id": "2025_39_00202",
+      "citace": "Hlasování číslo 48, přihlášeno 160 poslanců, pro 81, proti 20. Návrh byl přijat.",
+      "link_phrase": "osmdesát jedna hlasů"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 3,
+  "nadpis": "Kdo ručí\nza kurýra",
+  "pocet_hlasovani": 14,
+  "proslo": true,
+  "signaly": {
+    "proti_max": 83,
+    "pritomno_min": 160,
+    "jednomyslne": false,
+    "spor": true,
+    "prazdny_sal": true
+  },
+  "steno_slov": 6730,
+  "lead": "Zákon o platformové práci má říct, kdy je kurýr z aplikace zaměstnanec, a dát mu právo vědět, podle čeho ho řídí algoritmus. Ve středu ho Sněmovna schválila bez jediného hlasu proti.",
+  "pointa": "Irena Ferčíková Konečná (Piráti) chtěla, aby za povinnosti vůči kurýrovi odpovídala platforma i takzvaná flotila, tedy prostředník, který jí kurýry dodává. Kurýr by se mohl obrátit na kteroukoli z nich. Flotily jsou podle ní nové agentury práce, které v Česku kšeftují s licencemi a jezdí pro ně lidé v dluzích i cizinci. Návrh na společné ručení dostal víc hlasů pro než proti, na přijetí to ale nestačilo.\n\nProšla naopak úprava zpravodaje Marka Nováka (ANO), podle které se platforma za určitých podmínek zbaví odpovědnosti za povinnosti prostředníka. Ferčíková Konečná se ptala, kdo mu ji podstrčil. Novák odmítl, že by byl zlobbovaný, a vzkázal jí, ať si to dostuduje. Libor Vondráček (SPD) ho podpořil citátem Ronalda Reagana: co se hýbe, zreguluj, co se pořád hýbe, zdaň, a co se přestane hýbat, dotuj.",
+  "citace2_text": "Děkuju panu Vondráčkovi, že už asi podesáté v tomto volebním období zazněl citát Ronalda Reagana. Doufám, že příště nás překvapíte i něčím novým.",
+  "citace2_autor": "Irena Ferčíková Konečná (Piráti)",
+  "citace2_steno_id": "2025_39_00181",
+  "pointa_tail": "Poslušně podotýkám, že Novákova úprava dostala osmdesát jedna hlasů, přesně tolik, kolik bylo při sto šedesáti přítomných potřeba.",
+  "mean": "Kurýr, kterého aplikace řídí a kontroluje, se má podle návrhu považovat za zaměstnance, dokud platforma neprokáže opak. Má také vědět, podle čeho ho systém hodnotí. Sněmovna zákon schválila, míří do Senátu.",
+  "steno_id": "2025_39_00181"
+}

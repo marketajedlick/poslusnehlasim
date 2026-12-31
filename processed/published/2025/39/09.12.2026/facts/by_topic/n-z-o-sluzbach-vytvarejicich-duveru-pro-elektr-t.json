@@ -1,0 +1,96 @@
+{
+  "slug": "n-z-o-sluzbach-vytvarejicich-duveru-pro-elektr-t",
+  "nazev": "N. z. o službách vytvářejících důvěru pro elektr. transakce",
+  "datum": "09.12.2026",
+  "verdikt": "prvni_cteni",
+  "predmet_lidsky": "evropské peněžence digitální identity, tedy aplikaci na doklady platné v celé EU",
+  "koho": [
+    "Koho se to týká? Každého, kdo by chtěl místo plastové občanky ukazovat telefon, a obcí a krajů, které to budou muset umět přečíst."
+  ],
+  "fakty": [
+    {
+      "text": "Stržínek (ANO): občanský průkaz, řidičák, diplomy i zdravotní potvrzení v aplikaci.",
+      "source": "steno",
+      "steno_id": "2025_38_00332",
+      "citace": "Občané a firmy si do ní budou moci bezpečně uložit své doklady, jako je třeba občanský průkaz, řidičský průkaz, diplomy, zdravotní potvrzení, a prokazovat se tak napříč celou Evropskou unií",
+      "link_phrase": "Občanka, řidičák, diplom i zdravotní potvrzení v jedné aplikaci"
+    },
+    {
+      "text": "Metnar (ANO): zákon připravuje právní řád na evropskou peněženku.",
+      "source": "steno",
+      "steno_id": "2025_38_00330",
+      "citace": "Návrh zákona připravuje český právní řád na evropskou peněženku digitální identity",
+      "link_phrase": "evropskou peněženku digitální identity"
+    },
+    {
+      "text": "Hlasování o výboru: proti nikdo.",
+      "source": "steno",
+      "steno_id": "2025_38_00335",
+      "citace": "Hlasování číslo 17, přihlášeno 117 poslanců, 80 poslanců pro, proti žádný.",
+      "link_phrase": "bez jediného hlasu proti"
+    },
+    {
+      "text": "Stržínek: provoz zajistí Digitální a informační agentura.",
+      "source": "steno",
+      "steno_id": "2025_38_00332",
+      "citace": "Tuto aplikaci poskytne Digitální (a) informační agentura, která poskytne infrastrukturu, integraci a zajistí provoz peněženky.",
+      "link_phrase": "Digitální a informační agentura"
+    },
+    {
+      "text": "Stržínek: data budou uložena v České republice.",
+      "source": "steno",
+      "steno_id": "2025_38_00332",
+      "citace": "Data z evropské peněženky digitální identity budou uložena v České republice",
+      "link_phrase": "data mají zůstat v Česku"
+    },
+    {
+      "text": "Barták: do rozpravy se přihlásil jen Berki.",
+      "source": "steno",
+      "steno_id": "2025_38_00333",
+      "citace": "Do obecné rozpravy, kterou tímto otvírám, se přihlásil pouze pan poslanec Jan Berki.",
+      "link_phrase": "promluvil jediný poslanec"
+    },
+    {
+      "text": "Berki (STAN): snad nahradí i úředně ověřený podpis.",
+      "source": "steno",
+      "steno_id": "2025_38_00334",
+      "citace": "Předpokládám, že směřujeme k tomu, že to bude nahrazovat dokonce i úředně ověřený podpis",
+      "link_phrase": "kdyby nahradila i úředně ověřený podpis"
+    },
+    {
+      "text": "Berki: deset let archivace je možná moc.",
+      "source": "steno",
+      "steno_id": "2025_38_00334",
+      "citace": "Je otázkou, jestli to není doba příliš dlouhá",
+      "link_phrase": "deset let archivace záznamů příliš dlouhá doba"
+    },
+    {
+      "text": "Berki: podpoří stát obce a kraje?",
+      "source": "steno",
+      "steno_id": "2025_38_00334",
+      "citace": "Do jaké míry bude do budoucna státní rozpočet počítat s tím, že budou obce a kraje v tomhle podpořeny",
+      "link_phrase": "stát na zavádění přispěje obcím a krajům"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 6,
+  "nadpis": "Doklady v mobilu\npro celou EU",
+  "pocet_hlasovani": 1,
+  "proslo": true,
+  "signaly": {
+    "proti_max": 0,
+    "pritomno_min": 117,
+    "jednomyslne": true,
+    "spor": false,
+    "prazdny_sal": true
+  },
+  "steno_slov": 1025,
+  "lead": "Občanka, řidičák, diplom i zdravotní potvrzení v jedné aplikaci, která má platit v celé EU. Zákon, který Česko připravuje na evropskou peněženku digitální identity, prošel ve středu večer prvním kolem bez jediného hlasu proti. Aplikaci má podle zpravodaje Roberta Stržínka (ANO) provozovat Digitální a informační agentura a data mají zůstat v Česku.",
+  "pointa": "V rozpravě promluvil jediný poslanec. Jan Berki (STAN) se na peněženku těší, hlavně kdyby nahradila i úředně ověřený podpis. Chce ale vědět, jak bude zabezpečená a jestli není deset let archivace záznamů příliš dlouhá doba. Ptal se také, jestli stát na zavádění přispěje obcím a krajům.",
+  "mean": "Zákon teď probere výbor pro veřejnou správu. Odkdy půjde aplikaci používat, v rozpravě nezaznělo.",
+  "citace_text": "Mě vždycky někdo nařkne z toho, že jsem progresivista, tak já se k tomu hlásím i v této oblasti, byť jsem vždycky opatrný progresivista.",
+  "citace_autor": "Jan Berki (STAN)",
+  "steno_id": "2025_38_00334",
+  "pointa_tail": "",
+  "pointa_end": ""
+}

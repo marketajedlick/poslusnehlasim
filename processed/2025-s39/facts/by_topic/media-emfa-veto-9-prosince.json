@@ -1,0 +1,81 @@
+{
+  "slug": "media-emfa-veto-9-prosince",
+  "nazev": "Vládní návrh zákona o některých podmínkách poskytování mediálních služeb (sněmovní tisk 10), prvé čtení dle § 90 odst. 2",
+  "datum": "09.12.2026",
+  "verdikt": "debata",
+  "predmet_lidsky": "zákoně, který má ukázat, kdo vlastní česká média, kolik stát a obce platí médiím za reklamu, a chránit novináře před sledováním",
+  "koho": [
+    "Koho se to týká? Médií a jejich vlastníků, novinářů, ministerstev, krajů i obcí, které platí za reklamu, a čtenářů, kteří chtějí vědět, kdo stojí za tím, co čtou."
+  ],
+  "publikovat": true,
+  "priorita": 5,
+  "nadpis": "Zákon o médiích\nnepůjde zkratkou",
+  "lead": "Ministr kultury Oto Klempíř (Motoristé) chtěl ve středu večer schválit zákon o médiích hned v prvním kole, bez výborů a bez pozměňovacích návrhů. Zákon má ukázat, kdo vlastní česká média a kolik stát a obce platí za reklamu, a chránit novináře před sledováním. Přenáší do českého práva evropský akt o svobodě médií, jehož většina platí už od srpna 2025. Lucie Bartošová (ODS) jménem pěti opozičních klubů rychlé schválení zablokovala.",
+  "citace_text": "Je potřeba říci, že nejsme proti tomuto zákonu. Připravila ho vláda, ve které byla ODS, a pod důvodovou zprávou je podepsaný tehdejší ministr kultury, pan Martin Baxa.",
+  "citace_autor": "Lucie Bartošová (ODS)",
+  "steno_id": "2025_38_00341",
+  "pointa": "Zákon podle ní dopadne na stovky médií a tisíce úřadů, a tak musí projít výbory. Připomněla, že ve Sněmovně leží čtyři sta dní, ačkoli důvodová zpráva žádá schválení co nejdříve.",
+  "pointa_tail": "",
+  "pointa_end": "",
+  "mean": "Kvůli vetu opozice půjde zákon výbory a všemi třemi čteními. Kdy první čtení dokončí, zatím není jasné.",
+  "pocet_hlasovani": 0,
+  "proslo": false,
+  "fakty": [
+    {
+      "text": "Klempíř: vláda žádá o souhlas už v prvém čtení.",
+      "source": "steno",
+      "steno_id": "2025_38_00337",
+      "citace": "požádala vláda Poslaneckou sněmovnu Parlamentu České republiky, aby s návrhem zákona vyslovila souhlas již v prvém čtení.",
+      "link_phrase": "schválit zákon o médiích hned v prvním kole"
+    },
+    {
+      "text": "Bartošová shrnuje, co zákon dělá.",
+      "source": "steno",
+      "steno_id": "2025_38_00341",
+      "citace": "je středa večer a na programu máme zákon, který má chránit novináře před sledováním, ukázat, kdo vlastní česká média a zveřejnit, kolik stát a obce platí za médium, za reklamu.",
+      "link_phrase": "kdo vlastní česká média a kolik stát a obce platí za reklamu"
+    },
+    {
+      "text": "Klempíř: podstatná část evropského aktu účinná od 8. 8. 2025.",
+      "source": "steno",
+      "steno_id": "2025_38_00337",
+      "citace": "Vzhledem k tomu, že podstatná část úpravy Evropského aktu o svobodě nabyla již účinnosti 8. srpna 2025",
+      "link_phrase": "jehož většina platí už od srpna 2025"
+    },
+    {
+      "text": "Bartošová vznáší veto proti schválení v prvním čtení za pět opozičních klubů.",
+      "source": "steno",
+      "steno_id": "2025_38_00341",
+      "citace": "Proto jménem pěti opozičních poslaneckých klubů ODS, TOP 09, KDU-ČSL, Pirátů a hnutí STAN vznáším podle § 90 odst. 3 jednacího řádu veto",
+      "link_phrase": "jménem pěti opozičních klubů rychlé schválení zablokovala"
+    },
+    {
+      "text": "Bartošová: zákon dopadne na stovky médií a tisíce úřadů.",
+      "source": "steno",
+      "steno_id": "2025_38_00341",
+      "citace": "tenhle zákon se vztáhne na stovky českých médií, na tisíce úřadů, od ministerstev po nejmenší obce, a na každého, kdo dnes publikuje na internetu.",
+      "link_phrase": "dopadne na stovky médií a tisíce úřadů"
+    },
+    {
+      "text": "Bartošová: zákon leží ve Sněmovně 400 dní.",
+      "source": "steno",
+      "steno_id": "2025_38_00341",
+      "citace": "Dnes je 9. prosince roku 2026, tedy zákon tady leží 400 dní.",
+      "link_phrase": "ve Sněmovně leží čtyři sta dní"
+    },
+    {
+      "text": "Bartošová cituje důvodovou zprávu: přijmout co nejdříve.",
+      "source": "steno",
+      "steno_id": "2025_38_00341",
+      "citace": "s ohledem na potřebu přijetí návrhu zákona co nejdříve kvůli adaptační lhůtě nařízení“. Co nejdříve nakonec trvalo přes rok",
+      "link_phrase": "žádá schválení co nejdříve"
+    },
+    {
+      "text": "Schůze přerušena na neurčito v 19:00.",
+      "source": "steno",
+      "steno_id": "2025_38_00344",
+      "citace": "Přerušuji 38. schůzi Poslanecké sněmovny na neurčito.",
+      "link_phrase": "zatím není jasné"
+    }
+  ]
+}
