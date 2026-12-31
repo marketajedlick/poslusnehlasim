@@ -92,6 +92,29 @@
   <header class="zakon-head">
     <h1 class="zakon-title">{{ z.nazev }}</h1>
     {% if z.perex %}<p class="zakon-perex">{{ z.perex }}</p>{% endif %}
+    {% if z.ve_zkratce %}
+    <section class="zakon-zkratka" aria-labelledby="zkratka-h">
+      <h2 class="zakon-zkratka-title" id="zkratka-h">{{ z.ve_zkratce.nadpis }}</h2>
+      {% if z.ve_zkratce.tabulka %}
+      {% set tab = z.ve_zkratce.tabulka %}
+      <div class="zakon-zkratka-scroll" tabindex="0" role="region" aria-label="{{ tab.popis }}">
+        <table class="zakon-zkratka-table">
+          <thead><tr>{% for h in tab.hlavicka %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+          <tbody>
+            {% for r in tab.radky %}<tr>{% for c in r %}{% if loop.first %}<th scope="row">{{ c }}</th>{% else %}<td>{{ c }}</td>{% endif %}{% endfor %}</tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% if tab.poznamka %}<p class="zakon-zkratka-note">{{ tab.poznamka }}</p>{% endif %}
+      {% endif %}
+      <dl class="zakon-zkratka-list">
+        {% for b in z.ve_zkratce.body or [] %}<div><dt>{{ b.co }}</dt><dd>{{ b.text }}</dd></div>
+        {% endfor %}
+      </dl>
+      <p class="zakon-zkratka-src">{% if z.otazky %}<a href="#otazky">Časté otázky ↓</a> {% endif %}Zdroje: {% for zd in z.ve_zkratce.zdroje or [] %}<a href="{{ zd.href }}" target="_blank" rel="noopener">{{ zd.label }} ↗</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+    </section>
+    {% endif %}
 
     <ol class="zakon-track" aria-label="Kde je projednávání">
       {% for f in z.faze %}

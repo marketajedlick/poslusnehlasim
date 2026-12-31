@@ -7,7 +7,52 @@
   "nazev": "Návrat elektronické evidence tržeb (EET 2.0)",
   "nazev_kratky": "Evidence tržeb (EET 2.0)",
   "perex": "Od 1. ledna 2027 se vrací elektronická evidence tržeb, tentokrát bez povinných účtenek. Evidují se platby při osobním kontaktu se zákazníkem, hotovostí i kartou. K zákonu je přibalený daňový balíček: školkovné, sleva na studenta, spropitné bez daně a nižší DPH na nealko v restauracích.",
-  "meta": "EET 2.0 (zákon č. 180/2026 Sb.) od 1. 1. 2027: koho se týká, co se eviduje, účtenky, EET OFF pro paušalisty, daňový balíček a jak se o zákonu hlasovalo.",
+  "ve_zkratce": {
+    "nadpis": "EET 2.0 ve zkratce",
+    "body": [
+      {
+        "co": "Od kdy",
+        "text": "Od 1. ledna 2027, pro všechny obory najednou. Leden je pilotní, evidovat se ale má už od prvního dne."
+      },
+      {
+        "co": "Koho se týká",
+        "text": "Živnostníků i firem, kterým zákazník platí osobně nebo v provozovně: hotově, kartou, QR kódem nebo třeba poukázkou. Hotovost z podnikání se eviduje, i když se zákazník s podnikatelem nepotká."
+      },
+      {
+        "co": "Co se neeviduje",
+        "text": "Faktury a převody placené na dálku, ojedinělé příjmy, jízdné v pravidelné hromadné dopravě, prodejní automaty nebo předvánoční prodej kaprů. Úplný seznam výjimek je v zákoně."
+      },
+      {
+        "co": "EET OFF",
+        "text": "Živnostníci v prvním pásmu paušální daně, kteří měli za rok 2026 příjmy nejvýš 1 milion korun, si můžou evidenci odpustit za 1 400 korun měsíčně navíc. Celkem zaplatí 11 061 korun měsíčně. Přihlásit se musí do pondělí 11. ledna 2027, pozdní přihláška pro rok 2027 neplatí."
+      },
+      {
+        "co": "Co udělat teď",
+        "text": "Přihlásit se k evidenci v daňové informační schránce (DIS+) na portálu MOJE daně, uvést provozovny a získat pokladní certifikát. Malým podnikatelům stačí bezplatná webová aplikace MOJE eet, ta si certifikát vyřídí sama."
+      }
+    ],
+    "zdroje": [
+      {
+        "label": "eet.gov.cz",
+        "href": "https://eet.gov.cz/"
+      },
+      {
+        "label": "Finanční správa k EET OFF",
+        "href": "https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off"
+      },
+      {
+        "label": "Zákon č. 180/2026 Sb.",
+        "href": "https://e-sbirka.gov.cz/sb/2026/180"
+      }
+    ]
+  },
+  "na_homepage": {
+    "nadpis": "EET 2.0",
+    "text": "přihláška k EET OFF jen do 11. ledna",
+    "poradi": 1,
+    "do": "2027-02-28"
+  },
+  "meta": "EET 2.0 od 1. 1. 2027: koho se týká, kdo má výjimku, jak se do 11. ledna přihlásit k EET OFF, co stát o tržbě uvidí a jak o zákonu hlasovala Sněmovna.",
   "seo_title": "EET 2.0 od 1. 1. 2027: koho se týká, co se eviduje a jak se hlasovalo",
   "nazev_oficialni": "Vládní návrh zákona o evidenci tržeb a o změně některých dalších zákonů",
   "typ_predpisu": "vládní návrh zákona",
@@ -33,15 +78,15 @@
     "EET 2.0 od kdy",
     "EET koho se týká"
   ],
-  "aktualizovano": "29.11.2026",
-  "aktualizovano_iso": "2026-11-29",
+  "aktualizovano": "31.12.2026",
+  "aktualizovano_iso": "2026-12-31",
   "publikovano": "29.11.2026",
   "temata": [
     "vl-n-z-o-evidenci-trzeb-eu",
     "vl-n-z-o-evidenci-trzeb",
     "vl-n-z-o-evidenci-trzeb-2"
   ],
-  "stav": "Zákon byl vyhlášen jako č. 180/2026 Sb. Podle ministryně financí má evidence začít 1. 1. 2027, první měsíc bez pokut.",
+  "stav": "Zákon č. 180/2026 Sb. je účinný od 1. 1. 2027. Leden je podle Finanční správy pilotní, bez pokut má být podle ministryně financí.",
   "predkladatel": "vláda, místopředsedkyně vlády a ministryně financí Alena Schillerová (ANO)",
   "zpravodaj": "Vlastimil Hebr (ANO)",
   "garancni_vybor": "rozpočtový výbor",
@@ -52,7 +97,7 @@
     "body": [
       "Evidují se tržby placené při osobním kontaktu se zákazníkem: hotovost, karta, QR kód, mobil nebo hodinky. Běžné převody mezi účty a úhrady faktur na dálku se evidovat nebudou.",
       "Účtenky se tisknout nemusí, není potřeba ani tiskárna. Nejmenším podnikatelům dá stát zdarma aplikaci do mobilu, tabletu nebo počítače.",
-      "Státu se posílá jen celková částka, místo a čas tržby. Co kdo koupil, ani kdo nakupoval, se neeviduje.",
+      "Státu se posílá, kdo tržbu přijal, v které provozovně a na které pokladně, datum a čas a celková částka. Co kdo koupil, ani kdo nakupoval, se neeviduje.",
       "Režim EET OFF: paušalisté v prvním pásmu s příjmy do 1 milionu korun se můžou z evidence vyvázat. Místo stokoruny pak platí daň 1 500 korun měsíčně (přirážka 1 400 korun) a k tomu odvody.",
       "Spolky, dobrovolní hasiči nebo pořadatelé vesnických zábav evidovat nemusí, pokud nepodnikají. V zákoně zůstává výjimka pro prodej vánočních kaprů.",
       "Daňový balíček: návrat školkovného a slevy na studenta, uvolnění zaměstnaneckých benefitů, dobrovolné spropitné v gastronomii do 7 procent tržeb bez daně a odvodů, DPH 12 procent na nealko v restauracích a jednorázová sleva na evidenci tržeb až 5 000 korun.",
@@ -603,9 +648,9 @@
       "id": "ucinnost",
       "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
-      "stav": "ceka",
-      "datum": "od 1. 1. 2027 (spuštění evidence)",
-      "text": "Zákon vyšel ve Sbírce zákonů jako č. 180/2026 Sb. Ministryně Schillerová ve Sněmovně mluvila o spuštění evidence 1. ledna 2027, první měsíc má běžet pilotní režim bez pokut. Přesné dny účinnosti jednotlivých částí stanoví zákon.",
+      "stav": "hotovo",
+      "datum": "od 1. 1. 2027",
+      "text": "Zákon vyšel ve Sbírce zákonů 7. 10. 2026 jako č. 180/2026 Sb. a účinnosti nabývá 1. ledna 2027. Některé paragrafy, hlavně o certifikátech a provozovnách, platí už od října, prakticky se podle nich postupuje od 1. listopadu 2026. Leden je podle Finanční správy pilotní, ministryně Schillerová ve Sněmovně mluvila o prvním měsíci bez pokut.",
       "slovnicek": "eet",
       "slovnicek_label": "Co je EET? →"
     }
@@ -831,19 +876,23 @@
   "otazky": [
     {
       "otazka": "Od kdy platí EET 2.0?",
-      "odpoved": "Zákon vyšel ve Sbírce zákonů jako č. 180/2026 Sb. Evidence má podle ministryně financí začít 1. 1. 2027 a první měsíc běžet bez pokut."
+      "odpoved": "Od 1. ledna 2027, pro všechny obory najednou. Zákon vyšel jako č. 180/2026 Sb. Leden je podle Finanční správy pilotní, evidovat se ale má už od prvního dne."
     },
     {
       "otazka": "Koho se EET týká?",
-      "odpoved": "Podnikatelů, kteří berou peníze při osobním kontaktu se zákazníkem: hotově, kartou, QR kódem, mobilem nebo hodinkami. Převody mezi účty a faktury placené na dálku se neevidují. Spolky, dobrovolní hasiči nebo pořadatelé vesnických zábav evidovat nemusí, pokud nepodnikají."
+      "odpoved": "Živnostníků i firem, kterým zákazník platí osobně nebo v provozovně: hotově, kartou, QR kódem, mobilem nebo třeba poukázkou. Nerozhoduje obor, ale způsob placení. Převody a faktury placené na dálku se neevidují."
+    },
+    {
+      "otazka": "Kdo evidovat nemusí?",
+      "odpoved": "Třeba obce, příspěvkové organizace, banky a pojišťovny, za daných podmínek i nevidomí podnikatelé. Neevidují se ani tržby z prodejních automatů, z jízdného v pravidelné hromadné dopravě nebo z předvánočního prodeje kaprů. Spolky neevidují svou nepodnikatelskou činnost a drobné vedlejší podnikání."
     },
     {
       "otazka": "Musí se zase tisknout účtenky?",
       "odpoved": "Ne. Účtenky se tisknout nemusí a není potřeba ani tiskárna. Nejmenším podnikatelům dá stát zdarma aplikaci do mobilu, tabletu nebo počítače."
     },
     {
-      "otazka": "Co je EET OFF?",
-      "odpoved": "Paušalisté v prvním pásmu s příjmy do 1 milionu korun se můžou z evidence vyvázat. Místo stokoruny pak platí daň 1 500 korun měsíčně a k tomu odvody."
+      "otazka": "Co je EET OFF a do kdy se přihlásit?",
+      "odpoved": "Živnostníci v prvním pásmu paušální daně, kteří měli za rok 2026 příjmy nejvýš 1 milion korun, nemusí tržby evidovat, když si připlatí 1 400 korun měsíčně. Celkem pak platí 11 061 korun. Přihlásit se musí do 11. ledna 2027. Kdo začne podnikat během roku, přihlásí se nejpozději v den zahájení."
     },
     {
       "otazka": "Eviduje se i platba kartou?",
@@ -851,7 +900,15 @@
     },
     {
       "otazka": "Co stát z evidence uvidí?",
-      "odpoved": "Jen celkovou částku, místo a čas tržby. Co kdo koupil a kdo nakupoval, se neeviduje."
+      "odpoved": "Kdo tržbu přijal, v které provozovně a na které pokladně, datum a čas a celkovou částku. Co kdo koupil a kdo nakupoval, se neeviduje."
+    },
+    {
+      "otazka": "Co když vypadne internet?",
+      "odpoved": "Tržba se pošle dodatečně, hned jak to půjde, nejpozději do 48 hodin."
+    },
+    {
+      "otazka": "Jaká hrozí pokuta?",
+      "odpoved": "Podle zákona až 500 000 korun. První měsíc má být podle ministryně financí bez pokut."
     }
   ]
 }

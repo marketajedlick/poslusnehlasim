@@ -59,6 +59,8 @@
   <a class="rail-archiv rail-zakony" href="{{ zakony_href }}">Zákony →</a>
   {% endif %}
 
+  {% with zakony_v_railu = true %}{% include "homepage-zakony.html" %}{% endwith %}
+
   <footer class="site-footer site-footer--rail" aria-label="{{ t.footer.aria }}">
     {% include "site-footer-inner.html" %}
   </footer>

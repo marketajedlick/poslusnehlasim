@@ -1895,27 +1895,35 @@ SLOVNICEK_DETAIL: dict[str, dict] = {
         "related": ("OZP", "schodek", "fiskální pravidla"),
     },
     "eet": {
-        "title": "EET: co je elektronická evidence tržeb a koho se týká",
+        "title": "EET 2.0: co to je, od kdy platí a koho se týká",
         "sections": (
             (
-                "Jak EET fungovala?",
-                "Pokladna při každé platbě poslala údaje o tržbě finanční správě a na účtenku "
-                "se vytiskl kód, kterým šlo účtenku ověřit. Cílem bylo omezit neevidované tržby "
-                "a šedou ekonomiku.",
+                "Od kdy platí EET 2.0?",
+                "Od 1. ledna 2027, pro všechny obory najednou (zákon č. 180/2026 Sb.). Leden je "
+                "podle Finanční správy pilotní, evidovat se ale má už od prvního dne.",
             ),
             (
-                "Koho se EET týkala?",
-                "Od prosince 2016 restaurací a hotelů, od března 2017 obchodů. Další vlny pro "
-                "řemeslníky, stánkaře a ostatní podnikatele se odkládaly, nejdřív kvůli Ústavnímu "
-                "soudu, pak kvůli covidu. V roce 2020 byla evidence pozastavena a od roku 2023 "
-                "zrušena.",
+                "Koho se EET týká?",
+                "Živnostníků i firem, kterým zákazník platí osobně nebo v provozovně: hotově, "
+                "kartou, QR kódem nebo třeba poukázkou. Nerozhoduje obor, ale způsob placení. "
+                "Převody a faktury placené na dálku se neevidují. Povinná papírová účtenka se "
+                "nevrací.",
             ),
             (
-                "Vrací se EET?",
-                "Ano. Sněmovna v roce 2026 schválila EET 2.0 (zákon č. 180/2026 Sb.), platí od "
-                "ledna 2027. Evidují se jen platby při osobním kontaktu: hotově, kartou nebo QR "
-                "kódem. Převody na účet a platby faktur ne. Povinná papírová účtenka se nevrací. "
-                "Kdo má výjimku, stanoví zákon, a co se na něm ještě mění, sledujeme ve vydáních níže.",
+                "Kdo EET mít nemusí?",
+                "Živnostníci v prvním pásmu paušální daně, kteří měli za rok 2026 příjmy nejvýš "
+                "1 milion korun, se můžou z evidence vyvázat. Říká se tomu EET OFF, stojí 1 400 "
+                "korun měsíčně navíc a pro rok 2027 se jde přihlásit jen do 11. ledna. Zákon "
+                "vyjímá i některé tržby, třeba z prodejních automatů nebo z předvánočního "
+                "prodeje kaprů.",
+            ),
+            (
+                "Jak fungovala první EET?",
+                "Od prosince 2016 se týkala restaurací a hotelů, od března 2017 obchodů. Pokladna "
+                "poslala údaje o tržbě finanční správě a na účtenku se vytiskl kód, kterým šlo "
+                "účtenku ověřit. Další vlny pro řemeslníky, stánkaře a ostatní podnikatele se "
+                "odkládaly, nejdřív kvůli Ústavnímu soudu, pak kvůli covidu. V roce 2020 byla "
+                "evidence pozastavena a od roku 2023 zrušena.",
             ),
         ),
         "related": ("šedá ekonomika", "švarcsystém"),
@@ -2867,9 +2875,8 @@ SLOVNICEK_META: dict[str, str] = {
         "Sněmovna."
     ),
     "eet": (
-        "EET, elektronická evidence tržeb, posílá údaje o tržbách finanční správě. Jak "
-        "fungovala, proč skončila a co přináší EET 2.0 od ledna 2027, včetně plateb "
-        "kartou."
+        "EET je elektronická evidence tržeb. Od 1. ledna 2027 platí EET 2.0: koho se týká, "
+        "kdo evidovat nemusí, co je EET OFF a proč první evidence v roce 2020 skončila."
     ),
     "seda-ekonomika": (
         "Šedá ekonomika jsou peníze a podnikání, které stát oficiálně nevidí, hlavně "

@@ -55,3 +55,30 @@ def test_skupiny_na_rozcestniku():
     assert zakon_skupina(z("hotovo", "hotovo", "ceka", "ceka")) == "projednava"
     assert zakon_skupina(z("hotovo", "neprobehlo", "neprobehlo")) == "skoncilo"
     assert zakon_skupina({**z("hotovo", "ceka"), "skupina": "skoncilo"}) == "skoncilo"
+
+
+def test_ve_zkratce_je_nad_prubehem():
+    zakony = {z["slug"]: z for z in list_zakony()}
+    for slug, text in (("evidence-trzeb", "11. ledna 2027"), ("dalnicni-znamka", "2 570 Kč")):
+        html = render_zakon_html(2025, zakony[slug])
+        box = html.index('<section class="zakon-zkratka"')
+        assert box < html.index('<ol class="zakon-track"')
+        assert text in html[box : html.index("</section>", box)]
+
+
+def test_homepage_blok_zmizi_po_terminu():
+    from datetime import date
+
+    from svejk.build.zakony import zakony_na_homepage
+
+    ted = [r["href"] for r in zakony_na_homepage(dnes=date(2027, 1, 1))]
+    assert ted[:2] == ["/zakony/evidence-trzeb/", "/zakony/dalnicni-znamka/"]
+    assert zakony_na_homepage(dnes=date(2027, 12, 31)) == []
+
+
+def test_analytika_jen_na_zivem_webu():
+    from pathlib import Path
+
+    js = Path("svejk/static/js/cookie-consent.js").read_text(encoding="utf-8")
+    load = js[js.index("function loadGA()") :]
+    assert load.index("LIVE_HOSTS.indexOf(window.location.hostname)") < load.index("createElement")

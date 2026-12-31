@@ -528,6 +528,14 @@ button{font:inherit;cursor:pointer}
   margin-bottom:26px;
 }
 .rail-archiv + .rail-zakony{margin-left:18px}
+.rail-novinky{margin:22px 24px 0 0;font-family:var(--font-sans)}
+.rail-novinky-title{
+  margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);
+}
+.rail-novinky a{display:block;padding:4px 0;font-size:14px;font-weight:700;color:var(--char)}
+.rail-novinky a:hover,
+.rail-novinky a:focus-visible{color:var(--red)}
+.rail-novinky + .site-footer--rail{margin-top:22px}
 /* cards */
 .card{
   border-radius:6px;
@@ -1716,6 +1724,10 @@ body.is-navigating .edition-main-inner{
 .archiv-text-list-items a:focus-visible{
   color:var(--red);
   text-decoration:underline;
+}
+/* Od 1024 px jsou odkazy na zákony v levém sloupci (.rail-novinky), dole by byly podruhé. */
+@media(min-width:1024px){
+  .homepage-zakony{display:none}
 }
 .homepage-title{
   font-family:var(--font-serif);

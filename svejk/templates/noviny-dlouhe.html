@@ -75,6 +75,7 @@
         {% include "card-donate.html" %}
 
         {% if is_homepage %}
+        {% with zakony_v_railu = false %}{% include "homepage-zakony.html" %}{% endwith %}
         {% include "homepage-archive.html" %}
         {% endif %}
 

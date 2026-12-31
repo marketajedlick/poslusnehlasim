@@ -12,7 +12,7 @@ from __future__ import annotations
 import json
 import re
 import warnings
-from datetime import datetime
+from datetime import date, datetime
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
@@ -292,6 +292,21 @@ def list_zakony(base_path: str = "") -> list[dict[str, Any]]:
     return out
 
 
+def zakony_na_homepage(base_path: str = "", *, dnes: date | None = None) -> list[dict[str, str]]:
+    """Odkazy „Co se mění v roce 2027“ na homepage: zákony s polem `na_homepage`.
+
+    Po datu `do` (včetně) položka sama zmizí, aby na homepage nezůstal starý odkaz.
+    """
+    dnes = dnes or date.today()
+    rows = []
+    for z in list_zakony(base_path):
+        h = z.get("na_homepage")
+        if not h or (h.get("do") and date.fromisoformat(h["do"]) < dnes):
+            continue
+        rows.append((int(h.get("poradi", 99)), z["slug"], {**h, "href": z["href"]}))
+    return [row for _, _, row in sorted(rows, key=lambda r: r[:2])]
+
+
 @lru_cache(maxsize=None)
 def _topic_index() -> dict[str, tuple[str, str]]:
     """slug tématu z vydání → (slug zákona, krátký název zákona).
@@ -379,5 +394,6 @@ __all__ = [
     "zakon_for_topic",
     "zakon_pages_href",
     "zakony_dir",
+    "zakony_na_homepage",
     "zakony_pages_href",
 ]
