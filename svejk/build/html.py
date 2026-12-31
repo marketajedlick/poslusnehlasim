@@ -886,6 +886,9 @@ def render_den_html(
         if is_homepage
         else ()
     )
+    from svejk.build.zakony import zakony_na_homepage as _zakony_na_homepage
+
+    homepage_zakony = _zakony_na_homepage(base_path) if is_homepage else []
     import re as _re
 
     from svejk.build.glossary_markup import strip_glossary_markup as _strip_gloss
@@ -1061,6 +1064,7 @@ def render_den_html(
         edition_day_meta=edition_day_meta_label,
         edition_iso_date=edition_iso_date,
         homepage_archive=homepage_archive,
+        homepage_zakony=homepage_zakony,
         **breadcrumbs_ctx_edition(
             site_url=cfg.site_url,
             base_path=base_path,

@@ -906,6 +906,30 @@ a.potvrzeno-cta:hover{filter:brightness(1.05);border-bottom:none}
 .zakon-track-step--probiha .zakon-track-label{background:var(--yellow);padding:1px 4px}
 .zakon-track-step--neprobehlo .zakon-track-dot{border-style:dashed;opacity:.5}
 .zakon-track-step a:hover .zakon-track-label{color:var(--orange-text)}
+/* Odpověď hned nahoře: od kdy, koho se týká, ceny */
+.zakon-zkratka{
+  max-width:44em;margin:18px auto 20px;padding:18px 20px 14px;text-align:left;
+  background:var(--white);border:2px solid var(--char);box-shadow:5px 5px 0 var(--char);
+  font-family:var(--font-serif);font-size:1rem;line-height:1.5;color:var(--ink-body);
+}
+.zakon-zkratka-title{margin:0 0 12px;font-family:var(--font-sans);font-weight:900;font-size:20px;line-height:1.15;color:var(--char)}
+.zakon-zkratka-list{margin:0}
+.zakon-zkratka-list div{display:grid;grid-template-columns:8.5em 1fr;gap:2px 14px;padding:8px 0;border-top:1px solid var(--border-strong)}
+.zakon-zkratka-list dt{font-family:var(--font-sans);font-size:14px;font-weight:800;color:var(--char)}
+.zakon-zkratka-list dd{margin:0}
+.zakon-zkratka-scroll{overflow-x:auto;margin:0 0 8px}
+.zakon-zkratka-table{width:100%;border-collapse:collapse;font-family:var(--font-sans);font-size:15px}
+.zakon-zkratka-table th,.zakon-zkratka-table td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--border-strong);color:var(--char);font-variant-numeric:tabular-nums}
+.zakon-zkratka-table td,.zakon-zkratka-table tbody th{white-space:nowrap}
+.zakon-zkratka-table th:first-child{text-align:left;padding-left:0}
+.zakon-zkratka-table thead th{font-size:12px;font-weight:800;line-height:1.25;vertical-align:bottom;border-bottom:2px solid var(--char)}
+.zakon-zkratka-note,.zakon-zkratka-src{margin:0 0 10px;font-family:var(--font-sans);font-size:13px;color:var(--muted)}
+.zakon-zkratka-src{margin:10px 0 0}
+.zakon-zkratka-src a{font-weight:700}
+@media (max-width:600px){
+  .zakon-zkratka{padding:16px 14px 12px;box-shadow:3px 3px 0 var(--char)}
+  .zakon-zkratka-list div{grid-template-columns:1fr}
+}
 .zakon-now{
   margin:12px auto 18px;
   font-family:var(--font-serif);font-size:1rem;line-height:1.45;color:var(--ink-body);

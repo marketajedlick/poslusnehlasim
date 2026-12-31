@@ -6,18 +6,87 @@
   "eyebrow": "Sněmovní tisk 246 · vládní návrh",
   "nazev": "Dálniční známka už sama zdražovat nebude",
   "nazev_kratky": "Zmrazení dálniční známky",
-  "perex": "Zákon ruší automatické zdražování dálničních známek podle inflace a nových kilometrů dálnic. Roční známka zůstává za 2 570 Kč a jednodenní bude platit 24 hodin od nákupu. Opozice se ptala, kdo zaplatí peníze, které na silnice chybějí.",
-  "meta": "Zmrazení ceny dálniční známky (tisk 246) krok po kroku: hlasování ve všech čteních, Senát, prezident, znění zákona a citace vlády i opozice.",
-  "seo_title": "Dálniční známka 2027: cena zůstává 2 570 Kč, jednodenní na 24 hodin",
-  "aktualizovano": "29.11.2026",
-  "aktualizovano_iso": "2026-11-29",
+  "perex": "Zákon ruší automatické zdražování dálničních známek podle inflace a nových kilometrů dálnic. Roční známka zůstává za 2 570 Kč a jednodenní platí nově celých 24 hodin. Opozice se ptala, kdo zaplatí peníze, které na silnice chybějí.",
+  "ve_zkratce": {
+    "nadpis": "Kolik stojí dálniční známka v roce 2027",
+    "tabulka": {
+      "popis": "Ceny dálničních známek od 1. ledna 2027 podle délky platnosti a pohonu",
+      "hlavicka": [
+        "Známka",
+        "Benzín, nafta",
+        "Plug-in hybrid*",
+        "Zemní plyn, biometan"
+      ],
+      "radky": [
+        [
+          "24 hodin",
+          "230 Kč",
+          "50 Kč",
+          "110 Kč"
+        ],
+        [
+          "10 dnů",
+          "300 Kč",
+          "70 Kč",
+          "150 Kč"
+        ],
+        [
+          "30 dnů",
+          "480 Kč",
+          "120 Kč",
+          "240 Kč"
+        ],
+        [
+          "1 rok",
+          "2 570 Kč",
+          "640 Kč",
+          "1 280 Kč"
+        ]
+      ],
+      "poznamka": "* Hybrid s emisemi CO2 nejvýš 50 g/km v kombinovaném provozu. Auta jen na elektřinu nebo vodík jsou od poplatku osvobozená."
+    },
+    "body": [
+      {
+        "co": "Co se mění",
+        "text": "Ceny zůstávají stejné jako v roce 2026. Jednodenní známka platí nově 24 hodin, dřív končila o půlnoci."
+      },
+      {
+        "co": "Od kdy známka platí",
+        "text": "Začátek si zvolíte při nákupu, nejvýš 30 dnů dopředu."
+      },
+      {
+        "co": "Kde ji koupit",
+        "text": "Na oficiálním webu edalnice.gov.cz, nebo hotově na určených prodejních místech."
+      }
+    ],
+    "zdroje": [
+      {
+        "label": "edalnice.gov.cz",
+        "href": "https://edalnice.gov.cz/"
+      },
+      {
+        "label": "Zákon č. 221/2026 Sb.",
+        "href": "https://e-sbirka.gov.cz/sb/2026/221"
+      }
+    ]
+  },
+  "na_homepage": {
+    "nadpis": "Dálniční známka",
+    "text": "za stejnou cenu, jednodenní na 24 hodin",
+    "poradi": 2,
+    "do": "2027-02-28"
+  },
+  "meta": "Ceny dálničních známek 2027: roční 2 570 Kč, měsíční 480 Kč, desetidenní 300 Kč a jednodenní 230 Kč, nově na 24 hodin. A jak o zmrazení ceny hlasovali poslanci.",
+  "seo_title": "Dálniční známka 2027: cena 2 570 Kč, jednodenní 230 Kč na 24 hodin",
+  "aktualizovano": "31.12.2026",
+  "aktualizovano_iso": "2026-12-31",
   "publikovano": "29.11.2026",
   "temata": [
     "s28:novela-z-o-pozemnich-komunikacich-eu",
     "s30:novela-z-o-pozemnich-komunikacich-eu",
     "s31:novela-z-o-pozemnich-komunikacich"
   ],
-  "stav": "Zákon byl vyhlášen jako č. 221/2026 Sb. Podle ministra dopravy mají změny začít platit od 1. 1. 2027.",
+  "stav": "Zákon č. 221/2026 Sb. je účinný od 1. 1. 2027. Ceny známek jsou nově napsané přímo v zákoně.",
   "predkladatel": "vláda, ministr dopravy Ivan Bednárik (za SPD)",
   "zpravodaj": "Marek Novák (ANO)",
   "garancni_vybor": "hospodářský výbor",
@@ -44,10 +113,10 @@
     "text": "Zákon je krátký, v původní podobě měl podle Jana Bauera (ODS) tři novelizační body. Sněmovna k němu přidala jednu změnu, 24hodinovou jednodenní známku.",
     "body": [
       "Končí automatické každoroční zvyšování ceny dálniční známky. Dosud se cena sama zvedala podle inflace (nejvýš o 10 procent) a podle toho, o kolik kilometrů dálnic přibylo.",
-      "Ceny známek budou napsané přímo v zákoně, a to v dnešní výši. Roční známka zůstává za 2 570 Kč.",
+      "Ceny známek jsou napsané přímo v zákoně, a to ve stejné výši jako v roce 2026. Roční známka zůstává za 2 570 Kč.",
       "Odpadá každoroční zveřejňování nových sazeb ve Sbírce zákonů a mezinárodních smluv.",
       "Kdyby chtěla některá vláda známku zdražit, musí se sazby změnit v zákoně. Samo se to už nestane.",
-      "Jednodenní známka bude platit 24 hodin od nákupu, ne jen do půlnoci dne, kdy si ji koupíte."
+      "Jednodenní známka platí 24 hodin od zvoleného začátku, ne jen do půlnoci."
     ],
     "zmeny": "Vládní návrh se ve Sněmovně změnil jen v jednom bodě: hospodářský výbor přidal 24hodinovou jednodenní známku. Nápad převzal ze senátního návrhu (sněmovní tisk 171), se kterým přišla senátorka Vildumetzová. Návrhy STAN neprošly: podíl 6 procent ze spotřební daně z benzínu a nafty pro kraje Sněmovna odmítla a o zachování valorizace s regionální známkou za polovinu ceny se po přijetí 24hodinové známky už nehlasovalo."
   },
@@ -157,7 +226,7 @@
       "kratce": "Výbor",
       "stav": "hotovo",
       "datum": "3. 9. 2026",
-      "text": "Výbor projednal zákon 3. září a přijal jeden pozměňovací návrh: jednodenní známka bude platit 24 hodin od nákupu. Po druhém čtení se výbor 14. září sešel znovu a doporučil, jak hlasovat o všech třech pozměňovacích návrzích.",
+      "text": "Výbor projednal zákon 3. září a přijal jeden pozměňovací návrh: jednodenní známka bude platit 24 hodin, ne jeden kalendářní den. Po druhém čtení se výbor 14. září sešel znovu a doporučil, jak hlasovat o všech třech pozměňovacích návrzích.",
       "kroky": [
         {
           "datum": "3. 9. 2026",
@@ -352,9 +421,9 @@
       "id": "ucinnost",
       "nazev": "Vyhlášení a účinnost",
       "kratce": "Účinnost",
-      "stav": "ceka",
-      "datum": "Sbírka zákonů 19. 11. 2026",
-      "text": "Zákon vyšel ve Sbírce zákonů 19. 11. 2026 jako č. 221/2026 Sb. Ministr Bednárik i Tomio Okamura ve Sněmovně řekli, že má platit od 1. 1. 2027. Přesný den účinnosti stanoví zákon."
+      "stav": "hotovo",
+      "datum": "od 1. 1. 2027",
+      "text": "Zákon vyšel ve Sbírce zákonů 19. 11. 2026 jako č. 221/2026 Sb. Nové ceny a 24hodinová známka platí od 1. ledna 2027."
     }
   ],
   "poznamka": "Hlasování a citace jsou ze stenozáznamů a hlasovacích záznamů Sněmovny. Čísla u hlasování vedou na psp.cz. Údaje o Senátu, prezidentovi a Sbírce zákonů jsou z historie tisku na psp.cz.",
@@ -575,5 +644,23 @@
       }
     ],
     "citace_nahore": 6
-  }
+  },
+  "otazky": [
+    {
+      "otazka": "Kolik stojí dálniční známka v roce 2027?",
+      "odpoved": "Pro auto na benzín nebo naftu stojí roční známka 2 570 Kč, na 30 dnů 480 Kč, na 10 dnů 300 Kč a na 24 hodin 230 Kč. Ceny jsou stejné jako v roce 2026."
+    },
+    {
+      "otazka": "Jak dlouho platí jednodenní dálniční známka?",
+      "odpoved": "Od 1. ledna 2027 platí 24 hodin od začátku, který si při nákupu zvolíte. Dřív platila jen do půlnoci."
+    },
+    {
+      "otazka": "Potřebuje elektromobil dálniční známku?",
+      "odpoved": "Ne. Auta jen na elektřinu nebo vodík jsou od poplatku osvobozená. Plug-in hybridy s emisemi nejvýš 50 g CO2 na kilometr mají známku levnější, roční stojí 640 Kč."
+    },
+    {
+      "otazka": "Bude známka zase každý rok zdražovat?",
+      "odpoved": "Sama ne. Zákon zrušil automatické zvyšování podle inflace a délky dálnic. Kdyby chtěla některá vláda cenu změnit, musí to projít Sněmovnou jako změna zákona."
+    }
+  ]
 }

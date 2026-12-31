@@ -1,0 +1,20 @@
+{# Odkazy na zákony na homepage. V levém sloupci (zakony_v_railu) jen názvy; pod 1024 px levý sloupec není, seznam je proto i dole nad archivem. #}
+{% if homepage_zakony %}
+{% if zakony_v_railu %}
+<nav class="rail-novinky" aria-labelledby="rail-novinky-title">
+  <p class="rail-novinky-title" id="rail-novinky-title">{{ t.homepage.laws_heading }}</p>
+  {% for z in homepage_zakony %}
+  <a href="{{ z.href }}">{{ z.nadpis }}</a>
+  {% endfor %}
+</nav>
+{% else %}
+<section class="homepage-zakony archiv-text-list" aria-labelledby="homepage-zakony-title">
+  <h2 class="archiv-text-list-title" id="homepage-zakony-title">{{ t.homepage.laws_heading }}</h2>
+  <ul class="archiv-text-list-items">
+    {% for z in homepage_zakony %}
+    <li><a href="{{ z.href }}">{{ z.nadpis }}, {{ z.text }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endif %}

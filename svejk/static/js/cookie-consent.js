@@ -1,12 +1,15 @@
 (function () {
   var STORAGE_KEY = "ph_cookie_consent";
   var GA_ID = "G-DV9Y4JXX05";
+  // Měří se jen živý web, ne lokální náhledy (localhost, 127.0.0.1).
+  var LIVE_HOSTS = ["poslusnehlasim.cz", "www.poslusnehlasim.cz"];
 
   function gtag() {
     window.dataLayer.push(arguments);
   }
 
   function loadGA() {
+    if (LIVE_HOSTS.indexOf(window.location.hostname) === -1) return;
     if (window.__phGaLoaded) return;
     window.__phGaLoaded = true;
     gtag("consent", "update", {
