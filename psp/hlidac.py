@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import time
 import urllib.error
 import urllib.request
@@ -43,7 +44,8 @@ class StenoRecord:
 
 
 def _clean_speaker(name: str) -> str:
-    name = (name or "").strip()
+    # U premiéra a některých ministrů nechává Hlídač zbytek funkce: „ČR Andrej Babiš“.
+    name = re.sub(r"^ČR\s+", "", (name or "").strip())
     return "" if name and not any(ch.isalpha() for ch in name) else name
 
 

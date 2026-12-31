@@ -7,6 +7,7 @@ import unicodedata
 from dataclasses import dataclass, field
 from typing import Any
 
+from psp.hlidac import _clean_speaker
 from svejk.build.article_fields import ARTICLE_PROSE_FIELDS, ARTICLE_TEXT_FIELDS
 from svejk.build.io import iter_jsonl, read_json, write_json
 from svejk.build.nav import steno_sources_pages_href
@@ -76,6 +77,19 @@ def _steno_refs_path(paths: SchuzePaths):
     return paths.aligned / "steno_refs.json"
 
 
+def _doplnene_zaznamy(paths: SchuzePaths) -> dict[str, dict[str, Any]]:
+    """Projevy, které Hlídač nemá a doplnily se ručně z psp.cz (`"doplneno": true`).
+
+    Mají vlastní id (`2025_37_s618r3` = stránka 618, kotva r3), aby se nepřečíslovaly
+    projevy od Hlídače, na které už vedou odkazy z článků.
+    """
+    src = _steno_refs_path(paths)
+    raw = read_json(src) if src.is_file() else {}
+    if not isinstance(raw, dict):
+        return {}
+    return {k: v for k, v in raw.items() if v.get("doplneno")}
+
+
 def write_steno_refs(paths: SchuzePaths):
     """Z raw/steno.jsonl uloží lehký index pro CI (steno.jsonl není v gitu)."""
     if not paths.steno_jsonl.is_file():
@@ -87,12 +101,13 @@ def write_steno_refs(paths: SchuzePaths):
             continue
         refs[steno_id] = {
             "url": rec.get("url") or "",
-            "cele_jmeno": rec.get("cele_jmeno") or "",
+            "cele_jmeno": _clean_speaker(rec.get("cele_jmeno") or ""),
             "poradi": rec.get("poradi"),
             "text": rec.get("text") or "",
         }
     if not refs:
         return None
+    refs.update(_doplnene_zaznamy(paths))
     paths.aligned.mkdir(parents=True, exist_ok=True)
     out = _steno_refs_path(paths)
     write_json(out, refs)
@@ -117,9 +132,12 @@ def _load_steno_index(paths: SchuzePaths) -> dict[str, dict[str, Any]]:
         data: dict[str, dict[str, Any]] = {
             r["id"]: r for r in iter_jsonl(paths.steno_jsonl) if r.get("id")
         }
+        data.update(_doplnene_zaznamy(paths))
     else:
         raw = read_json(src)
         data = raw if isinstance(raw, dict) else {}
+    for rec in data.values():
+        rec["cele_jmeno"] = _clean_speaker(rec.get("cele_jmeno") or "")
     if len(_STENO_INDEX_CACHE) > 64:
         _STENO_INDEX_CACHE.clear()
     _STENO_INDEX_CACHE[key] = data

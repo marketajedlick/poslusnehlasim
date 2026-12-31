@@ -1,0 +1,153 @@
+{
+  "datum_unl": "09.12.2026",
+  "iso": "2026-12-09",
+  "recommended": [
+    {
+      "slug": "novela-z-o-doplnkovem-penzijnim-sporeni",
+      "nazev": "Novela z. o doplňkovém penzijním spoření",
+      "score": 69,
+      "meta": {
+        "priorita": 3,
+        "signaly": {
+          "proti_max": 95,
+          "pritomno_min": 138,
+          "jednomyslne": false,
+          "spor": true,
+          "prazdny_sal": true
+        },
+        "steno_slov": 9784,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "Pokud rodiče začnou měsíčně spořit 1 000 korun novorozenci, který bude ve spoření v dospělosti se zmíněným příspěvkem zaměstnavatele pokračovat, dosáhne v důchodovém věku průměrné úspory téměř 5,5 milionu korun v dnešních cenách.",
+          "source": "steno",
+          "steno_id": "2025_39_00214",
+          "citace": "Pokud rodiče začnou měsíčně spořit 1 000 korun novorozenci, který bude ve spoření v dospělosti se zmíněným příspěvkem zaměstnavatele pokračovat, dosáhne v důchodovém věku průměrné úspory téměř 5,5 mil"
+        },
+        {
+          "text": "Díky Lepšímu penzijku rovněž získá možnost před třicátým šestými narozeninami vybrat ze spoření 818 000 korun v dnešních cenách coby třetinu svých úspor včetně zhodnocení, a se zbývajícími 2,7 miliony korun ve spoření pokračovat.",
+          "source": "steno",
+          "steno_id": "2025_39_00214",
+          "citace": "Díky Lepšímu penzijku rovněž získá možnost před třicátým šestými narozeninami vybrat ze spoření 818 000 korun v dnešních cenách coby třetinu svých úspor včetně zhodnocení, a se zbývajícími 2,7 miliony"
+        },
+        {
+          "text": "V případě čerpání renty po dobu 20 let takový klient dosáhne měsíčně pouze na 2 700 korun, zatímco s Lepším penzijkem bude renta 8 700 korun měsíčně, tedy více než trojnásobek.",
+          "source": "steno",
+          "steno_id": "2025_39_00214",
+          "citace": "V případě čerpání renty po dobu 20 let takový klient dosáhne měsíčně pouze na 2 700 korun, zatímco s Lepším penzijkem bude renta 8 700 korun měsíčně, tedy více než trojnásobek."
+        },
+        {
+          "text": "Zpravodajka se hlásí.",
+          "source": "steno",
+          "kind": "scene",
+          "steno_id": "2025_39_00215",
+          "citace": "(Zpravodajka se hlásí.)"
+        }
+      ]
+    },
+    {
+      "slug": "novela-z-zakonik-prace",
+      "nazev": "Novela z. - zákoník práce",
+      "score": 61,
+      "meta": {
+        "priorita": 3,
+        "signaly": {
+          "proti_max": 79,
+          "pritomno_min": 155,
+          "jednomyslne": false,
+          "spor": true,
+          "prazdny_sal": true
+        },
+        "steno_slov": 21799,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "Takže připomenu tedy u toho zákoníku práce, sněmovního tisku 300, že hlavním účelem vládního návrhu je řádně provést transpozici dvou směrnic, a to Směrnice Evropského parlamentu a Rady Evropy 2023/970 ze dne 10.",
+          "source": "steno",
+          "steno_id": "2025_39_00024",
+          "citace": "Takže připomenu tedy u toho zákoníku práce, sněmovního tisku 300, že hlavním účelem vládního návrhu je řádně provést transpozici dvou směrnic, a to Směrnice Evropského parlamentu a Rady Evropy 2023/97"
+        },
+        {
+          "text": "A samozřejmě tam se to týká také podpor v rekvalifikacích, přičemž i zde došlo k reakci na proběhlou diskusi a byl předložen pozměňovací návrh pana poslance Igora Hendrycha, který zmiňuje dopady navržených změn na uchazeče o zaměstnání ve věku nad 52 let a také na osoby pečující.",
+          "source": "steno",
+          "steno_id": "2025_39_00024",
+          "citace": "A samozřejmě tam se to týká také podpor v rekvalifikacích, přičemž i zde došlo k reakci na proběhlou diskusi a byl předložen pozměňovací návrh pana poslance Igora Hendrycha, který zmiňuje dopady navrž"
+        },
+        {
+          "text": "ledna 2027, jelikož transpoziční lhůta směrnice o transparentním odměňování uplynula již v červnu letošního roku a v případě směrnice o platformové práci uplynula přesně před týdnem, tedy 2.",
+          "source": "steno",
+          "steno_id": "2025_39_00024",
+          "citace": "ledna 2027, jelikož transpoziční lhůta směrnice o transparentním odměňování uplynula již v červnu letošního roku a v případě směrnice o platformové práci uplynula přesně před týdnem, tedy 2."
+        },
+        {
+          "text": "Proto žádám pana ministra Juchelku, aby podpořil ten návrh můj a všech dalších opozičních stran a zachoval nastavení, které je vůči lidem férové, které jim vrací větší díl z peněz, které si předplatili, které jim zároveň zanechá měsíčně možnost stropu o 10 000 korun výše.",
+          "source": "steno",
+          "steno_id": "2025_39_00026",
+          "citace": "Proto žádám pana ministra Juchelku, aby podpořil ten návrh můj a všech dalších opozičních stran a zachoval nastavení, které je vůči lidem férové, které jim vrací větší díl z peněz, které si předplatil"
+        }
+      ]
+    },
+    {
+      "slug": "vl-n-z-o-platformove-praci",
+      "nazev": "Vl. n. z. o platformové práci",
+      "score": 61,
+      "meta": {
+        "priorita": 3,
+        "signaly": {
+          "proti_max": 83,
+          "pritomno_min": 160,
+          "jednomyslne": false,
+          "spor": true,
+          "prazdny_sal": true
+        },
+        "steno_slov": 6730,
+        "pocet_fakty": 4,
+        "proslo": true,
+        "kategorie": "substantivni"
+      },
+      "fakty": [
+        {
+          "text": "Některé z těch pozměňovacích návrhů mohou přitom digitálním platformám ulevit od povinností, které jim má nová legislativa uložit.",
+          "source": "steno",
+          "steno_id": "2025_39_00167",
+          "citace": "Některé z těch pozměňovacích návrhů mohou přitom digitálním platformám ulevit od povinností, které jim má nová legislativa uložit."
+        },
+        {
+          "text": "Samozřejmě, zatímco se právě pozornost veřejnosti soustředí na ten úkrok ze strany ministerstva, které ustoupilo z té redefinice, jsou tu některé pozměňovací návrhy, které tomuto původnímu účelu směrnice, jak jsem říkala, úplně nesměřují A to má být právě, ta ochrana pracovníků.",
+          "source": "steno",
+          "steno_id": "2025_39_00167",
+          "citace": "Samozřejmě, zatímco se právě pozornost veřejnosti soustředí na ten úkrok ze strany ministerstva, které ustoupilo z té redefinice, jsou tu některé pozměňovací návrhy, které tomuto původnímu účelu směrn"
+        },
+        {
+          "text": "On má právě vytvářet rovné podmínky pro prosazování různých zájmů a dbát na to, aby přístup k rozhodování nezávisel na finančních nebo různých organizačních možnostech jednotlivých aktérů.",
+          "source": "steno",
+          "steno_id": "2025_39_00167",
+          "citace": "On má právě vytvářet rovné podmínky pro prosazování různých zájmů a dbát na to, aby přístup k rozhodování nezávisel na finančních nebo různých organizačních možnostech jednotlivých aktérů."
+        },
+        {
+          "text": "A je to zajímavé, protože tenhle můj pozměňovací návrh A3 a pozměňovací návrh Pavly Pivoňka Vaňkové D3 přináší změnu, kdy platforma i zprostředkovatel by měli odpovídat za vykonanou práci prostřednictvím platformy společně a nerozdílně.",
+          "source": "steno",
+          "steno_id": "2025_39_00171",
+          "citace": "A je to zajímavé, protože tenhle můj pozměňovací návrh A3 a pozměňovací návrh Pavly Pivoňka Vaňkové D3 přináší změnu, kdy platforma i zprostředkovatel by měli odpovídat za vykonanou práci prostřednict"
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "day_stats": {
+    "pocet_hlas_zakon": 3,
+    "proslo_vote": 3,
+    "zamitnuto_vote": 0,
+    "spor_o_porad": false,
+    "calendar_isos": [
+      "2026-12-09",
+      "2026-12-10"
+    ]
+  }
+}

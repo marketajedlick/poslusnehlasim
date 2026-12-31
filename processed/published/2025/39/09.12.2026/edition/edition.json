@@ -1,0 +1,65 @@
+{
+  "key": "2025/39/09.12.2026",
+  "obdobi": 2025,
+  "schuze": 39,
+  "datum_unl": "09.12.2026",
+  "iso": "2026-12-09",
+  "state": "approved",
+  "topic_slugs": [
+    "novela-z-o-doplnkovem-penzijnim-sporeni",
+    "novela-z-zakonik-prace",
+    "vl-n-z-o-platformove-praci",
+    "novela-z-chemicky-zakon",
+    "media-emfa-veto-9-prosince",
+    "n-z-o-sluzbach-vytvarejicich-duveru-pro-elektr-t"
+  ],
+  "recommended_slugs": [
+    "novela-z-o-doplnkovem-penzijnim-sporeni",
+    "novela-z-zakonik-prace",
+    "vl-n-z-o-platformove-praci"
+  ],
+  "rejected_slugs": [],
+  "brief_path": "editions/2026-12-09/brief.md",
+  "feedback": [],
+  "metrics": {
+    "state": "stale",
+    "stale": true,
+    "link_phrase_coverage": {
+      "total": 68,
+      "linked": 68,
+      "percent": 100.0,
+      "missing": []
+    },
+    "citace_in_steno": {
+      "checked": 68,
+      "ok": 68,
+      "percent": 100.0,
+      "bad": []
+    },
+    "party_labels": {
+      "errors": 0,
+      "warns": 0,
+      "by_code": {},
+      "items": []
+    },
+    "generic_topic_count": 0,
+    "steno_passages": 74,
+    "steno_missing_article_phrase": 5,
+    "jazykolam_duplicates": [],
+    "shared_topics": {},
+    "ok": true,
+    "errors": []
+  },
+  "inputs": {
+    "votes_count": 105,
+    "votes_max_cislo": 105,
+    "steno_count": 333,
+    "steno_last_poradi": 333,
+    "topics_built_at": "2026-12-14T11:40:22.962510+00:00",
+    "fingerprint": "ba9e378d9b29d8fc"
+  },
+  "published_at": null,
+  "snapshot_dir": null,
+  "supersedes": null,
+  "approved_hash": "4b2eb84732f19665"
+}

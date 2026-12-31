@@ -1,0 +1,110 @@
+{
+  "slug": "novela-z-chemicky-zakon",
+  "nazev": "Novela z. - chemický zákon",
+  "datum": "09.12.2026",
+  "verdikt": "prvni_cteni",
+  "predmet_lidsky": "zubním amalgámu, tedy materiálu na stříbrné plomby se rtutí, a o tom, jaké papíry musí jeho výrobci a dovozci posílat ministerstvu",
+  "koho": [
+    "Koho se to týká? Několika málo firem, které zubní amalgám vyrábějí nebo dovážejí, a nepřímo zubařů a pacientů, kteří amalgám ze zdravotních důvodů potřebují."
+  ],
+  "fakty": [
+    {
+      "text": "Bednárik uvádí novelu: od 1. 7. 2026 výroba a dovoz amalgámu jen pro pacienty se specifickými zdravotními potřebami.",
+      "source": "steno",
+      "steno_id": "2025_38_00289",
+      "citace": "výjimky, která nově od 1. července 2026 umožní výrobu a dovoz amalgámu pouze za účelem jeho použití u pacientů se specifickými zdravotními potřebami.",
+      "link_phrase": "jen pro pacienty, kteří ho ze zdravotních důvodů potřebují"
+    },
+    {
+      "text": "Zpravodajka Jiřina Klčová (ANO): hlášení do 31. května, pokuta až 500 000 Kč.",
+      "source": "steno",
+      "steno_id": "2025_38_00291",
+      "citace": "budou výrobci a dovozci každoročně do 31. května hlásit Ministerstvu životního prostředí, kolik amalgámu v předchozím roce vyrobili anebo dovezli.",
+      "link_phrase": "kolik ho vyrobili nebo dovezli"
+    },
+    {
+      "text": "Bureš cituje důvodovou zprávu: doklady jako smlouvy se zdravotnickými zařízeními a faktury; pokuta až 500 000 Kč.",
+      "source": "steno",
+      "steno_id": "2025_38_00319",
+      "citace": "Zakotvení povinnosti přiložit k oznámení doklady, například smlouvy o dodávkách zdravotnickým zařízením, faktury nebo jiné obchodní či technické podklady, zajišťuje praktickou vymahatelnost tohoto pravidla.",
+      "link_phrase": "třeba faktury a smlouvy se zdravotnickými zařízeními"
+    },
+    {
+      "text": "Hladík: gold plating, implementace nad rámec evropské legislativy.",
+      "source": "steno",
+      "steno_id": "2025_38_00299",
+      "citace": "A já na to říkám, že ta implementace byla udělána nad rámec evropské legislativy a zatíží podnikatelský sektor zbytečnou administrativou. Ano, konkrétní gold plating v této novele najdete.",
+      "link_phrase": "Opozice tomu říká gold plating"
+    },
+    {
+      "text": "Hladík: ministr Červený sedí u premiéra.",
+      "source": "steno",
+      "steno_id": "2025_38_00293",
+      "citace": "Já vím, kde je pan ministr Červený. Sedí u pana premiéra!",
+      "link_phrase": "seděl u premiéra"
+    },
+    {
+      "text": "Bednárik: zastupuje, protože amalgám je potřeba převézt z bodu A do bodu B.",
+      "source": "steno",
+      "steno_id": "2025_38_00305",
+      "citace": "Ne, není to tak, že nemám s tím nic společného, proto padla volba na mě, protože amalgám nebo i rtuť je potřeba převézt z bodu A do bodu B.",
+      "link_phrase": "amalgám je potřeba převézt z bodu A do bodu B"
+    },
+    {
+      "text": "Bureš navrhuje přikázat i hospodářskému výboru, který řeší dopravu.",
+      "source": "steno",
+      "steno_id": "2025_38_00327",
+      "citace": "tím výborem, který řeší dopravu, je výbor hospodářský.",
+      "link_phrase": "hospodářskému výboru, který má na starosti dopravu"
+    },
+    {
+      "text": "Hlasování 16: přikázání hospodářskému výboru nepřijato (32 pro, 64 proti).",
+      "source": "steno",
+      "steno_id": "2025_38_00328",
+      "citace": "Hlasování číslo 16, přihlášeno 116 poslanců, pro 32, proti 64. Návrh nebyl přijat.",
+      "link_phrase": "To neprošlo"
+    },
+    {
+      "text": "Hlasování 15: přikázáno výboru pro životní prostředí jako garančnímu (101 pro, 0 proti).",
+      "source": "steno",
+      "steno_id": "2025_38_00326",
+      "citace": "Konstatuji, že tento návrh byl přikázán k projednání výboru pro životní prostředí jako garančnímu výboru.",
+      "link_phrase": "jde do výboru pro životní prostředí"
+    },
+    {
+      "text": "Bureš: ve druhém čtení navrhne vypustit doklady a sankci za ně.",
+      "source": "steno",
+      "steno_id": "2025_38_00319",
+      "citace": "Proto bych chtěl tedy vypustit § 22 odst. 8, očistit § 24 odst. 1 písm. i) pouze na příjem oznámení a množství, a také vypustit sankci za nedodání dokladů",
+      "link_phrase": "Bureš a Hladík chtějí faktury i pokutu za ně ze zákona vyškrtnout"
+    },
+    {
+      "text": "Bednárik: povinnost dopadne jen na několik málo subjektů.",
+      "source": "steno",
+      "steno_id": "2025_38_00289",
+      "citace": "Tato oznamovací povinnost bude dopadat pouze na výrobce a dovozce zubního amalgámu. V České republice jde pouze o několik málo subjektů.",
+      "link_phrase": "Povinnost dopadne jen na pár firem"
+    }
+  ],
+  "publikovat": true,
+  "priorita": 4,
+  "nadpis": "EU chce jedno číslo.\nMinisterstvo i faktury",
+  "pocet_hlasovani": 2,
+  "proslo": true,
+  "signaly": {
+    "proti_max": 64,
+    "pritomno_min": 113,
+    "jednomyslne": false,
+    "spor": true,
+    "prazdny_sal": true
+  },
+  "steno_slov": 7464,
+  "lead": "Ministr dopravy Ivan Bednárik (za SPD) ve středu uvedl novelu chemického zákona o zubním amalgámu, tedy materiálu na stříbrné plomby, který obsahuje rtuť. EU ho od letošního července dovoluje vyrábět a dovážet jen pro pacienty, kteří ho ze zdravotních důvodů potřebují. Výrobci a dovozci mají každý rok nahlásit, kolik ho vyrobili nebo dovezli. Česká novela k tomu chce doklady, třeba faktury a smlouvy se zdravotnickými zařízeními, a za jejich nedodání pokutu až půl milionu korun. Opozice tomu říká gold plating, tedy přilepování českých povinností navíc k evropským pravidlům.",
+  "citace_text": "Co přesně po našich výrobcích a dovozcích žádá Evropská unie? Jedinou věc: do 31. května oznámit příslušnému orgánu množství zubního amalgámu, který dovezli nebo vyrobili za předchozí kalendářní rok. Jedno číslo.",
+  "citace_autor": "Jan Bureš (ODS)",
+  "steno_id": "2025_38_00319",
+  "pointa": "Zákon patří ministru životního prostředí Igoru Červenému (Motoristé), ten ale v sále nebyl. Podle Petra Hladíka (KDU-ČSL) seděl u premiéra. Bednárik vysvětlil, že zastupuje on, protože amalgám je potřeba převézt z bodu A do bodu B. Bureš proto navrhl poslat zákon i hospodářskému výboru, který má na starosti dopravu. To neprošlo.\n\nNovela prošla prvním čtením a jde do výboru pro životní prostředí. Bureš a Hladík chtějí faktury i pokutu za ně ze zákona vyškrtnout.",
+  "pointa_tail": "",
+  "pointa_end": "",
+  "mean": "Povinnost dopadne jen na pár firem, které amalgám vyrábějí nebo dovážejí. Výbor rozhodne, jestli faktury a pokuta v zákoně zůstanou."
+}

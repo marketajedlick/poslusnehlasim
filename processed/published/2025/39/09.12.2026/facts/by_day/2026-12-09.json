@@ -1,0 +1,49 @@
+{
+  "datum": "09.12.2026",
+  "den": "středa",
+  "topic_slugs": [
+    "novela-z-o-doplnkovem-penzijnim-sporeni",
+    "novela-z-zakonik-prace",
+    "vl-n-z-o-platformove-praci",
+    "novela-z-chemicky-zakon",
+    "media-emfa-veto-9-prosince",
+    "n-z-o-sluzbach-vytvarejicich-duveru-pro-elektr-t"
+  ],
+  "stats": {
+    "pocet_hlas": 5,
+    "minuty": 421,
+    "end_cas": "18:39",
+    "proslo": 5,
+    "zamitnuto": 0,
+    "spor_o_porad": false,
+    "dlouha_debata": true
+  },
+  "steno_zdroje": true,
+  "nwl_predmet": "Penzijko s melounem prošlo. Strop podpory klesne",
+  "dnesni_ucet": "Levnější penzijko prošlo, ministryně pozvala jeho podporovatele na meloun.\nProšel i nižší strop podpory v nezaměstnanosti, večer opozice nepustila zákon o médiích bez výborů.",
+  "zaver": "že Sněmovna schválila tři zákony o práci a penězích, v předsálí se na oslavu krájel meloun a večer opozice zabrzdila zákon o médiích.",
+  "vysledek": [
+    "* Lepší penzijko: závěrečné hlasování prošlo, zákon jde do Senátu",
+    "* zákoník práce s nižším stropem podpory v nezaměstnanosti: prošel, jde do Senátu",
+    "* zákon o platformové práci: prošel bez hlasu proti, jde do Senátu",
+    "* opoziční úpravy všech tří zákonů: prošla jediná, Munzarova k penzijku",
+    "* zubní amalgám: prošel prvním kolem, jde do výboru pro životní prostředí, hospodářský výbor ho nedostal",
+    "* zákon o médiích: schválení naráz opozice zablokovala, první kolo nedokončeno",
+    "* evropská digitální peněženka: prošla prvním kolem, jde do výboru pro veřejnou správu"
+  ],
+  "jazykolam": {
+    "text": "Toto bude jedno jediné video, které si nebudu stříhat na sociální sítě.",
+    "autor": "Aleš Juchelka (ANO)",
+    "steno_id": "2025_39_00028"
+  },
+  "slovnicek": [
+    "Třetí čtení",
+    "Pozměňovací návrh",
+    "Penzijní spoření",
+    "Senát",
+    "První čtení",
+    "Garanční výbor"
+  ],
+  "board_left_label": "prošlo",
+  "board_right_label": "padlo"
+}

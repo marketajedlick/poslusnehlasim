@@ -197,18 +197,9 @@ def suggest_link_phrase(
 
 
 def load_steno_index(paths: SchuzePaths) -> dict[str, dict]:
-    p = paths.steno_jsonl
-    if not p.is_file():
-        refs = paths.aligned / "steno_refs.json"
-        if refs.is_file():
-            return json.loads(refs.read_text(encoding="utf-8"))
-        return {}
-    out: dict[str, dict] = {}
-    for line in p.open(encoding="utf-8"):
-        r = json.loads(line)
-        if r.get("id"):
-            out[r["id"]] = r
-    return out
+    from svejk.build.steno_sources import _load_steno_index
+
+    return _load_steno_index(paths)
 
 
 def fix_topic(slug: str, data: dict, steno_by_id: dict[str, dict]) -> list[str]:
