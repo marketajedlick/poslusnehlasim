@@ -1,11 +1,11 @@
 {
   "obdobi": 2025,
   "unl": {
-    "etag": "6b345644-3a95e9",
-    "last_modified": "Wed, 30 Dec 2026 00:54:28 GMT",
+    "etag": "6b35a7c4-3a95e9",
+    "last_modified": "Thu, 31 Dec 2026 00:54:28 GMT",
     "content_length": 3839465,
     "lines": 3517,
-    "fetched_at": "2026-12-30T01:47:29.638662+00:00"
+    "fetched_at": "2026-12-31T01:31:36.083049+00:00"
   },
   "schuze": {
     "18": {
@@ -369,6 +369,6 @@
       "synced_at": "2026-12-16T01:13:09.659685+00:00"
     }
   },
-  "updated_at": "2026-12-30T12:42:04.336827+00:00",
+  "updated_at": "2026-12-31T01:34:15.823040+00:00",
   "last_updated_schuze": []
 }
